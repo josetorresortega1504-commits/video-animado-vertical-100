@@ -1,0 +1,23 @@
+# Secretos: nunca se suben
+client_secret*.json
+token.json
+.env
+.env.*
+*.pem
+*.key
+
+# Vídeo y audio renderizados (pesan GB; se regeneran con los scripts)
+*.mp4
+*.wav
+*.zip
+*.log
+
+# Carpetas generadas
+node_modules/
+__pycache__/
+.hyperframes/
+# Proyecto HyperFrames de cada episodio: lo escribe escenas.mjs al construir
+/*/*/video/
+!/muestras/detalle-01/video/
+work-*/
+*.m4a

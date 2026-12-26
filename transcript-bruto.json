@@ -1,0 +1,938 @@
+[
+  {
+    "text": "3.790",
+    "start": 0.06,
+    "end": 1.03,
+    "id": "w0"
+  },
+  {
+    "text": "millones",
+    "start": 1.07,
+    "end": 1.63,
+    "id": "w1"
+  },
+  {
+    "text": "de",
+    "start": 1.63,
+    "end": 1.77,
+    "id": "w2"
+  },
+  {
+    "text": "dólares,",
+    "start": 1.77,
+    "end": 2.37,
+    "id": "w3"
+  },
+  {
+    "text": "en",
+    "start": 2.41,
+    "end": 2.55,
+    "id": "w4"
+  },
+  {
+    "text": "un",
+    "start": 2.55,
+    "end": 2.71,
+    "id": "w5"
+  },
+  {
+    "text": "solo",
+    "start": 2.71,
+    "end": 2.98,
+    "id": "w6"
+  },
+  {
+    "text": "día.",
+    "start": 2.98,
+    "end": 3.47,
+    "id": "w7"
+  },
+  {
+    "text": "Eso",
+    "start": 3.47,
+    "end": 3.685,
+    "id": "w8"
+  },
+  {
+    "text": "es",
+    "start": 3.685,
+    "end": 3.9,
+    "id": "w9"
+  },
+  {
+    "text": "lo",
+    "start": 3.9,
+    "end": 3.97,
+    "id": "w10"
+  },
+  {
+    "text": "que",
+    "start": 3.97,
+    "end": 4.18,
+    "id": "w11"
+  },
+  {
+    "text": "ingresó",
+    "start": 4.18,
+    "end": 4.67,
+    "id": "w12"
+  },
+  {
+    "text": "GTA",
+    "start": 4.67,
+    "end": 4.87,
+    "id": "w13"
+  },
+  {
+    "text": "VI",
+    "start": 4.91,
+    "end": 5.01,
+    "id": "w14"
+  },
+  {
+    "text": "en",
+    "start": 5.02,
+    "end": 5.16,
+    "id": "w15"
+  },
+  {
+    "text": "su",
+    "start": 5.16,
+    "end": 5.3,
+    "id": "w16"
+  },
+  {
+    "text": "estreno,",
+    "start": 5.3,
+    "end": 5.94,
+    "id": "w17"
+  },
+  {
+    "text": "según",
+    "start": 5.94,
+    "end": 6.38,
+    "id": "w18"
+  },
+  {
+    "text": "TAKETWO,",
+    "start": 6.38,
+    "end": 7.22,
+    "id": "w19"
+  },
+  {
+    "text": "y",
+    "start": 7.22,
+    "end": 7.37,
+    "id": "w20"
+  },
+  {
+    "text": "no",
+    "start": 7.37,
+    "end": 7.69,
+    "id": "w21"
+  },
+  {
+    "text": "es",
+    "start": 7.69,
+    "end": 7.79,
+    "id": "w22"
+  },
+  {
+    "text": "su",
+    "start": 7.79,
+    "end": 7.9,
+    "id": "w23"
+  },
+  {
+    "text": "único",
+    "start": 7.9,
+    "end": 8.18,
+    "id": "w24"
+  },
+  {
+    "text": "récord.",
+    "start": 8.18,
+    "end": 8.68,
+    "id": "w25"
+  },
+  {
+    "text": "Aquí",
+    "start": 8.68,
+    "end": 8.96,
+    "id": "w26"
+  },
+  {
+    "text": "van",
+    "start": 8.96,
+    "end": 9.09,
+    "id": "w27"
+  },
+  {
+    "text": "cuatro.",
+    "start": 9.09,
+    "end": 9.58,
+    "id": "w28"
+  },
+  {
+    "text": "Número",
+    "start": 9.84,
+    "end": 9.97,
+    "id": "w29"
+  },
+  {
+    "text": "uno,",
+    "start": 9.97,
+    "end": 10.3,
+    "id": "w30"
+  },
+  {
+    "text": "el",
+    "start": 10.3,
+    "end": 10.38,
+    "id": "w31"
+  },
+  {
+    "text": "tráiler.",
+    "start": 10.45,
+    "end": 11.18,
+    "id": "w32"
+  },
+  {
+    "text": "El",
+    "start": 11.18,
+    "end": 11.5,
+    "id": "w33"
+  },
+  {
+    "text": "primero",
+    "start": 11.5,
+    "end": 11.79,
+    "id": "w34"
+  },
+  {
+    "text": "sumó",
+    "start": 11.79,
+    "end": 12.05,
+    "id": "w35"
+  },
+  {
+    "text": "más",
+    "start": 12.05,
+    "end": 12.25,
+    "id": "w36"
+  },
+  {
+    "text": "de",
+    "start": 12.25,
+    "end": 12.32,
+    "id": "w37"
+  },
+  {
+    "text": "90",
+    "start": 12.38,
+    "end": 12.79,
+    "id": "w38"
+  },
+  {
+    "text": "millones",
+    "start": 12.79,
+    "end": 13.34,
+    "id": "w39"
+  },
+  {
+    "text": "de",
+    "start": 13.34,
+    "end": 13.47,
+    "id": "w40"
+  },
+  {
+    "text": "visitas",
+    "start": 13.47,
+    "end": 13.94,
+    "id": "w41"
+  },
+  {
+    "text": "en",
+    "start": 13.94,
+    "end": 14,
+    "id": "w42"
+  },
+  {
+    "text": "solo",
+    "start": 14.15,
+    "end": 14.34,
+    "id": "w43"
+  },
+  {
+    "text": "24",
+    "start": 14.34,
+    "end": 14.75,
+    "id": "w44"
+  },
+  {
+    "text": "horas.",
+    "start": 14.75,
+    "end": 15.38,
+    "id": "w45"
+  },
+  {
+    "text": "Guinness",
+    "start": 15.38,
+    "end": 16,
+    "id": "w46"
+  },
+  {
+    "text": "lo",
+    "start": 16,
+    "end": 16.03,
+    "id": "w47"
+  },
+  {
+    "text": "certificó",
+    "start": 16.03,
+    "end": 16.61,
+    "id": "w48"
+  },
+  {
+    "text": "como",
+    "start": 16.61,
+    "end": 16.82,
+    "id": "w49"
+  },
+  {
+    "text": "el",
+    "start": 16.88,
+    "end": 16.97,
+    "id": "w50"
+  },
+  {
+    "text": "tráiler",
+    "start": 17.01,
+    "end": 17.45,
+    "id": "w51"
+  },
+  {
+    "text": "de",
+    "start": 17.45,
+    "end": 17.58,
+    "id": "w52"
+  },
+  {
+    "text": "videojuego",
+    "start": 17.58,
+    "end": 18.22,
+    "id": "w53"
+  },
+  {
+    "text": "más",
+    "start": 18.22,
+    "end": 18.41,
+    "id": "w54"
+  },
+  {
+    "text": "visto",
+    "start": 18.41,
+    "end": 18.73,
+    "id": "w55"
+  },
+  {
+    "text": "en",
+    "start": 18.73,
+    "end": 18.85,
+    "id": "w56"
+  },
+  {
+    "text": "un",
+    "start": 18.86,
+    "end": 18.99,
+    "id": "w57"
+  },
+  {
+    "text": "día.",
+    "start": 18.99,
+    "end": 19.43,
+    "id": "w58"
+  },
+  {
+    "text": "Yencima",
+    "start": 19.82,
+    "end": 19.87,
+    "id": "w59"
+  },
+  {
+    "text": "salió",
+    "start": 19.88,
+    "end": 20.17,
+    "id": "w60"
+  },
+  {
+    "text": "antes",
+    "start": 20.17,
+    "end": 20.47,
+    "id": "w61"
+  },
+  {
+    "text": "de",
+    "start": 20.47,
+    "end": 20.6,
+    "id": "w62"
+  },
+  {
+    "text": "tiempo,",
+    "start": 20.6,
+    "end": 21.09,
+    "id": "w63"
+  },
+  {
+    "text": "porque",
+    "start": 21.09,
+    "end": 21.45,
+    "id": "w64"
+  },
+  {
+    "text": "se",
+    "start": 21.46,
+    "end": 21.58,
+    "id": "w65"
+  },
+  {
+    "text": "había",
+    "start": 21.58,
+    "end": 21.88,
+    "id": "w66"
+  },
+  {
+    "text": "filtrado.",
+    "start": 21.89,
+    "end": 22.66,
+    "id": "w67"
+  },
+  {
+    "text": "Número",
+    "start": 22.66,
+    "end": 23.16,
+    "id": "w68"
+  },
+  {
+    "text": "dos,",
+    "start": 23.16,
+    "end": 23.43,
+    "id": "w69"
+  },
+  {
+    "text": "el",
+    "start": 23.43,
+    "end": 23.57,
+    "id": "w70"
+  },
+  {
+    "text": "segundo",
+    "start": 23.57,
+    "end": 24.06,
+    "id": "w71"
+  },
+  {
+    "text": "tráiler",
+    "start": 24.06,
+    "end": 24.48,
+    "id": "w72"
+  },
+  {
+    "text": "llegó",
+    "start": 24.55,
+    "end": 24.9,
+    "id": "w73"
+  },
+  {
+    "text": "mucho",
+    "start": 24.9,
+    "end": 25.25,
+    "id": "w74"
+  },
+  {
+    "text": "más",
+    "start": 25.25,
+    "end": 25.45,
+    "id": "w75"
+  },
+  {
+    "text": "lejos.",
+    "start": 25.45,
+    "end": 26.03,
+    "id": "w76"
+  },
+  {
+    "text": "Rockstar",
+    "start": 26.3,
+    "end": 26.78,
+    "id": "w77"
+  },
+  {
+    "text": "asegura",
+    "start": 26.85,
+    "end": 27.33,
+    "id": "w78"
+  },
+  {
+    "text": "que",
+    "start": 27.33,
+    "end": 27.55,
+    "id": "w79"
+  },
+  {
+    "text": "pasó",
+    "start": 27.55,
+    "end": 27.84,
+    "id": "w80"
+  },
+  {
+    "text": "de",
+    "start": 27.84,
+    "end": 27.99,
+    "id": "w81"
+  },
+  {
+    "text": "475",
+    "start": 27.99,
+    "end": 28.61,
+    "id": "w82"
+  },
+  {
+    "text": "millones",
+    "start": 28.69,
+    "end": 29.24,
+    "id": "w83"
+  },
+  {
+    "text": "de",
+    "start": 29.24,
+    "end": 29.39,
+    "id": "w84"
+  },
+  {
+    "text": "visitas",
+    "start": 29.39,
+    "end": 29.78,
+    "id": "w85"
+  },
+  {
+    "text": "en",
+    "start": 29.78,
+    "end": 30.09,
+    "id": "w86"
+  },
+  {
+    "text": "un",
+    "start": 30.09,
+    "end": 30.2,
+    "id": "w87"
+  },
+  {
+    "text": "día,",
+    "start": 30.2,
+    "end": 30.66,
+    "id": "w88"
+  },
+  {
+    "text": "sumando",
+    "start": 30.66,
+    "end": 31.08,
+    "id": "w89"
+  },
+  {
+    "text": "todas",
+    "start": 31.08,
+    "end": 31.39,
+    "id": "w90"
+  },
+  {
+    "text": "las",
+    "start": 31.39,
+    "end": 31.57,
+    "id": "w91"
+  },
+  {
+    "text": "plataformas.",
+    "start": 31.57,
+    "end": 32.46,
+    "id": "w92"
+  },
+  {
+    "text": "Número",
+    "start": 32.84,
+    "end": 32.89,
+    "id": "w93"
+  },
+  {
+    "text": "tres,",
+    "start": 32.9,
+    "end": 33.34,
+    "id": "w94"
+  },
+  {
+    "text": "las",
+    "start": 33.34,
+    "end": 33.56,
+    "id": "w95"
+  },
+  {
+    "text": "reservas.",
+    "start": 33.56,
+    "end": 34.42,
+    "id": "w96"
+  },
+  {
+    "text": "Antes",
+    "start": 34.42,
+    "end": 34.86,
+    "id": "w97"
+  },
+  {
+    "text": "de",
+    "start": 34.86,
+    "end": 34.92,
+    "id": "w98"
+  },
+  {
+    "text": "salir,",
+    "start": 34.92,
+    "end": 35.42,
+    "id": "w99"
+  },
+  {
+    "text": "ya",
+    "start": 35.42,
+    "end": 35.56,
+    "id": "w100"
+  },
+  {
+    "text": "se",
+    "start": 35.56,
+    "end": 35.68,
+    "id": "w101"
+  },
+  {
+    "text": "habían",
+    "start": 35.74,
+    "end": 36.13,
+    "id": "w102"
+  },
+  {
+    "text": "vendido",
+    "start": 36.13,
+    "end": 36.63,
+    "id": "w103"
+  },
+  {
+    "text": "unos",
+    "start": 36.63,
+    "end": 36.92,
+    "id": "w104"
+  },
+  {
+    "text": "32",
+    "start": 36.92,
+    "end": 37.34,
+    "id": "w105"
+  },
+  {
+    "text": "millones",
+    "start": 37.51,
+    "end": 37.93,
+    "id": "w106"
+  },
+  {
+    "text": "y",
+    "start": 37.93,
+    "end": 38,
+    "id": "w107"
+  },
+  {
+    "text": "medio",
+    "start": 38,
+    "end": 38.29,
+    "id": "w108"
+  },
+  {
+    "text": "de",
+    "start": 38.29,
+    "end": 38.36,
+    "id": "w109"
+  },
+  {
+    "text": "copias.",
+    "start": 38.65,
+    "end": 39.26,
+    "id": "w110"
+  },
+  {
+    "text": "Número",
+    "start": 39.64,
+    "end": 39.65,
+    "id": "w111"
+  },
+  {
+    "text": "cuatro,",
+    "start": 39.7,
+    "end": 40.18,
+    "id": "w112"
+  },
+  {
+    "text": "y",
+    "start": 40.24,
+    "end": 40.26,
+    "id": "w113"
+  },
+  {
+    "text": "el",
+    "start": 40.26,
+    "end": 40.37,
+    "id": "w114"
+  },
+  {
+    "text": "más",
+    "start": 40.39,
+    "end": 40.59,
+    "id": "w115"
+  },
+  {
+    "text": "bestia.",
+    "start": 40.59,
+    "end": 41.27,
+    "id": "w116"
+  },
+  {
+    "text": "GTA",
+    "start": 41.27,
+    "end": 41.6,
+    "id": "w117"
+  },
+  {
+    "text": "Vganó",
+    "start": 41.6,
+    "end": 41.81,
+    "id": "w118"
+  },
+  {
+    "text": "unos",
+    "start": 41.86,
+    "end": 42.13,
+    "id": "w119"
+  },
+  {
+    "text": "800",
+    "start": 42.13,
+    "end": 42.77,
+    "id": "w120"
+  },
+  {
+    "text": "millones",
+    "start": 42.78,
+    "end": 43.36,
+    "id": "w121"
+  },
+  {
+    "text": "en",
+    "start": 43.36,
+    "end": 43.5,
+    "id": "w122"
+  },
+  {
+    "text": "su",
+    "start": 43.5,
+    "end": 43.63,
+    "id": "w123"
+  },
+  {
+    "text": "primer",
+    "start": 43.63,
+    "end": 44.07,
+    "id": "w124"
+  },
+  {
+    "text": "día,",
+    "start": 44.07,
+    "end": 44.42,
+    "id": "w125"
+  },
+  {
+    "text": "en",
+    "start": 44.42,
+    "end": 44.56,
+    "id": "w126"
+  },
+  {
+    "text": "2013.",
+    "start": 44.56,
+    "end": 45.72,
+    "id": "w127"
+  },
+  {
+    "text": "GTA",
+    "start": 45.72,
+    "end": 45.96,
+    "id": "w128"
+  },
+  {
+    "text": "VI",
+    "start": 45.96,
+    "end": 46.2,
+    "id": "w129"
+  },
+  {
+    "text": "multiplicó",
+    "start": 46.2,
+    "end": 46.9,
+    "id": "w130"
+  },
+  {
+    "text": "esa",
+    "start": 46.9,
+    "end": 47.14,
+    "id": "w131"
+  },
+  {
+    "text": "cifra",
+    "start": 47.14,
+    "end": 47.52,
+    "id": "w132"
+  },
+  {
+    "text": "casi",
+    "start": 47.52,
+    "end": 47.81,
+    "id": "w133"
+  },
+  {
+    "text": "por",
+    "start": 47.84,
+    "end": 48.08,
+    "id": "w134"
+  },
+  {
+    "text": "cinco.¿Cuál",
+    "start": 48.08,
+    "end": 49.16,
+    "id": "w135"
+  },
+  {
+    "text": "de",
+    "start": 49.16,
+    "end": 49.22,
+    "id": "w136"
+  },
+  {
+    "text": "estos",
+    "start": 49.22,
+    "end": 49.48,
+    "id": "w137"
+  },
+  {
+    "text": "récords",
+    "start": 49.48,
+    "end": 49.89,
+    "id": "w138"
+  },
+  {
+    "text": "crees",
+    "start": 49.91,
+    "end": 50.19,
+    "id": "w139"
+  },
+  {
+    "text": "que",
+    "start": 50.23,
+    "end": 50.37,
+    "id": "w140"
+  },
+  {
+    "text": "caerá",
+    "start": 50.38,
+    "end": 50.68,
+    "id": "w141"
+  },
+  {
+    "text": "primero?",
+    "start": 50.68,
+    "end": 51.34,
+    "id": "w142"
+  },
+  {
+    "text": "Escríbelo",
+    "start": 51.7,
+    "end": 51.83,
+    "id": "w143"
+  },
+  {
+    "text": "en",
+    "start": 51.83,
+    "end": 51.92,
+    "id": "w144"
+  },
+  {
+    "text": "los",
+    "start": 51.96,
+    "end": 52.1,
+    "id": "w145"
+  },
+  {
+    "text": "comentarios.",
+    "start": 52.13,
+    "end": 53,
+    "id": "w146"
+  },
+  {
+    "text": "Yno",
+    "start": 53.06,
+    "end": 53.21,
+    "id": "w147"
+  },
+  {
+    "text": "se",
+    "start": 53.21,
+    "end": 53.35,
+    "id": "w148"
+  },
+  {
+    "text": "te",
+    "start": 53.35,
+    "end": 53.48,
+    "id": "w149"
+  },
+  {
+    "text": "olvide",
+    "start": 53.49,
+    "end": 53.88,
+    "id": "w150"
+  },
+  {
+    "text": "seguirme",
+    "start": 53.94,
+    "end": 54.47,
+    "id": "w151"
+  },
+  {
+    "text": "para",
+    "start": 54.47,
+    "end": 54.75,
+    "id": "w152"
+  },
+  {
+    "text": "más",
+    "start": 54.75,
+    "end": 54.95,
+    "id": "w153"
+  },
+  {
+    "text": "datos",
+    "start": 54.99,
+    "end": 55.3,
+    "id": "w154"
+  },
+  {
+    "text": "curiosos.",
+    "start": 55.31,
+    "end": 56.12,
+    "id": "w155"
+  }
+]

@@ -1,0 +1,614 @@
+[
+  {
+    "text": "Cada",
+    "start": 0.06,
+    "end": 0.2,
+    "id": "w0"
+  },
+  {
+    "text": "diciembre",
+    "start": 0.2,
+    "end": 0.66,
+    "id": "w1"
+  },
+  {
+    "text": "pasa",
+    "start": 0.66,
+    "end": 0.86,
+    "id": "w2"
+  },
+  {
+    "text": "lo",
+    "start": 0.86,
+    "end": 0.96,
+    "id": "w3"
+  },
+  {
+    "text": "mismo.",
+    "start": 0.96,
+    "end": 1.39,
+    "id": "w4"
+  },
+  {
+    "text": "Mariah",
+    "start": 1.39,
+    "end": 1.76,
+    "id": "w5"
+  },
+  {
+    "text": "Carey",
+    "start": 1.76,
+    "end": 2.05,
+    "id": "w6"
+  },
+  {
+    "text": "vuelve",
+    "start": 2.08,
+    "end": 2.42,
+    "id": "w7"
+  },
+  {
+    "text": "al",
+    "start": 2.42,
+    "end": 2.54,
+    "id": "w8"
+  },
+  {
+    "text": "número",
+    "start": 2.54,
+    "end": 2.91,
+    "id": "w9"
+  },
+  {
+    "text": "uno.",
+    "start": 2.91,
+    "end": 3.32,
+    "id": "w10"
+  },
+  {
+    "text": "Su",
+    "start": 3.32,
+    "end": 3.36,
+    "id": "w11"
+  },
+  {
+    "text": "canción",
+    "start": 3.61,
+    "end": 3.92,
+    "id": "w12"
+  },
+  {
+    "text": "de",
+    "start": 3.92,
+    "end": 4.05,
+    "id": "w13"
+  },
+  {
+    "text": "Navidad",
+    "start": 4.05,
+    "end": 4.53,
+    "id": "w14"
+  },
+  {
+    "text": "salió",
+    "start": 4.6,
+    "end": 4.83,
+    "id": "w15"
+  },
+  {
+    "text": "en",
+    "start": 4.83,
+    "end": 4.96,
+    "id": "w16"
+  },
+  {
+    "text": "1994,",
+    "start": 4.96,
+    "end": 6.02,
+    "id": "w17"
+  },
+  {
+    "text": "pero",
+    "start": 6.02,
+    "end": 6.32,
+    "id": "w18"
+  },
+  {
+    "text": "no",
+    "start": 6.32,
+    "end": 6.45,
+    "id": "w19"
+  },
+  {
+    "text": "llegó",
+    "start": 6.48,
+    "end": 6.54,
+    "id": "w20"
+  },
+  {
+    "text": "al",
+    "start": 6.87,
+    "end": 7,
+    "id": "w21"
+  },
+  {
+    "text": "número",
+    "start": 7,
+    "end": 7.45,
+    "id": "w22"
+  },
+  {
+    "text": "uno",
+    "start": 7.45,
+    "end": 7.67,
+    "id": "w23"
+  },
+  {
+    "text": "en",
+    "start": 7.67,
+    "end": 7.82,
+    "id": "w24"
+  },
+  {
+    "text": "Estados",
+    "start": 7.82,
+    "end": 8.35,
+    "id": "w25"
+  },
+  {
+    "text": "Unidos",
+    "start": 8.35,
+    "end": 8.77,
+    "id": "w26"
+  },
+  {
+    "text": "hasta",
+    "start": 8.8,
+    "end": 9.18,
+    "id": "w27"
+  },
+  {
+    "text": "2019,",
+    "start": 9.18,
+    "end": 10.23,
+    "id": "w28"
+  },
+  {
+    "text": "25",
+    "start": 10.53,
+    "end": 10.66,
+    "id": "w29"
+  },
+  {
+    "text": "años",
+    "start": 10.72,
+    "end": 10.98,
+    "id": "w30"
+  },
+  {
+    "text": "después,",
+    "start": 10.98,
+    "end": 11.76,
+    "id": "w31"
+  },
+  {
+    "text": "y",
+    "start": 11.76,
+    "end": 11.82,
+    "id": "w32"
+  },
+  {
+    "text": "ahora",
+    "start": 11.82,
+    "end": 12.14,
+    "id": "w33"
+  },
+  {
+    "text": "ha",
+    "start": 12.15,
+    "end": 12.28,
+    "id": "w34"
+  },
+  {
+    "text": "vuelto",
+    "start": 12.28,
+    "end": 12.67,
+    "id": "w35"
+  },
+  {
+    "text": "a",
+    "start": 12.67,
+    "end": 12.73,
+    "id": "w36"
+  },
+  {
+    "text": "lo",
+    "start": 12.73,
+    "end": 12.86,
+    "id": "w37"
+  },
+  {
+    "text": "más",
+    "start": 12.86,
+    "end": 13.05,
+    "id": "w38"
+  },
+  {
+    "text": "alto",
+    "start": 13.05,
+    "end": 13.31,
+    "id": "w39"
+  },
+  {
+    "text": "por",
+    "start": 13.31,
+    "end": 13.41,
+    "id": "w40"
+  },
+  {
+    "text": "octava",
+    "start": 13.49,
+    "end": 13.83,
+    "id": "w41"
+  },
+  {
+    "text": "Navidad.",
+    "start": 13.97,
+    "end": 14.57,
+    "id": "w42"
+  },
+  {
+    "text": "Ya",
+    "start": 14.57,
+    "end": 14.99,
+    "id": "w43"
+  },
+  {
+    "text": "suma",
+    "start": 14.99,
+    "end": 15.06,
+    "id": "w44"
+  },
+  {
+    "text": "23",
+    "start": 15.06,
+    "end": 15.5,
+    "id": "w45"
+  },
+  {
+    "text": "semanas",
+    "start": 15.5,
+    "end": 16.02,
+    "id": "w46"
+  },
+  {
+    "text": "en",
+    "start": 16.02,
+    "end": 16.17,
+    "id": "w47"
+  },
+  {
+    "text": "el",
+    "start": 16.17,
+    "end": 16.32,
+    "id": "w48"
+  },
+  {
+    "text": "número",
+    "start": 16.32,
+    "end": 16.76,
+    "id": "w49"
+  },
+  {
+    "text": "uno.",
+    "start": 16.76,
+    "end": 17.2,
+    "id": "w50"
+  },
+  {
+    "text": "Le",
+    "start": 17.3,
+    "end": 17.36,
+    "id": "w51"
+  },
+  {
+    "text": "quitó",
+    "start": 17.36,
+    "end": 17.67,
+    "id": "w52"
+  },
+  {
+    "text": "el",
+    "start": 17.67,
+    "end": 17.78,
+    "id": "w53"
+  },
+  {
+    "text": "puesto",
+    "start": 17.78,
+    "end": 18.15,
+    "id": "w54"
+  },
+  {
+    "text": "a",
+    "start": 18.16,
+    "end": 18.22,
+    "id": "w55"
+  },
+  {
+    "text": "una",
+    "start": 18.22,
+    "end": 18.4,
+    "id": "w56"
+  },
+  {
+    "text": "canción",
+    "start": 18.4,
+    "end": 18.68,
+    "id": "w57"
+  },
+  {
+    "text": "que",
+    "start": 18.89,
+    "end": 19.01,
+    "id": "w58"
+  },
+  {
+    "text": "llevaba",
+    "start": 19.01,
+    "end": 19.44,
+    "id": "w59"
+  },
+  {
+    "text": "un",
+    "start": 19.44,
+    "end": 19.53,
+    "id": "w60"
+  },
+  {
+    "text": "récord",
+    "start": 19.58,
+    "end": 19.92,
+    "id": "w61"
+  },
+  {
+    "text": "de",
+    "start": 19.92,
+    "end": 20.04,
+    "id": "w62"
+  },
+  {
+    "text": "30",
+    "start": 20.04,
+    "end": 20.41,
+    "id": "w63"
+  },
+  {
+    "text": "semanas",
+    "start": 20.41,
+    "end": 20.59,
+    "id": "w64"
+  },
+  {
+    "text": "arriba.",
+    "start": 20.86,
+    "end": 21.39,
+    "id": "w65"
+  },
+  {
+    "text": "Con",
+    "start": 21.39,
+    "end": 21.57,
+    "id": "w66"
+  },
+  {
+    "text": "esto,",
+    "start": 21.57,
+    "end": 21.94,
+    "id": "w67"
+  },
+  {
+    "text": "Mariah",
+    "start": 21.94,
+    "end": 22.3,
+    "id": "w68"
+  },
+  {
+    "text": "es",
+    "start": 22.3,
+    "end": 22.41,
+    "id": "w69"
+  },
+  {
+    "text": "la",
+    "start": 22.41,
+    "end": 22.54,
+    "id": "w70"
+  },
+  {
+    "text": "artista",
+    "start": 22.54,
+    "end": 22.95,
+    "id": "w71"
+  },
+  {
+    "text": "con",
+    "start": 22.96,
+    "end": 23.14,
+    "id": "w72"
+  },
+  {
+    "text": "más",
+    "start": 23.14,
+    "end": 23.32,
+    "id": "w73"
+  },
+  {
+    "text": "semanas",
+    "start": 23.32,
+    "end": 23.75,
+    "id": "w74"
+  },
+  {
+    "text": "en",
+    "start": 23.75,
+    "end": 23.8,
+    "id": "w75"
+  },
+  {
+    "text": "el",
+    "start": 23.87,
+    "end": 23.99,
+    "id": "w76"
+  },
+  {
+    "text": "número",
+    "start": 24.11,
+    "end": 24.35,
+    "id": "w77"
+  },
+  {
+    "text": "uno",
+    "start": 24.38,
+    "end": 24.54,
+    "id": "w78"
+  },
+  {
+    "text": "de",
+    "start": 24.54,
+    "end": 24.66,
+    "id": "w79"
+  },
+  {
+    "text": "la",
+    "start": 24.66,
+    "end": 24.78,
+    "id": "w80"
+  },
+  {
+    "text": "historia,",
+    "start": 24.78,
+    "end": 25.39,
+    "id": "w81"
+  },
+  {
+    "text": "102.¿Ya",
+    "start": 25.4,
+    "end": 26.56,
+    "id": "w82"
+  },
+  {
+    "text": "empezaste",
+    "start": 26.56,
+    "end": 27.13,
+    "id": "w83"
+  },
+  {
+    "text": "a",
+    "start": 27.13,
+    "end": 27.19,
+    "id": "w84"
+  },
+  {
+    "text": "escuchar",
+    "start": 27.19,
+    "end": 27.69,
+    "id": "w85"
+  },
+  {
+    "text": "canciones",
+    "start": 27.78,
+    "end": 28.23,
+    "id": "w86"
+  },
+  {
+    "text": "de",
+    "start": 28.31,
+    "end": 28.39,
+    "id": "w87"
+  },
+  {
+    "text": "Navidad?",
+    "start": 28.39,
+    "end": 29.02,
+    "id": "w88"
+  },
+  {
+    "text": "Cuéntamelo",
+    "start": 29.02,
+    "end": 29.64,
+    "id": "w89"
+  },
+  {
+    "text": "en",
+    "start": 29.66,
+    "end": 29.78,
+    "id": "w90"
+  },
+  {
+    "text": "los",
+    "start": 29.78,
+    "end": 29.97,
+    "id": "w91"
+  },
+  {
+    "text": "comentarios.",
+    "start": 29.97,
+    "end": 30.82,
+    "id": "w92"
+  },
+  {
+    "text": "Yno",
+    "start": 30.93,
+    "end": 31.06,
+    "id": "w93"
+  },
+  {
+    "text": "se",
+    "start": 31.06,
+    "end": 31.21,
+    "id": "w94"
+  },
+  {
+    "text": "te",
+    "start": 31.21,
+    "end": 31.32,
+    "id": "w95"
+  },
+  {
+    "text": "olvide",
+    "start": 31.32,
+    "end": 31.7,
+    "id": "w96"
+  },
+  {
+    "text": "seguirme",
+    "start": 31.7,
+    "end": 32.2,
+    "id": "w97"
+  },
+  {
+    "text": "para",
+    "start": 32.26,
+    "end": 32.45,
+    "id": "w98"
+  },
+  {
+    "text": "más",
+    "start": 32.45,
+    "end": 32.64,
+    "id": "w99"
+  },
+  {
+    "text": "datos",
+    "start": 32.64,
+    "end": 32.95,
+    "id": "w100"
+  },
+  {
+    "text": "curiosos.",
+    "start": 32.95,
+    "end": 33.84,
+    "id": "w101"
+  }
+]

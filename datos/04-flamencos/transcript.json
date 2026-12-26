@@ -1,0 +1,362 @@
+[
+  {
+    "text": "Los",
+    "start": 0.03,
+    "end": 0.13,
+    "id": "w0"
+  },
+  {
+    "text": "flamencos",
+    "start": 0.22,
+    "end": 0.75,
+    "id": "w1"
+  },
+  {
+    "text": "no",
+    "start": 0.81,
+    "end": 0.93,
+    "id": "w2"
+  },
+  {
+    "text": "nacen",
+    "start": 0.93,
+    "end": 1.23,
+    "id": "w3"
+  },
+  {
+    "text": "rosas.",
+    "start": 1.31,
+    "end": 1.88,
+    "id": "w4"
+  },
+  {
+    "text": "Las",
+    "start": 1.88,
+    "end": 2.32,
+    "id": "w5"
+  },
+  {
+    "text": "crías",
+    "start": 2.32,
+    "end": 2.46,
+    "id": "w6"
+  },
+  {
+    "text": "salen",
+    "start": 2.54,
+    "end": 2.84,
+    "id": "w7"
+  },
+  {
+    "text": "del",
+    "start": 2.93,
+    "end": 3.06,
+    "id": "w8"
+  },
+  {
+    "text": "huevo",
+    "start": 3.13,
+    "end": 3.48,
+    "id": "w9"
+  },
+  {
+    "text": "grises.",
+    "start": 3.48,
+    "end": 4.2,
+    "id": "w10"
+  },
+  {
+    "text": "El",
+    "start": 4.2,
+    "end": 4.475,
+    "id": "w11"
+  },
+  {
+    "text": "rosa",
+    "start": 4.475,
+    "end": 4.75,
+    "id": "w12"
+  },
+  {
+    "text": "viene",
+    "start": 4.75,
+    "end": 5.12,
+    "id": "w13"
+  },
+  {
+    "text": "de",
+    "start": 5.12,
+    "end": 5.24,
+    "id": "w14"
+  },
+  {
+    "text": "lo",
+    "start": 5.33,
+    "end": 5.45,
+    "id": "w15"
+  },
+  {
+    "text": "que",
+    "start": 5.53,
+    "end": 5.71,
+    "id": "w16"
+  },
+  {
+    "text": "comen,",
+    "start": 5.71,
+    "end": 6.34,
+    "id": "w17"
+  },
+  {
+    "text": "algas",
+    "start": 6.34,
+    "end": 6.63,
+    "id": "w18"
+  },
+  {
+    "text": "y",
+    "start": 6.63,
+    "end": 7.07,
+    "id": "w19"
+  },
+  {
+    "text": "pequeños",
+    "start": 7.07,
+    "end": 7.53,
+    "id": "w20"
+  },
+  {
+    "text": "crustáceos",
+    "start": 7.53,
+    "end": 8.42,
+    "id": "w21"
+  },
+  {
+    "text": "llenos",
+    "start": 8.42,
+    "end": 8.8,
+    "id": "w22"
+  },
+  {
+    "text": "de",
+    "start": 8.8,
+    "end": 8.93,
+    "id": "w23"
+  },
+  {
+    "text": "unos",
+    "start": 8.93,
+    "end": 9,
+    "id": "w24"
+  },
+  {
+    "text": "pigmentos",
+    "start": 9.45,
+    "end": 9.75,
+    "id": "w25"
+  },
+  {
+    "text": "llamados",
+    "start": 9.75,
+    "end": 10.3,
+    "id": "w26"
+  },
+  {
+    "text": "carotenoides.",
+    "start": 10.3,
+    "end": 10.98,
+    "id": "w27"
+  },
+  {
+    "text": "Su",
+    "start": 10.98,
+    "end": 11.47,
+    "id": "w28"
+  },
+  {
+    "text": "cuerpo",
+    "start": 11.47,
+    "end": 11.54,
+    "id": "w29"
+  },
+  {
+    "text": "los",
+    "start": 11.54,
+    "end": 11.75,
+    "id": "w30"
+  },
+  {
+    "text": "guarda",
+    "start": 11.75,
+    "end": 12.17,
+    "id": "w31"
+  },
+  {
+    "text": "en",
+    "start": 12.25,
+    "end": 12.31,
+    "id": "w32"
+  },
+  {
+    "text": "las",
+    "start": 12.31,
+    "end": 12.52,
+    "id": "w33"
+  },
+  {
+    "text": "plumas",
+    "start": 12.52,
+    "end": 12.93,
+    "id": "w34"
+  },
+  {
+    "text": "nuevas",
+    "start": 12.93,
+    "end": 13.35,
+    "id": "w35"
+  },
+  {
+    "text": "y",
+    "start": 13.35,
+    "end": 13.497,
+    "id": "w36"
+  },
+  {
+    "text": "poco",
+    "start": 13.497,
+    "end": 13.643,
+    "id": "w37"
+  },
+  {
+    "text": "a",
+    "start": 13.643,
+    "end": 13.79,
+    "id": "w38"
+  },
+  {
+    "text": "poco",
+    "start": 13.79,
+    "end": 14.06,
+    "id": "w39"
+  },
+  {
+    "text": "el",
+    "start": 14.06,
+    "end": 14.2,
+    "id": "w40"
+  },
+  {
+    "text": "flamenco",
+    "start": 14.2,
+    "end": 14.76,
+    "id": "w41"
+  },
+  {
+    "text": "se",
+    "start": 14.76,
+    "end": 14.89,
+    "id": "w42"
+  },
+  {
+    "text": "vuelve",
+    "start": 14.9,
+    "end": 15.32,
+    "id": "w43"
+  },
+  {
+    "text": "rosa.",
+    "start": 15.32,
+    "end": 15.72,
+    "id": "w44"
+  },
+  {
+    "text": "Por",
+    "start": 15.72,
+    "end": 16.28,
+    "id": "w45"
+  },
+  {
+    "text": "eso,",
+    "start": 16.28,
+    "end": 16.37,
+    "id": "w46"
+  },
+  {
+    "text": "si",
+    "start": 16.37,
+    "end": 16.41,
+    "id": "w47"
+  },
+  {
+    "text": "come",
+    "start": 16.5,
+    "end": 16.77,
+    "id": "w48"
+  },
+  {
+    "text": "pocos",
+    "start": 16.77,
+    "end": 17.1,
+    "id": "w49"
+  },
+  {
+    "text": "carotenoides,",
+    "start": 17.1,
+    "end": 18.03,
+    "id": "w50"
+  },
+  {
+    "text": "se",
+    "start": 18.03,
+    "end": 18.16,
+    "id": "w51"
+  },
+  {
+    "text": "queda",
+    "start": 18.16,
+    "end": 18.2,
+    "id": "w52"
+  },
+  {
+    "text": "pálido.¿Lo",
+    "start": 18.56,
+    "end": 19.51,
+    "id": "w53"
+  },
+  {
+    "text": "sabías?",
+    "start": 19.51,
+    "end": 20.36,
+    "id": "w54"
+  },
+  {
+    "text": "Síguenos",
+    "start": 20.86,
+    "end": 21,
+    "id": "w55"
+  },
+  {
+    "text": "para",
+    "start": 21.08,
+    "end": 21.34,
+    "id": "w56"
+  },
+  {
+    "text": "más",
+    "start": 21.34,
+    "end": 21.58,
+    "id": "w57"
+  },
+  {
+    "text": "datos",
+    "start": 21.67,
+    "end": 22,
+    "id": "w58"
+  },
+  {
+    "text": "curiosos.",
+    "start": 22,
+    "end": 22.77,
+    "id": "w59"
+  }
+]

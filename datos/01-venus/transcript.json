@@ -1,0 +1,452 @@
+[
+ {
+  "text": "Hay",
+  "start": 0.03,
+  "end": 0.18,
+  "id": "w0"
+ },
+ {
+  "text": "un",
+  "start": 0.18,
+  "end": 0.3,
+  "id": "w1"
+ },
+ {
+  "text": "planeta",
+  "start": 0.3,
+  "end": 0.72,
+  "id": "w2"
+ },
+ {
+  "text": "donde",
+  "start": 0.81,
+  "end": 1.04,
+  "id": "w3"
+ },
+ {
+  "text": "un",
+  "start": 1.04,
+  "end": 1.16,
+  "id": "w4"
+ },
+ {
+  "text": "día",
+  "start": 1.16,
+  "end": 1.34,
+  "id": "w5"
+ },
+ {
+  "text": "dura",
+  "start": 1.34,
+  "end": 1.58,
+  "id": "w6"
+ },
+ {
+  "text": "más",
+  "start": 1.58,
+  "end": 1.76,
+  "id": "w7"
+ },
+ {
+  "text": "que",
+  "start": 1.76,
+  "end": 1.94,
+  "id": "w8"
+ },
+ {
+  "text": "un",
+  "start": 1.94,
+  "end": 2.06,
+  "id": "w9"
+ },
+ {
+  "text": "año.",
+  "start": 2.06,
+  "end": 2.47,
+  "id": "w10"
+ },
+ {
+  "text": "Es",
+  "start": 2.47,
+  "end": 3.03,
+  "id": "w11"
+ },
+ {
+  "text": "Venus.",
+  "start": 3.03,
+  "end": 3.51,
+  "id": "w12"
+ },
+ {
+  "text": "Venus",
+  "start": 3.51,
+  "end": 4.11,
+  "id": "w13"
+ },
+ {
+  "text": "tarda",
+  "start": 4.11,
+  "end": 4.49,
+  "id": "w14"
+ },
+ {
+  "text": "243",
+  "start": 4.49,
+  "end": 5.73,
+  "id": "w15"
+ },
+ {
+  "text": "días",
+  "start": 5.73,
+  "end": 6.12,
+  "id": "w16"
+ },
+ {
+  "text": "terrestres",
+  "start": 6.12,
+  "end": 7.14,
+  "id": "w17"
+ },
+ {
+  "text": "en",
+  "start": 7.14,
+  "end": 7.27,
+  "id": "w18"
+ },
+ {
+  "text": "dar",
+  "start": 7.28,
+  "end": 7.49,
+  "id": "w19"
+ },
+ {
+  "text": "una",
+  "start": 7.49,
+  "end": 7.68,
+  "id": "w20"
+ },
+ {
+  "text": "vuelta",
+  "start": 7.69,
+  "end": 7.71,
+  "id": "w21"
+ },
+ {
+  "text": "sobre",
+  "start": 8.17,
+  "end": 8.39,
+  "id": "w22"
+ },
+ {
+  "text": "sí",
+  "start": 8.48,
+  "end": 8.56,
+  "id": "w23"
+ },
+ {
+  "text": "mismo.",
+  "start": 8.56,
+  "end": 9.04,
+  "id": "w24"
+ },
+ {
+  "text": "Pero",
+  "start": 9.04,
+  "end": 9.49,
+  "id": "w25"
+ },
+ {
+  "text": "solo",
+  "start": 9.49,
+  "end": 9.78,
+  "id": "w26"
+ },
+ {
+  "text": "225",
+  "start": 9.78,
+  "end": 10.62,
+  "id": "w27"
+ },
+ {
+  "text": "en",
+  "start": 10.62,
+  "end": 10.8,
+  "id": "w28"
+ },
+ {
+  "text": "dar",
+  "start": 10.8,
+  "end": 11.08,
+  "id": "w29"
+ },
+ {
+  "text": "la",
+  "start": 11.08,
+  "end": 11.26,
+  "id": "w30"
+ },
+ {
+  "text": "vuelta",
+  "start": 11.26,
+  "end": 11.82,
+  "id": "w31"
+ },
+ {
+  "text": "al",
+  "start": 11.82,
+  "end": 11.99,
+  "id": "w32"
+ },
+ {
+  "text": "Sol.",
+  "start": 11.99,
+  "end": 12.6,
+  "id": "w33"
+ },
+ {
+  "text": "O",
+  "start": 12.6,
+  "end": 13.06,
+  "id": "w34"
+ },
+ {
+  "text": "sea,",
+  "start": 13.06,
+  "end": 13.1,
+  "id": "w35"
+ },
+ {
+  "text": "en",
+  "start": 13.1,
+  "end": 13.18,
+  "id": "w36"
+ },
+ {
+  "text": "Venus",
+  "start": 13.18,
+  "end": 13.53,
+  "id": "w37"
+ },
+ {
+  "text": "pasa",
+  "start": 13.53,
+  "end": 13.78,
+  "id": "w38"
+ },
+ {
+  "text": "un",
+  "start": 13.87,
+  "end": 14.04,
+  "id": "w39"
+ },
+ {
+  "text": "año",
+  "start": 14.04,
+  "end": 14.29,
+  "id": "w40"
+ },
+ {
+  "text": "entero",
+  "start": 14.29,
+  "end": 14.79,
+  "id": "w41"
+ },
+ {
+  "text": "antes",
+  "start": 14.79,
+  "end": 15.22,
+  "id": "w42"
+ },
+ {
+  "text": "de",
+  "start": 15.22,
+  "end": 15.39,
+  "id": "w43"
+ },
+ {
+  "text": "que",
+  "start": 15.39,
+  "end": 15.56,
+  "id": "w44"
+ },
+ {
+  "text": "termine",
+  "start": 15.98,
+  "end": 16.23,
+  "id": "w45"
+ },
+ {
+  "text": "un",
+  "start": 16.23,
+  "end": 16.4,
+  "id": "w46"
+ },
+ {
+  "text": "solo",
+  "start": 16.4,
+  "end": 16.66,
+  "id": "w47"
+ },
+ {
+  "text": "día.",
+  "start": 16.99,
+  "end": 17.36,
+  "id": "w48"
+ },
+ {
+  "text": "Y",
+  "start": 17.36,
+  "end": 17.46,
+  "id": "w49"
+ },
+ {
+  "text": "hay",
+  "start": 17.46,
+  "end": 17.85,
+  "id": "w50"
+ },
+ {
+  "text": "más.",
+  "start": 17.85,
+  "end": 18.5,
+  "id": "w51"
+ },
+ {
+  "text": "Venus",
+  "start": 18.5,
+  "end": 19,
+  "id": "w52"
+ },
+ {
+  "text": "gira",
+  "start": 19,
+  "end": 19.16,
+  "id": "w53"
+ },
+ {
+  "text": "al",
+  "start": 19.16,
+  "end": 19.31,
+  "id": "w54"
+ },
+ {
+  "text": "revés",
+  "start": 19.31,
+  "end": 19.68,
+  "id": "w55"
+ },
+ {
+  "text": "que",
+  "start": 19.68,
+  "end": 19.9,
+  "id": "w56"
+ },
+ {
+  "text": "la",
+  "start": 19.9,
+  "end": 20.05,
+  "id": "w57"
+ },
+ {
+  "text": "Tierra.",
+  "start": 20.05,
+  "end": 20.76,
+  "id": "w58"
+ },
+ {
+  "text": "Por",
+  "start": 20.76,
+  "end": 21.025,
+  "id": "w59"
+ },
+ {
+  "text": "eso",
+  "start": 21.025,
+  "end": 21.29,
+  "id": "w60"
+ },
+ {
+  "text": "allí",
+  "start": 21.29,
+  "end": 21.56,
+  "id": "w61"
+ },
+ {
+  "text": "el",
+  "start": 21.56,
+  "end": 21.72,
+  "id": "w62"
+ },
+ {
+  "text": "Sol",
+  "start": 21.72,
+  "end": 21.96,
+  "id": "w63"
+ },
+ {
+  "text": "sale",
+  "start": 21.96,
+  "end": 22.28,
+  "id": "w64"
+ },
+ {
+  "text": "por",
+  "start": 22.28,
+  "end": 22.52,
+  "id": "w65"
+ },
+ {
+  "text": "el",
+  "start": 22.52,
+  "end": 22.64,
+  "id": "w66"
+ },
+ {
+  "text": "oeste.",
+  "start": 22.7,
+  "end": 23.29,
+  "id": "w67"
+ },
+ {
+  "text": "¿Lo",
+  "start": 23.29,
+  "end": 23.88,
+  "id": "w68"
+ },
+ {
+  "text": "sabías?",
+  "start": 23.91,
+  "end": 24.5,
+  "id": "w69"
+ },
+ {
+  "text": "Síguenos",
+  "start": 25.06,
+  "end": 25.15,
+  "id": "w70"
+ },
+ {
+  "text": "para",
+  "start": 25.15,
+  "end": 25.48,
+  "id": "w71"
+ },
+ {
+  "text": "más",
+  "start": 25.48,
+  "end": 25.73,
+  "id": "w72"
+ },
+ {
+  "text": "datos",
+  "start": 25.73,
+  "end": 26.15,
+  "id": "w73"
+ },
+ {
+  "text": "curiosos.",
+  "start": 26.15,
+  "end": 27.12,
+  "id": "w74"
+ }
+]

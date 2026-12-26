@@ -1,0 +1,242 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Inter;font-weight:800;src:url(inter-latin-800-normal.woff2)}
+@font-face{font-family:Inter;font-weight:900;src:url(inter-latin-900-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:2560px;height:1440px;overflow:hidden;background:#05080d;font-family:Inter}
+.escena{position:absolute;inset:0;perspective:1100px;perspective-origin:1280px 560px;overflow:hidden}
+.plano{position:absolute;background-color:#0a0f1c;
+ background-image:linear-gradient(rgba(59,130,246,.20) 2px,transparent 2px),linear-gradient(90deg,rgba(59,130,246,.20) 2px,transparent 2px);
+ background-size:110px 110px}
+/* el rincón: dos paredes que se juntan en el centro y un suelo */
+.izq{width:2600px;height:1650px;border-bottom:5px solid #3b82f6;box-shadow:0 8px 40px rgba(59,130,246,.5);left:-1320px;top:-640px;transform-origin:100% 50%;transform:rotateY(55deg)}
+.der{width:2600px;height:1650px;border-bottom:5px solid #3b82f6;box-shadow:0 8px 40px rgba(59,130,246,.5);left:1280px;top:-640px;transform-origin:0% 50%;transform:rotateY(-55deg)}
+.suelo{width:5200px;height:2600px;left:-1320px;top:1010px;transform-origin:50% 0%;transform:rotateX(78deg);
+ background-image:linear-gradient(rgba(59,130,246,.28) 2px,transparent 2px),linear-gradient(90deg,rgba(59,130,246,.28) 2px,transparent 2px)}
+.arista{position:absolute;left:1279px;top:0;width:3px;height:1012px;background:linear-gradient(#3b82f600,#3b82f6ee);box-shadow:0 0 24px #3b82f6}
+.luz{position:absolute;left:1280px;top:600px;width:2400px;height:1500px;transform:translate(-50%,-50%);
+ background:radial-gradient(ellipse at center,rgba(59,130,246,.30),rgba(59,130,246,.08) 35%,transparent 62%)}
+.vineta{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 45%,rgba(0,0,0,.75) 100%)}
+.f{position:absolute;filter:drop-shadow(0 0 22px var(--c));opacity:.85}
+.s{position:absolute;font-weight:900;color:#3b82f6;opacity:.35;text-shadow:0 0 30px #3b82f6}
+/* zona segura de YouTube: 1546x423 centrada */
+.seguro{position:absolute;left:507px;top:508px;width:1546px;height:423px;display:flex;align-items:center;justify-content:center;gap:48px}
+.placa{position:absolute;left:470px;top:490px;width:1620px;height:460px;border-radius:48px;
+ background:rgba(5,9,14,.78);border:3px solid rgba(59,130,246,.55);box-shadow:0 0 80px rgba(59,130,246,.35),inset 0 0 60px rgba(59,130,246,.08)}
+.bombilla{width:220px;height:220px;border-radius:50%;display:grid;place-items:center;flex:none;
+ background:radial-gradient(circle,rgba(250,204,21,.35),rgba(250,204,21,.05) 65%,transparent 72%);filter:drop-shadow(0 0 30px #facc15)}
+.titulo{font-weight:900;font-size:124px;line-height:1;letter-spacing:-3px;white-space:nowrap;color:#f8fafc;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.titulo b{color:#3b82f6;text-shadow:0 0 40px rgba(59,130,246,.6)}
+.lema{font-weight:800;font-size:46px;color:#cbd5e1;margin-top:14px}
+.chips{display:flex;gap:16px;margin-top:20px}
+.chip{font-weight:800;font-size:30px;color:#3b82f6;border:2px solid rgba(59,130,246,.6);border-radius:40px;padding:8px 24px;background:rgba(59,130,246,.1)}
+</style></head><body><div class="escena">
+<div class="plano suelo"></div><div class="plano izq"></div><div class="plano der"></div>
+</div><div class="arista"></div><div class="luz"></div>
+<div class="f" style="left:300px;top:230px;--c:#3b82f6;transform:rotate(-12deg)"><!-- @license lucide-static v1.89.0 - ISC -->
+<svg
+  class="lucide lucide-gamepad-2"
+  xmlns="http://www.w3.org/2000/svg"
+  width="150"
+  height="150"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#3b82f6"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <line x1="6" x2="10" y1="11" y2="11" />
+  <line x1="8" x2="8" y1="9" y2="13" />
+  <line x1="15" x2="15.01" y1="12" y2="12" />
+  <line x1="18" x2="18.01" y1="10" y2="10" />
+  <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59l-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258q-.01-.075-.017-.151A4 4 0 0 0 17.32 5" />
+</svg>
+</div><div class="f" style="left:120px;top:640px;--c:#60a5fa;transform:rotate(8deg)"><!-- @license lucide-static v1.89.0 - ISC -->
+<svg
+  class="lucide lucide-globe"
+  xmlns="http://www.w3.org/2000/svg"
+  width="120"
+  height="120"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#60a5fa"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+  <path d="M2 12h20" />
+</svg>
+</div><div class="f" style="left:380px;top:1080px;--c:#f59e0b;transform:rotate(-20deg)"><!-- @license lucide-static v1.89.0 - ISC -->
+<svg
+  class="lucide lucide-rocket"
+  xmlns="http://www.w3.org/2000/svg"
+  width="130"
+  height="130"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#f59e0b"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
+  <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09" />
+  <path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z" />
+  <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05" />
+</svg>
+</div><div class="f" style="left:2180px;top:240px;--c:#a78bfa;transform:rotate(10deg)"><!-- @license lucide-static v1.89.0 - ISC -->
+<svg
+  class="lucide lucide-brain"
+  xmlns="http://www.w3.org/2000/svg"
+  width="150"
+  height="150"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#a78bfa"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 18V5" />
+  <path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4" />
+  <path d="M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294" />
+  <path d="M17.996 5.125a4 4 0 0 1 2.526 5.77" />
+  <path d="M18 18a4 4 0 0 0 2-7.465" />
+  <path d="M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517" />
+  <path d="M6 18a4 4 0 0 1-2-7.465" />
+  <path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" />
+</svg>
+</div><div class="f" style="left:2350px;top:650px;--c:#facc15;transform:rotate(-8deg)"><!-- @license lucide-static v1.89.0 - ISC -->
+<svg
+  class="lucide lucide-trophy"
+  xmlns="http://www.w3.org/2000/svg"
+  width="125"
+  height="125"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#facc15"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" />
+  <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" />
+  <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" />
+  <path d="M4 22h16" />
+  <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" />
+  <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" />
+</svg>
+</div><div class="f" style="left:2120px;top:1060px;--c:#3b82f6;transform:rotate(6deg)"><!-- @license lucide-static v1.89.0 - ISC -->
+<svg
+  class="lucide lucide-chart-column"
+  xmlns="http://www.w3.org/2000/svg"
+  width="130"
+  height="130"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#3b82f6"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 3v16a2 2 0 0 0 2 2h16" />
+  <path d="M18 17V9" />
+  <path d="M13 17V5" />
+  <path d="M8 17v-3" />
+</svg>
+</div><div class="f" style="left:720px;top:150px;--c:#94a3b8;transform:rotate(0deg)"><!-- @license lucide-static v1.89.0 - ISC -->
+<svg
+  class="lucide lucide-search"
+  xmlns="http://www.w3.org/2000/svg"
+  width="90"
+  height="90"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#94a3b8"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" />
+</svg>
+</div><div class="f" style="left:1760px;top:140px;--c:#94a3b8;transform:rotate(12deg)"><!-- @license lucide-static v1.89.0 - ISC -->
+<svg
+  class="lucide lucide-hourglass"
+  xmlns="http://www.w3.org/2000/svg"
+  width="90"
+  height="90"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#94a3b8"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 22h14" />
+  <path d="M5 2h14" />
+  <path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22" />
+  <path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2" />
+</svg>
+</div><div class="f" style="left:600px;top:1200px;--c:#3b82f6;transform:rotate(0deg)"><!-- @license lucide-static v1.89.0 - ISC -->
+<svg
+  class="lucide lucide-sparkles"
+  xmlns="http://www.w3.org/2000/svg"
+  width="80"
+  height="80"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#3b82f6"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg>
+</div><div class="f" style="left:1900px;top:1230px;--c:#60a5fa;transform:rotate(0deg)"><!-- @license lucide-static v1.89.0 - ISC -->
+<svg
+  class="lucide lucide-atom"
+  xmlns="http://www.w3.org/2000/svg"
+  width="90"
+  height="90"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#60a5fa"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="1" />
+  <path d="M20.2 20.2c2.04-2.03.02-7.36-4.5-11.9-4.54-4.52-9.87-6.54-11.9-4.5-2.04 2.03-.02 7.36 4.5 11.9 4.54 4.52 9.87 6.54 11.9 4.5" />
+  <path d="M15.7 15.7c4.52-4.54 6.54-9.87 4.5-11.9-2.03-2.04-7.36-.02-11.9 4.5-4.52 4.54-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5" />
+</svg>
+</div>
+<div class="s" style="left:520px;top:420px;font-size:70px">?</div><div class="s" style="left:2010px;top:430px;font-size:80px">!</div><div class="s" style="left:180px;top:960px;font-size:60px">?</div><div class="s" style="left:2440px;top:980px;font-size:64px">?</div><div class="s" style="left:1000px;top:1250px;font-size:54px">!</div><div class="s" style="left:1500px;top:70px;font-size:56px">?</div>
+<div class="vineta"></div>
+<div class="placa"></div>
+<div class="seguro"><div class="bombilla"><!-- @license lucide-static v1.89.0 - ISC -->
+<svg
+  class="lucide lucide-lightbulb"
+  xmlns="http://www.w3.org/2000/svg"
+  width="150"
+  height="150"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#facc15"
+  stroke-width="1.8"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
+  <path d="M9 18h6" />
+  <path d="M10 22h4" />
+</svg>
+</div>
+<div><div class="titulo">Fact <b>Nook</b></div><div class="lema">Curious facts you didn't know</div>
+<div class="chips"><span class="chip">Gaming</span><span class="chip">Science</span><span class="chip">History</span><span class="chip">Records</span></div></div></div>
+</body></html>

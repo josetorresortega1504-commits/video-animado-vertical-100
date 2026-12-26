@@ -1,0 +1,770 @@
+[
+  {
+    "text": "Septiembre",
+    "start": 0.03,
+    "end": 0.53,
+    "id": "w0"
+  },
+  {
+    "text": "de",
+    "start": 0.53,
+    "end": 0.63,
+    "id": "w1"
+  },
+  {
+    "text": "2022.",
+    "start": 0.64,
+    "end": 1.48,
+    "id": "w2"
+  },
+  {
+    "text": "Aparecen",
+    "start": 1.48,
+    "end": 2.04,
+    "id": "w3"
+  },
+  {
+    "text": "en",
+    "start": 2.1,
+    "end": 2.18,
+    "id": "w4"
+  },
+  {
+    "text": "internet",
+    "start": 2.18,
+    "end": 2.73,
+    "id": "w5"
+  },
+  {
+    "text": "90",
+    "start": 2.77,
+    "end": 3.17,
+    "id": "w6"
+  },
+  {
+    "text": "vídeos",
+    "start": 3.18,
+    "end": 3.6,
+    "id": "w7"
+  },
+  {
+    "text": "de",
+    "start": 3.61,
+    "end": 3.75,
+    "id": "w8"
+  },
+  {
+    "text": "GTA",
+    "start": 3.75,
+    "end": 3.96,
+    "id": "w9"
+  },
+  {
+    "text": "VI",
+    "start": 3.96,
+    "end": 4.1,
+    "id": "w10"
+  },
+  {
+    "text": "que",
+    "start": 4.1,
+    "end": 4.31,
+    "id": "w11"
+  },
+  {
+    "text": "nadie",
+    "start": 4.31,
+    "end": 4.67,
+    "id": "w12"
+  },
+  {
+    "text": "debía",
+    "start": 4.67,
+    "end": 5.02,
+    "id": "w13"
+  },
+  {
+    "text": "ver.",
+    "start": 5.02,
+    "end": 5.48,
+    "id": "w14"
+  },
+  {
+    "text": "Era",
+    "start": 5.83,
+    "end": 5.94,
+    "id": "w15"
+  },
+  {
+    "text": "una",
+    "start": 5.97,
+    "end": 6.05,
+    "id": "w16"
+  },
+  {
+    "text": "versión",
+    "start": 6.19,
+    "end": 6.58,
+    "id": "w17"
+  },
+  {
+    "text": "muy",
+    "start": 6.59,
+    "end": 6.74,
+    "id": "w18"
+  },
+  {
+    "text": "temprana",
+    "start": 6.81,
+    "end": 7.21,
+    "id": "w19"
+  },
+  {
+    "text": "del",
+    "start": 7.28,
+    "end": 7.48,
+    "id": "w20"
+  },
+  {
+    "text": "juego.",
+    "start": 7.48,
+    "end": 7.98,
+    "id": "w21"
+  },
+  {
+    "text": "Se",
+    "start": 8.04,
+    "end": 8.13,
+    "id": "w22"
+  },
+  {
+    "text": "veía",
+    "start": 8.13,
+    "end": 8.39,
+    "id": "w23"
+  },
+  {
+    "text": "a",
+    "start": 8.39,
+    "end": 8.45,
+    "id": "w24"
+  },
+  {
+    "text": "Jason",
+    "start": 8.45,
+    "end": 8.78,
+    "id": "w25"
+  },
+  {
+    "text": "y",
+    "start": 8.78,
+    "end": 8.84,
+    "id": "w26"
+  },
+  {
+    "text": "a",
+    "start": 8.84,
+    "end": 8.88,
+    "id": "w27"
+  },
+  {
+    "text": "Lucía,",
+    "start": 8.98,
+    "end": 9.35,
+    "id": "w28"
+  },
+  {
+    "text": "Vice",
+    "start": 9.35,
+    "end": 9.61,
+    "id": "w29"
+  },
+  {
+    "text": "City",
+    "start": 9.61,
+    "end": 9.81,
+    "id": "w30"
+  },
+  {
+    "text": "y",
+    "start": 9.88,
+    "end": 9.93,
+    "id": "w31"
+  },
+  {
+    "text": "hasta",
+    "start": 9.93,
+    "end": 10.26,
+    "id": "w32"
+  },
+  {
+    "text": "un",
+    "start": 10.26,
+    "end": 10.39,
+    "id": "w33"
+  },
+  {
+    "text": "atraco.",
+    "start": 10.39,
+    "end": 11.12,
+    "id": "w34"
+  },
+  {
+    "text": "El",
+    "start": 11.12,
+    "end": 11.51,
+    "id": "w35"
+  },
+  {
+    "text": "hacker",
+    "start": 11.51,
+    "end": 11.59,
+    "id": "w36"
+  },
+  {
+    "text": "se",
+    "start": 11.59,
+    "end": 11.73,
+    "id": "w37"
+  },
+  {
+    "text": "había",
+    "start": 11.73,
+    "end": 12,
+    "id": "w38"
+  },
+  {
+    "text": "colado",
+    "start": 12,
+    "end": 12.28,
+    "id": "w39"
+  },
+  {
+    "text": "en",
+    "start": 12.35,
+    "end": 12.47,
+    "id": "w40"
+  },
+  {
+    "text": "el",
+    "start": 12.47,
+    "end": 12.55,
+    "id": "w41"
+  },
+  {
+    "text": "Slack",
+    "start": 12.59,
+    "end": 12.88,
+    "id": "w42"
+  },
+  {
+    "text": "de",
+    "start": 12.88,
+    "end": 13,
+    "id": "w43"
+  },
+  {
+    "text": "Rockstar,",
+    "start": 13,
+    "end": 13.52,
+    "id": "w44"
+  },
+  {
+    "text": "el",
+    "start": 13.58,
+    "end": 13.7,
+    "id": "w45"
+  },
+  {
+    "text": "chat",
+    "start": 13.7,
+    "end": 13.94,
+    "id": "w46"
+  },
+  {
+    "text": "interno",
+    "start": 13.94,
+    "end": 14.34,
+    "id": "w47"
+  },
+  {
+    "text": "de",
+    "start": 14.34,
+    "end": 14.42,
+    "id": "w48"
+  },
+  {
+    "text": "los",
+    "start": 14.52,
+    "end": 14.64,
+    "id": "w49"
+  },
+  {
+    "text": "empleados,",
+    "start": 14.64,
+    "end": 15.35,
+    "id": "w50"
+  },
+  {
+    "text": "y",
+    "start": 15.35,
+    "end": 15.71,
+    "id": "w51"
+  },
+  {
+    "text": "amenazó",
+    "start": 15.71,
+    "end": 15.94,
+    "id": "w52"
+  },
+  {
+    "text": "con",
+    "start": 15.94,
+    "end": 16.15,
+    "id": "w53"
+  },
+  {
+    "text": "publicar",
+    "start": 16.15,
+    "end": 16.71,
+    "id": "w54"
+  },
+  {
+    "text": "el",
+    "start": 16.71,
+    "end": 16.85,
+    "id": "w55"
+  },
+  {
+    "text": "código",
+    "start": 16.85,
+    "end": 17.23,
+    "id": "w56"
+  },
+  {
+    "text": "del",
+    "start": 17.28,
+    "end": 17.42,
+    "id": "w57"
+  },
+  {
+    "text": "juego.",
+    "start": 17.67,
+    "end": 18.04,
+    "id": "w58"
+  },
+  {
+    "text": "Lo",
+    "start": 18.04,
+    "end": 18.18,
+    "id": "w59"
+  },
+  {
+    "text": "más",
+    "start": 18.18,
+    "end": 18.39,
+    "id": "w60"
+  },
+  {
+    "text": "loco.",
+    "start": 18.39,
+    "end": 18.9,
+    "id": "w61"
+  },
+  {
+    "text": "Lo",
+    "start": 18.9,
+    "end": 19.01,
+    "id": "w62"
+  },
+  {
+    "text": "hizo",
+    "start": 19.08,
+    "end": 19.27,
+    "id": "w63"
+  },
+  {
+    "text": "desde",
+    "start": 19.27,
+    "end": 19.55,
+    "id": "w64"
+  },
+  {
+    "text": "la",
+    "start": 19.57,
+    "end": 19.68,
+    "id": "w65"
+  },
+  {
+    "text": "habitación",
+    "start": 19.77,
+    "end": 20.36,
+    "id": "w66"
+  },
+  {
+    "text": "de",
+    "start": 20.39,
+    "end": 20.47,
+    "id": "w67"
+  },
+  {
+    "text": "un",
+    "start": 20.61,
+    "end": 20.62,
+    "id": "w68"
+  },
+  {
+    "text": "hotel,",
+    "start": 20.62,
+    "end": 21.07,
+    "id": "w69"
+  },
+  {
+    "text": "con",
+    "start": 21.07,
+    "end": 21.26,
+    "id": "w70"
+  },
+  {
+    "text": "una",
+    "start": 21.26,
+    "end": 21.44,
+    "id": "w71"
+  },
+  {
+    "text": "tele,",
+    "start": 21.44,
+    "end": 21.84,
+    "id": "w72"
+  },
+  {
+    "text": "un",
+    "start": 21.84,
+    "end": 21.93,
+    "id": "w73"
+  },
+  {
+    "text": "móvil",
+    "start": 21.96,
+    "end": 22.1,
+    "id": "w74"
+  },
+  {
+    "text": "y",
+    "start": 22.1,
+    "end": 22.36,
+    "id": "w75"
+  },
+  {
+    "text": "un",
+    "start": 22.36,
+    "end": 22.48,
+    "id": "w76"
+  },
+  {
+    "text": "Fire",
+    "start": 22.48,
+    "end": 22.74,
+    "id": "w77"
+  },
+  {
+    "text": "Stick",
+    "start": 22.74,
+    "end": 23.06,
+    "id": "w78"
+  },
+  {
+    "text": "de",
+    "start": 23.06,
+    "end": 23.19,
+    "id": "w79"
+  },
+  {
+    "text": "Amazon.",
+    "start": 23.19,
+    "end": 23.77,
+    "id": "w80"
+  },
+  {
+    "text": "Yera",
+    "start": 23.77,
+    "end": 24.02,
+    "id": "w81"
+  },
+  {
+    "text": "un",
+    "start": 24.02,
+    "end": 24.13,
+    "id": "w82"
+  },
+  {
+    "text": "chaval",
+    "start": 24.18,
+    "end": 24.54,
+    "id": "w83"
+  },
+  {
+    "text": "de",
+    "start": 24.54,
+    "end": 24.66,
+    "id": "w84"
+  },
+  {
+    "text": "17",
+    "start": 24.66,
+    "end": 25.14,
+    "id": "w85"
+  },
+  {
+    "text": "años",
+    "start": 25.17,
+    "end": 25.4,
+    "id": "w86"
+  },
+  {
+    "text": "del",
+    "start": 25.4,
+    "end": 25.58,
+    "id": "w87"
+  },
+  {
+    "text": "grupo",
+    "start": 25.59,
+    "end": 25.9,
+    "id": "w88"
+  },
+  {
+    "text": "Lapsus.",
+    "start": 25.9,
+    "end": 26.41,
+    "id": "w89"
+  },
+  {
+    "text": "A",
+    "start": 26.49,
+    "end": 26.54,
+    "id": "w90"
+  },
+  {
+    "text": "Rockstar",
+    "start": 26.54,
+    "end": 26.88,
+    "id": "w91"
+  },
+  {
+    "text": "le",
+    "start": 27.13,
+    "end": 27.18,
+    "id": "w92"
+  },
+  {
+    "text": "costó",
+    "start": 27.24,
+    "end": 27.51,
+    "id": "w93"
+  },
+  {
+    "text": "unos",
+    "start": 27.51,
+    "end": 27.75,
+    "id": "w94"
+  },
+  {
+    "text": "5",
+    "start": 27.81,
+    "end": 27.96,
+    "id": "w95"
+  },
+  {
+    "text": "millones",
+    "start": 27.96,
+    "end": 28.47,
+    "id": "w96"
+  },
+  {
+    "text": "de",
+    "start": 28.54,
+    "end": 28.6,
+    "id": "w97"
+  },
+  {
+    "text": "dólares.",
+    "start": 28.6,
+    "end": 29.26,
+    "id": "w98"
+  },
+  {
+    "text": "Aún",
+    "start": 29.26,
+    "end": 29.44,
+    "id": "w99"
+  },
+  {
+    "text": "así,",
+    "start": 29.44,
+    "end": 29.88,
+    "id": "w100"
+  },
+  {
+    "text": "el",
+    "start": 29.88,
+    "end": 30.08,
+    "id": "w101"
+  },
+  {
+    "text": "juego",
+    "start": 30.11,
+    "end": 30.37,
+    "id": "w102"
+  },
+  {
+    "text": "salió",
+    "start": 30.37,
+    "end": 30.66,
+    "id": "w103"
+  },
+  {
+    "text": "y",
+    "start": 30.66,
+    "end": 30.71,
+    "id": "w104"
+  },
+  {
+    "text": "batió",
+    "start": 30.74,
+    "end": 31,
+    "id": "w105"
+  },
+  {
+    "text": "todos",
+    "start": 31,
+    "end": 31.28,
+    "id": "w106"
+  },
+  {
+    "text": "los",
+    "start": 31.29,
+    "end": 31.47,
+    "id": "w107"
+  },
+  {
+    "text": "récords.¿Tú",
+    "start": 31.47,
+    "end": 32.3,
+    "id": "w108"
+  },
+  {
+    "text": "llegaste",
+    "start": 32.3,
+    "end": 32.78,
+    "id": "w109"
+  },
+  {
+    "text": "a",
+    "start": 32.78,
+    "end": 32.81,
+    "id": "w110"
+  },
+  {
+    "text": "ver",
+    "start": 32.84,
+    "end": 33.02,
+    "id": "w111"
+  },
+  {
+    "text": "los",
+    "start": 33.02,
+    "end": 33.2,
+    "id": "w112"
+  },
+  {
+    "text": "vídeos",
+    "start": 33.2,
+    "end": 33.56,
+    "id": "w113"
+  },
+  {
+    "text": "filtrados?",
+    "start": 33.56,
+    "end": 34.32,
+    "id": "w114"
+  },
+  {
+    "text": "Cuéntamelo",
+    "start": 34.58,
+    "end": 34.92,
+    "id": "w115"
+  },
+  {
+    "text": "en",
+    "start": 34.92,
+    "end": 35.04,
+    "id": "w116"
+  },
+  {
+    "text": "los",
+    "start": 35.04,
+    "end": 35.21,
+    "id": "w117"
+  },
+  {
+    "text": "comentarios.",
+    "start": 35.21,
+    "end": 36.09,
+    "id": "w118"
+  },
+  {
+    "text": "Yno",
+    "start": 36.09,
+    "end": 36.27,
+    "id": "w119"
+  },
+  {
+    "text": "se",
+    "start": 36.27,
+    "end": 36.33,
+    "id": "w120"
+  },
+  {
+    "text": "te",
+    "start": 36.33,
+    "end": 36.57,
+    "id": "w121"
+  },
+  {
+    "text": "olvide",
+    "start": 36.57,
+    "end": 36.87,
+    "id": "w122"
+  },
+  {
+    "text": "seguirme",
+    "start": 36.87,
+    "end": 37.31,
+    "id": "w123"
+  },
+  {
+    "text": "para",
+    "start": 37.36,
+    "end": 37.52,
+    "id": "w124"
+  },
+  {
+    "text": "más",
+    "start": 37.62,
+    "end": 37.79,
+    "id": "w125"
+  },
+  {
+    "text": "datos",
+    "start": 37.79,
+    "end": 38.1,
+    "id": "w126"
+  },
+  {
+    "text": "curiosos.",
+    "start": 38.1,
+    "end": 38.92,
+    "id": "w127"
+  }
+]

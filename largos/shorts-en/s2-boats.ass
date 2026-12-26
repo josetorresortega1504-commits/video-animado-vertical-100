@@ -1,0 +1,70 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Anton,108,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,9,5,8,60,60,1330,1
+Style: Tit,Anton,124,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,11,7,8,50,50,250,1
+Style: Tag,Anton,62,&H000A0A0A,&H000A0A0A,&H0015CCFA,&H0015CCFA,0,0,0,0,100,100,2,0,3,16,0,8,50,50,120,1
+Style: Cta,Anton,64,&H000A0A0A,&H000A0A0A,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,2,0,3,18,0,2,50,50,140,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:17.54,Tag,,0,0,0,,GTA 6 · DETAIL #9
+Dialogue: 1,0:00:00.00,0:00:17.54,Tit,,0,0,0,,{\c&HFFFFFF&}BOATS SINK\N{\c&H15CCFA&}LITTLE BY LITTLE
+Dialogue: 1,0:00:00.00,0:00:17.54,Cta,,0,0,0,,FULL VIDEO ON THE CHANNEL
+Dialogue: 0,0:00:00.17,0:00:00.69,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}SINKING{\c&HFFFFFF&\fscx100\fscy100} BOATS. IF
+Dialogue: 0,0:00:00.69,0:00:01.43,Sub,,0,0,0,,SINKING {\c&H15CCFA&\fscx108\fscy108}BOATS.{\c&HFFFFFF&\fscx100\fscy100} IF
+Dialogue: 0,0:00:01.43,0:00:01.58,Sub,,0,0,0,,SINKING BOATS. {\c&H15CCFA&\fscx108\fscy108}IF{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.58,0:00:01.72,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} BOAT GETS
+Dialogue: 0,0:00:01.72,0:00:02.04,Sub,,0,0,0,,A {\c&H15CCFA&\fscx108\fscy108}BOAT{\c&HFFFFFF&\fscx100\fscy100} GETS
+Dialogue: 0,0:00:02.04,0:00:02.34,Sub,,0,0,0,,A BOAT {\c&H15CCFA&\fscx108\fscy108}GETS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.34,0:00:02.83,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}SHOT,{\c&HFFFFFF&\fscx100\fscy100} IT GETS
+Dialogue: 0,0:00:02.83,0:00:03.03,Sub,,0,0,0,,SHOT, {\c&H15CCFA&\fscx108\fscy108}IT{\c&HFFFFFF&\fscx100\fscy100} GETS
+Dialogue: 0,0:00:03.03,0:00:03.33,Sub,,0,0,0,,SHOT, IT {\c&H15CCFA&\fscx108\fscy108}GETS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.33,0:00:03.41,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} REAL HOLE
+Dialogue: 0,0:00:03.41,0:00:03.74,Sub,,0,0,0,,A {\c&H15CCFA&\fscx108\fscy108}REAL{\c&HFFFFFF&\fscx100\fscy100} HOLE
+Dialogue: 0,0:00:03.74,0:00:04.06,Sub,,0,0,0,,A REAL {\c&H15CCFA&\fscx108\fscy108}HOLE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.06,0:00:04.24,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100} IT. WATER
+Dialogue: 0,0:00:04.24,0:00:05.27,Sub,,0,0,0,,IN {\c&H15CCFA&\fscx108\fscy108}IT.{\c&HFFFFFF&\fscx100\fscy100} WATER
+Dialogue: 0,0:00:05.27,0:00:05.53,Sub,,0,0,0,,IN IT. {\c&H15CCFA&\fscx108\fscy108}WATER{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.53,0:00:05.81,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}STARTS{\c&HFFFFFF&\fscx100\fscy100} COMING IN
+Dialogue: 0,0:00:05.81,0:00:06.08,Sub,,0,0,0,,STARTS {\c&H15CCFA&\fscx108\fscy108}COMING{\c&HFFFFFF&\fscx100\fscy100} IN
+Dialogue: 0,0:00:06.08,0:00:06.18,Sub,,0,0,0,,STARTS COMING {\c&H15CCFA&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.18,0:00:06.43,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THROUGH{\c&HFFFFFF&\fscx100\fscy100} THAT HOLE,
+Dialogue: 0,0:00:06.43,0:00:06.56,Sub,,0,0,0,,THROUGH {\c&H15CCFA&\fscx108\fscy108}THAT{\c&HFFFFFF&\fscx100\fscy100} HOLE,
+Dialogue: 0,0:00:06.56,0:00:06.80,Sub,,0,0,0,,THROUGH THAT {\c&H15CCFA&\fscx108\fscy108}HOLE,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.80,0:00:07.27,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}LITTLE{\c&HFFFFFF&\fscx100\fscy100} BY LITTLE.
+Dialogue: 0,0:00:07.27,0:00:07.33,Sub,,0,0,0,,LITTLE {\c&H15CCFA&\fscx108\fscy108}BY{\c&HFFFFFF&\fscx100\fscy100} LITTLE.
+Dialogue: 0,0:00:07.33,0:00:08.55,Sub,,0,0,0,,LITTLE BY {\c&H15CCFA&\fscx108\fscy108}LITTLE.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.55,0:00:08.77,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}FIRST{\c&HFFFFFF&\fscx100\fscy100} THE BOAT
+Dialogue: 0,0:00:08.77,0:00:08.99,Sub,,0,0,0,,FIRST {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} BOAT
+Dialogue: 0,0:00:08.99,0:00:09.26,Sub,,0,0,0,,FIRST THE {\c&H15CCFA&\fscx108\fscy108}BOAT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.26,0:00:09.84,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}TILTS,{\c&HFFFFFF&\fscx100\fscy100} THEN IT
+Dialogue: 0,0:00:09.84,0:00:10.24,Sub,,0,0,0,,TILTS, {\c&H15CCFA&\fscx108\fscy108}THEN{\c&HFFFFFF&\fscx100\fscy100} IT
+Dialogue: 0,0:00:10.24,0:00:10.38,Sub,,0,0,0,,TILTS, THEN {\c&H15CCFA&\fscx108\fscy108}IT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.38,0:00:10.74,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}STOPS{\c&HFFFFFF&\fscx100\fscy100} WORKING, AND
+Dialogue: 0,0:00:10.74,0:00:11.21,Sub,,0,0,0,,STOPS {\c&H15CCFA&\fscx108\fscy108}WORKING,{\c&HFFFFFF&\fscx100\fscy100} AND
+Dialogue: 0,0:00:11.21,0:00:11.39,Sub,,0,0,0,,STOPS WORKING, {\c&H15CCFA&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.39,0:00:11.53,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100} THE END
+Dialogue: 0,0:00:11.53,0:00:11.71,Sub,,0,0,0,,IN {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} END
+Dialogue: 0,0:00:11.71,0:00:11.84,Sub,,0,0,0,,IN THE {\c&H15CCFA&\fscx108\fscy108}END{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.84,0:00:11.94,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}IT{\c&HFFFFFF&\fscx100\fscy100} SINKS TO
+Dialogue: 0,0:00:11.94,0:00:12.31,Sub,,0,0,0,,IT {\c&H15CCFA&\fscx108\fscy108}SINKS{\c&HFFFFFF&\fscx100\fscy100} TO
+Dialogue: 0,0:00:12.31,0:00:12.46,Sub,,0,0,0,,IT SINKS {\c&H15CCFA&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.46,0:00:12.68,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} BOTTOM. IT
+Dialogue: 0,0:00:12.68,0:00:13.67,Sub,,0,0,0,,THE {\c&H15CCFA&\fscx108\fscy108}BOTTOM.{\c&HFFFFFF&\fscx100\fscy100} IT
+Dialogue: 0,0:00:13.67,0:00:13.81,Sub,,0,0,0,,THE BOTTOM. {\c&H15CCFA&\fscx108\fscy108}IT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.81,0:00:14.17,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DOESN'T{\c&HFFFFFF&\fscx100\fscy100} JUST VANISH
+Dialogue: 0,0:00:14.17,0:00:14.39,Sub,,0,0,0,,DOESN'T {\c&H15CCFA&\fscx108\fscy108}JUST{\c&HFFFFFF&\fscx100\fscy100} VANISH
+Dialogue: 0,0:00:14.39,0:00:14.79,Sub,,0,0,0,,DOESN'T JUST {\c&H15CCFA&\fscx108\fscy108}VANISH{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.79,0:00:15.00,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}ALL{\c&HFFFFFF&\fscx100\fscy100} AT ONCE,
+Dialogue: 0,0:00:15.00,0:00:15.14,Sub,,0,0,0,,ALL {\c&H15CCFA&\fscx108\fscy108}AT{\c&HFFFFFF&\fscx100\fscy100} ONCE,
+Dialogue: 0,0:00:15.14,0:00:15.47,Sub,,0,0,0,,ALL AT {\c&H15CCFA&\fscx108\fscy108}ONCE,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.47,0:00:15.94,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} IN OTHER
+Dialogue: 0,0:00:15.94,0:00:16.04,Sub,,0,0,0,,LIKE {\c&H15CCFA&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100} OTHER
+Dialogue: 0,0:00:16.04,0:00:16.42,Sub,,0,0,0,,LIKE IN {\c&H15CCFA&\fscx108\fscy108}OTHER{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.42,0:00:16.93,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}GAMES.{\c&HFFFFFF&\fscx100\fscy100}

@@ -1,0 +1,84 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Anton,108,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,9,5,8,60,60,1330,1
+Style: Tit,Anton,124,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,11,7,8,50,50,250,1
+Style: Tag,Anton,62,&H000A0A0A,&H000A0A0A,&H0015CCFA,&H0015CCFA,0,0,0,0,100,100,2,0,3,16,0,8,50,50,120,1
+Style: Cta,Anton,64,&H000A0A0A,&H000A0A0A,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,2,0,3,18,0,2,50,50,140,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:25.15,Tag,,0,0,0,,GTA 6 · EASTER EGG #6
+Dialogue: 1,0:00:00.00,0:00:25.15,Tit,,0,0,0,,{\c&HFFFFFF&}4 TORTUGAS\N{\c&H15CCFA&}Y UNA RATA
+Dialogue: 1,0:00:00.00,0:00:25.15,Cta,,0,0,0,,VÍDEO COMPLETO EN EL CANAL
+Dialogue: 0,0:00:00.12,0:00:00.30,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DETALLE{\c&HFFFFFF&\fscx100\fscy100} NÚMERO SEIS:
+Dialogue: 0,0:00:00.30,0:00:00.72,Sub,,0,0,0,,DETALLE {\c&H15CCFA&\fscx108\fscy108}NÚMERO{\c&HFFFFFF&\fscx100\fscy100} SEIS:
+Dialogue: 0,0:00:00.72,0:00:01.90,Sub,,0,0,0,,DETALLE NÚMERO {\c&H15CCFA&\fscx108\fscy108}SEIS:{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.90,0:00:02.10,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}LAS{\c&HFFFFFF&\fscx100\fscy100} TORTUGAS DE
+Dialogue: 0,0:00:02.10,0:00:02.69,Sub,,0,0,0,,LAS {\c&H15CCFA&\fscx108\fscy108}TORTUGAS{\c&HFFFFFF&\fscx100\fscy100} DE
+Dialogue: 0,0:00:02.69,0:00:02.82,Sub,,0,0,0,,LAS TORTUGAS {\c&H15CCFA&\fscx108\fscy108}DE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.82,0:00:02.98,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}LA{\c&HFFFFFF&\fscx100\fscy100} ALCANTARILLA. EN
+Dialogue: 0,0:00:02.98,0:00:04.25,Sub,,0,0,0,,LA {\c&H15CCFA&\fscx108\fscy108}ALCANTARILLA.{\c&HFFFFFF&\fscx100\fscy100} EN
+Dialogue: 0,0:00:04.25,0:00:04.34,Sub,,0,0,0,,LA ALCANTARILLA. {\c&H15CCFA&\fscx108\fscy108}EN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.34,0:00:04.48,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}UNA{\c&HFFFFFF&\fscx100\fscy100} ALCANTARILLA DEL
+Dialogue: 0,0:00:04.48,0:00:05.17,Sub,,0,0,0,,UNA {\c&H15CCFA&\fscx108\fscy108}ALCANTARILLA{\c&HFFFFFF&\fscx100\fscy100} DEL
+Dialogue: 0,0:00:05.17,0:00:05.35,Sub,,0,0,0,,UNA ALCANTARILLA {\c&H15CCFA&\fscx108\fscy108}DEL{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.35,0:00:05.65,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}NORTE{\c&HFFFFFF&\fscx100\fscy100} DE LEONIDA
+Dialogue: 0,0:00:05.65,0:00:05.87,Sub,,0,0,0,,NORTE {\c&H15CCFA&\fscx108\fscy108}DE{\c&HFFFFFF&\fscx100\fscy100} LEONIDA
+Dialogue: 0,0:00:05.87,0:00:06.41,Sub,,0,0,0,,NORTE DE {\c&H15CCFA&\fscx108\fscy108}LEONIDA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.41,0:00:06.58,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}HAY{\c&HFFFFFF&\fscx100\fscy100} CUATRO TORTUGAS
+Dialogue: 0,0:00:06.58,0:00:07.12,Sub,,0,0,0,,HAY {\c&H15CCFA&\fscx108\fscy108}CUATRO{\c&HFFFFFF&\fscx100\fscy100} TORTUGAS
+Dialogue: 0,0:00:07.12,0:00:07.65,Sub,,0,0,0,,HAY CUATRO {\c&H15CCFA&\fscx108\fscy108}TORTUGAS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.65,0:00:07.69,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}Y{\c&HFFFFFF&\fscx100\fscy100} UNA RATA.
+Dialogue: 0,0:00:07.69,0:00:07.87,Sub,,0,0,0,,Y {\c&H15CCFA&\fscx108\fscy108}UNA{\c&HFFFFFF&\fscx100\fscy100} RATA.
+Dialogue: 0,0:00:07.87,0:00:08.82,Sub,,0,0,0,,Y UNA {\c&H15CCFA&\fscx108\fscy108}RATA.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.82,0:00:09.19,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}ESTÁN{\c&HFFFFFF&\fscx100\fscy100} SENTADAS JUNTO
+Dialogue: 0,0:00:09.19,0:00:09.84,Sub,,0,0,0,,ESTÁN {\c&H15CCFA&\fscx108\fscy108}SENTADAS{\c&HFFFFFF&\fscx100\fscy100} JUNTO
+Dialogue: 0,0:00:09.84,0:00:10.23,Sub,,0,0,0,,ESTÁN SENTADAS {\c&H15CCFA&\fscx108\fscy108}JUNTO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.23,0:00:10.40,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} UNAS CAJAS
+Dialogue: 0,0:00:10.40,0:00:10.63,Sub,,0,0,0,,A {\c&H15CCFA&\fscx108\fscy108}UNAS{\c&HFFFFFF&\fscx100\fscy100} CAJAS
+Dialogue: 0,0:00:10.63,0:00:11.20,Sub,,0,0,0,,A UNAS {\c&H15CCFA&\fscx108\fscy108}CAJAS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.20,0:00:11.41,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DE{\c&HFFFFFF&\fscx100\fscy100} PIZZA, AL
+Dialogue: 0,0:00:11.41,0:00:11.77,Sub,,0,0,0,,DE {\c&H15CCFA&\fscx108\fscy108}PIZZA,{\c&HFFFFFF&\fscx100\fscy100} AL
+Dialogue: 0,0:00:11.77,0:00:11.90,Sub,,0,0,0,,DE PIZZA, {\c&H15CCFA&\fscx108\fscy108}AL{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.90,0:00:12.06,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}LADO{\c&HFFFFFF&\fscx100\fscy100} DE UN
+Dialogue: 0,0:00:12.06,0:00:12.27,Sub,,0,0,0,,LADO {\c&H15CCFA&\fscx108\fscy108}DE{\c&HFFFFFF&\fscx100\fscy100} UN
+Dialogue: 0,0:00:12.27,0:00:12.39,Sub,,0,0,0,,LADO DE {\c&H15CCFA&\fscx108\fscy108}UN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.39,0:00:12.75,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}CHARCO{\c&HFFFFFF&\fscx100\fscy100} DE LÍQUIDO
+Dialogue: 0,0:00:12.75,0:00:12.87,Sub,,0,0,0,,CHARCO {\c&H15CCFA&\fscx108\fscy108}DE{\c&HFFFFFF&\fscx100\fscy100} LÍQUIDO
+Dialogue: 0,0:00:12.87,0:00:13.30,Sub,,0,0,0,,CHARCO DE {\c&H15CCFA&\fscx108\fscy108}LÍQUIDO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.30,0:00:13.65,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}VERDE{\c&HFFFFFF&\fscx100\fscy100} BRILLANTE. SÍ,
+Dialogue: 0,0:00:13.65,0:00:14.82,Sub,,0,0,0,,VERDE {\c&H15CCFA&\fscx108\fscy108}BRILLANTE.{\c&HFFFFFF&\fscx100\fscy100} SÍ,
+Dialogue: 0,0:00:14.82,0:00:15.01,Sub,,0,0,0,,VERDE BRILLANTE. {\c&H15CCFA&\fscx108\fscy108}SÍ,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.01,0:00:15.19,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}ES{\c&HFFFFFF&\fscx100\fscy100} UN HOMENAJE
+Dialogue: 0,0:00:15.19,0:00:15.38,Sub,,0,0,0,,ES {\c&H15CCFA&\fscx108\fscy108}UN{\c&HFFFFFF&\fscx100\fscy100} HOMENAJE
+Dialogue: 0,0:00:15.38,0:00:15.88,Sub,,0,0,0,,ES UN {\c&H15CCFA&\fscx108\fscy108}HOMENAJE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.88,0:00:16.02,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} LAS TORTUGAS
+Dialogue: 0,0:00:16.02,0:00:16.26,Sub,,0,0,0,,A {\c&H15CCFA&\fscx108\fscy108}LAS{\c&HFFFFFF&\fscx100\fscy100} TORTUGAS
+Dialogue: 0,0:00:16.26,0:00:16.76,Sub,,0,0,0,,A LAS {\c&H15CCFA&\fscx108\fscy108}TORTUGAS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.76,0:00:17.66,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}NINJA.{\c&HFFFFFF&\fscx100\fscy100} LOS JUGADORES
+Dialogue: 0,0:00:17.66,0:00:17.91,Sub,,0,0,0,,NINJA. {\c&H15CCFA&\fscx108\fscy108}LOS{\c&HFFFFFF&\fscx100\fscy100} JUGADORES
+Dialogue: 0,0:00:17.91,0:00:18.48,Sub,,0,0,0,,NINJA. LOS {\c&H15CCFA&\fscx108\fscy108}JUGADORES{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.48,0:00:19.17,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}RECOMIENDAN{\c&HFFFFFF&\fscx100\fscy100} IR DESPUÉS
+Dialogue: 0,0:00:19.17,0:00:19.36,Sub,,0,0,0,,RECOMIENDAN {\c&H15CCFA&\fscx108\fscy108}IR{\c&HFFFFFF&\fscx100\fscy100} DESPUÉS
+Dialogue: 0,0:00:19.36,0:00:19.82,Sub,,0,0,0,,RECOMIENDAN IR {\c&H15CCFA&\fscx108\fscy108}DESPUÉS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:19.82,0:00:20.01,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DE{\c&HFFFFFF&\fscx100\fscy100} LAS DIEZ
+Dialogue: 0,0:00:20.01,0:00:20.26,Sub,,0,0,0,,DE {\c&H15CCFA&\fscx108\fscy108}LAS{\c&HFFFFFF&\fscx100\fscy100} DIEZ
+Dialogue: 0,0:00:20.26,0:00:20.56,Sub,,0,0,0,,DE LAS {\c&H15CCFA&\fscx108\fscy108}DIEZ{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.56,0:00:20.75,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DE{\c&HFFFFFF&\fscx100\fscy100} LA NOCHE,
+Dialogue: 0,0:00:20.75,0:00:20.95,Sub,,0,0,0,,DE {\c&H15CCFA&\fscx108\fscy108}LA{\c&HFFFFFF&\fscx100\fscy100} NOCHE,
+Dialogue: 0,0:00:20.95,0:00:21.30,Sub,,0,0,0,,DE LA {\c&H15CCFA&\fscx108\fscy108}NOCHE,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:21.30,0:00:21.44,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}Y{\c&HFFFFFF&\fscx100\fscy100} ACERCARSE DESPACIO,
+Dialogue: 0,0:00:21.44,0:00:22.01,Sub,,0,0,0,,Y {\c&H15CCFA&\fscx108\fscy108}ACERCARSE{\c&HFFFFFF&\fscx100\fscy100} DESPACIO,
+Dialogue: 0,0:00:22.01,0:00:22.53,Sub,,0,0,0,,Y ACERCARSE {\c&H15CCFA&\fscx108\fscy108}DESPACIO,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:22.53,0:00:22.95,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}PORQUE{\c&HFFFFFF&\fscx100\fscy100} LA RATA
+Dialogue: 0,0:00:22.95,0:00:23.14,Sub,,0,0,0,,PORQUE {\c&H15CCFA&\fscx108\fscy108}LA{\c&HFFFFFF&\fscx100\fscy100} RATA
+Dialogue: 0,0:00:23.14,0:00:23.44,Sub,,0,0,0,,PORQUE LA {\c&H15CCFA&\fscx108\fscy108}RATA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:23.44,0:00:23.80,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}PUEDE{\c&HFFFFFF&\fscx100\fscy100} SALIR CORRIENDO.
+Dialogue: 0,0:00:23.80,0:00:24.15,Sub,,0,0,0,,PUEDE {\c&H15CCFA&\fscx108\fscy108}SALIR{\c&HFFFFFF&\fscx100\fscy100} CORRIENDO.
+Dialogue: 0,0:00:24.15,0:00:24.98,Sub,,0,0,0,,PUEDE SALIR {\c&H15CCFA&\fscx108\fscy108}CORRIENDO.{\c&HFFFFFF&\fscx100\fscy100}

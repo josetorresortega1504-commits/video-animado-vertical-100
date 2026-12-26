@@ -1,0 +1,50 @@
+[
+ {
+  "quien": "narrador",
+  "ini": 0.0,
+  "fin": 2.726,
+  "texto": "Los tiburones son más antiguos que los árboles."
+ },
+ {
+  "quien": "narrador",
+  "ini": 3.064,
+  "fin": 7.711,
+  "texto": "Los primeros árboles aparecieron hace unos trescientos noventa millones de años."
+ },
+ {
+  "quien": "narrador",
+  "ini": 8.048,
+  "fin": 12.399,
+  "texto": "Pero ya había tiburones en el mar hace al menos cuatrocientos veinte millones."
+ },
+ {
+  "quien": "narrador",
+  "ini": 12.736,
+  "fin": 13.421,
+  "texto": "O sea:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 13.623,
+  "fin": 17.143,
+  "texto": "los tiburones llevan unos treinta millones de años de ventaja."
+ },
+ {
+  "quien": "narrador",
+  "ini": 17.481,
+  "fin": 21.082,
+  "texto": "Y desde entonces han sobrevivido a varias extinciones masivas."
+ },
+ {
+  "quien": "narrador",
+  "ini": 21.419,
+  "fin": 22.252,
+  "texto": "¿Lo sabías?"
+ },
+ {
+  "quien": "narrador",
+  "ini": 22.635,
+  "fin": 24.763,
+  "texto": "Síguenos para más datos curiosos."
+ }
+]

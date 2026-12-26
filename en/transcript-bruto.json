@@ -1,0 +1,908 @@
+[
+  {
+    "id": "w0",
+    "text": "$3.79",
+    "start": 0.16,
+    "end": 1.28
+  },
+  {
+    "id": "w1",
+    "text": "billion",
+    "start": 1.44,
+    "end": 2.08
+  },
+  {
+    "id": "w2",
+    "text": "in",
+    "start": 2.64,
+    "end": 2.88
+  },
+  {
+    "id": "w3",
+    "text": "a",
+    "start": 2.88,
+    "end": 3.04
+  },
+  {
+    "id": "w4",
+    "text": "single",
+    "start": 3.04,
+    "end": 3.52
+  },
+  {
+    "id": "w5",
+    "text": "day.",
+    "start": 3.52,
+    "end": 4
+  },
+  {
+    "id": "w6",
+    "text": "That's",
+    "start": 4,
+    "end": 4.32
+  },
+  {
+    "id": "w7",
+    "text": "what",
+    "start": 4.32,
+    "end": 4.64
+  },
+  {
+    "id": "w8",
+    "text": "GTA",
+    "start": 4.64,
+    "end": 5.44
+  },
+  {
+    "id": "w9",
+    "text": "6",
+    "start": 5.44,
+    "end": 5.76
+  },
+  {
+    "id": "w10",
+    "text": "made",
+    "start": 5.76,
+    "end": 6
+  },
+  {
+    "id": "w11",
+    "text": "at",
+    "start": 6,
+    "end": 6.16
+  },
+  {
+    "id": "w12",
+    "text": "launch,",
+    "start": 6.16,
+    "end": 6.64
+  },
+  {
+    "id": "w13",
+    "text": "according",
+    "start": 6.64,
+    "end": 7.04
+  },
+  {
+    "id": "w14",
+    "text": "to",
+    "start": 7.04,
+    "end": 7.2
+  },
+  {
+    "id": "w15",
+    "text": "Take",
+    "start": 7.2,
+    "end": 7.52
+  },
+  {
+    "id": "w16",
+    "text": "Two,",
+    "start": 7.68,
+    "end": 8.16
+  },
+  {
+    "id": "w17",
+    "text": "and",
+    "start": 8.16,
+    "end": 8.32
+  },
+  {
+    "id": "w18",
+    "text": "it's",
+    "start": 8.32,
+    "end": 8.56
+  },
+  {
+    "id": "w19",
+    "text": "not",
+    "start": 8.56,
+    "end": 8.72
+  },
+  {
+    "id": "w20",
+    "text": "its",
+    "start": 8.72,
+    "end": 8.96
+  },
+  {
+    "id": "w21",
+    "text": "only",
+    "start": 8.96,
+    "end": 9.28
+  },
+  {
+    "id": "w22",
+    "text": "record.",
+    "start": 9.28,
+    "end": 9.92
+  },
+  {
+    "id": "w23",
+    "text": "Here",
+    "start": 9.92,
+    "end": 10.24
+  },
+  {
+    "id": "w24",
+    "text": "are",
+    "start": 10.24,
+    "end": 10.48
+  },
+  {
+    "id": "w25",
+    "text": "four.",
+    "start": 10.48,
+    "end": 11.2
+  },
+  {
+    "id": "w26",
+    "text": "Number",
+    "start": 11.2,
+    "end": 11.6
+  },
+  {
+    "id": "w27",
+    "text": "one,",
+    "start": 11.6,
+    "end": 12.08
+  },
+  {
+    "id": "w28",
+    "text": "the",
+    "start": 12.08,
+    "end": 12.32
+  },
+  {
+    "id": "w29",
+    "text": "trailer.",
+    "start": 12.32,
+    "end": 13.12
+  },
+  {
+    "id": "w30",
+    "text": "The",
+    "start": 13.12,
+    "end": 13.36
+  },
+  {
+    "id": "w31",
+    "text": "first",
+    "start": 13.36,
+    "end": 13.6
+  },
+  {
+    "id": "w32",
+    "text": "one",
+    "start": 13.6,
+    "end": 13.92
+  },
+  {
+    "id": "w33",
+    "text": "got",
+    "start": 13.92,
+    "end": 14.16
+  },
+  {
+    "id": "w34",
+    "text": "over",
+    "start": 14.16,
+    "end": 14.48
+  },
+  {
+    "id": "w35",
+    "text": "90",
+    "start": 14.48,
+    "end": 14.96
+  },
+  {
+    "id": "w36",
+    "text": "million",
+    "start": 14.96,
+    "end": 15.36
+  },
+  {
+    "id": "w37",
+    "text": "views",
+    "start": 15.36,
+    "end": 15.84
+  },
+  {
+    "id": "w38",
+    "text": "in",
+    "start": 15.84,
+    "end": 16
+  },
+  {
+    "id": "w39",
+    "text": "just",
+    "start": 16,
+    "end": 16.24
+  },
+  {
+    "id": "w40",
+    "text": "24",
+    "start": 16.24,
+    "end": 16.96
+  },
+  {
+    "id": "w41",
+    "text": "hours.",
+    "start": 16.96,
+    "end": 17.68
+  },
+  {
+    "id": "w42",
+    "text": "Guinness",
+    "start": 17.68,
+    "end": 18.4
+  },
+  {
+    "id": "w43",
+    "text": "certified",
+    "start": 18.48,
+    "end": 18.96
+  },
+  {
+    "id": "w44",
+    "text": "it",
+    "start": 18.96,
+    "end": 19.12
+  },
+  {
+    "id": "w45",
+    "text": "as",
+    "start": 19.12,
+    "end": 19.28
+  },
+  {
+    "id": "w46",
+    "text": "the",
+    "start": 19.28,
+    "end": 19.44
+  },
+  {
+    "id": "w47",
+    "text": "most",
+    "start": 19.44,
+    "end": 19.6
+  },
+  {
+    "id": "w48",
+    "text": "viewed",
+    "start": 19.6,
+    "end": 20.08
+  },
+  {
+    "id": "w49",
+    "text": "video",
+    "start": 20.08,
+    "end": 20.4
+  },
+  {
+    "id": "w50",
+    "text": "game",
+    "start": 20.4,
+    "end": 20.8
+  },
+  {
+    "id": "w51",
+    "text": "trailer",
+    "start": 20.8,
+    "end": 21.2
+  },
+  {
+    "id": "w52",
+    "text": "in",
+    "start": 21.2,
+    "end": 21.44
+  },
+  {
+    "id": "w53",
+    "text": "a",
+    "start": 21.44,
+    "end": 21.52
+  },
+  {
+    "id": "w54",
+    "text": "single",
+    "start": 21.52,
+    "end": 21.92
+  },
+  {
+    "id": "w55",
+    "text": "day,",
+    "start": 21.92,
+    "end": 22.4
+  },
+  {
+    "id": "w56",
+    "text": "and",
+    "start": 22.4,
+    "end": 22.64
+  },
+  {
+    "id": "w57",
+    "text": "it",
+    "start": 22.64,
+    "end": 22.8
+  },
+  {
+    "id": "w58",
+    "text": "even",
+    "start": 22.8,
+    "end": 23.04
+  },
+  {
+    "id": "w59",
+    "text": "came",
+    "start": 23.04,
+    "end": 23.28
+  },
+  {
+    "id": "w60",
+    "text": "out",
+    "start": 23.28,
+    "end": 23.52
+  },
+  {
+    "id": "w61",
+    "text": "early",
+    "start": 23.52,
+    "end": 23.92
+  },
+  {
+    "id": "w62",
+    "text": "because",
+    "start": 23.92,
+    "end": 24.16
+  },
+  {
+    "id": "w63",
+    "text": "it",
+    "start": 24.16,
+    "end": 24.32
+  },
+  {
+    "id": "w64",
+    "text": "had",
+    "start": 24.32,
+    "end": 24.48
+  },
+  {
+    "id": "w65",
+    "text": "leaked.",
+    "start": 24.48,
+    "end": 25.28
+  },
+  {
+    "id": "w66",
+    "text": "Number",
+    "start": 25.28,
+    "end": 25.68
+  },
+  {
+    "id": "w67",
+    "text": "two,",
+    "start": 25.68,
+    "end": 26.32
+  },
+  {
+    "id": "w68",
+    "text": "the",
+    "start": 26.32,
+    "end": 26.48
+  },
+  {
+    "id": "w69",
+    "text": "second",
+    "start": 26.48,
+    "end": 26.88
+  },
+  {
+    "id": "w70",
+    "text": "trailer",
+    "start": 26.88,
+    "end": 27.44
+  },
+  {
+    "id": "w71",
+    "text": "went",
+    "start": 27.44,
+    "end": 27.68
+  },
+  {
+    "id": "w72",
+    "text": "much",
+    "start": 27.68,
+    "end": 27.92
+  },
+  {
+    "id": "w73",
+    "text": "further.",
+    "start": 27.92,
+    "end": 28.64
+  },
+  {
+    "id": "w74",
+    "text": "Rockstar",
+    "start": 28.64,
+    "end": 29.44
+  },
+  {
+    "id": "w75",
+    "text": "says",
+    "start": 29.44,
+    "end": 29.76
+  },
+  {
+    "id": "w76",
+    "text": "it",
+    "start": 29.76,
+    "end": 29.92
+  },
+  {
+    "id": "w77",
+    "text": "passed",
+    "start": 29.92,
+    "end": 30.24
+  },
+  {
+    "id": "w78",
+    "text": "475",
+    "start": 30.24,
+    "end": 31.6
+  },
+  {
+    "id": "w79",
+    "text": "million",
+    "start": 31.6,
+    "end": 32.08
+  },
+  {
+    "id": "w80",
+    "text": "views",
+    "start": 32.08,
+    "end": 32.48
+  },
+  {
+    "id": "w81",
+    "text": "in",
+    "start": 32.48,
+    "end": 32.64
+  },
+  {
+    "id": "w82",
+    "text": "one",
+    "start": 32.64,
+    "end": 32.88
+  },
+  {
+    "id": "w83",
+    "text": "day",
+    "start": 32.88,
+    "end": 33.28
+  },
+  {
+    "id": "w84",
+    "text": "across",
+    "start": 33.28,
+    "end": 33.6
+  },
+  {
+    "id": "w85",
+    "text": "all",
+    "start": 33.6,
+    "end": 33.92
+  },
+  {
+    "id": "w86",
+    "text": "platforms.",
+    "start": 33.92,
+    "end": 35.04
+  },
+  {
+    "id": "w87",
+    "text": "Number",
+    "start": 35.04,
+    "end": 35.36
+  },
+  {
+    "id": "w88",
+    "text": "three,",
+    "start": 35.44,
+    "end": 35.84
+  },
+  {
+    "id": "w89",
+    "text": "pre-orders.",
+    "start": 36,
+    "end": 36.96
+  },
+  {
+    "id": "w90",
+    "text": "Before",
+    "start": 37.12,
+    "end": 37.6
+  },
+  {
+    "id": "w91",
+    "text": "launch,",
+    "start": 37.6,
+    "end": 38.24
+  },
+  {
+    "id": "w92",
+    "text": "around",
+    "start": 38.24,
+    "end": 38.64
+  },
+  {
+    "id": "w93",
+    "text": "32.5",
+    "start": 38.64,
+    "end": 40.08
+  },
+  {
+    "id": "w94",
+    "text": "million",
+    "start": 40.08,
+    "end": 40.56
+  },
+  {
+    "id": "w95",
+    "text": "copies",
+    "start": 40.56,
+    "end": 41.2
+  },
+  {
+    "id": "w96",
+    "text": "had",
+    "start": 41.2,
+    "end": 41.44
+  },
+  {
+    "id": "w97",
+    "text": "already",
+    "start": 41.44,
+    "end": 41.76
+  },
+  {
+    "id": "w98",
+    "text": "been",
+    "start": 41.76,
+    "end": 42
+  },
+  {
+    "id": "w99",
+    "text": "sold.",
+    "start": 42,
+    "end": 42.64
+  },
+  {
+    "id": "w100",
+    "text": "Number",
+    "start": 42.64,
+    "end": 43.04
+  },
+  {
+    "id": "w101",
+    "text": "four,",
+    "start": 43.04,
+    "end": 43.44
+  },
+  {
+    "id": "w102",
+    "text": "and",
+    "start": 43.44,
+    "end": 43.68
+  },
+  {
+    "id": "w103",
+    "text": "the",
+    "start": 43.68,
+    "end": 43.76
+  },
+  {
+    "id": "w104",
+    "text": "craziest",
+    "start": 43.76,
+    "end": 44.48
+  },
+  {
+    "id": "w105",
+    "text": "one.",
+    "start": 44.48,
+    "end": 45.12
+  },
+  {
+    "id": "w106",
+    "text": "GTA",
+    "start": 45.12,
+    "end": 45.92
+  },
+  {
+    "id": "w107",
+    "text": "5",
+    "start": 45.92,
+    "end": 46.32
+  },
+  {
+    "id": "w108",
+    "text": "made",
+    "start": 46.32,
+    "end": 46.64
+  },
+  {
+    "id": "w109",
+    "text": "about",
+    "start": 46.64,
+    "end": 46.96
+  },
+  {
+    "id": "w110",
+    "text": "800",
+    "start": 46.96,
+    "end": 47.6
+  },
+  {
+    "id": "w111",
+    "text": "million",
+    "start": 47.6,
+    "end": 48
+  },
+  {
+    "id": "w112",
+    "text": "on",
+    "start": 48,
+    "end": 48.16
+  },
+  {
+    "id": "w113",
+    "text": "its",
+    "start": 48.16,
+    "end": 48.4
+  },
+  {
+    "id": "w114",
+    "text": "first",
+    "start": 48.4,
+    "end": 48.72
+  },
+  {
+    "id": "w115",
+    "text": "day,",
+    "start": 48.72,
+    "end": 49.2
+  },
+  {
+    "id": "w116",
+    "text": "back",
+    "start": 49.2,
+    "end": 49.44
+  },
+  {
+    "id": "w117",
+    "text": "in",
+    "start": 49.44,
+    "end": 49.6
+  },
+  {
+    "id": "w118",
+    "text": "2013.",
+    "start": 49.6,
+    "end": 50.96
+  },
+  {
+    "id": "w119",
+    "text": "GTA",
+    "start": 50.96,
+    "end": 51.84
+  },
+  {
+    "id": "w120",
+    "text": "6",
+    "start": 51.84,
+    "end": 52.32
+  },
+  {
+    "id": "w121",
+    "text": "multiplied",
+    "start": 52.32,
+    "end": 52.96
+  },
+  {
+    "id": "w122",
+    "text": "that",
+    "start": 52.96,
+    "end": 53.28
+  },
+  {
+    "id": "w123",
+    "text": "by",
+    "start": 53.28,
+    "end": 53.52
+  },
+  {
+    "id": "w124",
+    "text": "almost",
+    "start": 53.52,
+    "end": 54
+  },
+  {
+    "id": "w125",
+    "text": "5.",
+    "start": 54,
+    "end": 54.72
+  },
+  {
+    "id": "w126",
+    "text": "Which",
+    "start": 54.72,
+    "end": 55.12
+  },
+  {
+    "id": "w127",
+    "text": "of",
+    "start": 55.12,
+    "end": 55.28
+  },
+  {
+    "id": "w128",
+    "text": "these",
+    "start": 55.28,
+    "end": 55.52
+  },
+  {
+    "id": "w129",
+    "text": "records",
+    "start": 55.52,
+    "end": 56
+  },
+  {
+    "id": "w130",
+    "text": "do",
+    "start": 56,
+    "end": 56.16
+  },
+  {
+    "id": "w131",
+    "text": "you",
+    "start": 56.16,
+    "end": 56.32
+  },
+  {
+    "id": "w132",
+    "text": "think",
+    "start": 56.32,
+    "end": 56.64
+  },
+  {
+    "id": "w133",
+    "text": "gets",
+    "start": 56.64,
+    "end": 56.96
+  },
+  {
+    "id": "w134",
+    "text": "broken",
+    "start": 56.96,
+    "end": 57.44
+  },
+  {
+    "id": "w135",
+    "text": "first?",
+    "start": 57.44,
+    "end": 57.92
+  },
+  {
+    "id": "w136",
+    "text": "Tell",
+    "start": 58.15,
+    "end": 58.55
+  },
+  {
+    "id": "w137",
+    "text": "me",
+    "start": 58.55,
+    "end": 58.71
+  },
+  {
+    "id": "w138",
+    "text": "in",
+    "start": 58.71,
+    "end": 58.87
+  },
+  {
+    "id": "w139",
+    "text": "the",
+    "start": 58.87,
+    "end": 58.95
+  },
+  {
+    "id": "w140",
+    "text": "comments,",
+    "start": 58.95,
+    "end": 59.67
+  },
+  {
+    "id": "w141",
+    "text": "and",
+    "start": 59.67,
+    "end": 59.83
+  },
+  {
+    "id": "w142",
+    "text": "don't",
+    "start": 59.83,
+    "end": 60.15
+  },
+  {
+    "id": "w143",
+    "text": "forget",
+    "start": 60.15,
+    "end": 60.55
+  },
+  {
+    "id": "w144",
+    "text": "to",
+    "start": 60.55,
+    "end": 60.71
+  },
+  {
+    "id": "w145",
+    "text": "follow",
+    "start": 60.71,
+    "end": 61.03
+  },
+  {
+    "id": "w146",
+    "text": "me",
+    "start": 61.03,
+    "end": 61.27
+  },
+  {
+    "id": "w147",
+    "text": "for",
+    "start": 61.27,
+    "end": 61.43
+  },
+  {
+    "id": "w148",
+    "text": "more",
+    "start": 61.43,
+    "end": 61.67
+  },
+  {
+    "id": "w149",
+    "text": "fun",
+    "start": 61.67,
+    "end": 61.99
+  },
+  {
+    "id": "w150",
+    "text": "facts.",
+    "start": 61.99,
+    "end": 62.63
+  }
+]

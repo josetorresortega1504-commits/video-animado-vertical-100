@@ -1,0 +1,230 @@
+[
+ {
+  "quien": "narrador",
+  "ini": 0.0,
+  "fin": 1.045,
+  "texto": "Lo que pasó."
+ },
+ {
+  "quien": "narrador",
+  "ini": 1.795,
+  "fin": 5.002,
+  "texto": "Cada noche, a las tres, el teléfono de Ana suena."
+ },
+ {
+  "quien": "narrador",
+  "ini": 5.752,
+  "fin": 8.29,
+  "texto": "Y la llamada viene de su propio número."
+ },
+ {
+  "quien": "narrador",
+  "ini": 9.04,
+  "fin": 12.027,
+  "texto": "Anoche contestó, y escuchó su propia voz:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 12.477,
+  "fin": 14.098,
+  "texto": "no salgas del cuarto."
+ },
+ {
+  "quien": "narrador",
+  "ini": 14.848,
+  "fin": 16.87,
+  "texto": "Ella ya está en la cocina."
+ },
+ {
+  "quien": "narrador",
+  "ini": 17.62,
+  "fin": 19.192,
+  "texto": "Pero Ana vive sola."
+ },
+ {
+  "quien": "narrador",
+  "ini": 19.942,
+  "fin": 21.46,
+  "texto": "Ganó la opción be."
+ },
+ {
+  "quien": "ana",
+  "ini": 22.46,
+  "fin": 23.393,
+  "texto": "Vivo sola."
+ },
+ {
+  "quien": "ana",
+  "ini": 24.143,
+  "fin": 25.561,
+  "texto": "Tiene que ser el viento."
+ },
+ {
+  "quien": "ana",
+  "ini": 26.311,
+  "fin": 27.423,
+  "texto": "Tiene que serlo."
+ },
+ {
+  "quien": "narrador",
+  "ini": 28.423,
+  "fin": 32.118,
+  "texto": "Ana sale del cuarto y camina despacio por el pasillo."
+ },
+ {
+  "quien": "ana",
+  "ini": 33.118,
+  "fin": 33.727,
+  "texto": "¿Hola?"
+ },
+ {
+  "quien": "ana",
+  "ini": 34.577,
+  "fin": 35.644,
+  "texto": "¿Hay alguien ahí?"
+ },
+ {
+  "quien": "narrador",
+  "ini": 36.744,
+  "fin": 38.305,
+  "texto": "Ana abre la puerta."
+ },
+ {
+  "quien": "narrador",
+  "ini": 39.055,
+  "fin": 40.952,
+  "texto": "La cocina está vacía."
+ },
+ {
+  "quien": "narrador",
+  "ini": 41.702,
+  "fin": 44.304,
+  "texto": "Pero la mesa está puesta para dos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 45.054,
+  "fin": 47.848,
+  "texto": "Y una de las tazas todavía está caliente."
+ },
+ {
+  "quien": "narrador",
+  "ini": 48.598,
+  "fin": 50.706,
+  "texto": "Con la marca de su pintalabios."
+ },
+ {
+  "quien": "ana",
+  "ini": 51.706,
+  "fin": 53.346,
+  "texto": "Ese es mi pintalabios."
+ },
+ {
+  "quien": "ana",
+  "ini": 54.096,
+  "fin": 56.214,
+  "texto": "Pero yo no he bebido de esa taza."
+ },
+ {
+  "quien": "narrador",
+  "ini": 57.214,
+  "fin": 60.755,
+  "texto": "A la mañana siguiente, revisa el registro de llamadas."
+ },
+ {
+  "quien": "narrador",
+  "ini": 61.505,
+  "fin": 64.342,
+  "texto": "Las llamadas de las tres no son recibidas."
+ },
+ {
+  "quien": "narrador",
+  "ini": 65.092,
+  "fin": 66.327,
+  "texto": "Son salientes."
+ },
+ {
+  "quien": "narrador",
+  "ini": 67.077,
+  "fin": 70.149,
+  "texto": "Las hizo su teléfono mientras ella dormía."
+ },
+ {
+  "quien": "ana",
+  "ini": 71.149,
+  "fin": 72.481,
+  "texto": "Me llamé a mí misma."
+ },
+ {
+  "quien": "ana",
+  "ini": 73.231,
+  "fin": 74.804,
+  "texto": "Pero yo estaba dormida."
+ },
+ {
+  "quien": "narrador",
+  "ini": 75.804,
+  "fin": 78.85,
+  "texto": "Y en la nevera hay una nota, con su propia letra:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 79.3,
+  "fin": 81.689,
+  "texto": "mañana no te creas a ti misma."
+ },
+ {
+  "quien": "ana",
+  "ini": 82.689,
+  "fin": 83.643,
+  "texto": "Es mi letra."
+ },
+ {
+  "quien": "ana",
+  "ini": 84.393,
+  "fin": 85.822,
+  "texto": "Yo no escribí eso."
+ },
+ {
+  "quien": "narrador",
+  "ini": 86.822,
+  "fin": 88.038,
+  "texto": "¿Qué hace Ana?"
+ },
+ {
+  "quien": "narrador",
+  "ini": 88.888,
+  "fin": 89.953,
+  "texto": "Opción a:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 90.403,
+  "fin": 93.339,
+  "texto": "pone una cámara para grabarse mientras duerme."
+ },
+ {
+  "quien": "narrador",
+  "ini": 94.089,
+  "fin": 95.131,
+  "texto": "Opción be:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 95.581,
+  "fin": 98.696,
+  "texto": "apaga el teléfono y lo esconde fuera de casa."
+ },
+ {
+  "quien": "narrador",
+  "ini": 99.446,
+  "fin": 101.216,
+  "texto": "Vota en los comentarios."
+ },
+ {
+  "quien": "narrador",
+  "ini": 101.966,
+  "fin": 104.886,
+  "texto": "La más votada decide la siguiente parte."
+ }
+]

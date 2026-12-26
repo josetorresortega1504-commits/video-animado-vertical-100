@@ -1,0 +1,848 @@
+[
+ {
+  "quien": "narrador",
+  "ini": 0.0,
+  "fin": 3.642,
+  "texto": "The city in GTA 6 isn't just a pretty backdrop."
+ },
+ {
+  "quien": "narrador",
+  "ini": 4.092,
+  "fin": 12.472,
+  "texto": "It has toll booths that charge you, bridges that open, buses that run on a schedule, and even secrets hidden underwater."
+ },
+ {
+  "quien": "narrador",
+  "ini": 12.922,
+  "fin": 22.383,
+  "texto": "Today I'm bringing you nineteen details about the city, the transportation and the secrets of GTA 6 that almost nobody knows."
+ },
+ {
+  "quien": "narrador",
+  "ini": 22.833,
+  "fin": 28.439,
+  "texto": "And stay until the end, because the last one is the most hidden place on the entire map."
+ },
+ {
+  "quien": "narrador",
+  "ini": 28.889,
+  "fin": 29.745,
+  "texto": "Let's go."
+ },
+ {
+  "quien": "narrador",
+  "ini": 30.195,
+  "fin": 31.447,
+  "texto": "Detail number one:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 31.717,
+  "fin": 32.8,
+  "texto": "the toll booths."
+ },
+ {
+  "quien": "narrador",
+  "ini": 33.25,
+  "fin": 37.206,
+  "texto": "There are toll booths all over the map, and they're not just for show."
+ },
+ {
+  "quien": "narrador",
+  "ini": 37.656,
+  "fin": 42.304,
+  "texto": "Every time you drive through one in your car, you get charged five dollars."
+ },
+ {
+  "quien": "narrador",
+  "ini": 42.754,
+  "fin": 47.168,
+  "texto": "And they charge you every single time, no matter how often you pass."
+ },
+ {
+  "quien": "narrador",
+  "ini": 47.618,
+  "fin": 52.726,
+  "texto": "So if you keep going back and forth on the same highway, your wallet is going to feel it."
+ },
+ {
+  "quien": "narrador",
+  "ini": 53.176,
+  "fin": 54.484,
+  "texto": "Detail number two:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 54.754,
+  "fin": 55.804,
+  "texto": "the toll trick."
+ },
+ {
+  "quien": "narrador",
+  "ini": 56.254,
+  "fin": 58.071,
+  "texto": "But here's the interesting part."
+ },
+ {
+  "quien": "narrador",
+  "ini": 58.521,
+  "fin": 62.187,
+  "texto": "The toll booth only charges you if you're in your own vehicle."
+ },
+ {
+  "quien": "narrador",
+  "ini": 62.637,
+  "fin": 67.749,
+  "texto": "If you steal a car that isn't yours and drive through the toll, you don't pay anything."
+ },
+ {
+  "quien": "narrador",
+  "ini": 68.199,
+  "fin": 72.016,
+  "texto": "And it makes sense, because the car isn't registered in your name."
+ },
+ {
+  "quien": "narrador",
+  "ini": 72.466,
+  "fin": 75.03,
+  "texto": "A small detail, but it makes a lot of sense."
+ },
+ {
+  "quien": "narrador",
+  "ini": 75.48,
+  "fin": 76.825,
+  "texto": "Detail number three:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 77.095,
+  "fin": 78.213,
+  "texto": "the drawbridges."
+ },
+ {
+  "quien": "narrador",
+  "ini": 78.663,
+  "fin": 82.244,
+  "texto": "The bridges in the game actually rise to let the boats through."
+ },
+ {
+  "quien": "narrador",
+  "ini": 82.694,
+  "fin": 87.011,
+  "texto": "You can watch a boat waiting in the water, while the bridge slowly goes up."
+ },
+ {
+  "quien": "narrador",
+  "ini": 87.461,
+  "fin": 91.051,
+  "texto": "When the bridge is all the way up, the boat passes underneath."
+ },
+ {
+  "quien": "narrador",
+  "ini": 91.501,
+  "fin": 95.509,
+  "texto": "And afterwards, the bridge comes back down so the cars can cross."
+ },
+ {
+  "quien": "narrador",
+  "ini": 95.959,
+  "fin": 97.304,
+  "texto": "Detail number four:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 97.574,
+  "fin": 98.982,
+  "texto": "the bridge operator."
+ },
+ {
+  "quien": "narrador",
+  "ini": 99.432,
+  "fin": 101.186,
+  "texto": "This detail is even better."
+ },
+ {
+  "quien": "narrador",
+  "ini": 101.636,
+  "fin": 104.9,
+  "texto": "You can go into the machine room that controls the bridge."
+ },
+ {
+  "quien": "narrador",
+  "ini": 105.35,
+  "fin": 110.828,
+  "texto": "At the very top you'll find the operators, the people in charge of raising and lowering it."
+ },
+ {
+  "quien": "narrador",
+  "ini": 111.278,
+  "fin": 115.821,
+  "texto": "And if you take the controls yourself, you can operate the bridge with a button."
+ },
+ {
+  "quien": "narrador",
+  "ini": 116.271,
+  "fin": 117.298,
+  "texto": "But watch out:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 117.568,
+  "fin": 121.816,
+  "texto": "if nobody is left in the room, the bridge stops moving on its own."
+ },
+ {
+  "quien": "narrador",
+  "ini": 122.266,
+  "fin": 126.344,
+  "texto": "Because in GTA 6, the bridge doesn't rise by magic:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 126.614,
+  "fin": 128.872,
+  "texto": "there's always a person who activates it."
+ },
+ {
+  "quien": "narrador",
+  "ini": 129.322,
+  "fin": 130.725,
+  "texto": "Detail number five:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 130.995,
+  "fin": 132.645,
+  "texto": "they open the bridge for you."
+ },
+ {
+  "quien": "narrador",
+  "ini": 133.095,
+  "fin": 135.076,
+  "texto": "And it works the other way around too."
+ },
+ {
+  "quien": "narrador",
+  "ini": 135.526,
+  "fin": 143.682,
+  "texto": "If you're the one on a really tall boat, and you get close to a drawbridge, the alarm starts ringing and they raise it to let you through."
+ },
+ {
+  "quien": "narrador",
+  "ini": 144.132,
+  "fin": 146.004,
+  "texto": "So if you're on a boat, don't worry:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 146.274,
+  "fin": 148.312,
+  "texto": "the bridge will open when you get there."
+ },
+ {
+  "quien": "narrador",
+  "ini": 148.762,
+  "fin": 150.128,
+  "texto": "Detail number six:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 150.398,
+  "fin": 151.49,
+  "texto": "the bus stops."
+ },
+ {
+  "quien": "narrador",
+  "ini": 151.94,
+  "fin": 156.084,
+  "texto": "In GTA 6, public transportation is fully designed."
+ },
+ {
+  "quien": "narrador",
+  "ini": 156.534,
+  "fin": 161.075,
+  "texto": "If you walk up to a bus stop, it tells you what time the next one arrives."
+ },
+ {
+  "quien": "narrador",
+  "ini": 161.525,
+  "fin": 167.562,
+  "texto": "And it also shows you the route of each line, so you know which bus to take depending on where you want to go."
+ },
+ {
+  "quien": "narrador",
+  "ini": 168.012,
+  "fin": 169.377,
+  "texto": "Detail number seven:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 169.647,
+  "fin": 170.715,
+  "texto": "riding the bus."
+ },
+ {
+  "quien": "narrador",
+  "ini": 171.165,
+  "fin": 175.079,
+  "texto": "When the time comes, the bus shows up and stops right where you are."
+ },
+ {
+  "quien": "narrador",
+  "ini": 175.529,
+  "fin": 179.873,
+  "texto": "You get on, and they charge you for the ticket, just like in real life."
+ },
+ {
+  "quien": "narrador",
+  "ini": 180.323,
+  "fin": 183.146,
+  "texto": "Then you have to find an empty seat and sit down."
+ },
+ {
+  "quien": "narrador",
+  "ini": 183.596,
+  "fin": 184.674,
+  "texto": "And the best part:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 184.944,
+  "fin": 188.046,
+  "texto": "you can talk to the other passengers during the ride."
+ },
+ {
+  "quien": "narrador",
+  "ini": 188.496,
+  "fin": 189.82,
+  "texto": "Detail number eight:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 190.09,
+  "fin": 191.312,
+  "texto": "trains and subway."
+ },
+ {
+  "quien": "narrador",
+  "ini": 191.762,
+  "fin": 194.674,
+  "texto": "The bus isn't the only public transportation."
+ },
+ {
+  "quien": "narrador",
+  "ini": 195.124,
+  "fin": 199.178,
+  "texto": "There are several passenger trains you can use to get around the map."
+ },
+ {
+  "quien": "narrador",
+  "ini": 199.628,
+  "fin": 204.112,
+  "texto": "And downtown there's a subway, which takes you through the most central areas."
+ },
+ {
+  "quien": "narrador",
+  "ini": 204.562,
+  "fin": 205.876,
+  "texto": "Detail number nine:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 206.146,
+  "fin": 206.942,
+  "texto": "the ferry."
+ },
+ {
+  "quien": "narrador",
+  "ini": 207.392,
+  "fin": 209.733,
+  "texto": "There are islands you can't reach by car."
+ },
+ {
+  "quien": "narrador",
+  "ini": 210.183,
+  "fin": 211.683,
+  "texto": "That's what the ferry is for."
+ },
+ {
+  "quien": "narrador",
+  "ini": 212.133,
+  "fin": 217.351,
+  "texto": "For just fifty dollars, it takes you to the island and drops you off so you can explore it."
+ },
+ {
+  "quien": "narrador",
+  "ini": 217.801,
+  "fin": 219.112,
+  "texto": "Detail number ten:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 219.382,
+  "fin": 221.169,
+  "texto": "eating without leaving your car."
+ },
+ {
+  "quien": "narrador",
+  "ini": 221.619,
+  "fin": 225.561,
+  "texto": "At fast food restaurants you can walk in and order like always."
+ },
+ {
+  "quien": "narrador",
+  "ini": 226.011,
+  "fin": 228.088,
+  "texto": "But you can also order from your car."
+ },
+ {
+  "quien": "narrador",
+  "ini": 228.538,
+  "fin": 233.69,
+  "texto": "There are machines where you talk, place your order, and they hand it to you through the window."
+ },
+ {
+  "quien": "narrador",
+  "ini": 234.14,
+  "fin": 236.568,
+  "texto": "Then you eat it right there inside the car."
+ },
+ {
+  "quien": "narrador",
+  "ini": 237.018,
+  "fin": 239.984,
+  "texto": "And it works at every fast food restaurant in the game."
+ },
+ {
+  "quien": "narrador",
+  "ini": 240.434,
+  "fin": 241.895,
+  "texto": "Detail number eleven:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 242.165,
+  "fin": 243.213,
+  "texto": "the excavator."
+ },
+ {
+  "quien": "narrador",
+  "ini": 243.663,
+  "fin": 246.956,
+  "texto": "All the construction machines in the game actually work."
+ },
+ {
+  "quien": "narrador",
+  "ini": 247.406,
+  "fin": 249.51,
+  "texto": "The first one is the excavator."
+ },
+ {
+  "quien": "narrador",
+  "ini": 249.96,
+  "fin": 253.967,
+  "texto": "You can move it around freely, lower the bucket and pull it back in."
+ },
+ {
+  "quien": "narrador",
+  "ini": 254.417,
+  "fin": 256.954,
+  "texto": "And with that bucket you can scoop up rocks…"
+ },
+ {
+  "quien": "narrador",
+  "ini": 257.494,
+  "fin": 260.444,
+  "texto": "and even grab people and take them for a ride."
+ },
+ {
+  "quien": "narrador",
+  "ini": 260.894,
+  "fin": 262.341,
+  "texto": "Detail number twelve:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 262.611,
+  "fin": 263.591,
+  "texto": "the bulldozer."
+ },
+ {
+  "quien": "narrador",
+  "ini": 264.041,
+  "fin": 268.559,
+  "texto": "The bulldozer has a huge blade in front, which can be raised and lowered."
+ },
+ {
+  "quien": "narrador",
+  "ini": 269.009,
+  "fin": 272.291,
+  "texto": "And with it you can crush police cars like they were toys."
+ },
+ {
+  "quien": "narrador",
+  "ini": 272.741,
+  "fin": 275.48,
+  "texto": "On top of that, you can combine the machines:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 275.75,
+  "fin": 279.877,
+  "texto": "pick up rocks with one and load them into another to haul them away."
+ },
+ {
+  "quien": "narrador",
+  "ini": 280.327,
+  "fin": 284.161,
+  "texto": "It's basically a construction simulator inside GTA."
+ },
+ {
+  "quien": "narrador",
+  "ini": 284.611,
+  "fin": 286.085,
+  "texto": "Detail number thirteen:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 286.355,
+  "fin": 287.567,
+  "texto": "the giant crane."
+ },
+ {
+  "quien": "narrador",
+  "ini": 288.017,
+  "fin": 291.28,
+  "texto": "In another part of the city there's an enormous crane."
+ },
+ {
+  "quien": "narrador",
+  "ini": 291.73,
+  "fin": 297.48,
+  "texto": "You can climb in, lower the hook and attach containers, cars and all kinds of objects."
+ },
+ {
+  "quien": "narrador",
+  "ini": 297.93,
+  "fin": 300.9,
+  "texto": "And then carry them through the air wherever you want."
+ },
+ {
+  "quien": "narrador",
+  "ini": 301.35,
+  "fin": 302.872,
+  "texto": "Detail number fourteen:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 303.142,
+  "fin": 304.528,
+  "texto": "the security cameras."
+ },
+ {
+  "quien": "narrador",
+  "ini": 304.978,
+  "fin": 311.447,
+  "texto": "If you rob a regular store that has cameras, an icon appears warning you that you're being recorded."
+ },
+ {
+  "quien": "narrador",
+  "ini": 311.897,
+  "fin": 313.183,
+  "texto": "But there's a solution."
+ },
+ {
+  "quien": "narrador",
+  "ini": 313.633,
+  "fin": 317.948,
+  "texto": "If you get into the room where the recordings are stored, you can destroy them."
+ },
+ {
+  "quien": "narrador",
+  "ini": 318.398,
+  "fin": 324.353,
+  "texto": "And as soon as you do, the red camera icon disappears, because there's no evidence left."
+ },
+ {
+  "quien": "narrador",
+  "ini": 324.803,
+  "fin": 329.096,
+  "texto": "But in more professional places, like a jewelry store, things change."
+ },
+ {
+  "quien": "narrador",
+  "ini": 329.546,
+  "fin": 332.43,
+  "texto": "There, a cloud appears next to the camera icon."
+ },
+ {
+  "quien": "narrador",
+  "ini": 332.88,
+  "fin": 338.172,
+  "texto": "That means the recording gets uploaded to the internet, and it's impossible to destroy."
+ },
+ {
+  "quien": "narrador",
+  "ini": 338.622,
+  "fin": 344.284,
+  "texto": "The way to avoid being recognized is to cover your face with a bandana or a mask."
+ },
+ {
+  "quien": "narrador",
+  "ini": 344.734,
+  "fin": 346.19,
+  "texto": "Detail number fifteen:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 346.46,
+  "fin": 348.114,
+  "texto": "the hidden first person mode."
+ },
+ {
+  "quien": "narrador",
+  "ini": 348.564,
+  "fin": 353.394,
+  "texto": "GTA 6 has a whole first person camera system, but it's turned off."
+ },
+ {
+  "quien": "narrador",
+  "ini": 353.844,
+  "fin": 359.511,
+  "texto": "You can only see it for moments, for example when you look at your phone while riding a motorcycle."
+ },
+ {
+  "quien": "narrador",
+  "ini": 359.961,
+  "fin": 364.789,
+  "texto": "And players have discovered a glitch that keeps the camera in first person for good."
+ },
+ {
+  "quien": "narrador",
+  "ini": 365.239,
+  "fin": 366.823,
+  "texto": "And it's completely finished:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 367.093,
+  "fin": 372.261,
+  "texto": "the car interiors have every detail, and you can see the character's hands driving."
+ },
+ {
+  "quien": "narrador",
+  "ini": 372.711,
+  "fin": 374.238,
+  "texto": "Detail number sixteen:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 374.508,
+  "fin": 376.399,
+  "texto": "the thousand buttons in the car."
+ },
+ {
+  "quien": "narrador",
+  "ini": 376.849,
+  "fin": 379.454,
+  "texto": "Cars have a ton of options you can play with."
+ },
+ {
+  "quien": "narrador",
+  "ini": 379.904,
+  "fin": 384.913,
+  "texto": "You can turn on the low beams or the high beams, and switch on the hazard lights."
+ },
+ {
+  "quien": "narrador",
+  "ini": 385.363,
+  "fin": 391.872,
+  "texto": "You can turn off the engine or leave it running, which is really useful for a quick getaway after a job."
+ },
+ {
+  "quien": "narrador",
+  "ini": 392.322,
+  "fin": 396.322,
+  "texto": "You can also open the trunk, and roll the windows up or down."
+ },
+ {
+  "quien": "narrador",
+  "ini": 396.772,
+  "fin": 401.527,
+  "texto": "And in older cars, the window rolls down by hand, by turning the crank."
+ },
+ {
+  "quien": "narrador",
+  "ini": 401.977,
+  "fin": 403.632,
+  "texto": "Detail number seventeen:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 403.902,
+  "fin": 405.342,
+  "texto": "the engine up close."
+ },
+ {
+  "quien": "narrador",
+  "ini": 405.792,
+  "fin": 408.449,
+  "texto": "If you open the hood, you can see the engine."
+ },
+ {
+  "quien": "narrador",
+  "ini": 408.899,
+  "fin": 411.24,
+  "texto": "And it's detailed to a ridiculous level:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 411.51,
+  "fin": 413.991,
+  "texto": "you can see every single one of its parts."
+ },
+ {
+  "quien": "narrador",
+  "ini": 414.441,
+  "fin": 419.384,
+  "texto": "But the best part is that, if you upgrade the car, those parts actually change."
+ },
+ {
+  "quien": "narrador",
+  "ini": 419.834,
+  "fin": 422.851,
+  "texto": "The better parts have a different look and different colors."
+ },
+ {
+  "quien": "narrador",
+  "ini": 423.301,
+  "fin": 424.798,
+  "texto": "Detail number eighteen:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 425.068,
+  "fin": 426.272,
+  "texto": "the QR codes."
+ },
+ {
+  "quien": "narrador",
+  "ini": 426.722,
+  "fin": 430.853,
+  "texto": "If you explore the map, you can find QR codes that you can scan."
+ },
+ {
+  "quien": "narrador",
+  "ini": 431.303,
+  "fin": 436.822,
+  "texto": "Some of them take you to a page that's censored by the government of Leonida, so you can't get in."
+ },
+ {
+  "quien": "narrador",
+  "ini": 437.272,
+  "fin": 441.209,
+  "texto": "But others work, and take you to pages that are allowed in the state."
+ },
+ {
+  "quien": "narrador",
+  "ini": 441.659,
+  "fin": 445.597,
+  "texto": "And one of them is the start of a big mystery you'll have to solve."
+ },
+ {
+  "quien": "narrador",
+  "ini": 446.047,
+  "fin": 448.972,
+  "texto": "It all starts by scanning a simple QR code."
+ },
+ {
+  "quien": "narrador",
+  "ini": 449.422,
+  "fin": 450.951,
+  "texto": "Detail number nineteen:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 451.221,
+  "fin": 452.613,
+  "texto": "the underwater cave."
+ },
+ {
+  "quien": "narrador",
+  "ini": 453.063,
+  "fin": 456.175,
+  "texto": "In the middle of the map there's a cave you can go into."
+ },
+ {
+  "quien": "narrador",
+  "ini": 456.625,
+  "fin": 461.097,
+  "texto": "Inside you put on diving gear, and dive into a huge cave system."
+ },
+ {
+  "quien": "narrador",
+  "ini": 461.547,
+  "fin": 465.797,
+  "texto": "There's a rope you have to follow along the whole route, so you don't get lost."
+ },
+ {
+  "quien": "narrador",
+  "ini": 466.247,
+  "fin": 470.293,
+  "texto": "And with a metal detector you can find hidden treasure and weapons."
+ },
+ {
+  "quien": "narrador",
+  "ini": 470.743,
+  "fin": 474.024,
+  "texto": "Even legendary items, like an explorer's knife."
+ },
+ {
+  "quien": "narrador",
+  "ini": 474.474,
+  "fin": 478.116,
+  "texto": "On top of that, the cave has several entrances and exits:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 478.386,
+  "fin": 482.509,
+  "texto": "you can go in through one spot and come up to the surface somewhere else."
+ },
+ {
+  "quien": "narrador",
+  "ini": 482.959,
+  "fin": 489.062,
+  "texto": "It's so detailed that it feels like a real cave, and still, most players will never visit it."
+ },
+ {
+  "quien": "narrador",
+  "ini": 489.512,
+  "fin": 496.185,
+  "texto": "And those were nineteen details about the city, the transportation and the secrets of GTA 6."
+ },
+ {
+  "quien": "narrador",
+  "ini": 496.635,
+  "fin": 498.468,
+  "texto": "Which one surprised you the most?"
+ },
+ {
+  "quien": "narrador",
+  "ini": 498.978,
+  "fin": 500.374,
+  "texto": "Write it in the comments."
+ },
+ {
+  "quien": "narrador",
+  "ini": 500.824,
+  "fin": 506.588,
+  "texto": "And if you missed the previous parts, about the physics and about the characters, you'll find them on the channel."
+ },
+ {
+  "quien": "narrador",
+  "ini": 507.038,
+  "fin": 508.856,
+  "texto": "Follow us for more fun facts."
+ }
+]

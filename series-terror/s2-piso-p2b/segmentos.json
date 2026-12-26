@@ -1,0 +1,194 @@
+[
+ {
+  "quien": "narrador",
+  "ini": 0.0,
+  "fin": 1.045,
+  "texto": "Lo que pasó."
+ },
+ {
+  "quien": "narrador",
+  "ini": 1.795,
+  "fin": 6.275,
+  "texto": "En el edificio de Lucas, el ascensor salta del piso doce al catorce."
+ },
+ {
+  "quien": "narrador",
+  "ini": 7.025,
+  "fin": 8.581,
+  "texto": "No hay piso trece."
+ },
+ {
+  "quien": "narrador",
+  "ini": 9.331,
+  "fin": 12.765,
+  "texto": "Pero anoche, a las tres y trece, llamaron a su puerta."
+ },
+ {
+  "quien": "narrador",
+  "ini": 13.515,
+  "fin": 15.286,
+  "texto": "Y el telefonillo decía:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 15.736,
+  "fin": 17.677,
+  "texto": "llamada desde el piso trece."
+ },
+ {
+  "quien": "narrador",
+  "ini": 18.427,
+  "fin": 19.945,
+  "texto": "Ganó la opción be."
+ },
+ {
+  "quien": "lucas",
+  "ini": 20.945,
+  "fin": 24.314,
+  "texto": "Si alguien me está gastando una broma, lo voy a descubrir."
+ },
+ {
+  "quien": "narrador",
+  "ini": 25.314,
+  "fin": 28.429,
+  "texto": "Lucas sale al pasillo y sube por las escaleras."
+ },
+ {
+  "quien": "lucas",
+  "ini": 29.429,
+  "fin": 30.511,
+  "texto": "Piso doce."
+ },
+ {
+  "quien": "lucas",
+  "ini": 31.261,
+  "fin": 32.392,
+  "texto": "Sigo subiendo."
+ },
+ {
+  "quien": "lucas",
+  "ini": 33.142,
+  "fin": 34.635,
+  "texto": "Esto es una locura."
+ },
+ {
+  "quien": "narrador",
+  "ini": 35.635,
+  "fin": 39.539,
+  "texto": "Entre el doce y el catorce hay un tramo que nunca había visto."
+ },
+ {
+  "quien": "lucas",
+  "ini": 40.539,
+  "fin": 42.094,
+  "texto": "Esto no estaba aquí."
+ },
+ {
+  "quien": "lucas",
+  "ini": 42.844,
+  "fin": 45.148,
+  "texto": "Llevo años subiendo por esta escalera."
+ },
+ {
+  "quien": "narrador",
+  "ini": 46.148,
+  "fin": 48.388,
+  "texto": "Al final, una puerta sin número."
+ },
+ {
+  "quien": "narrador",
+  "ini": 49.138,
+  "fin": 52.207,
+  "texto": "Y detrás, alguien tararea una canción de cuna."
+ },
+ {
+  "quien": "lucas",
+  "ini": 53.207,
+  "fin": 54.679,
+  "texto": "Hay alguien ahí dentro."
+ },
+ {
+  "quien": "lucas",
+  "ini": 55.429,
+  "fin": 56.764,
+  "texto": "Y está cantando."
+ },
+ {
+  "quien": "narrador",
+  "ini": 57.764,
+  "fin": 65.444,
+  "texto": "Al día siguiente, el portero le dice que el piso trece se tapió en mil novecientos ochenta y siete, después de un incendio."
+ },
+ {
+  "quien": "narrador",
+  "ini": 66.194,
+  "fin": 68.157,
+  "texto": "Y que ahí no vive nadie."
+ },
+ {
+  "quien": "lucas",
+  "ini": 69.157,
+  "fin": 70.586,
+  "texto": "Pero yo lo escuché."
+ },
+ {
+  "quien": "lucas",
+  "ini": 71.336,
+  "fin": 72.275,
+  "texto": "Sé lo que oí."
+ },
+ {
+  "quien": "narrador",
+  "ini": 73.275,
+  "fin": 77.481,
+  "texto": "Entonces la vecina de enfrente le agarra del brazo y le susurra:"
+ },
+ {
+  "quien": "vecina",
+  "ini": 78.181,
+  "fin": 80.975,
+  "texto": "No le digas al portero que lo oíste."
+ },
+ {
+  "quien": "narrador",
+  "ini": 81.975,
+  "fin": 83.276,
+  "texto": "¿Qué hace Lucas?"
+ },
+ {
+  "quien": "narrador",
+  "ini": 84.126,
+  "fin": 85.191,
+  "texto": "Opción a:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 85.641,
+  "fin": 87.877,
+  "texto": "pregunta a la vecina qué pasó."
+ },
+ {
+  "quien": "narrador",
+  "ini": 88.627,
+  "fin": 89.669,
+  "texto": "Opción be:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 90.119,
+  "fin": 93.359,
+  "texto": "revisa las cámaras de seguridad del edificio."
+ },
+ {
+  "quien": "narrador",
+  "ini": 94.109,
+  "fin": 95.88,
+  "texto": "Vota en los comentarios."
+ },
+ {
+  "quien": "narrador",
+  "ini": 96.63,
+  "fin": 99.549,
+  "texto": "La más votada decide la siguiente parte."
+ }
+]

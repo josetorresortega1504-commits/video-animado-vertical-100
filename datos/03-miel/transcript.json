@@ -1,0 +1,434 @@
+[
+  {
+    "text": "Hay",
+    "start": 0.03,
+    "end": 0.19,
+    "id": "w0"
+  },
+  {
+    "text": "un",
+    "start": 0.19,
+    "end": 0.32,
+    "id": "w1"
+  },
+  {
+    "text": "alimento",
+    "start": 0.32,
+    "end": 0.84,
+    "id": "w2"
+  },
+  {
+    "text": "que",
+    "start": 0.84,
+    "end": 1.03,
+    "id": "w3"
+  },
+  {
+    "text": "casi",
+    "start": 1.03,
+    "end": 1.29,
+    "id": "w4"
+  },
+  {
+    "text": "nunca",
+    "start": 1.29,
+    "end": 1.57,
+    "id": "w5"
+  },
+  {
+    "text": "se",
+    "start": 1.66,
+    "end": 1.74,
+    "id": "w6"
+  },
+  {
+    "text": "estropea,",
+    "start": 1.74,
+    "end": 2.41,
+    "id": "w7"
+  },
+  {
+    "text": "la",
+    "start": 2.41,
+    "end": 2.42,
+    "id": "w8"
+  },
+  {
+    "text": "miel.",
+    "start": 2.71,
+    "end": 3.16,
+    "id": "w9"
+  },
+  {
+    "text": "En",
+    "start": 3.16,
+    "end": 3.7,
+    "id": "w10"
+  },
+  {
+    "text": "tumbas",
+    "start": 3.7,
+    "end": 3.77,
+    "id": "w11"
+  },
+  {
+    "text": "del",
+    "start": 3.77,
+    "end": 4,
+    "id": "w12"
+  },
+  {
+    "text": "Antiguo",
+    "start": 4,
+    "end": 4.53,
+    "id": "w13"
+  },
+  {
+    "text": "Egipto,",
+    "start": 4.53,
+    "end": 5.18,
+    "id": "w14"
+  },
+  {
+    "text": "los",
+    "start": 5.18,
+    "end": 5.43,
+    "id": "w15"
+  },
+  {
+    "text": "arqueólogos",
+    "start": 5.43,
+    "end": 6.36,
+    "id": "w16"
+  },
+  {
+    "text": "han",
+    "start": 6.41,
+    "end": 6.56,
+    "id": "w17"
+  },
+  {
+    "text": "encontrado",
+    "start": 6.56,
+    "end": 6.94,
+    "id": "w18"
+  },
+  {
+    "text": "tarros",
+    "start": 7.11,
+    "end": 7.51,
+    "id": "w19"
+  },
+  {
+    "text": "de",
+    "start": 7.51,
+    "end": 7.66,
+    "id": "w20"
+  },
+  {
+    "text": "miel",
+    "start": 7.66,
+    "end": 7.94,
+    "id": "w21"
+  },
+  {
+    "text": "de",
+    "start": 7.95,
+    "end": 8.1,
+    "id": "w22"
+  },
+  {
+    "text": "miles",
+    "start": 8.1,
+    "end": 8.47,
+    "id": "w23"
+  },
+  {
+    "text": "de",
+    "start": 8.47,
+    "end": 8.62,
+    "id": "w24"
+  },
+  {
+    "text": "años",
+    "start": 8.62,
+    "end": 8.91,
+    "id": "w25"
+  },
+  {
+    "text": "y",
+    "start": 8.91,
+    "end": 8.98,
+    "id": "w26"
+  },
+  {
+    "text": "seguía",
+    "start": 8.98,
+    "end": 9.4,
+    "id": "w27"
+  },
+  {
+    "text": "en",
+    "start": 9.4,
+    "end": 9.5,
+    "id": "w28"
+  },
+  {
+    "text": "buen",
+    "start": 9.79,
+    "end": 9.85,
+    "id": "w29"
+  },
+  {
+    "text": "estado.",
+    "start": 9.85,
+    "end": 10.33,
+    "id": "w30"
+  },
+  {
+    "text": "El",
+    "start": 10.33,
+    "end": 11.17,
+    "id": "w31"
+  },
+  {
+    "text": "secreto,",
+    "start": 11.17,
+    "end": 11.84,
+    "id": "w32"
+  },
+  {
+    "text": "tiene",
+    "start": 11.84,
+    "end": 12.41,
+    "id": "w33"
+  },
+  {
+    "text": "muy",
+    "start": 12.41,
+    "end": 12.71,
+    "id": "w34"
+  },
+  {
+    "text": "poca",
+    "start": 12.77,
+    "end": 13.2,
+    "id": "w35"
+  },
+  {
+    "text": "agua,",
+    "start": 13.2,
+    "end": 13.87,
+    "id": "w36"
+  },
+  {
+    "text": "es",
+    "start": 13.87,
+    "end": 14.1,
+    "id": "w37"
+  },
+  {
+    "text": "muy",
+    "start": 14.1,
+    "end": 14.35,
+    "id": "w38"
+  },
+  {
+    "text": "ácida",
+    "start": 14.55,
+    "end": 15.08,
+    "id": "w39"
+  },
+  {
+    "text": "y",
+    "start": 15.08,
+    "end": 15.2,
+    "id": "w40"
+  },
+  {
+    "text": "las",
+    "start": 15.2,
+    "end": 15.51,
+    "id": "w41"
+  },
+  {
+    "text": "abejas",
+    "start": 15.58,
+    "end": 16.28,
+    "id": "w42"
+  },
+  {
+    "text": "le",
+    "start": 16.28,
+    "end": 16.35,
+    "id": "w43"
+  },
+  {
+    "text": "añaden",
+    "start": 16.55,
+    "end": 16.91,
+    "id": "w44"
+  },
+  {
+    "text": "una",
+    "start": 16.91,
+    "end": 17.1,
+    "id": "w45"
+  },
+  {
+    "text": "enzima",
+    "start": 17.1,
+    "end": 17.39,
+    "id": "w46"
+  },
+  {
+    "text": "que",
+    "start": 17.5,
+    "end": 17.67,
+    "id": "w47"
+  },
+  {
+    "text": "produce",
+    "start": 17.67,
+    "end": 18.09,
+    "id": "w48"
+  },
+  {
+    "text": "agua",
+    "start": 18.15,
+    "end": 18.39,
+    "id": "w49"
+  },
+  {
+    "text": "oxigenada.",
+    "start": 18.39,
+    "end": 19.22,
+    "id": "w50"
+  },
+  {
+    "text": "Así",
+    "start": 19.25,
+    "end": 19.45,
+    "id": "w51"
+  },
+  {
+    "text": "casi",
+    "start": 19.45,
+    "end": 19.75,
+    "id": "w52"
+  },
+  {
+    "text": "ningún",
+    "start": 19.75,
+    "end": 20.2,
+    "id": "w53"
+  },
+  {
+    "text": "microbio",
+    "start": 20.22,
+    "end": 20.79,
+    "id": "w54"
+  },
+  {
+    "text": "sobrevive",
+    "start": 20.85,
+    "end": 21.5,
+    "id": "w55"
+  },
+  {
+    "text": "dentro.",
+    "start": 21.5,
+    "end": 22.22,
+    "id": "w56"
+  },
+  {
+    "text": "Eso",
+    "start": 22.22,
+    "end": 22.68,
+    "id": "w57"
+  },
+  {
+    "text": "sí,",
+    "start": 22.68,
+    "end": 22.82,
+    "id": "w58"
+  },
+  {
+    "text": "solo",
+    "start": 22.82,
+    "end": 23.16,
+    "id": "w59"
+  },
+  {
+    "text": "si",
+    "start": 23.16,
+    "end": 23.27,
+    "id": "w60"
+  },
+  {
+    "text": "el",
+    "start": 23.35,
+    "end": 23.42,
+    "id": "w61"
+  },
+  {
+    "text": "tarro",
+    "start": 23.5,
+    "end": 23.93,
+    "id": "w62"
+  },
+  {
+    "text": "está",
+    "start": 23.93,
+    "end": 24.25,
+    "id": "w63"
+  },
+  {
+    "text": "bien",
+    "start": 24.31,
+    "end": 24.6,
+    "id": "w64"
+  },
+  {
+    "text": "cerrado.¿Lo",
+    "start": 24.69,
+    "end": 26.04,
+    "id": "w65"
+  },
+  {
+    "text": "sabías?",
+    "start": 26.07,
+    "end": 26.63,
+    "id": "w66"
+  },
+  {
+    "text": "Síguenos",
+    "start": 27.22,
+    "end": 27.33,
+    "id": "w67"
+  },
+  {
+    "text": "para",
+    "start": 27.33,
+    "end": 27.66,
+    "id": "w68"
+  },
+  {
+    "text": "más",
+    "start": 27.66,
+    "end": 27.91,
+    "id": "w69"
+  },
+  {
+    "text": "datos",
+    "start": 27.91,
+    "end": 28.32,
+    "id": "w70"
+  },
+  {
+    "text": "curiosos.",
+    "start": 28.33,
+    "end": 29.28,
+    "id": "w71"
+  }
+]

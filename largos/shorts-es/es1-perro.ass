@@ -1,0 +1,118 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Anton,108,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,9,5,8,60,60,1330,1
+Style: Tit,Anton,124,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,11,7,8,50,50,250,1
+Style: Tag,Anton,62,&H000A0A0A,&H000A0A0A,&H0015CCFA,&H0015CCFA,0,0,0,0,100,100,2,0,3,16,0,8,50,50,120,1
+Style: Cta,Anton,64,&H000A0A0A,&H000A0A0A,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,2,0,3,18,0,2,50,50,140,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:33.15,Tag,,0,0,0,,GTA 6 · EASTER EGG #2
+Dialogue: 1,0:00:00.00,0:00:33.15,Tit,,0,0,0,,{\c&HFFFFFF&}UN PERRO EN MOTO\N{\c&H15CCFA&}TE RESCATA
+Dialogue: 1,0:00:00.00,0:00:33.15,Cta,,0,0,0,,VÍDEO COMPLETO EN EL CANAL
+Dialogue: 0,0:00:00.16,0:00:00.24,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DETALLE{\c&HFFFFFF&\fscx100\fscy100} NÚMERO DOS:
+Dialogue: 0,0:00:00.24,0:00:00.84,Sub,,0,0,0,,DETALLE {\c&H15CCFA&\fscx108\fscy108}NÚMERO{\c&HFFFFFF&\fscx100\fscy100} DOS:
+Dialogue: 0,0:00:00.84,0:00:02.08,Sub,,0,0,0,,DETALLE NÚMERO {\c&H15CCFA&\fscx108\fscy108}DOS:{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.08,0:00:02.15,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}EL{\c&HFFFFFF&\fscx100\fscy100} PERRO DE
+Dialogue: 0,0:00:02.15,0:00:02.54,Sub,,0,0,0,,EL {\c&H15CCFA&\fscx108\fscy108}PERRO{\c&HFFFFFF&\fscx100\fscy100} DE
+Dialogue: 0,0:00:02.54,0:00:02.67,Sub,,0,0,0,,EL PERRO {\c&H15CCFA&\fscx108\fscy108}DE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.67,0:00:02.81,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}LA{\c&HFFFFFF&\fscx100\fscy100} MOTO ACUÁTICA.
+Dialogue: 0,0:00:02.81,0:00:03.10,Sub,,0,0,0,,LA {\c&H15CCFA&\fscx108\fscy108}MOTO{\c&HFFFFFF&\fscx100\fscy100} ACUÁTICA.
+Dialogue: 0,0:00:03.10,0:00:04.16,Sub,,0,0,0,,LA MOTO {\c&H15CCFA&\fscx108\fscy108}ACUÁTICA.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.16,0:00:04.17,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}SI{\c&HFFFFFF&\fscx100\fscy100} TE QUEDAS
+Dialogue: 0,0:00:04.17,0:00:04.18,Sub,,0,0,0,,SI {\c&H15CCFA&\fscx108\fscy108}TE{\c&HFFFFFF&\fscx100\fscy100} QUEDAS
+Dialogue: 0,0:00:04.18,0:00:04.46,Sub,,0,0,0,,SI TE {\c&H15CCFA&\fscx108\fscy108}QUEDAS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.46,0:00:05.04,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}FLOTANDO{\c&HFFFFFF&\fscx100\fscy100} EN MAR
+Dialogue: 0,0:00:05.04,0:00:05.16,Sub,,0,0,0,,FLOTANDO {\c&H15CCFA&\fscx108\fscy108}EN{\c&HFFFFFF&\fscx100\fscy100} MAR
+Dialogue: 0,0:00:05.16,0:00:05.39,Sub,,0,0,0,,FLOTANDO EN {\c&H15CCFA&\fscx108\fscy108}MAR{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.39,0:00:05.97,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}ABIERTO,{\c&HFFFFFF&\fscx100\fscy100} LEJOS DE
+Dialogue: 0,0:00:05.97,0:00:06.45,Sub,,0,0,0,,ABIERTO, {\c&H15CCFA&\fscx108\fscy108}LEJOS{\c&HFFFFFF&\fscx100\fscy100} DE
+Dialogue: 0,0:00:06.45,0:00:06.55,Sub,,0,0,0,,ABIERTO, LEJOS {\c&H15CCFA&\fscx108\fscy108}DE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.55,0:00:07.08,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}CUALQUIER{\c&HFFFFFF&\fscx100\fscy100} BARCO Y
+Dialogue: 0,0:00:07.08,0:00:07.41,Sub,,0,0,0,,CUALQUIER {\c&H15CCFA&\fscx108\fscy108}BARCO{\c&HFFFFFF&\fscx100\fscy100} Y
+Dialogue: 0,0:00:07.41,0:00:07.48,Sub,,0,0,0,,CUALQUIER BARCO {\c&H15CCFA&\fscx108\fscy108}Y{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.48,0:00:07.62,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DE{\c&HFFFFFF&\fscx100\fscy100} CUALQUIER ISLA,
+Dialogue: 0,0:00:07.62,0:00:08.40,Sub,,0,0,0,,DE {\c&H15CCFA&\fscx108\fscy108}CUALQUIER{\c&HFFFFFF&\fscx100\fscy100} ISLA,
+Dialogue: 0,0:00:08.40,0:00:08.81,Sub,,0,0,0,,DE CUALQUIER {\c&H15CCFA&\fscx108\fscy108}ISLA,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.81,0:00:08.89,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}Y{\c&HFFFFFF&\fscx100\fscy100} ESPERAS UNOS
+Dialogue: 0,0:00:08.89,0:00:09.46,Sub,,0,0,0,,Y {\c&H15CCFA&\fscx108\fscy108}ESPERAS{\c&HFFFFFF&\fscx100\fscy100} UNOS
+Dialogue: 0,0:00:09.46,0:00:09.76,Sub,,0,0,0,,Y ESPERAS {\c&H15CCFA&\fscx108\fscy108}UNOS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.76,0:00:10.29,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}MINUTOS,{\c&HFFFFFF&\fscx100\fscy100} VAS A
+Dialogue: 0,0:00:10.29,0:00:10.47,Sub,,0,0,0,,MINUTOS, {\c&H15CCFA&\fscx108\fscy108}VAS{\c&HFFFFFF&\fscx100\fscy100} A
+Dialogue: 0,0:00:10.47,0:00:10.54,Sub,,0,0,0,,MINUTOS, VAS {\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.54,0:00:10.79,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}OÍR{\c&HFFFFFF&\fscx100\fscy100} LADRIDOS. ES
+Dialogue: 0,0:00:10.79,0:00:11.94,Sub,,0,0,0,,OÍR {\c&H15CCFA&\fscx108\fscy108}LADRIDOS.{\c&HFFFFFF&\fscx100\fscy100} ES
+Dialogue: 0,0:00:11.94,0:00:11.97,Sub,,0,0,0,,OÍR LADRIDOS. {\c&H15CCFA&\fscx108\fscy108}ES{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.97,0:00:12.01,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}UN{\c&HFFFFFF&\fscx100\fscy100} PERRO MONTADO
+Dialogue: 0,0:00:12.01,0:00:12.34,Sub,,0,0,0,,UN {\c&H15CCFA&\fscx108\fscy108}PERRO{\c&HFFFFFF&\fscx100\fscy100} MONTADO
+Dialogue: 0,0:00:12.34,0:00:12.82,Sub,,0,0,0,,UN PERRO {\c&H15CCFA&\fscx108\fscy108}MONTADO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.82,0:00:12.97,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}EN{\c&HFFFFFF&\fscx100\fscy100} UNA MOTO
+Dialogue: 0,0:00:12.97,0:00:13.19,Sub,,0,0,0,,EN {\c&H15CCFA&\fscx108\fscy108}UNA{\c&HFFFFFF&\fscx100\fscy100} MOTO
+Dialogue: 0,0:00:13.19,0:00:13.51,Sub,,0,0,0,,EN UNA {\c&H15CCFA&\fscx108\fscy108}MOTO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.51,0:00:15.00,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}ACUÁTICA.{\c&HFFFFFF&\fscx100\fscy100} TE RESCATA,
+Dialogue: 0,0:00:15.00,0:00:15.01,Sub,,0,0,0,,ACUÁTICA. {\c&H15CCFA&\fscx108\fscy108}TE{\c&HFFFFFF&\fscx100\fscy100} RESCATA,
+Dialogue: 0,0:00:15.01,0:00:15.22,Sub,,0,0,0,,ACUÁTICA. TE {\c&H15CCFA&\fscx108\fscy108}RESCATA,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.22,0:00:15.25,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}Y{\c&HFFFFFF&\fscx100\fscy100} SI TE
+Dialogue: 0,0:00:15.25,0:00:15.39,Sub,,0,0,0,,Y {\c&H15CCFA&\fscx108\fscy108}SI{\c&HFFFFFF&\fscx100\fscy100} TE
+Dialogue: 0,0:00:15.39,0:00:15.53,Sub,,0,0,0,,Y SI {\c&H15CCFA&\fscx108\fscy108}TE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.53,0:00:15.98,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}QUEDAS{\c&HFFFFFF&\fscx100\fscy100} EN LA
+Dialogue: 0,0:00:15.98,0:00:16.12,Sub,,0,0,0,,QUEDAS {\c&H15CCFA&\fscx108\fscy108}EN{\c&HFFFFFF&\fscx100\fscy100} LA
+Dialogue: 0,0:00:16.12,0:00:16.32,Sub,,0,0,0,,QUEDAS EN {\c&H15CCFA&\fscx108\fscy108}LA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.32,0:00:16.71,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}MOTO,{\c&HFFFFFF&\fscx100\fscy100} TE LLEVA
+Dialogue: 0,0:00:16.71,0:00:16.80,Sub,,0,0,0,,MOTO, {\c&H15CCFA&\fscx108\fscy108}TE{\c&HFFFFFF&\fscx100\fscy100} LLEVA
+Dialogue: 0,0:00:16.80,0:00:17.23,Sub,,0,0,0,,MOTO, TE {\c&H15CCFA&\fscx108\fscy108}LLEVA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.23,0:00:17.29,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} UNA ISLA
+Dialogue: 0,0:00:17.29,0:00:17.55,Sub,,0,0,0,,A {\c&H15CCFA&\fscx108\fscy108}UNA{\c&HFFFFFF&\fscx100\fscy100} ISLA
+Dialogue: 0,0:00:17.55,0:00:17.81,Sub,,0,0,0,,A UNA {\c&H15CCFA&\fscx108\fscy108}ISLA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.81,0:00:18.43,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}SECRETA{\c&HFFFFFF&\fscx100\fscy100} LLENA DE
+Dialogue: 0,0:00:18.43,0:00:18.69,Sub,,0,0,0,,SECRETA {\c&H15CCFA&\fscx108\fscy108}LLENA{\c&HFFFFFF&\fscx100\fscy100} DE
+Dialogue: 0,0:00:18.69,0:00:18.90,Sub,,0,0,0,,SECRETA LLENA {\c&H15CCFA&\fscx108\fscy108}DE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.90,0:00:20.23,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}PERROS.{\c&HFFFFFF&\fscx100\fscy100} ALLÍ PUEDES
+Dialogue: 0,0:00:20.23,0:00:20.27,Sub,,0,0,0,,PERROS. {\c&H15CCFA&\fscx108\fscy108}ALLÍ{\c&HFFFFFF&\fscx100\fscy100} PUEDES
+Dialogue: 0,0:00:20.27,0:00:20.62,Sub,,0,0,0,,PERROS. ALLÍ {\c&H15CCFA&\fscx108\fscy108}PUEDES{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.62,0:00:21.04,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}JUGAR{\c&HFFFFFF&\fscx100\fscy100} CON ELLOS
+Dialogue: 0,0:00:21.04,0:00:21.18,Sub,,0,0,0,,JUGAR {\c&H15CCFA&\fscx108\fscy108}CON{\c&HFFFFFF&\fscx100\fscy100} ELLOS
+Dialogue: 0,0:00:21.18,0:00:21.54,Sub,,0,0,0,,JUGAR CON {\c&H15CCFA&\fscx108\fscy108}ELLOS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:21.54,0:00:21.62,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}Y{\c&HFFFFFF&\fscx100\fscy100} ACARICIARLOS, Y
+Dialogue: 0,0:00:21.62,0:00:22.55,Sub,,0,0,0,,Y {\c&H15CCFA&\fscx108\fscy108}ACARICIARLOS,{\c&HFFFFFF&\fscx100\fscy100} Y
+Dialogue: 0,0:00:22.55,0:00:22.62,Sub,,0,0,0,,Y ACARICIARLOS, {\c&H15CCFA&\fscx108\fscy108}Y{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:22.62,0:00:22.82,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}UNO{\c&HFFFFFF&\fscx100\fscy100} DE ELLOS
+Dialogue: 0,0:00:22.82,0:00:22.96,Sub,,0,0,0,,UNO {\c&H15CCFA&\fscx108\fscy108}DE{\c&HFFFFFF&\fscx100\fscy100} ELLOS
+Dialogue: 0,0:00:22.96,0:00:23.31,Sub,,0,0,0,,UNO DE {\c&H15CCFA&\fscx108\fscy108}ELLOS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:23.31,0:00:24.07,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DESENTIERRA{\c&HFFFFFF&\fscx100\fscy100} UNA CARTERA
+Dialogue: 0,0:00:24.07,0:00:24.22,Sub,,0,0,0,,DESENTIERRA {\c&H15CCFA&\fscx108\fscy108}UNA{\c&HFFFFFF&\fscx100\fscy100} CARTERA
+Dialogue: 0,0:00:24.22,0:00:24.76,Sub,,0,0,0,,DESENTIERRA UNA {\c&H15CCFA&\fscx108\fscy108}CARTERA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:24.76,0:00:24.97,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}CON{\c&HFFFFFF&\fscx100\fscy100} MÁS DE
+Dialogue: 0,0:00:24.97,0:00:25.18,Sub,,0,0,0,,CON {\c&H15CCFA&\fscx108\fscy108}MÁS{\c&HFFFFFF&\fscx100\fscy100} DE
+Dialogue: 0,0:00:25.18,0:00:25.32,Sub,,0,0,0,,CON MÁS {\c&H15CCFA&\fscx108\fscy108}DE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:25.32,0:00:25.67,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}MIL{\c&HFFFFFF&\fscx100\fscy100} DÓLARES. Y
+Dialogue: 0,0:00:25.67,0:00:27.18,Sub,,0,0,0,,MIL {\c&H15CCFA&\fscx108\fscy108}DÓLARES.{\c&HFFFFFF&\fscx100\fscy100} Y
+Dialogue: 0,0:00:27.18,0:00:27.22,Sub,,0,0,0,,MIL DÓLARES. {\c&H15CCFA&\fscx108\fscy108}Y{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:27.22,0:00:27.34,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}LO{\c&HFFFFFF&\fscx100\fscy100} MÁS CURIOSO
+Dialogue: 0,0:00:27.34,0:00:27.58,Sub,,0,0,0,,LO {\c&H15CCFA&\fscx108\fscy108}MÁS{\c&HFFFFFF&\fscx100\fscy100} CURIOSO
+Dialogue: 0,0:00:27.58,0:00:28.08,Sub,,0,0,0,,LO MÁS {\c&H15CCFA&\fscx108\fscy108}CURIOSO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:28.08,0:00:28.16,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}ES{\c&HFFFFFF&\fscx100\fscy100} QUE ESA
+Dialogue: 0,0:00:28.16,0:00:28.28,Sub,,0,0,0,,ES {\c&H15CCFA&\fscx108\fscy108}QUE{\c&HFFFFFF&\fscx100\fscy100} ESA
+Dialogue: 0,0:00:28.28,0:00:28.80,Sub,,0,0,0,,ES QUE {\c&H15CCFA&\fscx108\fscy108}ESA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:28.80,0:00:29.11,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}ISLA{\c&HFFFFFF&\fscx100\fscy100} APARECE CERCA
+Dialogue: 0,0:00:29.11,0:00:29.68,Sub,,0,0,0,,ISLA {\c&H15CCFA&\fscx108\fscy108}APARECE{\c&HFFFFFF&\fscx100\fscy100} CERCA
+Dialogue: 0,0:00:29.68,0:00:30.33,Sub,,0,0,0,,ISLA APARECE {\c&H15CCFA&\fscx108\fscy108}CERCA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:30.33,0:00:30.48,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DE{\c&HFFFFFF&\fscx100\fscy100} DONDE TE
+Dialogue: 0,0:00:30.48,0:00:30.76,Sub,,0,0,0,,DE {\c&H15CCFA&\fscx108\fscy108}DONDE{\c&HFFFFFF&\fscx100\fscy100} TE
+Dialogue: 0,0:00:30.76,0:00:30.78,Sub,,0,0,0,,DE DONDE {\c&H15CCFA&\fscx108\fscy108}TE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:30.78,0:00:30.99,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}RECOGE,{\c&HFFFFFF&\fscx100\fscy100} ASÍ QUE
+Dialogue: 0,0:00:30.99,0:00:31.15,Sub,,0,0,0,,RECOGE, {\c&H15CCFA&\fscx108\fscy108}ASÍ{\c&HFFFFFF&\fscx100\fscy100} QUE
+Dialogue: 0,0:00:31.15,0:00:31.35,Sub,,0,0,0,,RECOGE, ASÍ {\c&H15CCFA&\fscx108\fscy108}QUE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:31.35,0:00:31.65,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}NUNCA{\c&HFFFFFF&\fscx100\fscy100} ESTÁ EN
+Dialogue: 0,0:00:31.65,0:00:31.83,Sub,,0,0,0,,NUNCA {\c&H15CCFA&\fscx108\fscy108}ESTÁ{\c&HFFFFFF&\fscx100\fscy100} EN
+Dialogue: 0,0:00:31.83,0:00:31.93,Sub,,0,0,0,,NUNCA ESTÁ {\c&H15CCFA&\fscx108\fscy108}EN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:31.93,0:00:32.02,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}EL{\c&HFFFFFF&\fscx100\fscy100} MISMO SITIO.
+Dialogue: 0,0:00:32.02,0:00:32.27,Sub,,0,0,0,,EL {\c&H15CCFA&\fscx108\fscy108}MISMO{\c&HFFFFFF&\fscx100\fscy100} SITIO.
+Dialogue: 0,0:00:32.27,0:00:33.15,Sub,,0,0,0,,EL MISMO {\c&H15CCFA&\fscx108\fscy108}SITIO.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:33.28,0:00:33.15,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DETALLE{\c&HFFFFFF&\fscx100\fscy100}

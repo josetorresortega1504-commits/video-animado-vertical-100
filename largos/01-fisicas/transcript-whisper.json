@@ -1,0 +1,7922 @@
+[
+  {
+    "text": "GTA",
+    "start": 0.04,
+    "end": 0.23,
+    "id": "w0"
+  },
+  {
+    "text": "VI",
+    "start": 0.23,
+    "end": 0.37,
+    "id": "w1"
+  },
+  {
+    "text": "lleva",
+    "start": 0.39,
+    "end": 0.68,
+    "id": "w2"
+  },
+  {
+    "text": "menos",
+    "start": 0.83,
+    "end": 1.14,
+    "id": "w3"
+  },
+  {
+    "text": "de",
+    "start": 1.14,
+    "end": 1.29,
+    "id": "w4"
+  },
+  {
+    "text": "un",
+    "start": 1.29,
+    "end": 1.37,
+    "id": "w5"
+  },
+  {
+    "text": "mes",
+    "start": 1.44,
+    "end": 1.67,
+    "id": "w6"
+  },
+  {
+    "text": "en",
+    "start": 1.67,
+    "end": 1.81,
+    "id": "w7"
+  },
+  {
+    "text": "las",
+    "start": 1.81,
+    "end": 2.05,
+    "id": "w8"
+  },
+  {
+    "text": "tiendas,",
+    "start": 2.05,
+    "end": 2.66,
+    "id": "w9"
+  },
+  {
+    "text": "y",
+    "start": 2.74,
+    "end": 2.83,
+    "id": "w10"
+  },
+  {
+    "text": "los",
+    "start": 2.99,
+    "end": 3.03,
+    "id": "w11"
+  },
+  {
+    "text": "jugadores",
+    "start": 3.03,
+    "end": 3.63,
+    "id": "w12"
+  },
+  {
+    "text": "ya",
+    "start": 3.64,
+    "end": 3.76,
+    "id": "w13"
+  },
+  {
+    "text": "están",
+    "start": 3.76,
+    "end": 4.11,
+    "id": "w14"
+  },
+  {
+    "text": "encontrando",
+    "start": 4.11,
+    "end": 4.86,
+    "id": "w15"
+  },
+  {
+    "text": "detalles",
+    "start": 4.86,
+    "end": 5.46,
+    "id": "w16"
+  },
+  {
+    "text": "que",
+    "start": 5.46,
+    "end": 5.73,
+    "id": "w17"
+  },
+  {
+    "text": "parecen",
+    "start": 5.81,
+    "end": 6.12,
+    "id": "w18"
+  },
+  {
+    "text": "imposibles.",
+    "start": 6.12,
+    "end": 6.84,
+    "id": "w19"
+  },
+  {
+    "text": "Hoy",
+    "start": 6.84,
+    "end": 7.17,
+    "id": "w20"
+  },
+  {
+    "text": "te",
+    "start": 7.17,
+    "end": 7.5,
+    "id": "w21"
+  },
+  {
+    "text": "traigo",
+    "start": 7.5,
+    "end": 7.74,
+    "id": "w22"
+  },
+  {
+    "text": "19",
+    "start": 7.74,
+    "end": 8.18,
+    "id": "w23"
+  },
+  {
+    "text": "detalles",
+    "start": 8.31,
+    "end": 8.85,
+    "id": "w24"
+  },
+  {
+    "text": "de",
+    "start": 8.92,
+    "end": 9.01,
+    "id": "w25"
+  },
+  {
+    "text": "físicas",
+    "start": 9.02,
+    "end": 9.55,
+    "id": "w26"
+  },
+  {
+    "text": "y",
+    "start": 9.55,
+    "end": 9.66,
+    "id": "w27"
+  },
+  {
+    "text": "realismo",
+    "start": 9.66,
+    "end": 10.13,
+    "id": "w28"
+  },
+  {
+    "text": "de",
+    "start": 10.13,
+    "end": 10.47,
+    "id": "w29"
+  },
+  {
+    "text": "GTA",
+    "start": 10.47,
+    "end": 10.68,
+    "id": "w30"
+  },
+  {
+    "text": "VI",
+    "start": 10.75,
+    "end": 10.86,
+    "id": "w31"
+  },
+  {
+    "text": "que",
+    "start": 10.86,
+    "end": 11.1,
+    "id": "w32"
+  },
+  {
+    "text": "demuestran",
+    "start": 11.1,
+    "end": 11.9,
+    "id": "w33"
+  },
+  {
+    "text": "hasta",
+    "start": 11.9,
+    "end": 12.3,
+    "id": "w34"
+  },
+  {
+    "text": "dónde",
+    "start": 12.3,
+    "end": 12.59,
+    "id": "w35"
+  },
+  {
+    "text": "llegó",
+    "start": 12.7,
+    "end": 13.06,
+    "id": "w36"
+  },
+  {
+    "text": "Rockstar",
+    "start": 13.16,
+    "end": 13.74,
+    "id": "w37"
+  },
+  {
+    "text": "con",
+    "start": 13.74,
+    "end": 13.98,
+    "id": "w38"
+  },
+  {
+    "text": "este",
+    "start": 13.98,
+    "end": 14.28,
+    "id": "w39"
+  },
+  {
+    "text": "juego.",
+    "start": 14.28,
+    "end": 15.02,
+    "id": "w40"
+  },
+  {
+    "text": "Yquédate",
+    "start": 15.02,
+    "end": 15.64,
+    "id": "w41"
+  },
+  {
+    "text": "hasta",
+    "start": 15.64,
+    "end": 15.93,
+    "id": "w42"
+  },
+  {
+    "text": "el",
+    "start": 15.93,
+    "end": 16.06,
+    "id": "w43"
+  },
+  {
+    "text": "final,",
+    "start": 16.06,
+    "end": 16.55,
+    "id": "w44"
+  },
+  {
+    "text": "porque",
+    "start": 16.56,
+    "end": 16.97,
+    "id": "w45"
+  },
+  {
+    "text": "la",
+    "start": 17.04,
+    "end": 17.12,
+    "id": "w46"
+  },
+  {
+    "text": "última",
+    "start": 17.12,
+    "end": 17.54,
+    "id": "w47"
+  },
+  {
+    "text": "es",
+    "start": 17.54,
+    "end": 17.67,
+    "id": "w48"
+  },
+  {
+    "text": "la",
+    "start": 17.78,
+    "end": 17.82,
+    "id": "w49"
+  },
+  {
+    "text": "más",
+    "start": 17.82,
+    "end": 18.03,
+    "id": "w50"
+  },
+  {
+    "text": "absurda",
+    "start": 18.03,
+    "end": 18.52,
+    "id": "w51"
+  },
+  {
+    "text": "de",
+    "start": 18.59,
+    "end": 18.66,
+    "id": "w52"
+  },
+  {
+    "text": "todas.",
+    "start": 18.66,
+    "end": 19.3,
+    "id": "w53"
+  },
+  {
+    "text": "Empezamos.",
+    "start": 20.04,
+    "end": 20.68,
+    "id": "w54"
+  },
+  {
+    "text": "Detalle",
+    "start": 21.32,
+    "end": 21.38,
+    "id": "w55"
+  },
+  {
+    "text": "número",
+    "start": 21.38,
+    "end": 21.98,
+    "id": "w56"
+  },
+  {
+    "text": "1.",
+    "start": 21.98,
+    "end": 22.6,
+    "id": "w57"
+  },
+  {
+    "text": "Las",
+    "start": 22.6,
+    "end": 23.04,
+    "id": "w58"
+  },
+  {
+    "text": "nubes.",
+    "start": 23.04,
+    "end": 23.72,
+    "id": "w59"
+  },
+  {
+    "text": "Cuando",
+    "start": 23.72,
+    "end": 24.37,
+    "id": "w60"
+  },
+  {
+    "text": "vuelas",
+    "start": 24.37,
+    "end": 24.58,
+    "id": "w61"
+  },
+  {
+    "text": "en",
+    "start": 24.58,
+    "end": 24.71,
+    "id": "w62"
+  },
+  {
+    "text": "avión",
+    "start": 24.73,
+    "end": 25.06,
+    "id": "w63"
+  },
+  {
+    "text": "con",
+    "start": 25.17,
+    "end": 25.28,
+    "id": "w64"
+  },
+  {
+    "text": "el",
+    "start": 25.28,
+    "end": 25.42,
+    "id": "w65"
+  },
+  {
+    "text": "cielo",
+    "start": 25.42,
+    "end": 25.71,
+    "id": "w66"
+  },
+  {
+    "text": "despejado,",
+    "start": 25.78,
+    "end": 26.54,
+    "id": "w67"
+  },
+  {
+    "text": "el",
+    "start": 26.54,
+    "end": 26.68,
+    "id": "w68"
+  },
+  {
+    "text": "vuelo",
+    "start": 26.68,
+    "end": 26.99,
+    "id": "w69"
+  },
+  {
+    "text": "es",
+    "start": 26.99,
+    "end": 27.31,
+    "id": "w70"
+  },
+  {
+    "text": "suave",
+    "start": 27.31,
+    "end": 27.52,
+    "id": "w71"
+  },
+  {
+    "text": "y",
+    "start": 27.52,
+    "end": 27.54,
+    "id": "w72"
+  },
+  {
+    "text": "tranquilo.",
+    "start": 27.61,
+    "end": 28.51,
+    "id": "w73"
+  },
+  {
+    "text": "Pero",
+    "start": 28.7,
+    "end": 28.95,
+    "id": "w74"
+  },
+  {
+    "text": "si",
+    "start": 28.95,
+    "end": 29.09,
+    "id": "w75"
+  },
+  {
+    "text": "te",
+    "start": 29.09,
+    "end": 29.23,
+    "id": "w76"
+  },
+  {
+    "text": "metes",
+    "start": 29.23,
+    "end": 29.59,
+    "id": "w77"
+  },
+  {
+    "text": "dentro",
+    "start": 29.59,
+    "end": 30.03,
+    "id": "w78"
+  },
+  {
+    "text": "de",
+    "start": 30.03,
+    "end": 30.17,
+    "id": "w79"
+  },
+  {
+    "text": "una",
+    "start": 30.17,
+    "end": 30.39,
+    "id": "w80"
+  },
+  {
+    "text": "nube,",
+    "start": 30.39,
+    "end": 30.73,
+    "id": "w81"
+  },
+  {
+    "text": "todo",
+    "start": 30.84,
+    "end": 31.11,
+    "id": "w82"
+  },
+  {
+    "text": "cambia.",
+    "start": 31.11,
+    "end": 31.84,
+    "id": "w83"
+  },
+  {
+    "text": "Empiezan",
+    "start": 31.84,
+    "end": 32.46,
+    "id": "w84"
+  },
+  {
+    "text": "las",
+    "start": 32.46,
+    "end": 32.64,
+    "id": "w85"
+  },
+  {
+    "text": "turbulencias,",
+    "start": 32.64,
+    "end": 33.66,
+    "id": "w86"
+  },
+  {
+    "text": "el",
+    "start": 33.66,
+    "end": 33.79,
+    "id": "w87"
+  },
+  {
+    "text": "avión",
+    "start": 33.86,
+    "end": 34.16,
+    "id": "w88"
+  },
+  {
+    "text": "se",
+    "start": 34.16,
+    "end": 34.3,
+    "id": "w89"
+  },
+  {
+    "text": "sacude,",
+    "start": 34.3,
+    "end": 34.88,
+    "id": "w90"
+  },
+  {
+    "text": "y",
+    "start": 34.88,
+    "end": 34.95,
+    "id": "w91"
+  },
+  {
+    "text": "durante",
+    "start": 34.95,
+    "end": 35.46,
+    "id": "w92"
+  },
+  {
+    "text": "unos",
+    "start": 35.46,
+    "end": 35.75,
+    "id": "w93"
+  },
+  {
+    "text": "segundos",
+    "start": 35.75,
+    "end": 36.24,
+    "id": "w94"
+  },
+  {
+    "text": "no",
+    "start": 36.37,
+    "end": 36.48,
+    "id": "w95"
+  },
+  {
+    "text": "ves",
+    "start": 36.48,
+    "end": 36.7,
+    "id": "w96"
+  },
+  {
+    "text": "absolutamente",
+    "start": 36.7,
+    "end": 37.66,
+    "id": "w97"
+  },
+  {
+    "text": "nada",
+    "start": 37.66,
+    "end": 37.95,
+    "id": "w98"
+  },
+  {
+    "text": "por",
+    "start": 37.95,
+    "end": 38.15,
+    "id": "w99"
+  },
+  {
+    "text": "la",
+    "start": 38.23,
+    "end": 38.3,
+    "id": "w100"
+  },
+  {
+    "text": "ventana.",
+    "start": 38.31,
+    "end": 39.15,
+    "id": "w101"
+  },
+  {
+    "text": "Yen",
+    "start": 39.15,
+    "end": 39.73,
+    "id": "w102"
+  },
+  {
+    "text": "cuanto",
+    "start": 39.73,
+    "end": 39.75,
+    "id": "w103"
+  },
+  {
+    "text": "sales",
+    "start": 39.75,
+    "end": 40.07,
+    "id": "w104"
+  },
+  {
+    "text": "de",
+    "start": 40.09,
+    "end": 40.22,
+    "id": "w105"
+  },
+  {
+    "text": "la",
+    "start": 40.22,
+    "end": 40.35,
+    "id": "w106"
+  },
+  {
+    "text": "nube,",
+    "start": 40.35,
+    "end": 40.74,
+    "id": "w107"
+  },
+  {
+    "text": "el",
+    "start": 40.74,
+    "end": 40.87,
+    "id": "w108"
+  },
+  {
+    "text": "avión",
+    "start": 40.87,
+    "end": 41.2,
+    "id": "w109"
+  },
+  {
+    "text": "vuelve",
+    "start": 41.2,
+    "end": 41.6,
+    "id": "w110"
+  },
+  {
+    "text": "a",
+    "start": 41.6,
+    "end": 41.66,
+    "id": "w111"
+  },
+  {
+    "text": "estabilizarse,",
+    "start": 41.66,
+    "end": 42.66,
+    "id": "w112"
+  },
+  {
+    "text": "como",
+    "start": 42.69,
+    "end": 42.92,
+    "id": "w113"
+  },
+  {
+    "text": "pasaría",
+    "start": 42.97,
+    "end": 43.4,
+    "id": "w114"
+  },
+  {
+    "text": "en",
+    "start": 43.4,
+    "end": 43.52,
+    "id": "w115"
+  },
+  {
+    "text": "un",
+    "start": 43.53,
+    "end": 43.66,
+    "id": "w116"
+  },
+  {
+    "text": "vuelo",
+    "start": 43.66,
+    "end": 43.99,
+    "id": "w117"
+  },
+  {
+    "text": "de",
+    "start": 43.99,
+    "end": 44.12,
+    "id": "w118"
+  },
+  {
+    "text": "verdad.",
+    "start": 44.12,
+    "end": 44.81,
+    "id": "w119"
+  },
+  {
+    "text": "Detalle",
+    "start": 45.58,
+    "end": 45.61,
+    "id": "w120"
+  },
+  {
+    "text": "número",
+    "start": 45.62,
+    "end": 46.24,
+    "id": "w121"
+  },
+  {
+    "text": "2.",
+    "start": 46.24,
+    "end": 46.9,
+    "id": "w122"
+  },
+  {
+    "text": "El",
+    "start": 46.9,
+    "end": 47.32,
+    "id": "w123"
+  },
+  {
+    "text": "balón",
+    "start": 47.32,
+    "end": 47.4,
+    "id": "w124"
+  },
+  {
+    "text": "de",
+    "start": 47.49,
+    "end": 47.66,
+    "id": "w125"
+  },
+  {
+    "text": "básquet.",
+    "start": 47.66,
+    "end": 48.54,
+    "id": "w126"
+  },
+  {
+    "text": "En",
+    "start": 48.54,
+    "end": 48.76,
+    "id": "w127"
+  },
+  {
+    "text": "GTA",
+    "start": 48.76,
+    "end": 48.98,
+    "id": "w128"
+  },
+  {
+    "text": "VI",
+    "start": 48.98,
+    "end": 49.2,
+    "id": "w129"
+  },
+  {
+    "text": "puedes",
+    "start": 49.2,
+    "end": 49.59,
+    "id": "w130"
+  },
+  {
+    "text": "jugar",
+    "start": 49.59,
+    "end": 49.99,
+    "id": "w131"
+  },
+  {
+    "text": "al",
+    "start": 50,
+    "end": 50.16,
+    "id": "w132"
+  },
+  {
+    "text": "básquet,",
+    "start": 50.16,
+    "end": 50.89,
+    "id": "w133"
+  },
+  {
+    "text": "y",
+    "start": 50.89,
+    "end": 50.97,
+    "id": "w134"
+  },
+  {
+    "text": "el",
+    "start": 50.97,
+    "end": 51.13,
+    "id": "w135"
+  },
+  {
+    "text": "balón",
+    "start": 51.13,
+    "end": 51.53,
+    "id": "w136"
+  },
+  {
+    "text": "tiene",
+    "start": 51.53,
+    "end": 51.81,
+    "id": "w137"
+  },
+  {
+    "text": "físicas",
+    "start": 52.15,
+    "end": 52.5,
+    "id": "w138"
+  },
+  {
+    "text": "reales.",
+    "start": 52.52,
+    "end": 53.33,
+    "id": "w139"
+  },
+  {
+    "text": "Tanto",
+    "start": 53.62,
+    "end": 53.7,
+    "id": "w140"
+  },
+  {
+    "text": "que",
+    "start": 53.7,
+    "end": 53.91,
+    "id": "w141"
+  },
+  {
+    "text": "si",
+    "start": 53.91,
+    "end": 54.05,
+    "id": "w142"
+  },
+  {
+    "text": "lo",
+    "start": 54.05,
+    "end": 54.19,
+    "id": "w143"
+  },
+  {
+    "text": "lanzas",
+    "start": 54.19,
+    "end": 54.62,
+    "id": "w144"
+  },
+  {
+    "text": "con",
+    "start": 54.62,
+    "end": 54.82,
+    "id": "w145"
+  },
+  {
+    "text": "fuerza",
+    "start": 54.83,
+    "end": 55.26,
+    "id": "w146"
+  },
+  {
+    "text": "contra",
+    "start": 55.26,
+    "end": 55.68,
+    "id": "w147"
+  },
+  {
+    "text": "un",
+    "start": 55.68,
+    "end": 55.83,
+    "id": "w148"
+  },
+  {
+    "text": "coche",
+    "start": 55.83,
+    "end": 56.16,
+    "id": "w149"
+  },
+  {
+    "text": "aparcado,",
+    "start": 56.16,
+    "end": 56.97,
+    "id": "w150"
+  },
+  {
+    "text": "puedes",
+    "start": 57.36,
+    "end": 57.69,
+    "id": "w151"
+  },
+  {
+    "text": "romper",
+    "start": 57.69,
+    "end": 58.04,
+    "id": "w152"
+  },
+  {
+    "text": "la",
+    "start": 58.15,
+    "end": 58.16,
+    "id": "w153"
+  },
+  {
+    "text": "ventanilla.",
+    "start": 58.17,
+    "end": 59,
+    "id": "w154"
+  },
+  {
+    "text": "El",
+    "start": 59,
+    "end": 59.46,
+    "id": "w155"
+  },
+  {
+    "text": "cristal",
+    "start": 59.46,
+    "end": 59.79,
+    "id": "w156"
+  },
+  {
+    "text": "se",
+    "start": 59.81,
+    "end": 59.99,
+    "id": "w157"
+  },
+  {
+    "text": "hace",
+    "start": 59.99,
+    "end": 60.35,
+    "id": "w158"
+  },
+  {
+    "text": "pedazos,",
+    "start": 60.35,
+    "end": 61.12,
+    "id": "w159"
+  },
+  {
+    "text": "y",
+    "start": 61.12,
+    "end": 61.18,
+    "id": "w160"
+  },
+  {
+    "text": "el",
+    "start": 61.18,
+    "end": 61.3,
+    "id": "w161"
+  },
+  {
+    "text": "balón",
+    "start": 61.3,
+    "end": 61.61,
+    "id": "w162"
+  },
+  {
+    "text": "se",
+    "start": 61.61,
+    "end": 61.73,
+    "id": "w163"
+  },
+  {
+    "text": "queda",
+    "start": 61.73,
+    "end": 62.05,
+    "id": "w164"
+  },
+  {
+    "text": "dentro",
+    "start": 62.05,
+    "end": 62.43,
+    "id": "w165"
+  },
+  {
+    "text": "del",
+    "start": 62.43,
+    "end": 62.62,
+    "id": "w166"
+  },
+  {
+    "text": "coche.",
+    "start": 62.69,
+    "end": 63.19,
+    "id": "w167"
+  },
+  {
+    "text": "Pero",
+    "start": 63.19,
+    "end": 63.74,
+    "id": "w168"
+  },
+  {
+    "text": "hay",
+    "start": 63.74,
+    "end": 64,
+    "id": "w169"
+  },
+  {
+    "text": "más.",
+    "start": 64,
+    "end": 64.7,
+    "id": "w170"
+  },
+  {
+    "text": "Si",
+    "start": 64.7,
+    "end": 65.15,
+    "id": "w171"
+  },
+  {
+    "text": "lanzas",
+    "start": 65.15,
+    "end": 65.24,
+    "id": "w172"
+  },
+  {
+    "text": "el",
+    "start": 65.33,
+    "end": 65.45,
+    "id": "w173"
+  },
+  {
+    "text": "balón",
+    "start": 65.45,
+    "end": 65.83,
+    "id": "w174"
+  },
+  {
+    "text": "a",
+    "start": 65.83,
+    "end": 65.86,
+    "id": "w175"
+  },
+  {
+    "text": "la",
+    "start": 65.97,
+    "end": 66.05,
+    "id": "w176"
+  },
+  {
+    "text": "caja",
+    "start": 66.05,
+    "end": 66.34,
+    "id": "w177"
+  },
+  {
+    "text": "de",
+    "start": 66.34,
+    "end": 66.5,
+    "id": "w178"
+  },
+  {
+    "text": "una",
+    "start": 66.5,
+    "end": 66.73,
+    "id": "w179"
+  },
+  {
+    "text": "camioneta,",
+    "start": 66.73,
+    "end": 67.64,
+    "id": "w180"
+  },
+  {
+    "text": "se",
+    "start": 67.64,
+    "end": 67.77,
+    "id": "w181"
+  },
+  {
+    "text": "queda",
+    "start": 67.77,
+    "end": 67.79,
+    "id": "w182"
+  },
+  {
+    "text": "ahí",
+    "start": 68.13,
+    "end": 68.31,
+    "id": "w183"
+  },
+  {
+    "text": "atrás.",
+    "start": 68.32,
+    "end": 68.88,
+    "id": "w184"
+  },
+  {
+    "text": "Ycuando",
+    "start": 69.34,
+    "end": 69.44,
+    "id": "w185"
+  },
+  {
+    "text": "aceleras,",
+    "start": 69.53,
+    "end": 70.36,
+    "id": "w186"
+  },
+  {
+    "text": "el",
+    "start": 70.36,
+    "end": 70.49,
+    "id": "w187"
+  },
+  {
+    "text": "balón",
+    "start": 70.49,
+    "end": 70.82,
+    "id": "w188"
+  },
+  {
+    "text": "rueda",
+    "start": 70.82,
+    "end": 71.15,
+    "id": "w189"
+  },
+  {
+    "text": "hacia",
+    "start": 71.15,
+    "end": 71.41,
+    "id": "w190"
+  },
+  {
+    "text": "atrás",
+    "start": 71.52,
+    "end": 71.83,
+    "id": "w191"
+  },
+  {
+    "text": "por",
+    "start": 71.83,
+    "end": 71.99,
+    "id": "w192"
+  },
+  {
+    "text": "la",
+    "start": 71.99,
+    "end": 72.29,
+    "id": "w193"
+  },
+  {
+    "text": "inercia,",
+    "start": 72.29,
+    "end": 72.7,
+    "id": "w194"
+  },
+  {
+    "text": "y",
+    "start": 72.7,
+    "end": 72.97,
+    "id": "w195"
+  },
+  {
+    "text": "rebota",
+    "start": 72.97,
+    "end": 73.18,
+    "id": "w196"
+  },
+  {
+    "text": "contra",
+    "start": 73.18,
+    "end": 73.59,
+    "id": "w197"
+  },
+  {
+    "text": "las",
+    "start": 73.59,
+    "end": 73.8,
+    "id": "w198"
+  },
+  {
+    "text": "paredes",
+    "start": 73.8,
+    "end": 74.27,
+    "id": "w199"
+  },
+  {
+    "text": "de",
+    "start": 74.27,
+    "end": 74.41,
+    "id": "w200"
+  },
+  {
+    "text": "la",
+    "start": 74.41,
+    "end": 74.55,
+    "id": "w201"
+  },
+  {
+    "text": "caja.",
+    "start": 74.55,
+    "end": 75.01,
+    "id": "w202"
+  },
+  {
+    "text": "Detalle",
+    "start": 75.58,
+    "end": 75.81,
+    "id": "w203"
+  },
+  {
+    "text": "número",
+    "start": 75.81,
+    "end": 76.44,
+    "id": "w204"
+  },
+  {
+    "text": "3.",
+    "start": 76.44,
+    "end": 77.08,
+    "id": "w205"
+  },
+  {
+    "text": "Los",
+    "start": 77.08,
+    "end": 77.4,
+    "id": "w206"
+  },
+  {
+    "text": "camiones",
+    "start": 77.4,
+    "end": 77.93,
+    "id": "w207"
+  },
+  {
+    "text": "de",
+    "start": 77.93,
+    "end": 78.08,
+    "id": "w208"
+  },
+  {
+    "text": "carga.",
+    "start": 78.19,
+    "end": 78.73,
+    "id": "w209"
+  },
+  {
+    "text": "Por",
+    "start": 78.73,
+    "end": 79.005,
+    "id": "w210"
+  },
+  {
+    "text": "las",
+    "start": 79.005,
+    "end": 79.28,
+    "id": "w211"
+  },
+  {
+    "text": "carreteras",
+    "start": 79.28,
+    "end": 79.95,
+    "id": "w212"
+  },
+  {
+    "text": "de",
+    "start": 80.07,
+    "end": 80.19,
+    "id": "w213"
+  },
+  {
+    "text": "Leonida,",
+    "start": 80.19,
+    "end": 80.91,
+    "id": "w214"
+  },
+  {
+    "text": "circulan",
+    "start": 80.91,
+    "end": 81.31,
+    "id": "w215"
+  },
+  {
+    "text": "camiones",
+    "start": 81.42,
+    "end": 81.83,
+    "id": "w216"
+  },
+  {
+    "text": "con",
+    "start": 81.83,
+    "end": 81.89,
+    "id": "w217"
+  },
+  {
+    "text": "materiales",
+    "start": 82.23,
+    "end": 82.57,
+    "id": "w218"
+  },
+  {
+    "text": "de",
+    "start": 82.6,
+    "end": 82.69,
+    "id": "w219"
+  },
+  {
+    "text": "construcción.",
+    "start": 82.69,
+    "end": 83.64,
+    "id": "w220"
+  },
+  {
+    "text": "Ysi",
+    "start": 83.64,
+    "end": 83.9,
+    "id": "w221"
+  },
+  {
+    "text": "te",
+    "start": 83.9,
+    "end": 84.16,
+    "id": "w222"
+  },
+  {
+    "text": "fijas,",
+    "start": 84.16,
+    "end": 84.58,
+    "id": "w223"
+  },
+  {
+    "text": "la",
+    "start": 84.6,
+    "end": 84.76,
+    "id": "w224"
+  },
+  {
+    "text": "carga",
+    "start": 84.76,
+    "end": 85.16,
+    "id": "w225"
+  },
+  {
+    "text": "va",
+    "start": 85.16,
+    "end": 85.32,
+    "id": "w226"
+  },
+  {
+    "text": "sujeta",
+    "start": 85.32,
+    "end": 85.8,
+    "id": "w227"
+  },
+  {
+    "text": "con",
+    "start": 85.8,
+    "end": 86.04,
+    "id": "w228"
+  },
+  {
+    "text": "cuerdas.",
+    "start": 86.04,
+    "end": 86.77,
+    "id": "w229"
+  },
+  {
+    "text": "Esas",
+    "start": 87.36,
+    "end": 87.6,
+    "id": "w230"
+  },
+  {
+    "text": "cuerdas",
+    "start": 87.6,
+    "end": 88.03,
+    "id": "w231"
+  },
+  {
+    "text": "se",
+    "start": 88.15,
+    "end": 88.23,
+    "id": "w232"
+  },
+  {
+    "text": "pueden",
+    "start": 88.23,
+    "end": 88.66,
+    "id": "w233"
+  },
+  {
+    "text": "romper",
+    "start": 88.66,
+    "end": 89.07,
+    "id": "w234"
+  },
+  {
+    "text": "una",
+    "start": 89.07,
+    "end": 89.29,
+    "id": "w235"
+  },
+  {
+    "text": "por",
+    "start": 89.29,
+    "end": 89.39,
+    "id": "w236"
+  },
+  {
+    "text": "una.",
+    "start": 89.5,
+    "end": 89.96,
+    "id": "w237"
+  },
+  {
+    "text": "Ycuando",
+    "start": 90.42,
+    "end": 90.52,
+    "id": "w238"
+  },
+  {
+    "text": "rompes",
+    "start": 90.61,
+    "end": 91.11,
+    "id": "w239"
+  },
+  {
+    "text": "la",
+    "start": 91.11,
+    "end": 91.28,
+    "id": "w240"
+  },
+  {
+    "text": "última,",
+    "start": 91.28,
+    "end": 92,
+    "id": "w241"
+  },
+  {
+    "text": "basta",
+    "start": 92,
+    "end": 92.36,
+    "id": "w242"
+  },
+  {
+    "text": "con",
+    "start": 92.36,
+    "end": 92.49,
+    "id": "w243"
+  },
+  {
+    "text": "un",
+    "start": 92.6,
+    "end": 92.72,
+    "id": "w244"
+  },
+  {
+    "text": "pequeño",
+    "start": 92.72,
+    "end": 93.06,
+    "id": "w245"
+  },
+  {
+    "text": "golpe",
+    "start": 93.41,
+    "end": 93.62,
+    "id": "w246"
+  },
+  {
+    "text": "al",
+    "start": 93.69,
+    "end": 93.77,
+    "id": "w247"
+  },
+  {
+    "text": "camión",
+    "start": 93.78,
+    "end": 94.24,
+    "id": "w248"
+  },
+  {
+    "text": "para",
+    "start": 94.24,
+    "end": 94.37,
+    "id": "w249"
+  },
+  {
+    "text": "que",
+    "start": 94.37,
+    "end": 94.56,
+    "id": "w250"
+  },
+  {
+    "text": "toda",
+    "start": 94.56,
+    "end": 94.82,
+    "id": "w251"
+  },
+  {
+    "text": "la",
+    "start": 94.82,
+    "end": 94.92,
+    "id": "w252"
+  },
+  {
+    "text": "carga",
+    "start": 94.92,
+    "end": 95.3,
+    "id": "w253"
+  },
+  {
+    "text": "se",
+    "start": 95.3,
+    "end": 95.48,
+    "id": "w254"
+  },
+  {
+    "text": "caiga",
+    "start": 95.48,
+    "end": 95.86,
+    "id": "w255"
+  },
+  {
+    "text": "a",
+    "start": 95.86,
+    "end": 95.91,
+    "id": "w256"
+  },
+  {
+    "text": "la",
+    "start": 95.91,
+    "end": 96,
+    "id": "w257"
+  },
+  {
+    "text": "carretera.",
+    "start": 96.1,
+    "end": 96.64,
+    "id": "w258"
+  },
+  {
+    "text": "Cada",
+    "start": 96.64,
+    "end": 97.08,
+    "id": "w259"
+  },
+  {
+    "text": "pieza",
+    "start": 97.08,
+    "end": 97.33,
+    "id": "w260"
+  },
+  {
+    "text": "cae",
+    "start": 97.33,
+    "end": 97.55,
+    "id": "w261"
+  },
+  {
+    "text": "por",
+    "start": 97.55,
+    "end": 97.76,
+    "id": "w262"
+  },
+  {
+    "text": "separado,",
+    "start": 97.87,
+    "end": 98.54,
+    "id": "w263"
+  },
+  {
+    "text": "rebota",
+    "start": 98.54,
+    "end": 99,
+    "id": "w264"
+  },
+  {
+    "text": "y",
+    "start": 99,
+    "end": 99.05,
+    "id": "w265"
+  },
+  {
+    "text": "se",
+    "start": 99.08,
+    "end": 99.11,
+    "id": "w266"
+  },
+  {
+    "text": "esparce",
+    "start": 99.22,
+    "end": 99.69,
+    "id": "w267"
+  },
+  {
+    "text": "con",
+    "start": 99.69,
+    "end": 100.03,
+    "id": "w268"
+  },
+  {
+    "text": "sus",
+    "start": 100.03,
+    "end": 100.21,
+    "id": "w269"
+  },
+  {
+    "text": "propias",
+    "start": 100.21,
+    "end": 100.75,
+    "id": "w270"
+  },
+  {
+    "text": "físicas.",
+    "start": 100.75,
+    "end": 101.59,
+    "id": "w271"
+  },
+  {
+    "text": "Detalle",
+    "start": 102.06,
+    "end": 102.37,
+    "id": "w272"
+  },
+  {
+    "text": "número",
+    "start": 102.37,
+    "end": 103.02,
+    "id": "w273"
+  },
+  {
+    "text": "4.",
+    "start": 103.03,
+    "end": 103.7,
+    "id": "w274"
+  },
+  {
+    "text": "Los",
+    "start": 103.93,
+    "end": 103.96,
+    "id": "w275"
+  },
+  {
+    "text": "choques.",
+    "start": 103.96,
+    "end": 104.84,
+    "id": "w276"
+  },
+  {
+    "text": "Los",
+    "start": 104.84,
+    "end": 105.24,
+    "id": "w277"
+  },
+  {
+    "text": "coches",
+    "start": 105.24,
+    "end": 105.56,
+    "id": "w278"
+  },
+  {
+    "text": "de",
+    "start": 105.56,
+    "end": 105.7,
+    "id": "w279"
+  },
+  {
+    "text": "GTA",
+    "start": 105.72,
+    "end": 105.96,
+    "id": "w280"
+  },
+  {
+    "text": "VI",
+    "start": 106.07,
+    "end": 106.12,
+    "id": "w281"
+  },
+  {
+    "text": "se",
+    "start": 106.12,
+    "end": 106.28,
+    "id": "w282"
+  },
+  {
+    "text": "deforman",
+    "start": 106.28,
+    "end": 106.92,
+    "id": "w283"
+  },
+  {
+    "text": "muchísimo",
+    "start": 106.92,
+    "end": 107.64,
+    "id": "w284"
+  },
+  {
+    "text": "más",
+    "start": 107.64,
+    "end": 107.88,
+    "id": "w285"
+  },
+  {
+    "text": "que",
+    "start": 107.88,
+    "end": 107.9,
+    "id": "w286"
+  },
+  {
+    "text": "en",
+    "start": 108.23,
+    "end": 108.28,
+    "id": "w287"
+  },
+  {
+    "text": "cualquier",
+    "start": 108.28,
+    "end": 109,
+    "id": "w288"
+  },
+  {
+    "text": "GTA",
+    "start": 109,
+    "end": 109.24,
+    "id": "w289"
+  },
+  {
+    "text": "anterior.",
+    "start": 109.24,
+    "end": 110.14,
+    "id": "w290"
+  },
+  {
+    "text": "Un",
+    "start": 110.14,
+    "end": 110.58,
+    "id": "w291"
+  },
+  {
+    "text": "choque",
+    "start": 110.58,
+    "end": 110.78,
+    "id": "w292"
+  },
+  {
+    "text": "fuerte",
+    "start": 110.78,
+    "end": 111.26,
+    "id": "w293"
+  },
+  {
+    "text": "arruga",
+    "start": 111.41,
+    "end": 111.75,
+    "id": "w294"
+  },
+  {
+    "text": "el",
+    "start": 111.75,
+    "end": 111.91,
+    "id": "w295"
+  },
+  {
+    "text": "capó,",
+    "start": 111.91,
+    "end": 112.44,
+    "id": "w296"
+  },
+  {
+    "text": "dobla",
+    "start": 112.44,
+    "end": 112.65,
+    "id": "w297"
+  },
+  {
+    "text": "el",
+    "start": 112.76,
+    "end": 112.87,
+    "id": "w298"
+  },
+  {
+    "text": "parachoques",
+    "start": 112.87,
+    "end": 113.56,
+    "id": "w299"
+  },
+  {
+    "text": "y",
+    "start": 113.57,
+    "end": 113.62,
+    "id": "w300"
+  },
+  {
+    "text": "destroza",
+    "start": 113.62,
+    "end": 114.12,
+    "id": "w301"
+  },
+  {
+    "text": "la",
+    "start": 114.12,
+    "end": 114.22,
+    "id": "w302"
+  },
+  {
+    "text": "parte",
+    "start": 114.24,
+    "end": 114.56,
+    "id": "w303"
+  },
+  {
+    "text": "delantera.",
+    "start": 114.56,
+    "end": 115.42,
+    "id": "w304"
+  },
+  {
+    "text": "Pero",
+    "start": 115.42,
+    "end": 115.85,
+    "id": "w305"
+  },
+  {
+    "text": "lo",
+    "start": 115.85,
+    "end": 115.9,
+    "id": "w306"
+  },
+  {
+    "text": "más",
+    "start": 115.9,
+    "end": 116.14,
+    "id": "w307"
+  },
+  {
+    "text": "impresionante,",
+    "start": 116.14,
+    "end": 117.22,
+    "id": "w308"
+  },
+  {
+    "text": "es",
+    "start": 117.22,
+    "end": 117.4,
+    "id": "w309"
+  },
+  {
+    "text": "que",
+    "start": 117.4,
+    "end": 117.57,
+    "id": "w310"
+  },
+  {
+    "text": "el",
+    "start": 117.57,
+    "end": 117.71,
+    "id": "w311"
+  },
+  {
+    "text": "personaje",
+    "start": 117.71,
+    "end": 118.32,
+    "id": "w312"
+  },
+  {
+    "text": "también",
+    "start": 118.33,
+    "end": 118.81,
+    "id": "w313"
+  },
+  {
+    "text": "sufre",
+    "start": 118.81,
+    "end": 119.15,
+    "id": "w314"
+  },
+  {
+    "text": "el",
+    "start": 119.15,
+    "end": 119.29,
+    "id": "w315"
+  },
+  {
+    "text": "golpe.",
+    "start": 119.29,
+    "end": 119.88,
+    "id": "w316"
+  },
+  {
+    "text": "Después",
+    "start": 120.26,
+    "end": 120.32,
+    "id": "w317"
+  },
+  {
+    "text": "de",
+    "start": 120.41,
+    "end": 120.53,
+    "id": "w318"
+  },
+  {
+    "text": "un",
+    "start": 120.53,
+    "end": 120.67,
+    "id": "w319"
+  },
+  {
+    "text": "accidente",
+    "start": 120.67,
+    "end": 121.33,
+    "id": "w320"
+  },
+  {
+    "text": "le",
+    "start": 121.33,
+    "end": 121.47,
+    "id": "w321"
+  },
+  {
+    "text": "aparecen",
+    "start": 121.47,
+    "end": 122.03,
+    "id": "w322"
+  },
+  {
+    "text": "raspones",
+    "start": 122.05,
+    "end": 122.63,
+    "id": "w323"
+  },
+  {
+    "text": "en",
+    "start": 122.64,
+    "end": 122.76,
+    "id": "w324"
+  },
+  {
+    "text": "los",
+    "start": 122.76,
+    "end": 122.87,
+    "id": "w325"
+  },
+  {
+    "text": "brazos",
+    "start": 123.21,
+    "end": 123.42,
+    "id": "w326"
+  },
+  {
+    "text": "y",
+    "start": 123.49,
+    "end": 123.51,
+    "id": "w327"
+  },
+  {
+    "text": "hasta",
+    "start": 123.51,
+    "end": 123.87,
+    "id": "w328"
+  },
+  {
+    "text": "marcas",
+    "start": 123.88,
+    "end": 124.32,
+    "id": "w329"
+  },
+  {
+    "text": "en",
+    "start": 124.32,
+    "end": 124.39,
+    "id": "w330"
+  },
+  {
+    "text": "la",
+    "start": 124.48,
+    "end": 124.6,
+    "id": "w331"
+  },
+  {
+    "text": "cara.",
+    "start": 124.6,
+    "end": 125.22,
+    "id": "w332"
+  },
+  {
+    "text": "Ysi",
+    "start": 125.22,
+    "end": 125.44,
+    "id": "w333"
+  },
+  {
+    "text": "el",
+    "start": 125.44,
+    "end": 125.66,
+    "id": "w334"
+  },
+  {
+    "text": "accidente",
+    "start": 125.66,
+    "end": 126.27,
+    "id": "w335"
+  },
+  {
+    "text": "es",
+    "start": 126.27,
+    "end": 126.33,
+    "id": "w336"
+  },
+  {
+    "text": "en",
+    "start": 126.45,
+    "end": 126.57,
+    "id": "w337"
+  },
+  {
+    "text": "moto,",
+    "start": 126.57,
+    "end": 126.99,
+    "id": "w338"
+  },
+  {
+    "text": "las",
+    "start": 127.06,
+    "end": 127.25,
+    "id": "w339"
+  },
+  {
+    "text": "heridas",
+    "start": 127.25,
+    "end": 127.69,
+    "id": "w340"
+  },
+  {
+    "text": "son",
+    "start": 127.8,
+    "end": 128.01,
+    "id": "w341"
+  },
+  {
+    "text": "todavía",
+    "start": 128.01,
+    "end": 128.27,
+    "id": "w342"
+  },
+  {
+    "text": "peores,",
+    "start": 128.61,
+    "end": 129.22,
+    "id": "w343"
+  },
+  {
+    "text": "porque",
+    "start": 129.46,
+    "end": 129.52,
+    "id": "w344"
+  },
+  {
+    "text": "el",
+    "start": 129.61,
+    "end": 129.73,
+    "id": "w345"
+  },
+  {
+    "text": "personaje",
+    "start": 129.73,
+    "end": 130.31,
+    "id": "w346"
+  },
+  {
+    "text": "sale",
+    "start": 130.31,
+    "end": 130.56,
+    "id": "w347"
+  },
+  {
+    "text": "volando",
+    "start": 130.56,
+    "end": 131,
+    "id": "w348"
+  },
+  {
+    "text": "y",
+    "start": 131,
+    "end": 131.06,
+    "id": "w349"
+  },
+  {
+    "text": "se",
+    "start": 131.06,
+    "end": 131.19,
+    "id": "w350"
+  },
+  {
+    "text": "arrastra",
+    "start": 131.19,
+    "end": 131.69,
+    "id": "w351"
+  },
+  {
+    "text": "por",
+    "start": 131.69,
+    "end": 131.88,
+    "id": "w352"
+  },
+  {
+    "text": "el",
+    "start": 131.88,
+    "end": 132.01,
+    "id": "w353"
+  },
+  {
+    "text": "asfalto.",
+    "start": 132.01,
+    "end": 132.72,
+    "id": "w354"
+  },
+  {
+    "text": "Detalle",
+    "start": 133.12,
+    "end": 133.45,
+    "id": "w355"
+  },
+  {
+    "text": "número",
+    "start": 133.45,
+    "end": 134.07,
+    "id": "w356"
+  },
+  {
+    "text": "5.",
+    "start": 134.08,
+    "end": 134.72,
+    "id": "w357"
+  },
+  {
+    "text": "Las",
+    "start": 134.72,
+    "end": 134.96,
+    "id": "w358"
+  },
+  {
+    "text": "ruedas",
+    "start": 134.96,
+    "end": 135.38,
+    "id": "w359"
+  },
+  {
+    "text": "que",
+    "start": 135.4,
+    "end": 135.63,
+    "id": "w360"
+  },
+  {
+    "text": "se",
+    "start": 135.63,
+    "end": 135.78,
+    "id": "w361"
+  },
+  {
+    "text": "desgastan.",
+    "start": 135.78,
+    "end": 136.72,
+    "id": "w362"
+  },
+  {
+    "text": "Si",
+    "start": 136.72,
+    "end": 137.12,
+    "id": "w363"
+  },
+  {
+    "text": "haces",
+    "start": 137.12,
+    "end": 137.18,
+    "id": "w364"
+  },
+  {
+    "text": "un",
+    "start": 137.18,
+    "end": 137.22,
+    "id": "w365"
+  },
+  {
+    "text": "quemado",
+    "start": 137.31,
+    "end": 137.78,
+    "id": "w366"
+  },
+  {
+    "text": "de",
+    "start": 137.78,
+    "end": 137.83,
+    "id": "w367"
+  },
+  {
+    "text": "ruedas",
+    "start": 137.95,
+    "end": 138.29,
+    "id": "w368"
+  },
+  {
+    "text": "durante",
+    "start": 138.3,
+    "end": 138.78,
+    "id": "w369"
+  },
+  {
+    "text": "demasiado",
+    "start": 138.78,
+    "end": 139.39,
+    "id": "w370"
+  },
+  {
+    "text": "tiempo,",
+    "start": 139.39,
+    "end": 140.02,
+    "id": "w371"
+  },
+  {
+    "text": "el",
+    "start": 140.02,
+    "end": 140.25,
+    "id": "w372"
+  },
+  {
+    "text": "neumático",
+    "start": 140.25,
+    "end": 140.8,
+    "id": "w373"
+  },
+  {
+    "text": "se",
+    "start": 140.8,
+    "end": 140.94,
+    "id": "w374"
+  },
+  {
+    "text": "va",
+    "start": 141.05,
+    "end": 141.08,
+    "id": "w375"
+  },
+  {
+    "text": "volviendo",
+    "start": 141.08,
+    "end": 141.73,
+    "id": "w376"
+  },
+  {
+    "text": "liso,",
+    "start": 141.73,
+    "end": 142.16,
+    "id": "w377"
+  },
+  {
+    "text": "igual",
+    "start": 142.16,
+    "end": 142.52,
+    "id": "w378"
+  },
+  {
+    "text": "que",
+    "start": 142.52,
+    "end": 142.74,
+    "id": "w379"
+  },
+  {
+    "text": "en",
+    "start": 142.74,
+    "end": 142.87,
+    "id": "w380"
+  },
+  {
+    "text": "la",
+    "start": 142.87,
+    "end": 142.88,
+    "id": "w381"
+  },
+  {
+    "text": "vida",
+    "start": 143.21,
+    "end": 143.31,
+    "id": "w382"
+  },
+  {
+    "text": "real.",
+    "start": 143.31,
+    "end": 143.92,
+    "id": "w383"
+  },
+  {
+    "text": "Ysi",
+    "start": 143.92,
+    "end": 144.32,
+    "id": "w384"
+  },
+  {
+    "text": "sigues",
+    "start": 144.32,
+    "end": 144.42,
+    "id": "w385"
+  },
+  {
+    "text": "insistiendo,",
+    "start": 144.51,
+    "end": 145.37,
+    "id": "w386"
+  },
+  {
+    "text": "la",
+    "start": 145.37,
+    "end": 145.49,
+    "id": "w387"
+  },
+  {
+    "text": "rueda",
+    "start": 145.49,
+    "end": 145.83,
+    "id": "w388"
+  },
+  {
+    "text": "acaba",
+    "start": 145.83,
+    "end": 146.17,
+    "id": "w389"
+  },
+  {
+    "text": "reventando.",
+    "start": 146.17,
+    "end": 146.97,
+    "id": "w390"
+  },
+  {
+    "text": "A",
+    "start": 146.97,
+    "end": 147.26,
+    "id": "w391"
+  },
+  {
+    "text": "partir",
+    "start": 147.26,
+    "end": 147.63,
+    "id": "w392"
+  },
+  {
+    "text": "de",
+    "start": 147.63,
+    "end": 147.77,
+    "id": "w393"
+  },
+  {
+    "text": "ahí",
+    "start": 147.77,
+    "end": 147.93,
+    "id": "w394"
+  },
+  {
+    "text": "conduces",
+    "start": 148.05,
+    "end": 148.57,
+    "id": "w395"
+  },
+  {
+    "text": "sobre",
+    "start": 148.57,
+    "end": 148.93,
+    "id": "w396"
+  },
+  {
+    "text": "la",
+    "start": 148.93,
+    "end": 149.07,
+    "id": "w397"
+  },
+  {
+    "text": "llanta",
+    "start": 149.07,
+    "end": 149.5,
+    "id": "w398"
+  },
+  {
+    "text": "y",
+    "start": 149.5,
+    "end": 149.57,
+    "id": "w399"
+  },
+  {
+    "text": "el",
+    "start": 149.57,
+    "end": 149.71,
+    "id": "w400"
+  },
+  {
+    "text": "metal",
+    "start": 149.71,
+    "end": 149.87,
+    "id": "w401"
+  },
+  {
+    "text": "contra",
+    "start": 150.21,
+    "end": 150.51,
+    "id": "w402"
+  },
+  {
+    "text": "el",
+    "start": 150.51,
+    "end": 150.65,
+    "id": "w403"
+  },
+  {
+    "text": "asfalto",
+    "start": 150.65,
+    "end": 151.05,
+    "id": "w404"
+  },
+  {
+    "text": "empieza",
+    "start": 151.17,
+    "end": 151.66,
+    "id": "w405"
+  },
+  {
+    "text": "a",
+    "start": 151.66,
+    "end": 151.72,
+    "id": "w406"
+  },
+  {
+    "text": "soltar",
+    "start": 151.77,
+    "end": 152.17,
+    "id": "w407"
+  },
+  {
+    "text": "chispas.",
+    "start": 152.17,
+    "end": 152.95,
+    "id": "w408"
+  },
+  {
+    "text": "Detalle",
+    "start": 153.25,
+    "end": 153.75,
+    "id": "w409"
+  },
+  {
+    "text": "número",
+    "start": 153.75,
+    "end": 154.38,
+    "id": "w410"
+  },
+  {
+    "text": "6.",
+    "start": 154.38,
+    "end": 155.02,
+    "id": "w411"
+  },
+  {
+    "text": "Los",
+    "start": 155.26,
+    "end": 155.42,
+    "id": "w412"
+  },
+  {
+    "text": "pinchazos.",
+    "start": 155.42,
+    "end": 157.02,
+    "id": "w413"
+  },
+  {
+    "text": "En",
+    "start": 157.02,
+    "end": 157.26,
+    "id": "w414"
+  },
+  {
+    "text": "GTA",
+    "start": 157.26,
+    "end": 157.44,
+    "id": "w415"
+  },
+  {
+    "text": "VI,",
+    "start": 157.44,
+    "end": 157.77,
+    "id": "w416"
+  },
+  {
+    "text": "si",
+    "start": 157.77,
+    "end": 157.94,
+    "id": "w417"
+  },
+  {
+    "text": "pinchas",
+    "start": 158.05,
+    "end": 158.52,
+    "id": "w418"
+  },
+  {
+    "text": "una",
+    "start": 158.52,
+    "end": 158.77,
+    "id": "w419"
+  },
+  {
+    "text": "rueda,",
+    "start": 158.77,
+    "end": 159.29,
+    "id": "w420"
+  },
+  {
+    "text": "no",
+    "start": 159.4,
+    "end": 159.52,
+    "id": "w421"
+  },
+  {
+    "text": "explota",
+    "start": 159.52,
+    "end": 159.88,
+    "id": "w422"
+  },
+  {
+    "text": "de",
+    "start": 160.21,
+    "end": 160.28,
+    "id": "w423"
+  },
+  {
+    "text": "golpe.",
+    "start": 160.28,
+    "end": 161,
+    "id": "w424"
+  },
+  {
+    "text": "Se",
+    "start": 161,
+    "end": 161.26,
+    "id": "w425"
+  },
+  {
+    "text": "desinfla",
+    "start": 161.26,
+    "end": 161.72,
+    "id": "w426"
+  },
+  {
+    "text": "poco",
+    "start": 161.72,
+    "end": 161.93,
+    "id": "w427"
+  },
+  {
+    "text": "a",
+    "start": 162.05,
+    "end": 162.06,
+    "id": "w428"
+  },
+  {
+    "text": "poco",
+    "start": 162.07,
+    "end": 162.35,
+    "id": "w429"
+  },
+  {
+    "text": "y",
+    "start": 162.35,
+    "end": 162.42,
+    "id": "w430"
+  },
+  {
+    "text": "hasta",
+    "start": 162.42,
+    "end": 162.77,
+    "id": "w431"
+  },
+  {
+    "text": "se",
+    "start": 162.77,
+    "end": 162.91,
+    "id": "w432"
+  },
+  {
+    "text": "oye",
+    "start": 162.91,
+    "end": 163.12,
+    "id": "w433"
+  },
+  {
+    "text": "cómo",
+    "start": 163.12,
+    "end": 163.29,
+    "id": "w434"
+  },
+  {
+    "text": "se",
+    "start": 163.4,
+    "end": 163.54,
+    "id": "w435"
+  },
+  {
+    "text": "va",
+    "start": 163.54,
+    "end": 163.68,
+    "id": "w436"
+  },
+  {
+    "text": "escapando",
+    "start": 163.68,
+    "end": 164.31,
+    "id": "w437"
+  },
+  {
+    "text": "el",
+    "start": 164.31,
+    "end": 164.42,
+    "id": "w438"
+  },
+  {
+    "text": "aire.",
+    "start": 164.49,
+    "end": 165,
+    "id": "w439"
+  },
+  {
+    "text": "Ycuando",
+    "start": 165.22,
+    "end": 165.65,
+    "id": "w440"
+  },
+  {
+    "text": "te",
+    "start": 165.65,
+    "end": 165.83,
+    "id": "w441"
+  },
+  {
+    "text": "subes",
+    "start": 165.83,
+    "end": 166.28,
+    "id": "w442"
+  },
+  {
+    "text": "al",
+    "start": 166.28,
+    "end": 166.46,
+    "id": "w443"
+  },
+  {
+    "text": "coche,",
+    "start": 166.46,
+    "end": 167.09,
+    "id": "w444"
+  },
+  {
+    "text": "lo",
+    "start": 167.09,
+    "end": 167.27,
+    "id": "w445"
+  },
+  {
+    "text": "notas.",
+    "start": 167.27,
+    "end": 167.87,
+    "id": "w446"
+  },
+  {
+    "text": "El",
+    "start": 167.87,
+    "end": 168.25,
+    "id": "w447"
+  },
+  {
+    "text": "coche",
+    "start": 168.25,
+    "end": 168.52,
+    "id": "w448"
+  },
+  {
+    "text": "va",
+    "start": 168.52,
+    "end": 168.65,
+    "id": "w449"
+  },
+  {
+    "text": "más",
+    "start": 168.65,
+    "end": 168.88,
+    "id": "w450"
+  },
+  {
+    "text": "bajo",
+    "start": 168.88,
+    "end": 169.17,
+    "id": "w451"
+  },
+  {
+    "text": "de",
+    "start": 169.17,
+    "end": 169.31,
+    "id": "w452"
+  },
+  {
+    "text": "ese",
+    "start": 169.31,
+    "end": 169.53,
+    "id": "w453"
+  },
+  {
+    "text": "lado",
+    "start": 169.53,
+    "end": 169.82,
+    "id": "w454"
+  },
+  {
+    "text": "y",
+    "start": 169.82,
+    "end": 169.89,
+    "id": "w455"
+  },
+  {
+    "text": "cuesta",
+    "start": 169.89,
+    "end": 170.29,
+    "id": "w456"
+  },
+  {
+    "text": "mucho",
+    "start": 170.4,
+    "end": 170.69,
+    "id": "w457"
+  },
+  {
+    "text": "más",
+    "start": 170.69,
+    "end": 170.87,
+    "id": "w458"
+  },
+  {
+    "text": "controlarlo.",
+    "start": 171.21,
+    "end": 172,
+    "id": "w459"
+  },
+  {
+    "text": "Detalle",
+    "start": 172.25,
+    "end": 172.75,
+    "id": "w460"
+  },
+  {
+    "text": "número",
+    "start": 172.75,
+    "end": 173.38,
+    "id": "w461"
+  },
+  {
+    "text": "7.",
+    "start": 173.38,
+    "end": 174.02,
+    "id": "w462"
+  },
+  {
+    "text": "Abollar",
+    "start": 174.22,
+    "end": 174.79,
+    "id": "w463"
+  },
+  {
+    "text": "un",
+    "start": 174.79,
+    "end": 174.93,
+    "id": "w464"
+  },
+  {
+    "text": "coche",
+    "start": 175.05,
+    "end": 175.56,
+    "id": "w465"
+  },
+  {
+    "text": "con",
+    "start": 175.56,
+    "end": 175.89,
+    "id": "w466"
+  },
+  {
+    "text": "los",
+    "start": 175.89,
+    "end": 176.22,
+    "id": "w467"
+  },
+  {
+    "text": "pies.",
+    "start": 176.22,
+    "end": 176.87,
+    "id": "w468"
+  },
+  {
+    "text": "Si",
+    "start": 177.15,
+    "end": 177.16,
+    "id": "w469"
+  },
+  {
+    "text": "subes",
+    "start": 177.16,
+    "end": 177.52,
+    "id": "w470"
+  },
+  {
+    "text": "encima",
+    "start": 177.52,
+    "end": 177.95,
+    "id": "w471"
+  },
+  {
+    "text": "de",
+    "start": 177.96,
+    "end": 178.09,
+    "id": "w472"
+  },
+  {
+    "text": "un",
+    "start": 178.1,
+    "end": 178.24,
+    "id": "w473"
+  },
+  {
+    "text": "coche",
+    "start": 178.24,
+    "end": 178.6,
+    "id": "w474"
+  },
+  {
+    "text": "y",
+    "start": 178.6,
+    "end": 178.67,
+    "id": "w475"
+  },
+  {
+    "text": "empiezas",
+    "start": 178.67,
+    "end": 179.19,
+    "id": "w476"
+  },
+  {
+    "text": "a",
+    "start": 179.3,
+    "end": 179.32,
+    "id": "w477"
+  },
+  {
+    "text": "caminar",
+    "start": 179.32,
+    "end": 179.77,
+    "id": "w478"
+  },
+  {
+    "text": "y",
+    "start": 179.77,
+    "end": 179.9,
+    "id": "w479"
+  },
+  {
+    "text": "a",
+    "start": 179.9,
+    "end": 179.97,
+    "id": "w480"
+  },
+  {
+    "text": "saltar",
+    "start": 180.11,
+    "end": 180.4,
+    "id": "w481"
+  },
+  {
+    "text": "sobre",
+    "start": 180.4,
+    "end": 180.76,
+    "id": "w482"
+  },
+  {
+    "text": "él,",
+    "start": 180.77,
+    "end": 180.95,
+    "id": "w483"
+  },
+  {
+    "text": "la",
+    "start": 181.07,
+    "end": 181.19,
+    "id": "w484"
+  },
+  {
+    "text": "chapa",
+    "start": 181.19,
+    "end": 181.55,
+    "id": "w485"
+  },
+  {
+    "text": "se",
+    "start": 181.55,
+    "end": 181.67,
+    "id": "w486"
+  },
+  {
+    "text": "va",
+    "start": 181.69,
+    "end": 181.81,
+    "id": "w487"
+  },
+  {
+    "text": "abollando.",
+    "start": 181.87,
+    "end": 182.85,
+    "id": "w488"
+  },
+  {
+    "text": "El",
+    "start": 182.85,
+    "end": 183.16,
+    "id": "w489"
+  },
+  {
+    "text": "techo",
+    "start": 183.16,
+    "end": 183.55,
+    "id": "w490"
+  },
+  {
+    "text": "y",
+    "start": 183.55,
+    "end": 183.64,
+    "id": "w491"
+  },
+  {
+    "text": "el",
+    "start": 183.64,
+    "end": 183.81,
+    "id": "w492"
+  },
+  {
+    "text": "capó",
+    "start": 183.95,
+    "end": 184.18,
+    "id": "w493"
+  },
+  {
+    "text": "se",
+    "start": 184.18,
+    "end": 184.36,
+    "id": "w494"
+  },
+  {
+    "text": "hunden",
+    "start": 184.36,
+    "end": 184.91,
+    "id": "w495"
+  },
+  {
+    "text": "un",
+    "start": 184.91,
+    "end": 185.09,
+    "id": "w496"
+  },
+  {
+    "text": "poco",
+    "start": 185.09,
+    "end": 185.46,
+    "id": "w497"
+  },
+  {
+    "text": "con",
+    "start": 185.46,
+    "end": 185.73,
+    "id": "w498"
+  },
+  {
+    "text": "cada",
+    "start": 185.73,
+    "end": 185.77,
+    "id": "w499"
+  },
+  {
+    "text": "salto.",
+    "start": 186.11,
+    "end": 186.9,
+    "id": "w500"
+  },
+  {
+    "text": "Eso",
+    "start": 186.9,
+    "end": 187.16,
+    "id": "w501"
+  },
+  {
+    "text": "sí,",
+    "start": 187.16,
+    "end": 187.38,
+    "id": "w502"
+  },
+  {
+    "text": "el",
+    "start": 187.38,
+    "end": 187.49,
+    "id": "w503"
+  },
+  {
+    "text": "parabrisas",
+    "start": 187.51,
+    "end": 188.18,
+    "id": "w504"
+  },
+  {
+    "text": "aguanta.",
+    "start": 188.18,
+    "end": 188.92,
+    "id": "w505"
+  },
+  {
+    "text": "Pero",
+    "start": 189.15,
+    "end": 189.18,
+    "id": "w506"
+  },
+  {
+    "text": "el",
+    "start": 189.18,
+    "end": 189.22,
+    "id": "w507"
+  },
+  {
+    "text": "resto",
+    "start": 189.31,
+    "end": 189.63,
+    "id": "w508"
+  },
+  {
+    "text": "del",
+    "start": 189.63,
+    "end": 189.82,
+    "id": "w509"
+  },
+  {
+    "text": "coche",
+    "start": 189.82,
+    "end": 190.14,
+    "id": "w510"
+  },
+  {
+    "text": "termina",
+    "start": 190.14,
+    "end": 190.59,
+    "id": "w511"
+  },
+  {
+    "text": "lleno",
+    "start": 190.59,
+    "end": 190.91,
+    "id": "w512"
+  },
+  {
+    "text": "de",
+    "start": 190.91,
+    "end": 191.04,
+    "id": "w513"
+  },
+  {
+    "text": "abolladuras,",
+    "start": 191.04,
+    "end": 191.78,
+    "id": "w514"
+  },
+  {
+    "text": "como",
+    "start": 192.11,
+    "end": 192.14,
+    "id": "w515"
+  },
+  {
+    "text": "si",
+    "start": 192.14,
+    "end": 192.27,
+    "id": "w516"
+  },
+  {
+    "text": "le",
+    "start": 192.27,
+    "end": 192.4,
+    "id": "w517"
+  },
+  {
+    "text": "hubiera",
+    "start": 192.4,
+    "end": 192.85,
+    "id": "w518"
+  },
+  {
+    "text": "caído",
+    "start": 192.85,
+    "end": 193.17,
+    "id": "w519"
+  },
+  {
+    "text": "granizo.",
+    "start": 193.17,
+    "end": 193.92,
+    "id": "w520"
+  },
+  {
+    "text": "Yantes",
+    "start": 194.12,
+    "end": 194.61,
+    "id": "w521"
+  },
+  {
+    "text": "de",
+    "start": 194.61,
+    "end": 194.84,
+    "id": "w522"
+  },
+  {
+    "text": "seguir.",
+    "start": 194.95,
+    "end": 195.92,
+    "id": "w523"
+  },
+  {
+    "text": "Si",
+    "start": 195.92,
+    "end": 196.15,
+    "id": "w524"
+  },
+  {
+    "text": "te",
+    "start": 196.15,
+    "end": 196.22,
+    "id": "w525"
+  },
+  {
+    "text": "está",
+    "start": 196.22,
+    "end": 196.52,
+    "id": "w526"
+  },
+  {
+    "text": "gustando",
+    "start": 196.52,
+    "end": 197.12,
+    "id": "w527"
+  },
+  {
+    "text": "el",
+    "start": 197.12,
+    "end": 197.27,
+    "id": "w528"
+  },
+  {
+    "text": "video,",
+    "start": 197.27,
+    "end": 197.8,
+    "id": "w529"
+  },
+  {
+    "text": "suscríbete",
+    "start": 197.8,
+    "end": 198.53,
+    "id": "w530"
+  },
+  {
+    "text": "al",
+    "start": 198.54,
+    "end": 198.66,
+    "id": "w531"
+  },
+  {
+    "text": "canal",
+    "start": 198.69,
+    "end": 198.77,
+    "id": "w532"
+  },
+  {
+    "text": "porque",
+    "start": 199.11,
+    "end": 199.52,
+    "id": "w533"
+  },
+  {
+    "text": "tenemos",
+    "start": 199.52,
+    "end": 199.93,
+    "id": "w534"
+  },
+  {
+    "text": "muchos",
+    "start": 200.07,
+    "end": 200.5,
+    "id": "w535"
+  },
+  {
+    "text": "más",
+    "start": 200.5,
+    "end": 200.72,
+    "id": "w536"
+  },
+  {
+    "text": "detalles",
+    "start": 200.72,
+    "end": 201.23,
+    "id": "w537"
+  },
+  {
+    "text": "de",
+    "start": 201.34,
+    "end": 201.46,
+    "id": "w538"
+  },
+  {
+    "text": "GTA",
+    "start": 201.46,
+    "end": 201.68,
+    "id": "w539"
+  },
+  {
+    "text": "VI",
+    "start": 201.68,
+    "end": 201.83,
+    "id": "w540"
+  },
+  {
+    "text": "preparados.",
+    "start": 201.83,
+    "end": 202.92,
+    "id": "w541"
+  },
+  {
+    "text": "Detalle",
+    "start": 203.15,
+    "end": 203.65,
+    "id": "w542"
+  },
+  {
+    "text": "número",
+    "start": 203.65,
+    "end": 204.28,
+    "id": "w543"
+  },
+  {
+    "text": "8.",
+    "start": 204.28,
+    "end": 204.92,
+    "id": "w544"
+  },
+  {
+    "text": "Las",
+    "start": 205.15,
+    "end": 205.18,
+    "id": "w545"
+  },
+  {
+    "text": "hojas",
+    "start": 205.18,
+    "end": 205.61,
+    "id": "w546"
+  },
+  {
+    "text": "de",
+    "start": 205.61,
+    "end": 205.78,
+    "id": "w547"
+  },
+  {
+    "text": "los",
+    "start": 205.78,
+    "end": 206.04,
+    "id": "w548"
+  },
+  {
+    "text": "árboles.",
+    "start": 206.04,
+    "end": 206.92,
+    "id": "w549"
+  },
+  {
+    "text": "Si",
+    "start": 206.92,
+    "end": 207.06,
+    "id": "w550"
+  },
+  {
+    "text": "subes",
+    "start": 207.06,
+    "end": 207.38,
+    "id": "w551"
+  },
+  {
+    "text": "contra",
+    "start": 207.38,
+    "end": 207.7,
+    "id": "w552"
+  },
+  {
+    "text": "un",
+    "start": 207.85,
+    "end": 207.91,
+    "id": "w553"
+  },
+  {
+    "text": "árbol,",
+    "start": 207.91,
+    "end": 208.37,
+    "id": "w554"
+  },
+  {
+    "text": "aunque",
+    "start": 208.37,
+    "end": 208.77,
+    "id": "w555"
+  },
+  {
+    "text": "sea",
+    "start": 208.77,
+    "end": 208.97,
+    "id": "w556"
+  },
+  {
+    "text": "despacio,",
+    "start": 208.97,
+    "end": 209.62,
+    "id": "w557"
+  },
+  {
+    "text": "se",
+    "start": 209.62,
+    "end": 209.67,
+    "id": "w558"
+  },
+  {
+    "text": "caen",
+    "start": 209.76,
+    "end": 210.01,
+    "id": "w559"
+  },
+  {
+    "text": "las",
+    "start": 210.01,
+    "end": 210.21,
+    "id": "w560"
+  },
+  {
+    "text": "hojas.",
+    "start": 210.21,
+    "end": 210.8,
+    "id": "w561"
+  },
+  {
+    "text": "Cuanto",
+    "start": 211.02,
+    "end": 211.25,
+    "id": "w562"
+  },
+  {
+    "text": "más",
+    "start": 211.25,
+    "end": 211.45,
+    "id": "w563"
+  },
+  {
+    "text": "fuerte",
+    "start": 211.45,
+    "end": 211.89,
+    "id": "w564"
+  },
+  {
+    "text": "es",
+    "start": 211.89,
+    "end": 212.03,
+    "id": "w565"
+  },
+  {
+    "text": "el",
+    "start": 212.03,
+    "end": 212.17,
+    "id": "w566"
+  },
+  {
+    "text": "golpe,",
+    "start": 212.17,
+    "end": 212.67,
+    "id": "w567"
+  },
+  {
+    "text": "más",
+    "start": 212.67,
+    "end": 212.88,
+    "id": "w568"
+  },
+  {
+    "text": "hojas",
+    "start": 212.88,
+    "end": 213.23,
+    "id": "w569"
+  },
+  {
+    "text": "caen.",
+    "start": 213.23,
+    "end": 213.67,
+    "id": "w570"
+  },
+  {
+    "text": "Ydepende",
+    "start": 214.02,
+    "end": 214.65,
+    "id": "w571"
+  },
+  {
+    "text": "del",
+    "start": 214.65,
+    "end": 214.96,
+    "id": "w572"
+  },
+  {
+    "text": "árbol.",
+    "start": 214.96,
+    "end": 215.82,
+    "id": "w573"
+  },
+  {
+    "text": "Algunos",
+    "start": 216.06,
+    "end": 216.31,
+    "id": "w574"
+  },
+  {
+    "text": "sueltan",
+    "start": 216.31,
+    "end": 216.73,
+    "id": "w575"
+  },
+  {
+    "text": "hojas",
+    "start": 216.85,
+    "end": 217.15,
+    "id": "w576"
+  },
+  {
+    "text": "distintas",
+    "start": 217.15,
+    "end": 217.77,
+    "id": "w577"
+  },
+  {
+    "text": "y",
+    "start": 217.77,
+    "end": 217.83,
+    "id": "w578"
+  },
+  {
+    "text": "otros",
+    "start": 217.85,
+    "end": 218.09,
+    "id": "w579"
+  },
+  {
+    "text": "hasta",
+    "start": 218.2,
+    "end": 218.54,
+    "id": "w580"
+  },
+  {
+    "text": "dejan",
+    "start": 218.54,
+    "end": 218.8,
+    "id": "w581"
+  },
+  {
+    "text": "caer",
+    "start": 219.01,
+    "end": 219.18,
+    "id": "w582"
+  },
+  {
+    "text": "frutas.",
+    "start": 219.18,
+    "end": 219.8,
+    "id": "w583"
+  },
+  {
+    "text": "Detalle",
+    "start": 220.05,
+    "end": 220.55,
+    "id": "w584"
+  },
+  {
+    "text": "número",
+    "start": 220.55,
+    "end": 221.18,
+    "id": "w585"
+  },
+  {
+    "text": "9.",
+    "start": 221.18,
+    "end": 221.82,
+    "id": "w586"
+  },
+  {
+    "text": "Los",
+    "start": 222.05,
+    "end": 222.08,
+    "id": "w587"
+  },
+  {
+    "text": "barcos",
+    "start": 222.08,
+    "end": 222.6,
+    "id": "w588"
+  },
+  {
+    "text": "que",
+    "start": 222.6,
+    "end": 222.85,
+    "id": "w589"
+  },
+  {
+    "text": "se",
+    "start": 222.86,
+    "end": 223.03,
+    "id": "w590"
+  },
+  {
+    "text": "hunden.",
+    "start": 223.03,
+    "end": 223.82,
+    "id": "w591"
+  },
+  {
+    "text": "Si",
+    "start": 223.82,
+    "end": 224.05,
+    "id": "w592"
+  },
+  {
+    "text": "un",
+    "start": 224.05,
+    "end": 224.12,
+    "id": "w593"
+  },
+  {
+    "text": "bote",
+    "start": 224.12,
+    "end": 224.39,
+    "id": "w594"
+  },
+  {
+    "text": "recibe",
+    "start": 224.41,
+    "end": 224.86,
+    "id": "w595"
+  },
+  {
+    "text": "un",
+    "start": 224.86,
+    "end": 225.01,
+    "id": "w596"
+  },
+  {
+    "text": "disparo,",
+    "start": 225.01,
+    "end": 225.68,
+    "id": "w597"
+  },
+  {
+    "text": "se",
+    "start": 225.68,
+    "end": 225.83,
+    "id": "w598"
+  },
+  {
+    "text": "le",
+    "start": 225.83,
+    "end": 225.98,
+    "id": "w599"
+  },
+  {
+    "text": "hace",
+    "start": 225.98,
+    "end": 226.28,
+    "id": "w600"
+  },
+  {
+    "text": "un",
+    "start": 226.28,
+    "end": 226.43,
+    "id": "w601"
+  },
+  {
+    "text": "agujero",
+    "start": 226.43,
+    "end": 226.95,
+    "id": "w602"
+  },
+  {
+    "text": "de",
+    "start": 227.01,
+    "end": 227.1,
+    "id": "w603"
+  },
+  {
+    "text": "verdad.",
+    "start": 227.1,
+    "end": 227.8,
+    "id": "w604"
+  },
+  {
+    "text": "Por",
+    "start": 227.8,
+    "end": 228.06,
+    "id": "w605"
+  },
+  {
+    "text": "ese",
+    "start": 228.06,
+    "end": 228.12,
+    "id": "w606"
+  },
+  {
+    "text": "agujero",
+    "start": 228.21,
+    "end": 228.63,
+    "id": "w607"
+  },
+  {
+    "text": "empieza",
+    "start": 228.63,
+    "end": 229.07,
+    "id": "w608"
+  },
+  {
+    "text": "a",
+    "start": 229.07,
+    "end": 229.13,
+    "id": "w609"
+  },
+  {
+    "text": "entrar",
+    "start": 229.13,
+    "end": 229.51,
+    "id": "w610"
+  },
+  {
+    "text": "el",
+    "start": 229.51,
+    "end": 229.63,
+    "id": "w611"
+  },
+  {
+    "text": "agua,",
+    "start": 229.63,
+    "end": 230,
+    "id": "w612"
+  },
+  {
+    "text": "poco",
+    "start": 230,
+    "end": 230.25,
+    "id": "w613"
+  },
+  {
+    "text": "a",
+    "start": 230.25,
+    "end": 230.31,
+    "id": "w614"
+  },
+  {
+    "text": "poco.",
+    "start": 230.31,
+    "end": 230.67,
+    "id": "w615"
+  },
+  {
+    "text": "Primero",
+    "start": 231.05,
+    "end": 231.33,
+    "id": "w616"
+  },
+  {
+    "text": "el",
+    "start": 231.33,
+    "end": 231.47,
+    "id": "w617"
+  },
+  {
+    "text": "bote",
+    "start": 231.47,
+    "end": 231.74,
+    "id": "w618"
+  },
+  {
+    "text": "se",
+    "start": 231.85,
+    "end": 231.9,
+    "id": "w619"
+  },
+  {
+    "text": "inclina,",
+    "start": 231.9,
+    "end": 232.55,
+    "id": "w620"
+  },
+  {
+    "text": "luego",
+    "start": 232.55,
+    "end": 232.92,
+    "id": "w621"
+  },
+  {
+    "text": "deja",
+    "start": 232.92,
+    "end": 233.21,
+    "id": "w622"
+  },
+  {
+    "text": "de",
+    "start": 233.21,
+    "end": 233.35,
+    "id": "w623"
+  },
+  {
+    "text": "funcionar",
+    "start": 233.35,
+    "end": 234.01,
+    "id": "w624"
+  },
+  {
+    "text": "y",
+    "start": 234.01,
+    "end": 234.08,
+    "id": "w625"
+  },
+  {
+    "text": "al",
+    "start": 234.08,
+    "end": 234.22,
+    "id": "w626"
+  },
+  {
+    "text": "final",
+    "start": 234.29,
+    "end": 234.59,
+    "id": "w627"
+  },
+  {
+    "text": "termina",
+    "start": 234.59,
+    "end": 235.1,
+    "id": "w628"
+  },
+  {
+    "text": "hundido",
+    "start": 235.1,
+    "end": 235.61,
+    "id": "w629"
+  },
+  {
+    "text": "en",
+    "start": 235.61,
+    "end": 235.71,
+    "id": "w630"
+  },
+  {
+    "text": "el",
+    "start": 235.77,
+    "end": 235.89,
+    "id": "w631"
+  },
+  {
+    "text": "fondo.",
+    "start": 235.89,
+    "end": 236.6,
+    "id": "w632"
+  },
+  {
+    "text": "No",
+    "start": 236.86,
+    "end": 236.92,
+    "id": "w633"
+  },
+  {
+    "text": "desaparece",
+    "start": 237.01,
+    "end": 237.54,
+    "id": "w634"
+  },
+  {
+    "text": "de",
+    "start": 237.65,
+    "end": 237.66,
+    "id": "w635"
+  },
+  {
+    "text": "golpe,",
+    "start": 237.67,
+    "end": 238.09,
+    "id": "w636"
+  },
+  {
+    "text": "como",
+    "start": 238.09,
+    "end": 238.33,
+    "id": "w637"
+  },
+  {
+    "text": "pasaba",
+    "start": 238.33,
+    "end": 238.69,
+    "id": "w638"
+  },
+  {
+    "text": "en",
+    "start": 238.69,
+    "end": 238.81,
+    "id": "w639"
+  },
+  {
+    "text": "otros",
+    "start": 238.81,
+    "end": 239.11,
+    "id": "w640"
+  },
+  {
+    "text": "juegos.",
+    "start": 239.11,
+    "end": 239.48,
+    "id": "w641"
+  },
+  {
+    "text": "Detalle",
+    "start": 239.95,
+    "end": 240.35,
+    "id": "w642"
+  },
+  {
+    "text": "número",
+    "start": 240.35,
+    "end": 240.89,
+    "id": "w643"
+  },
+  {
+    "text": "10.",
+    "start": 240.89,
+    "end": 241.72,
+    "id": "w644"
+  },
+  {
+    "text": "Las",
+    "start": 241.95,
+    "end": 241.99,
+    "id": "w645"
+  },
+  {
+    "text": "rocas",
+    "start": 241.99,
+    "end": 242.44,
+    "id": "w646"
+  },
+  {
+    "text": "de",
+    "start": 242.44,
+    "end": 242.61,
+    "id": "w647"
+  },
+  {
+    "text": "la",
+    "start": 242.62,
+    "end": 242.8,
+    "id": "w648"
+  },
+  {
+    "text": "montaña.",
+    "start": 242.8,
+    "end": 243.72,
+    "id": "w649"
+  },
+  {
+    "text": "En",
+    "start": 243.72,
+    "end": 243.96,
+    "id": "w650"
+  },
+  {
+    "text": "las",
+    "start": 243.96,
+    "end": 244.12,
+    "id": "w651"
+  },
+  {
+    "text": "zonas",
+    "start": 244.12,
+    "end": 244.51,
+    "id": "w652"
+  },
+  {
+    "text": "de",
+    "start": 244.51,
+    "end": 244.64,
+    "id": "w653"
+  },
+  {
+    "text": "montaña",
+    "start": 244.75,
+    "end": 245.21,
+    "id": "w654"
+  },
+  {
+    "text": "hay",
+    "start": 245.21,
+    "end": 245.45,
+    "id": "w655"
+  },
+  {
+    "text": "rocas",
+    "start": 245.45,
+    "end": 245.84,
+    "id": "w656"
+  },
+  {
+    "text": "que",
+    "start": 245.84,
+    "end": 245.99,
+    "id": "w657"
+  },
+  {
+    "text": "están",
+    "start": 246.1,
+    "end": 246.46,
+    "id": "w658"
+  },
+  {
+    "text": "medio",
+    "start": 246.46,
+    "end": 246.57,
+    "id": "w659"
+  },
+  {
+    "text": "sueltas.",
+    "start": 246.91,
+    "end": 247.7,
+    "id": "w660"
+  },
+  {
+    "text": "Si",
+    "start": 247.7,
+    "end": 247.96,
+    "id": "w661"
+  },
+  {
+    "text": "provocas",
+    "start": 247.96,
+    "end": 248.38,
+    "id": "w662"
+  },
+  {
+    "text": "una",
+    "start": 248.38,
+    "end": 248.59,
+    "id": "w663"
+  },
+  {
+    "text": "explosión",
+    "start": 248.59,
+    "end": 249.2,
+    "id": "w664"
+  },
+  {
+    "text": "cerca,",
+    "start": 249.2,
+    "end": 249.72,
+    "id": "w665"
+  },
+  {
+    "text": "la",
+    "start": 249.72,
+    "end": 249.91,
+    "id": "w666"
+  },
+  {
+    "text": "roca",
+    "start": 249.91,
+    "end": 250.29,
+    "id": "w667"
+  },
+  {
+    "text": "se",
+    "start": 250.29,
+    "end": 250.46,
+    "id": "w668"
+  },
+  {
+    "text": "desprende",
+    "start": 250.46,
+    "end": 251.32,
+    "id": "w669"
+  },
+  {
+    "text": "y",
+    "start": 251.32,
+    "end": 251.38,
+    "id": "w670"
+  },
+  {
+    "text": "empieza",
+    "start": 251.41,
+    "end": 252.07,
+    "id": "w671"
+  },
+  {
+    "text": "a",
+    "start": 252.07,
+    "end": 252.09,
+    "id": "w672"
+  },
+  {
+    "text": "rodar",
+    "start": 252.18,
+    "end": 252.61,
+    "id": "w673"
+  },
+  {
+    "text": "ladera",
+    "start": 252.67,
+    "end": 253.19,
+    "id": "w674"
+  },
+  {
+    "text": "abajo.",
+    "start": 253.19,
+    "end": 253.72,
+    "id": "w675"
+  },
+  {
+    "text": "Yal",
+    "start": 253.72,
+    "end": 253.95,
+    "id": "w676"
+  },
+  {
+    "text": "caer",
+    "start": 253.95,
+    "end": 254.14,
+    "id": "w677"
+  },
+  {
+    "text": "golpea",
+    "start": 254.14,
+    "end": 254.51,
+    "id": "w678"
+  },
+  {
+    "text": "a",
+    "start": 254.51,
+    "end": 254.57,
+    "id": "w679"
+  },
+  {
+    "text": "otras",
+    "start": 254.57,
+    "end": 254.87,
+    "id": "w680"
+  },
+  {
+    "text": "rocas,",
+    "start": 254.9,
+    "end": 255.29,
+    "id": "w681"
+  },
+  {
+    "text": "que",
+    "start": 255.36,
+    "end": 255.48,
+    "id": "w682"
+  },
+  {
+    "text": "también",
+    "start": 255.48,
+    "end": 255.91,
+    "id": "w683"
+  },
+  {
+    "text": "se",
+    "start": 255.91,
+    "end": 255.99,
+    "id": "w684"
+  },
+  {
+    "text": "sueltan.",
+    "start": 256.1,
+    "end": 256.57,
+    "id": "w685"
+  },
+  {
+    "text": "Es",
+    "start": 256.57,
+    "end": 256.96,
+    "id": "w686"
+  },
+  {
+    "text": "una",
+    "start": 256.96,
+    "end": 257.17,
+    "id": "w687"
+  },
+  {
+    "text": "reacción",
+    "start": 257.17,
+    "end": 257.89,
+    "id": "w688"
+  },
+  {
+    "text": "en",
+    "start": 257.9,
+    "end": 258.08,
+    "id": "w689"
+  },
+  {
+    "text": "cadena",
+    "start": 258.08,
+    "end": 258.62,
+    "id": "w690"
+  },
+  {
+    "text": "y",
+    "start": 258.62,
+    "end": 258.71,
+    "id": "w691"
+  },
+  {
+    "text": "cada",
+    "start": 258.71,
+    "end": 258.99,
+    "id": "w692"
+  },
+  {
+    "text": "roca",
+    "start": 259.1,
+    "end": 259.42,
+    "id": "w693"
+  },
+  {
+    "text": "tiene",
+    "start": 259.42,
+    "end": 259.57,
+    "id": "w694"
+  },
+  {
+    "text": "su",
+    "start": 259.91,
+    "end": 260.07,
+    "id": "w695"
+  },
+  {
+    "text": "propio",
+    "start": 260.07,
+    "end": 260.62,
+    "id": "w696"
+  },
+  {
+    "text": "peso",
+    "start": 260.62,
+    "end": 260.98,
+    "id": "w697"
+  },
+  {
+    "text": "y",
+    "start": 260.98,
+    "end": 261.07,
+    "id": "w698"
+  },
+  {
+    "text": "su",
+    "start": 261.07,
+    "end": 261.25,
+    "id": "w699"
+  },
+  {
+    "text": "propio",
+    "start": 261.25,
+    "end": 261.8,
+    "id": "w700"
+  },
+  {
+    "text": "rebote.",
+    "start": 261.8,
+    "end": 262.65,
+    "id": "w701"
+  },
+  {
+    "text": "Detalle",
+    "start": 262.95,
+    "end": 263.35,
+    "id": "w702"
+  },
+  {
+    "text": "número",
+    "start": 263.35,
+    "end": 263.89,
+    "id": "w703"
+  },
+  {
+    "text": "11.",
+    "start": 263.89,
+    "end": 264.72,
+    "id": "w704"
+  },
+  {
+    "text": "Los",
+    "start": 264.96,
+    "end": 265.02,
+    "id": "w705"
+  },
+  {
+    "text": "flotadores.",
+    "start": 265.11,
+    "end": 266.72,
+    "id": "w706"
+  },
+  {
+    "text": "En",
+    "start": 266.85,
+    "end": 266.86,
+    "id": "w707"
+  },
+  {
+    "text": "las",
+    "start": 266.86,
+    "end": 267.07,
+    "id": "w708"
+  },
+  {
+    "text": "cocinas",
+    "start": 267.07,
+    "end": 267.53,
+    "id": "w709"
+  },
+  {
+    "text": "y",
+    "start": 267.53,
+    "end": 267.65,
+    "id": "w710"
+  },
+  {
+    "text": "en",
+    "start": 267.65,
+    "end": 267.77,
+    "id": "w711"
+  },
+  {
+    "text": "la",
+    "start": 267.77,
+    "end": 267.91,
+    "id": "w712"
+  },
+  {
+    "text": "playa",
+    "start": 267.91,
+    "end": 268.19,
+    "id": "w713"
+  },
+  {
+    "text": "hay",
+    "start": 268.26,
+    "end": 268.47,
+    "id": "w714"
+  },
+  {
+    "text": "flotadores,",
+    "start": 268.47,
+    "end": 269.31,
+    "id": "w715"
+  },
+  {
+    "text": "y",
+    "start": 269.31,
+    "end": 269.37,
+    "id": "w716"
+  },
+  {
+    "text": "flotan",
+    "start": 269.37,
+    "end": 269.8,
+    "id": "w717"
+  },
+  {
+    "text": "de",
+    "start": 269.81,
+    "end": 269.94,
+    "id": "w718"
+  },
+  {
+    "text": "verdad.",
+    "start": 269.94,
+    "end": 270.6,
+    "id": "w719"
+  },
+  {
+    "text": "Si",
+    "start": 270.6,
+    "end": 270.85,
+    "id": "w720"
+  },
+  {
+    "text": "el",
+    "start": 270.85,
+    "end": 270.9,
+    "id": "w721"
+  },
+  {
+    "text": "personaje",
+    "start": 270.9,
+    "end": 271.53,
+    "id": "w722"
+  },
+  {
+    "text": "se",
+    "start": 271.65,
+    "end": 271.68,
+    "id": "w723"
+  },
+  {
+    "text": "sube",
+    "start": 271.68,
+    "end": 271.96,
+    "id": "w724"
+  },
+  {
+    "text": "encima,",
+    "start": 271.96,
+    "end": 272.52,
+    "id": "w725"
+  },
+  {
+    "text": "el",
+    "start": 272.52,
+    "end": 272.63,
+    "id": "w726"
+  },
+  {
+    "text": "flotador",
+    "start": 272.65,
+    "end": 273.22,
+    "id": "w727"
+  },
+  {
+    "text": "se",
+    "start": 273.22,
+    "end": 273.36,
+    "id": "w728"
+  },
+  {
+    "text": "hunde",
+    "start": 273.36,
+    "end": 273.48,
+    "id": "w729"
+  },
+  {
+    "text": "por",
+    "start": 273.81,
+    "end": 273.92,
+    "id": "w730"
+  },
+  {
+    "text": "el",
+    "start": 273.92,
+    "end": 274.02,
+    "id": "w731"
+  },
+  {
+    "text": "peso.",
+    "start": 274.09,
+    "end": 274.6,
+    "id": "w732"
+  },
+  {
+    "text": "Yen",
+    "start": 274.82,
+    "end": 274.87,
+    "id": "w733"
+  },
+  {
+    "text": "cuanto",
+    "start": 274.87,
+    "end": 275.4,
+    "id": "w734"
+  },
+  {
+    "text": "se",
+    "start": 275.4,
+    "end": 275.53,
+    "id": "w735"
+  },
+  {
+    "text": "baja,",
+    "start": 275.65,
+    "end": 276.09,
+    "id": "w736"
+  },
+  {
+    "text": "vuelve",
+    "start": 276.09,
+    "end": 276.61,
+    "id": "w737"
+  },
+  {
+    "text": "a",
+    "start": 276.61,
+    "end": 276.69,
+    "id": "w738"
+  },
+  {
+    "text": "subir",
+    "start": 276.69,
+    "end": 277.13,
+    "id": "w739"
+  },
+  {
+    "text": "a",
+    "start": 277.13,
+    "end": 277.21,
+    "id": "w740"
+  },
+  {
+    "text": "la",
+    "start": 277.21,
+    "end": 277.36,
+    "id": "w741"
+  },
+  {
+    "text": "superficie.",
+    "start": 277.39,
+    "end": 278.6,
+    "id": "w742"
+  },
+  {
+    "text": "Lo",
+    "start": 278.6,
+    "end": 278.86,
+    "id": "w743"
+  },
+  {
+    "text": "mismo",
+    "start": 278.86,
+    "end": 279.06,
+    "id": "w744"
+  },
+  {
+    "text": "pasa",
+    "start": 279.06,
+    "end": 279.31,
+    "id": "w745"
+  },
+  {
+    "text": "con",
+    "start": 279.31,
+    "end": 279.5,
+    "id": "w746"
+  },
+  {
+    "text": "las",
+    "start": 279.5,
+    "end": 279.69,
+    "id": "w747"
+  },
+  {
+    "text": "colchonetas.",
+    "start": 279.69,
+    "end": 280.62,
+    "id": "w748"
+  },
+  {
+    "text": "Yotro",
+    "start": 280.82,
+    "end": 281.28,
+    "id": "w749"
+  },
+  {
+    "text": "detalle.",
+    "start": 281.28,
+    "end": 282.62,
+    "id": "w750"
+  },
+  {
+    "text": "Si",
+    "start": 282.62,
+    "end": 282.86,
+    "id": "w751"
+  },
+  {
+    "text": "disparas",
+    "start": 282.86,
+    "end": 283.32,
+    "id": "w752"
+  },
+  {
+    "text": "a",
+    "start": 283.32,
+    "end": 283.39,
+    "id": "w753"
+  },
+  {
+    "text": "una",
+    "start": 283.39,
+    "end": 283.53,
+    "id": "w754"
+  },
+  {
+    "text": "pelota",
+    "start": 283.65,
+    "end": 284.02,
+    "id": "w755"
+  },
+  {
+    "text": "de",
+    "start": 284.02,
+    "end": 284.16,
+    "id": "w756"
+  },
+  {
+    "text": "yoga,",
+    "start": 284.16,
+    "end": 284.57,
+    "id": "w757"
+  },
+  {
+    "text": "empieza",
+    "start": 284.57,
+    "end": 285.07,
+    "id": "w758"
+  },
+  {
+    "text": "a",
+    "start": 285.07,
+    "end": 285.14,
+    "id": "w759"
+  },
+  {
+    "text": "perder",
+    "start": 285.14,
+    "end": 285.46,
+    "id": "w760"
+  },
+  {
+    "text": "aire,",
+    "start": 285.81,
+    "end": 285.98,
+    "id": "w761"
+  },
+  {
+    "text": "hasta",
+    "start": 286,
+    "end": 286.33,
+    "id": "w762"
+  },
+  {
+    "text": "que",
+    "start": 286.33,
+    "end": 286.54,
+    "id": "w763"
+  },
+  {
+    "text": "se",
+    "start": 286.54,
+    "end": 286.65,
+    "id": "w764"
+  },
+  {
+    "text": "queda",
+    "start": 286.77,
+    "end": 286.99,
+    "id": "w765"
+  },
+  {
+    "text": "completamente",
+    "start": 287.08,
+    "end": 287.93,
+    "id": "w766"
+  },
+  {
+    "text": "vacía.",
+    "start": 288.04,
+    "end": 288.55,
+    "id": "w767"
+  },
+  {
+    "text": "Detalle",
+    "start": 288.85,
+    "end": 289.25,
+    "id": "w768"
+  },
+  {
+    "text": "número",
+    "start": 289.25,
+    "end": 289.79,
+    "id": "w769"
+  },
+  {
+    "text": "12.",
+    "start": 289.79,
+    "end": 290.62,
+    "id": "w770"
+  },
+  {
+    "text": "El",
+    "start": 290.86,
+    "end": 291.02,
+    "id": "w771"
+  },
+  {
+    "text": "barro.",
+    "start": 291.02,
+    "end": 292.62,
+    "id": "w772"
+  },
+  {
+    "text": "Si",
+    "start": 292.62,
+    "end": 292.86,
+    "id": "w773"
+  },
+  {
+    "text": "conduces",
+    "start": 292.86,
+    "end": 293.42,
+    "id": "w774"
+  },
+  {
+    "text": "por",
+    "start": 293.42,
+    "end": 293.65,
+    "id": "w775"
+  },
+  {
+    "text": "zonas",
+    "start": 293.66,
+    "end": 294.06,
+    "id": "w776"
+  },
+  {
+    "text": "con",
+    "start": 294.06,
+    "end": 294.3,
+    "id": "w777"
+  },
+  {
+    "text": "barro,",
+    "start": 294.3,
+    "end": 294.83,
+    "id": "w778"
+  },
+  {
+    "text": "el",
+    "start": 294.86,
+    "end": 295.02,
+    "id": "w779"
+  },
+  {
+    "text": "coche",
+    "start": 295.02,
+    "end": 295.42,
+    "id": "w780"
+  },
+  {
+    "text": "se",
+    "start": 295.42,
+    "end": 295.47,
+    "id": "w781"
+  },
+  {
+    "text": "ensucia.",
+    "start": 295.81,
+    "end": 296.42,
+    "id": "w782"
+  },
+  {
+    "text": "Yel",
+    "start": 296.65,
+    "end": 296.72,
+    "id": "w783"
+  },
+  {
+    "text": "sucio",
+    "start": 296.81,
+    "end": 297.05,
+    "id": "w784"
+  },
+  {
+    "text": "queda",
+    "start": 297.05,
+    "end": 297.33,
+    "id": "w785"
+  },
+  {
+    "text": "hasta",
+    "start": 297.45,
+    "end": 297.62,
+    "id": "w786"
+  },
+  {
+    "text": "que",
+    "start": 297.62,
+    "end": 297.79,
+    "id": "w787"
+  },
+  {
+    "text": "el",
+    "start": 297.79,
+    "end": 297.9,
+    "id": "w788"
+  },
+  {
+    "text": "coche",
+    "start": 297.9,
+    "end": 298.18,
+    "id": "w789"
+  },
+  {
+    "text": "está",
+    "start": 298.18,
+    "end": 298.4,
+    "id": "w790"
+  },
+  {
+    "text": "cubierto",
+    "start": 298.4,
+    "end": 298.85,
+    "id": "w791"
+  },
+  {
+    "text": "de",
+    "start": 298.85,
+    "end": 298.96,
+    "id": "w792"
+  },
+  {
+    "text": "tierra.",
+    "start": 298.96,
+    "end": 299.52,
+    "id": "w793"
+  },
+  {
+    "text": "Para",
+    "start": 299.76,
+    "end": 299.82,
+    "id": "w794"
+  },
+  {
+    "text": "limpiarlo,",
+    "start": 299.91,
+    "end": 300.72,
+    "id": "w795"
+  },
+  {
+    "text": "puedes",
+    "start": 300.72,
+    "end": 301.2,
+    "id": "w796"
+  },
+  {
+    "text": "ir",
+    "start": 301.2,
+    "end": 301.36,
+    "id": "w797"
+  },
+  {
+    "text": "a",
+    "start": 301.36,
+    "end": 301.44,
+    "id": "w798"
+  },
+  {
+    "text": "un",
+    "start": 301.44,
+    "end": 301.6,
+    "id": "w799"
+  },
+  {
+    "text": "lavadero.",
+    "start": 301.6,
+    "end": 302.37,
+    "id": "w800"
+  },
+  {
+    "text": "Pero",
+    "start": 302.75,
+    "end": 302.82,
+    "id": "w801"
+  },
+  {
+    "text": "los",
+    "start": 302.82,
+    "end": 303.05,
+    "id": "w802"
+  },
+  {
+    "text": "jugadores",
+    "start": 303.05,
+    "end": 303.74,
+    "id": "w803"
+  },
+  {
+    "text": "encontraron",
+    "start": 303.74,
+    "end": 304.58,
+    "id": "w804"
+  },
+  {
+    "text": "otra",
+    "start": 304.58,
+    "end": 304.79,
+    "id": "w805"
+  },
+  {
+    "text": "forma.",
+    "start": 304.9,
+    "end": 305.37,
+    "id": "w806"
+  },
+  {
+    "text": "Usar",
+    "start": 305.72,
+    "end": 305.81,
+    "id": "w807"
+  },
+  {
+    "text": "el",
+    "start": 305.81,
+    "end": 305.96,
+    "id": "w808"
+  },
+  {
+    "text": "cañón",
+    "start": 305.96,
+    "end": 306.32,
+    "id": "w809"
+  },
+  {
+    "text": "de",
+    "start": 306.32,
+    "end": 306.43,
+    "id": "w810"
+  },
+  {
+    "text": "agua",
+    "start": 306.55,
+    "end": 306.77,
+    "id": "w811"
+  },
+  {
+    "text": "de",
+    "start": 306.77,
+    "end": 306.92,
+    "id": "w812"
+  },
+  {
+    "text": "un",
+    "start": 306.92,
+    "end": 307.07,
+    "id": "w813"
+  },
+  {
+    "text": "camión",
+    "start": 307.07,
+    "end": 307.51,
+    "id": "w814"
+  },
+  {
+    "text": "de",
+    "start": 307.51,
+    "end": 307.66,
+    "id": "w815"
+  },
+  {
+    "text": "bomberos.",
+    "start": 307.66,
+    "end": 308.37,
+    "id": "w816"
+  },
+  {
+    "text": "El",
+    "start": 308.37,
+    "end": 308.76,
+    "id": "w817"
+  },
+  {
+    "text": "chorro",
+    "start": 308.76,
+    "end": 309.31,
+    "id": "w818"
+  },
+  {
+    "text": "quita",
+    "start": 309.31,
+    "end": 309.8,
+    "id": "w819"
+  },
+  {
+    "text": "casi",
+    "start": 309.8,
+    "end": 310.2,
+    "id": "w820"
+  },
+  {
+    "text": "todo",
+    "start": 310.2,
+    "end": 310.6,
+    "id": "w821"
+  },
+  {
+    "text": "el",
+    "start": 310.6,
+    "end": 310.79,
+    "id": "w822"
+  },
+  {
+    "text": "barro,",
+    "start": 310.9,
+    "end": 311.37,
+    "id": "w823"
+  },
+  {
+    "text": "aunque",
+    "start": 311.71,
+    "end": 311.91,
+    "id": "w824"
+  },
+  {
+    "text": "siempre",
+    "start": 311.91,
+    "end": 312.35,
+    "id": "w825"
+  },
+  {
+    "text": "queda",
+    "start": 312.35,
+    "end": 312.53,
+    "id": "w826"
+  },
+  {
+    "text": "un",
+    "start": 312.67,
+    "end": 312.81,
+    "id": "w827"
+  },
+  {
+    "text": "poco",
+    "start": 312.81,
+    "end": 313.07,
+    "id": "w828"
+  },
+  {
+    "text": "pegado",
+    "start": 313.07,
+    "end": 313.41,
+    "id": "w829"
+  },
+  {
+    "text": "a",
+    "start": 313.47,
+    "end": 313.5,
+    "id": "w830"
+  },
+  {
+    "text": "la",
+    "start": 313.51,
+    "end": 313.64,
+    "id": "w831"
+  },
+  {
+    "text": "carrocería.",
+    "start": 313.64,
+    "end": 314.45,
+    "id": "w832"
+  },
+  {
+    "text": "Detalle",
+    "start": 314.75,
+    "end": 315.15,
+    "id": "w833"
+  },
+  {
+    "text": "número",
+    "start": 315.15,
+    "end": 315.69,
+    "id": "w834"
+  },
+  {
+    "text": "13.",
+    "start": 315.69,
+    "end": 316.52,
+    "id": "w835"
+  },
+  {
+    "text": "Atascado",
+    "start": 316.72,
+    "end": 317.3,
+    "id": "w836"
+  },
+  {
+    "text": "en",
+    "start": 317.3,
+    "end": 317.43,
+    "id": "w837"
+  },
+  {
+    "text": "la",
+    "start": 317.55,
+    "end": 317.69,
+    "id": "w838"
+  },
+  {
+    "text": "arena.",
+    "start": 317.7,
+    "end": 318.52,
+    "id": "w839"
+  },
+  {
+    "text": "Si",
+    "start": 318.52,
+    "end": 318.75,
+    "id": "w840"
+  },
+  {
+    "text": "te",
+    "start": 318.75,
+    "end": 318.76,
+    "id": "w841"
+  },
+  {
+    "text": "quedas",
+    "start": 318.76,
+    "end": 319.12,
+    "id": "w842"
+  },
+  {
+    "text": "atascado",
+    "start": 319.12,
+    "end": 319.6,
+    "id": "w843"
+  },
+  {
+    "text": "con",
+    "start": 319.6,
+    "end": 319.78,
+    "id": "w844"
+  },
+  {
+    "text": "un",
+    "start": 319.78,
+    "end": 319.89,
+    "id": "w845"
+  },
+  {
+    "text": "coche",
+    "start": 319.9,
+    "end": 320.2,
+    "id": "w846"
+  },
+  {
+    "text": "en",
+    "start": 320.2,
+    "end": 320.32,
+    "id": "w847"
+  },
+  {
+    "text": "la",
+    "start": 320.32,
+    "end": 320.44,
+    "id": "w848"
+  },
+  {
+    "text": "arena",
+    "start": 320.44,
+    "end": 320.73,
+    "id": "w849"
+  },
+  {
+    "text": "de",
+    "start": 320.76,
+    "end": 320.79,
+    "id": "w850"
+  },
+  {
+    "text": "la",
+    "start": 320.9,
+    "end": 320.99,
+    "id": "w851"
+  },
+  {
+    "text": "playa,",
+    "start": 320.99,
+    "end": 321.37,
+    "id": "w852"
+  },
+  {
+    "text": "no",
+    "start": 321.37,
+    "end": 321.71,
+    "id": "w853"
+  },
+  {
+    "text": "hace",
+    "start": 321.71,
+    "end": 322,
+    "id": "w854"
+  },
+  {
+    "text": "falta",
+    "start": 322,
+    "end": 322.4,
+    "id": "w855"
+  },
+  {
+    "text": "abandonarlo.",
+    "start": 322.4,
+    "end": 323.52,
+    "id": "w856"
+  },
+  {
+    "text": "El",
+    "start": 323.52,
+    "end": 323.76,
+    "id": "w857"
+  },
+  {
+    "text": "personaje",
+    "start": 323.76,
+    "end": 324.42,
+    "id": "w858"
+  },
+  {
+    "text": "puede",
+    "start": 324.55,
+    "end": 324.96,
+    "id": "w859"
+  },
+  {
+    "text": "bajarse",
+    "start": 324.96,
+    "end": 325.59,
+    "id": "w860"
+  },
+  {
+    "text": "y",
+    "start": 325.59,
+    "end": 325.68,
+    "id": "w861"
+  },
+  {
+    "text": "empujarlo",
+    "start": 325.68,
+    "end": 326.37,
+    "id": "w862"
+  },
+  {
+    "text": "con",
+    "start": 326.43,
+    "end": 326.52,
+    "id": "w863"
+  },
+  {
+    "text": "sus",
+    "start": 326.52,
+    "end": 326.553,
+    "id": "w864"
+  },
+  {
+    "text": "propias",
+    "start": 326.553,
+    "end": 326.587,
+    "id": "w865"
+  },
+  {
+    "text": "manos.",
+    "start": 326.587,
+    "end": 326.62,
+    "id": "w866"
+  },
+  {
+    "text": "Yfunciona",
+    "start": 326.62,
+    "end": 327.33,
+    "id": "w867"
+  },
+  {
+    "text": "con",
+    "start": 327.45,
+    "end": 327.65,
+    "id": "w868"
+  },
+  {
+    "text": "cualquier",
+    "start": 327.65,
+    "end": 328.5,
+    "id": "w869"
+  },
+  {
+    "text": "vehículo",
+    "start": 328.5,
+    "end": 329.25,
+    "id": "w870"
+  },
+  {
+    "text": "que",
+    "start": 329.25,
+    "end": 329.27,
+    "id": "w871"
+  },
+  {
+    "text": "se",
+    "start": 329.61,
+    "end": 329.72,
+    "id": "w872"
+  },
+  {
+    "text": "quede",
+    "start": 329.72,
+    "end": 330.19,
+    "id": "w873"
+  },
+  {
+    "text": "atascado",
+    "start": 330.19,
+    "end": 330.94,
+    "id": "w874"
+  },
+  {
+    "text": "en",
+    "start": 330.94,
+    "end": 331.12,
+    "id": "w875"
+  },
+  {
+    "text": "la",
+    "start": 331.17,
+    "end": 331.31,
+    "id": "w876"
+  },
+  {
+    "text": "arena,",
+    "start": 331.37,
+    "end": 331.97,
+    "id": "w877"
+  },
+  {
+    "text": "así",
+    "start": 331.97,
+    "end": 332.2,
+    "id": "w878"
+  },
+  {
+    "text": "que",
+    "start": 332.3,
+    "end": 332.53,
+    "id": "w879"
+  },
+  {
+    "text": "es",
+    "start": 332.53,
+    "end": 332.72,
+    "id": "w880"
+  },
+  {
+    "text": "un",
+    "start": 332.72,
+    "end": 332.9,
+    "id": "w881"
+  },
+  {
+    "text": "truco",
+    "start": 332.91,
+    "end": 333.37,
+    "id": "w882"
+  },
+  {
+    "text": "muy",
+    "start": 333.37,
+    "end": 333.55,
+    "id": "w883"
+  },
+  {
+    "text": "útil.",
+    "start": 334.03,
+    "end": 334.37,
+    "id": "w884"
+  },
+  {
+    "text": "Detalle",
+    "start": 334.65,
+    "end": 335.05,
+    "id": "w885"
+  },
+  {
+    "text": "número",
+    "start": 335.05,
+    "end": 335.59,
+    "id": "w886"
+  },
+  {
+    "text": "14.",
+    "start": 335.59,
+    "end": 336.42,
+    "id": "w887"
+  },
+  {
+    "text": "El",
+    "start": 336.66,
+    "end": 336.82,
+    "id": "w888"
+  },
+  {
+    "text": "kayak.",
+    "start": 336.82,
+    "end": 338.42,
+    "id": "w889"
+  },
+  {
+    "text": "Cuando",
+    "start": 338.66,
+    "end": 338.72,
+    "id": "w890"
+  },
+  {
+    "text": "vas",
+    "start": 338.81,
+    "end": 338.96,
+    "id": "w891"
+  },
+  {
+    "text": "en",
+    "start": 338.96,
+    "end": 339.08,
+    "id": "w892"
+  },
+  {
+    "text": "kayak",
+    "start": 339.08,
+    "end": 339.33,
+    "id": "w893"
+  },
+  {
+    "text": "por",
+    "start": 339.45,
+    "end": 339.56,
+    "id": "w894"
+  },
+  {
+    "text": "una",
+    "start": 339.56,
+    "end": 339.74,
+    "id": "w895"
+  },
+  {
+    "text": "zona",
+    "start": 339.74,
+    "end": 339.98,
+    "id": "w896"
+  },
+  {
+    "text": "donde",
+    "start": 339.98,
+    "end": 340.28,
+    "id": "w897"
+  },
+  {
+    "text": "casi",
+    "start": 340.28,
+    "end": 340.52,
+    "id": "w898"
+  },
+  {
+    "text": "no",
+    "start": 340.52,
+    "end": 340.63,
+    "id": "w899"
+  },
+  {
+    "text": "hay",
+    "start": 340.66,
+    "end": 340.82,
+    "id": "w900"
+  },
+  {
+    "text": "agua,",
+    "start": 340.82,
+    "end": 341.16,
+    "id": "w901"
+  },
+  {
+    "text": "el",
+    "start": 341.16,
+    "end": 341.27,
+    "id": "w902"
+  },
+  {
+    "text": "personaje",
+    "start": 341.61,
+    "end": 341.83,
+    "id": "w903"
+  },
+  {
+    "text": "no",
+    "start": 341.89,
+    "end": 341.95,
+    "id": "w904"
+  },
+  {
+    "text": "rema.",
+    "start": 341.98,
+    "end": 342.4,
+    "id": "w905"
+  },
+  {
+    "text": "Se",
+    "start": 342.4,
+    "end": 342.66,
+    "id": "w906"
+  },
+  {
+    "text": "impulsa",
+    "start": 342.66,
+    "end": 343.05,
+    "id": "w907"
+  },
+  {
+    "text": "apoyando",
+    "start": 343.05,
+    "end": 343.64,
+    "id": "w908"
+  },
+  {
+    "text": "la",
+    "start": 343.64,
+    "end": 343.78,
+    "id": "w909"
+  },
+  {
+    "text": "mano",
+    "start": 343.78,
+    "end": 344.07,
+    "id": "w910"
+  },
+  {
+    "text": "contra",
+    "start": 344.07,
+    "end": 344.5,
+    "id": "w911"
+  },
+  {
+    "text": "el",
+    "start": 344.5,
+    "end": 344.63,
+    "id": "w912"
+  },
+  {
+    "text": "fondo",
+    "start": 344.66,
+    "end": 345,
+    "id": "w913"
+  },
+  {
+    "text": "para",
+    "start": 345,
+    "end": 345.26,
+    "id": "w914"
+  },
+  {
+    "text": "poder",
+    "start": 345.61,
+    "end": 345.65,
+    "id": "w915"
+  },
+  {
+    "text": "avanzar.",
+    "start": 345.65,
+    "end": 346.4,
+    "id": "w916"
+  },
+  {
+    "text": "Yen",
+    "start": 346.62,
+    "end": 346.63,
+    "id": "w917"
+  },
+  {
+    "text": "cuanto",
+    "start": 346.66,
+    "end": 347.05,
+    "id": "w918"
+  },
+  {
+    "text": "vuelve",
+    "start": 347.05,
+    "end": 347.46,
+    "id": "w919"
+  },
+  {
+    "text": "a",
+    "start": 347.47,
+    "end": 347.54,
+    "id": "w920"
+  },
+  {
+    "text": "haber",
+    "start": 347.54,
+    "end": 347.89,
+    "id": "w921"
+  },
+  {
+    "text": "suficiente",
+    "start": 347.89,
+    "end": 348.6,
+    "id": "w922"
+  },
+  {
+    "text": "profundidad,",
+    "start": 348.6,
+    "end": 349.49,
+    "id": "w923"
+  },
+  {
+    "text": "saca",
+    "start": 349.61,
+    "end": 349.79,
+    "id": "w924"
+  },
+  {
+    "text": "el",
+    "start": 349.79,
+    "end": 349.93,
+    "id": "w925"
+  },
+  {
+    "text": "remo",
+    "start": 349.93,
+    "end": 350.21,
+    "id": "w926"
+  },
+  {
+    "text": "y",
+    "start": 350.21,
+    "end": 350.26,
+    "id": "w927"
+  },
+  {
+    "text": "empieza",
+    "start": 350.28,
+    "end": 350.77,
+    "id": "w928"
+  },
+  {
+    "text": "a",
+    "start": 350.77,
+    "end": 350.79,
+    "id": "w929"
+  },
+  {
+    "text": "remar",
+    "start": 350.88,
+    "end": 351.17,
+    "id": "w930"
+  },
+  {
+    "text": "con",
+    "start": 351.19,
+    "end": 351.39,
+    "id": "w931"
+  },
+  {
+    "text": "normalidad.",
+    "start": 351.4,
+    "end": 352.35,
+    "id": "w932"
+  },
+  {
+    "text": "Detalle",
+    "start": 352.65,
+    "end": 353.05,
+    "id": "w933"
+  },
+  {
+    "text": "número",
+    "start": 353.05,
+    "end": 353.59,
+    "id": "w934"
+  },
+  {
+    "text": "15.",
+    "start": 353.59,
+    "end": 354.42,
+    "id": "w935"
+  },
+  {
+    "text": "El",
+    "start": 354.42,
+    "end": 354.66,
+    "id": "w936"
+  },
+  {
+    "text": "camión",
+    "start": 354.66,
+    "end": 355.25,
+    "id": "w937"
+  },
+  {
+    "text": "volquete.",
+    "start": 355.25,
+    "end": 356.42,
+    "id": "w938"
+  },
+  {
+    "text": "En",
+    "start": 356.55,
+    "end": 356.59,
+    "id": "w939"
+  },
+  {
+    "text": "GTA",
+    "start": 356.59,
+    "end": 356.85,
+    "id": "w940"
+  },
+  {
+    "text": "VI",
+    "start": 356.85,
+    "end": 357.02,
+    "id": "w941"
+  },
+  {
+    "text": "hay",
+    "start": 357.02,
+    "end": 357.24,
+    "id": "w942"
+  },
+  {
+    "text": "un",
+    "start": 357.35,
+    "end": 357.45,
+    "id": "w943"
+  },
+  {
+    "text": "camión",
+    "start": 357.45,
+    "end": 357.97,
+    "id": "w944"
+  },
+  {
+    "text": "de",
+    "start": 357.97,
+    "end": 358.14,
+    "id": "w945"
+  },
+  {
+    "text": "rocas",
+    "start": 358.14,
+    "end": 358.57,
+    "id": "w946"
+  },
+  {
+    "text": "que",
+    "start": 358.57,
+    "end": 358.83,
+    "id": "w947"
+  },
+  {
+    "text": "puedes",
+    "start": 358.83,
+    "end": 359.16,
+    "id": "w948"
+  },
+  {
+    "text": "conducir",
+    "start": 359.51,
+    "end": 360.04,
+    "id": "w949"
+  },
+  {
+    "text": "y",
+    "start": 360.04,
+    "end": 360.12,
+    "id": "w950"
+  },
+  {
+    "text": "su",
+    "start": 360.12,
+    "end": 360.28,
+    "id": "w951"
+  },
+  {
+    "text": "caja",
+    "start": 360.28,
+    "end": 360.63,
+    "id": "w952"
+  },
+  {
+    "text": "se",
+    "start": 360.63,
+    "end": 360.8,
+    "id": "w953"
+  },
+  {
+    "text": "puede",
+    "start": 360.8,
+    "end": 361.21,
+    "id": "w954"
+  },
+  {
+    "text": "levantar.",
+    "start": 361.27,
+    "end": 362.25,
+    "id": "w955"
+  },
+  {
+    "text": "Cuando",
+    "start": 362.56,
+    "end": 362.74,
+    "id": "w956"
+  },
+  {
+    "text": "la",
+    "start": 362.74,
+    "end": 362.88,
+    "id": "w957"
+  },
+  {
+    "text": "levantas,",
+    "start": 362.88,
+    "end": 363.58,
+    "id": "w958"
+  },
+  {
+    "text": "las",
+    "start": 363.58,
+    "end": 363.79,
+    "id": "w959"
+  },
+  {
+    "text": "rocas",
+    "start": 363.79,
+    "end": 364.14,
+    "id": "w960"
+  },
+  {
+    "text": "resbalan",
+    "start": 364.14,
+    "end": 364.59,
+    "id": "w961"
+  },
+  {
+    "text": "y",
+    "start": 364.7,
+    "end": 364.77,
+    "id": "w962"
+  },
+  {
+    "text": "caen",
+    "start": 364.77,
+    "end": 365.04,
+    "id": "w963"
+  },
+  {
+    "text": "donde",
+    "start": 365.04,
+    "end": 365.17,
+    "id": "w964"
+  },
+  {
+    "text": "tú",
+    "start": 365.51,
+    "end": 365.54,
+    "id": "w965"
+  },
+  {
+    "text": "quieras.",
+    "start": 365.54,
+    "end": 366.3,
+    "id": "w966"
+  },
+  {
+    "text": "Ycada",
+    "start": 366.52,
+    "end": 366.74,
+    "id": "w967"
+  },
+  {
+    "text": "roca",
+    "start": 366.74,
+    "end": 367.08,
+    "id": "w968"
+  },
+  {
+    "text": "rueda",
+    "start": 367.08,
+    "end": 367.49,
+    "id": "w969"
+  },
+  {
+    "text": "y",
+    "start": 367.5,
+    "end": 367.58,
+    "id": "w970"
+  },
+  {
+    "text": "rebota",
+    "start": 367.58,
+    "end": 368.08,
+    "id": "w971"
+  },
+  {
+    "text": "por",
+    "start": 368.08,
+    "end": 368.33,
+    "id": "w972"
+  },
+  {
+    "text": "su",
+    "start": 368.33,
+    "end": 368.5,
+    "id": "w973"
+  },
+  {
+    "text": "cuenta.",
+    "start": 368.5,
+    "end": 369.17,
+    "id": "w974"
+  },
+  {
+    "text": "Los",
+    "start": 369.17,
+    "end": 369.56,
+    "id": "w975"
+  },
+  {
+    "text": "jugadores",
+    "start": 369.56,
+    "end": 370.12,
+    "id": "w976"
+  },
+  {
+    "text": "incluso",
+    "start": 370.12,
+    "end": 370.59,
+    "id": "w977"
+  },
+  {
+    "text": "combinan",
+    "start": 370.59,
+    "end": 371.12,
+    "id": "w978"
+  },
+  {
+    "text": "varias",
+    "start": 371.12,
+    "end": 371.52,
+    "id": "w979"
+  },
+  {
+    "text": "máquinas.",
+    "start": 371.52,
+    "end": 372.17,
+    "id": "w980"
+  },
+  {
+    "text": "Una",
+    "start": 372.17,
+    "end": 372.56,
+    "id": "w981"
+  },
+  {
+    "text": "excavadora",
+    "start": 372.56,
+    "end": 373.2,
+    "id": "w982"
+  },
+  {
+    "text": "para",
+    "start": 373.35,
+    "end": 373.55,
+    "id": "w983"
+  },
+  {
+    "text": "cargar",
+    "start": 373.55,
+    "end": 373.99,
+    "id": "w984"
+  },
+  {
+    "text": "las",
+    "start": 373.99,
+    "end": 374.21,
+    "id": "w985"
+  },
+  {
+    "text": "piedras",
+    "start": 374.21,
+    "end": 374.72,
+    "id": "w986"
+  },
+  {
+    "text": "y",
+    "start": 374.72,
+    "end": 374.79,
+    "id": "w987"
+  },
+  {
+    "text": "el",
+    "start": 374.79,
+    "end": 374.93,
+    "id": "w988"
+  },
+  {
+    "text": "camión",
+    "start": 374.93,
+    "end": 375.18,
+    "id": "w989"
+  },
+  {
+    "text": "para",
+    "start": 375.51,
+    "end": 375.66,
+    "id": "w990"
+  },
+  {
+    "text": "llevarlas",
+    "start": 375.66,
+    "end": 376.3,
+    "id": "w991"
+  },
+  {
+    "text": "a",
+    "start": 376.3,
+    "end": 376.35,
+    "id": "w992"
+  },
+  {
+    "text": "otro",
+    "start": 376.47,
+    "end": 376.67,
+    "id": "w993"
+  },
+  {
+    "text": "sitio.",
+    "start": 376.67,
+    "end": 377.32,
+    "id": "w994"
+  },
+  {
+    "text": "Es",
+    "start": 377.32,
+    "end": 377.56,
+    "id": "w995"
+  },
+  {
+    "text": "prácticamente",
+    "start": 377.56,
+    "end": 378.69,
+    "id": "w996"
+  },
+  {
+    "text": "un",
+    "start": 378.69,
+    "end": 378.87,
+    "id": "w997"
+  },
+  {
+    "text": "simulador",
+    "start": 378.87,
+    "end": 379.59,
+    "id": "w998"
+  },
+  {
+    "text": "de",
+    "start": 379.7,
+    "end": 379.86,
+    "id": "w999"
+  },
+  {
+    "text": "construcción",
+    "start": 379.86,
+    "end": 380.96,
+    "id": "w1000"
+  },
+  {
+    "text": "dentro",
+    "start": 380.96,
+    "end": 381.51,
+    "id": "w1001"
+  },
+  {
+    "text": "de",
+    "start": 381.51,
+    "end": 381.69,
+    "id": "w1002"
+  },
+  {
+    "text": "GTA.",
+    "start": 381.69,
+    "end": 382.32,
+    "id": "w1003"
+  },
+  {
+    "text": "Detalle",
+    "start": 382.55,
+    "end": 382.95,
+    "id": "w1004"
+  },
+  {
+    "text": "número",
+    "start": 382.95,
+    "end": 383.49,
+    "id": "w1005"
+  },
+  {
+    "text": "16.",
+    "start": 383.49,
+    "end": 384.32,
+    "id": "w1006"
+  },
+  {
+    "text": "Las",
+    "start": 384.56,
+    "end": 384.72,
+    "id": "w1007"
+  },
+  {
+    "text": "estrellas.",
+    "start": 384.72,
+    "end": 386.32,
+    "id": "w1008"
+  },
+  {
+    "text": "De",
+    "start": 386.45,
+    "end": 386.47,
+    "id": "w1009"
+  },
+  {
+    "text": "noche",
+    "start": 386.47,
+    "end": 386.86,
+    "id": "w1010"
+  },
+  {
+    "text": "en",
+    "start": 386.86,
+    "end": 387.01,
+    "id": "w1011"
+  },
+  {
+    "text": "la",
+    "start": 387.01,
+    "end": 387.14,
+    "id": "w1012"
+  },
+  {
+    "text": "ciudad",
+    "start": 387.25,
+    "end": 387.62,
+    "id": "w1013"
+  },
+  {
+    "text": "casi",
+    "start": 387.63,
+    "end": 387.94,
+    "id": "w1014"
+  },
+  {
+    "text": "no",
+    "start": 387.94,
+    "end": 388.09,
+    "id": "w1015"
+  },
+  {
+    "text": "se",
+    "start": 388.09,
+    "end": 388.23,
+    "id": "w1016"
+  },
+  {
+    "text": "ven",
+    "start": 388.23,
+    "end": 388.47,
+    "id": "w1017"
+  },
+  {
+    "text": "estrellas",
+    "start": 388.47,
+    "end": 389.07,
+    "id": "w1018"
+  },
+  {
+    "text": "en",
+    "start": 389.16,
+    "end": 389.27,
+    "id": "w1019"
+  },
+  {
+    "text": "el",
+    "start": 389.41,
+    "end": 389.46,
+    "id": "w1020"
+  },
+  {
+    "text": "cielo.",
+    "start": 389.46,
+    "end": 390.2,
+    "id": "w1021"
+  },
+  {
+    "text": "Pero",
+    "start": 390.45,
+    "end": 390.5,
+    "id": "w1022"
+  },
+  {
+    "text": "si",
+    "start": 390.5,
+    "end": 390.64,
+    "id": "w1023"
+  },
+  {
+    "text": "te",
+    "start": 390.64,
+    "end": 390.78,
+    "id": "w1024"
+  },
+  {
+    "text": "alejas",
+    "start": 390.78,
+    "end": 391.13,
+    "id": "w1025"
+  },
+  {
+    "text": "a",
+    "start": 391.25,
+    "end": 391.26,
+    "id": "w1026"
+  },
+  {
+    "text": "las",
+    "start": 391.27,
+    "end": 391.48,
+    "id": "w1027"
+  },
+  {
+    "text": "zonas",
+    "start": 391.48,
+    "end": 391.79,
+    "id": "w1028"
+  },
+  {
+    "text": "de",
+    "start": 391.86,
+    "end": 391.97,
+    "id": "w1029"
+  },
+  {
+    "text": "bosque",
+    "start": 391.97,
+    "end": 392.39,
+    "id": "w1030"
+  },
+  {
+    "text": "y",
+    "start": 392.39,
+    "end": 392.43,
+    "id": "w1031"
+  },
+  {
+    "text": "de",
+    "start": 392.46,
+    "end": 392.49,
+    "id": "w1032"
+  },
+  {
+    "text": "montaña,",
+    "start": 392.6,
+    "end": 393.23,
+    "id": "w1033"
+  },
+  {
+    "text": "el",
+    "start": 393.23,
+    "end": 393.41,
+    "id": "w1034"
+  },
+  {
+    "text": "cielo",
+    "start": 393.41,
+    "end": 393.72,
+    "id": "w1035"
+  },
+  {
+    "text": "se",
+    "start": 393.72,
+    "end": 393.86,
+    "id": "w1036"
+  },
+  {
+    "text": "llena",
+    "start": 393.86,
+    "end": 394.2,
+    "id": "w1037"
+  },
+  {
+    "text": "de",
+    "start": 394.2,
+    "end": 394.25,
+    "id": "w1038"
+  },
+  {
+    "text": "estrellas.",
+    "start": 394.37,
+    "end": 395.22,
+    "id": "w1039"
+  },
+  {
+    "text": "Es",
+    "start": 395.22,
+    "end": 395.45,
+    "id": "w1040"
+  },
+  {
+    "text": "por",
+    "start": 395.45,
+    "end": 395.52,
+    "id": "w1041"
+  },
+  {
+    "text": "la",
+    "start": 395.61,
+    "end": 395.65,
+    "id": "w1042"
+  },
+  {
+    "text": "contaminación",
+    "start": 395.65,
+    "end": 396.48,
+    "id": "w1043"
+  },
+  {
+    "text": "lumínica.",
+    "start": 396.48,
+    "end": 397.22,
+    "id": "w1044"
+  },
+  {
+    "text": "Igual",
+    "start": 397.42,
+    "end": 397.52,
+    "id": "w1045"
+  },
+  {
+    "text": "que",
+    "start": 397.61,
+    "end": 397.83,
+    "id": "w1046"
+  },
+  {
+    "text": "en",
+    "start": 397.83,
+    "end": 397.98,
+    "id": "w1047"
+  },
+  {
+    "text": "la",
+    "start": 397.98,
+    "end": 398.13,
+    "id": "w1048"
+  },
+  {
+    "text": "vida",
+    "start": 398.25,
+    "end": 398.44,
+    "id": "w1049"
+  },
+  {
+    "text": "real,",
+    "start": 398.44,
+    "end": 398.9,
+    "id": "w1050"
+  },
+  {
+    "text": "las",
+    "start": 398.9,
+    "end": 399.13,
+    "id": "w1051"
+  },
+  {
+    "text": "luces",
+    "start": 399.13,
+    "end": 399.49,
+    "id": "w1052"
+  },
+  {
+    "text": "de",
+    "start": 399.6,
+    "end": 399.66,
+    "id": "w1053"
+  },
+  {
+    "text": "la",
+    "start": 399.66,
+    "end": 399.81,
+    "id": "w1054"
+  },
+  {
+    "text": "ciudad",
+    "start": 399.81,
+    "end": 400.07,
+    "id": "w1055"
+  },
+  {
+    "text": "tapan",
+    "start": 400.35,
+    "end": 400.64,
+    "id": "w1056"
+  },
+  {
+    "text": "el",
+    "start": 400.69,
+    "end": 400.81,
+    "id": "w1057"
+  },
+  {
+    "text": "cielo",
+    "start": 400.81,
+    "end": 401.19,
+    "id": "w1058"
+  },
+  {
+    "text": "nocturno.",
+    "start": 401.19,
+    "end": 402.22,
+    "id": "w1059"
+  },
+  {
+    "text": "Detalle",
+    "start": 402.45,
+    "end": 402.85,
+    "id": "w1060"
+  },
+  {
+    "text": "número",
+    "start": 402.85,
+    "end": 403.39,
+    "id": "w1061"
+  },
+  {
+    "text": "17.",
+    "start": 403.39,
+    "end": 404.22,
+    "id": "w1062"
+  },
+  {
+    "text": "Las",
+    "start": 404.45,
+    "end": 404.5,
+    "id": "w1063"
+  },
+  {
+    "text": "puertas",
+    "start": 404.5,
+    "end": 405.1,
+    "id": "w1064"
+  },
+  {
+    "text": "del",
+    "start": 405.25,
+    "end": 405.44,
+    "id": "w1065"
+  },
+  {
+    "text": "coche.",
+    "start": 405.44,
+    "end": 406.22,
+    "id": "w1066"
+  },
+  {
+    "text": "Si",
+    "start": 406.22,
+    "end": 406.46,
+    "id": "w1067"
+  },
+  {
+    "text": "aparcas",
+    "start": 406.46,
+    "end": 406.87,
+    "id": "w1068"
+  },
+  {
+    "text": "demasiado",
+    "start": 406.87,
+    "end": 407.53,
+    "id": "w1069"
+  },
+  {
+    "text": "cerca",
+    "start": 407.53,
+    "end": 407.89,
+    "id": "w1070"
+  },
+  {
+    "text": "de",
+    "start": 407.89,
+    "end": 408.03,
+    "id": "w1071"
+  },
+  {
+    "text": "otro",
+    "start": 408.03,
+    "end": 408.32,
+    "id": "w1072"
+  },
+  {
+    "text": "coche,",
+    "start": 408.32,
+    "end": 408.82,
+    "id": "w1073"
+  },
+  {
+    "text": "la",
+    "start": 408.82,
+    "end": 408.96,
+    "id": "w1074"
+  },
+  {
+    "text": "puerta",
+    "start": 408.96,
+    "end": 409.07,
+    "id": "w1075"
+  },
+  {
+    "text": "no",
+    "start": 409.41,
+    "end": 409.54,
+    "id": "w1076"
+  },
+  {
+    "text": "se",
+    "start": 409.54,
+    "end": 409.62,
+    "id": "w1077"
+  },
+  {
+    "text": "puede",
+    "start": 409.69,
+    "end": 410.04,
+    "id": "w1078"
+  },
+  {
+    "text": "abrir",
+    "start": 410.04,
+    "end": 410.4,
+    "id": "w1079"
+  },
+  {
+    "text": "del",
+    "start": 410.4,
+    "end": 410.59,
+    "id": "w1080"
+  },
+  {
+    "text": "todo.",
+    "start": 410.68,
+    "end": 411.22,
+    "id": "w1081"
+  },
+  {
+    "text": "Así",
+    "start": 411.45,
+    "end": 411.47,
+    "id": "w1082"
+  },
+  {
+    "text": "que",
+    "start": 411.47,
+    "end": 411.72,
+    "id": "w1083"
+  },
+  {
+    "text": "el",
+    "start": 411.72,
+    "end": 411.88,
+    "id": "w1084"
+  },
+  {
+    "text": "personaje",
+    "start": 411.88,
+    "end": 412.62,
+    "id": "w1085"
+  },
+  {
+    "text": "la",
+    "start": 412.62,
+    "end": 412.78,
+    "id": "w1086"
+  },
+  {
+    "text": "abre",
+    "start": 412.78,
+    "end": 413.11,
+    "id": "w1087"
+  },
+  {
+    "text": "solo",
+    "start": 413.11,
+    "end": 413.43,
+    "id": "w1088"
+  },
+  {
+    "text": "un",
+    "start": 413.46,
+    "end": 413.49,
+    "id": "w1089"
+  },
+  {
+    "text": "poco.",
+    "start": 413.6,
+    "end": 414.07,
+    "id": "w1090"
+  },
+  {
+    "text": "Se",
+    "start": 414.07,
+    "end": 414.56,
+    "id": "w1091"
+  },
+  {
+    "text": "abre",
+    "start": 414.56,
+    "end": 414.62,
+    "id": "w1092"
+  },
+  {
+    "text": "por",
+    "start": 414.71,
+    "end": 414.89,
+    "id": "w1093"
+  },
+  {
+    "text": "el",
+    "start": 414.91,
+    "end": 415.05,
+    "id": "w1094"
+  },
+  {
+    "text": "hueco",
+    "start": 415.05,
+    "end": 415.43,
+    "id": "w1095"
+  },
+  {
+    "text": "con",
+    "start": 415.43,
+    "end": 415.66,
+    "id": "w1096"
+  },
+  {
+    "text": "cuidado",
+    "start": 415.66,
+    "end": 416.2,
+    "id": "w1097"
+  },
+  {
+    "text": "para",
+    "start": 416.2,
+    "end": 416.5,
+    "id": "w1098"
+  },
+  {
+    "text": "no",
+    "start": 416.5,
+    "end": 416.59,
+    "id": "w1099"
+  },
+  {
+    "text": "golpear",
+    "start": 416.7,
+    "end": 417.17,
+    "id": "w1100"
+  },
+  {
+    "text": "al",
+    "start": 417.17,
+    "end": 417.18,
+    "id": "w1101"
+  },
+  {
+    "text": "otro",
+    "start": 417.51,
+    "end": 417.63,
+    "id": "w1102"
+  },
+  {
+    "text": "coche.",
+    "start": 417.63,
+    "end": 418.3,
+    "id": "w1103"
+  },
+  {
+    "text": "Ypara",
+    "start": 418.52,
+    "end": 418.72,
+    "id": "w1104"
+  },
+  {
+    "text": "entrar",
+    "start": 418.72,
+    "end": 419.19,
+    "id": "w1105"
+  },
+  {
+    "text": "hace",
+    "start": 419.19,
+    "end": 419.51,
+    "id": "w1106"
+  },
+  {
+    "text": "lo",
+    "start": 419.51,
+    "end": 419.67,
+    "id": "w1107"
+  },
+  {
+    "text": "mismo.",
+    "start": 419.67,
+    "end": 420.32,
+    "id": "w1108"
+  },
+  {
+    "text": "Abre",
+    "start": 420.52,
+    "end": 420.61,
+    "id": "w1109"
+  },
+  {
+    "text": "lo",
+    "start": 420.61,
+    "end": 420.75,
+    "id": "w1110"
+  },
+  {
+    "text": "justo",
+    "start": 420.75,
+    "end": 421.12,
+    "id": "w1111"
+  },
+  {
+    "text": "y",
+    "start": 421.12,
+    "end": 421.19,
+    "id": "w1112"
+  },
+  {
+    "text": "se",
+    "start": 421.19,
+    "end": 421.23,
+    "id": "w1113"
+  },
+  {
+    "text": "mete",
+    "start": 421.35,
+    "end": 421.62,
+    "id": "w1114"
+  },
+  {
+    "text": "de",
+    "start": 421.62,
+    "end": 421.76,
+    "id": "w1115"
+  },
+  {
+    "text": "lado.",
+    "start": 421.76,
+    "end": 422.32,
+    "id": "w1116"
+  },
+  {
+    "text": "Eso",
+    "start": 422.32,
+    "end": 422.56,
+    "id": "w1117"
+  },
+  {
+    "text": "sí,",
+    "start": 422.56,
+    "end": 422.81,
+    "id": "w1118"
+  },
+  {
+    "text": "si",
+    "start": 422.81,
+    "end": 422.95,
+    "id": "w1119"
+  },
+  {
+    "text": "el",
+    "start": 422.95,
+    "end": 423.09,
+    "id": "w1120"
+  },
+  {
+    "text": "hueco",
+    "start": 423.09,
+    "end": 423.44,
+    "id": "w1121"
+  },
+  {
+    "text": "es",
+    "start": 423.44,
+    "end": 423.58,
+    "id": "w1122"
+  },
+  {
+    "text": "todavía",
+    "start": 423.58,
+    "end": 424.07,
+    "id": "w1123"
+  },
+  {
+    "text": "más",
+    "start": 424.07,
+    "end": 424.27,
+    "id": "w1124"
+  },
+  {
+    "text": "pequeño,",
+    "start": 424.27,
+    "end": 424.91,
+    "id": "w1125"
+  },
+  {
+    "text": "el",
+    "start": 424.91,
+    "end": 425.04,
+    "id": "w1126"
+  },
+  {
+    "text": "juego",
+    "start": 425.04,
+    "end": 425.17,
+    "id": "w1127"
+  },
+  {
+    "text": "hace",
+    "start": 425.51,
+    "end": 425.68,
+    "id": "w1128"
+  },
+  {
+    "text": "trampa.",
+    "start": 425.68,
+    "end": 426.3,
+    "id": "w1129"
+  },
+  {
+    "text": "El",
+    "start": 426.3,
+    "end": 426.56,
+    "id": "w1130"
+  },
+  {
+    "text": "personaje",
+    "start": 426.56,
+    "end": 427.04,
+    "id": "w1131"
+  },
+  {
+    "text": "aparece",
+    "start": 427.04,
+    "end": 427.49,
+    "id": "w1132"
+  },
+  {
+    "text": "fuera",
+    "start": 427.5,
+    "end": 427.83,
+    "id": "w1133"
+  },
+  {
+    "text": "del",
+    "start": 427.83,
+    "end": 428.03,
+    "id": "w1134"
+  },
+  {
+    "text": "coche,",
+    "start": 428.03,
+    "end": 428.48,
+    "id": "w1135"
+  },
+  {
+    "text": "como",
+    "start": 428.48,
+    "end": 428.74,
+    "id": "w1136"
+  },
+  {
+    "text": "si",
+    "start": 428.74,
+    "end": 428.87,
+    "id": "w1137"
+  },
+  {
+    "text": "se",
+    "start": 428.87,
+    "end": 429,
+    "id": "w1138"
+  },
+  {
+    "text": "teletransportara.",
+    "start": 429,
+    "end": 430.3,
+    "id": "w1139"
+  },
+  {
+    "text": "Detalle",
+    "start": 430.55,
+    "end": 430.95,
+    "id": "w1140"
+  },
+  {
+    "text": "número",
+    "start": 430.95,
+    "end": 431.49,
+    "id": "w1141"
+  },
+  {
+    "text": "18.",
+    "start": 431.49,
+    "end": 432.32,
+    "id": "w1142"
+  },
+  {
+    "text": "El",
+    "start": 432.32,
+    "end": 432.56,
+    "id": "w1143"
+  },
+  {
+    "text": "móvil",
+    "start": 432.56,
+    "end": 433.05,
+    "id": "w1144"
+  },
+  {
+    "text": "al",
+    "start": 433.05,
+    "end": 433.24,
+    "id": "w1145"
+  },
+  {
+    "text": "volante.",
+    "start": 433.35,
+    "end": 434.32,
+    "id": "w1146"
+  },
+  {
+    "text": "Si",
+    "start": 434.32,
+    "end": 434.56,
+    "id": "w1147"
+  },
+  {
+    "text": "sacas",
+    "start": 434.56,
+    "end": 434.85,
+    "id": "w1148"
+  },
+  {
+    "text": "el",
+    "start": 434.85,
+    "end": 434.98,
+    "id": "w1149"
+  },
+  {
+    "text": "teléfono",
+    "start": 435,
+    "end": 435.61,
+    "id": "w1150"
+  },
+  {
+    "text": "mientras",
+    "start": 435.61,
+    "end": 436.23,
+    "id": "w1151"
+  },
+  {
+    "text": "conduces,",
+    "start": 436.23,
+    "end": 437,
+    "id": "w1152"
+  },
+  {
+    "text": "todo",
+    "start": 437,
+    "end": 437.17,
+    "id": "w1153"
+  },
+  {
+    "text": "el",
+    "start": 437.17,
+    "end": 437.51,
+    "id": "w1154"
+  },
+  {
+    "text": "fondo",
+    "start": 437.51,
+    "end": 437.85,
+    "id": "w1155"
+  },
+  {
+    "text": "se",
+    "start": 437.85,
+    "end": 437.99,
+    "id": "w1156"
+  },
+  {
+    "text": "vuelve",
+    "start": 438.01,
+    "end": 438.35,
+    "id": "w1157"
+  },
+  {
+    "text": "borroso.",
+    "start": 438.47,
+    "end": 439.32,
+    "id": "w1158"
+  },
+  {
+    "text": "Es",
+    "start": 439.32,
+    "end": 439.56,
+    "id": "w1159"
+  },
+  {
+    "text": "como",
+    "start": 439.56,
+    "end": 439.89,
+    "id": "w1160"
+  },
+  {
+    "text": "en",
+    "start": 439.89,
+    "end": 440.08,
+    "id": "w1161"
+  },
+  {
+    "text": "la",
+    "start": 440.08,
+    "end": 440.23,
+    "id": "w1162"
+  },
+  {
+    "text": "vida",
+    "start": 440.35,
+    "end": 440.65,
+    "id": "w1163"
+  },
+  {
+    "text": "real.",
+    "start": 440.65,
+    "end": 441.32,
+    "id": "w1164"
+  },
+  {
+    "text": "Tus",
+    "start": 441.55,
+    "end": 441.61,
+    "id": "w1165"
+  },
+  {
+    "text": "ojos",
+    "start": 441.61,
+    "end": 441.99,
+    "id": "w1166"
+  },
+  {
+    "text": "se",
+    "start": 441.99,
+    "end": 442.18,
+    "id": "w1167"
+  },
+  {
+    "text": "centran",
+    "start": 442.18,
+    "end": 442.84,
+    "id": "w1168"
+  },
+  {
+    "text": "en",
+    "start": 442.84,
+    "end": 443.03,
+    "id": "w1169"
+  },
+  {
+    "text": "la",
+    "start": 443.03,
+    "end": 443.22,
+    "id": "w1170"
+  },
+  {
+    "text": "pantalla.",
+    "start": 443.22,
+    "end": 444.17,
+    "id": "w1171"
+  },
+  {
+    "text": "No",
+    "start": 444.17,
+    "end": 444.46,
+    "id": "w1172"
+  },
+  {
+    "text": "puedes",
+    "start": 444.46,
+    "end": 444.84,
+    "id": "w1173"
+  },
+  {
+    "text": "ver",
+    "start": 444.84,
+    "end": 445.03,
+    "id": "w1174"
+  },
+  {
+    "text": "bien",
+    "start": 445.03,
+    "end": 445.29,
+    "id": "w1175"
+  },
+  {
+    "text": "la",
+    "start": 445.29,
+    "end": 445.42,
+    "id": "w1176"
+  },
+  {
+    "text": "carretera.",
+    "start": 445.42,
+    "end": 446.22,
+    "id": "w1177"
+  },
+  {
+    "text": "Ysegún",
+    "start": 446.42,
+    "end": 446.52,
+    "id": "w1178"
+  },
+  {
+    "text": "los",
+    "start": 446.61,
+    "end": 446.78,
+    "id": "w1179"
+  },
+  {
+    "text": "jugadores,",
+    "start": 446.79,
+    "end": 447.48,
+    "id": "w1180"
+  },
+  {
+    "text": "el",
+    "start": 447.48,
+    "end": 447.61,
+    "id": "w1181"
+  },
+  {
+    "text": "coche",
+    "start": 447.61,
+    "end": 447.93,
+    "id": "w1182"
+  },
+  {
+    "text": "también",
+    "start": 447.93,
+    "end": 448.38,
+    "id": "w1183"
+  },
+  {
+    "text": "cuesta",
+    "start": 448.38,
+    "end": 448.76,
+    "id": "w1184"
+  },
+  {
+    "text": "más",
+    "start": 448.76,
+    "end": 448.94,
+    "id": "w1185"
+  },
+  {
+    "text": "de",
+    "start": 448.94,
+    "end": 449.07,
+    "id": "w1186"
+  },
+  {
+    "text": "controlar",
+    "start": 449.41,
+    "end": 449.64,
+    "id": "w1187"
+  },
+  {
+    "text": "mientras",
+    "start": 449.69,
+    "end": 450.17,
+    "id": "w1188"
+  },
+  {
+    "text": "miras",
+    "start": 450.17,
+    "end": 450.48,
+    "id": "w1189"
+  },
+  {
+    "text": "el",
+    "start": 450.48,
+    "end": 450.59,
+    "id": "w1190"
+  },
+  {
+    "text": "móvil.",
+    "start": 450.68,
+    "end": 451.22,
+    "id": "w1191"
+  },
+  {
+    "text": "Una",
+    "start": 451.22,
+    "end": 451.46,
+    "id": "w1192"
+  },
+  {
+    "text": "forma",
+    "start": 451.46,
+    "end": 451.78,
+    "id": "w1193"
+  },
+  {
+    "text": "muy",
+    "start": 451.78,
+    "end": 451.99,
+    "id": "w1194"
+  },
+  {
+    "text": "inteligente",
+    "start": 451.99,
+    "end": 452.76,
+    "id": "w1195"
+  },
+  {
+    "text": "de",
+    "start": 452.76,
+    "end": 452.9,
+    "id": "w1196"
+  },
+  {
+    "text": "recordarte",
+    "start": 452.9,
+    "end": 453.49,
+    "id": "w1197"
+  },
+  {
+    "text": "que",
+    "start": 453.6,
+    "end": 453.81,
+    "id": "w1198"
+  },
+  {
+    "text": "el",
+    "start": 453.81,
+    "end": 453.94,
+    "id": "w1199"
+  },
+  {
+    "text": "teléfono",
+    "start": 453.94,
+    "end": 454.51,
+    "id": "w1200"
+  },
+  {
+    "text": "y",
+    "start": 454.51,
+    "end": 454.58,
+    "id": "w1201"
+  },
+  {
+    "text": "el",
+    "start": 454.58,
+    "end": 454.72,
+    "id": "w1202"
+  },
+  {
+    "text": "volante",
+    "start": 454.72,
+    "end": 455.2,
+    "id": "w1203"
+  },
+  {
+    "text": "no",
+    "start": 455.2,
+    "end": 455.25,
+    "id": "w1204"
+  },
+  {
+    "text": "se",
+    "start": 455.37,
+    "end": 455.49,
+    "id": "w1205"
+  },
+  {
+    "text": "mezclan.",
+    "start": 455.49,
+    "end": 456.22,
+    "id": "w1206"
+  },
+  {
+    "text": "Yel",
+    "start": 456.42,
+    "end": 456.47,
+    "id": "w1207"
+  },
+  {
+    "text": "detalle",
+    "start": 456.47,
+    "end": 457.07,
+    "id": "w1208"
+  },
+  {
+    "text": "número",
+    "start": 457.07,
+    "end": 457.59,
+    "id": "w1209"
+  },
+  {
+    "text": "19,",
+    "start": 457.59,
+    "end": 458.28,
+    "id": "w1210"
+  },
+  {
+    "text": "el",
+    "start": 458.28,
+    "end": 458.43,
+    "id": "w1211"
+  },
+  {
+    "text": "más",
+    "start": 458.46,
+    "end": 458.71,
+    "id": "w1212"
+  },
+  {
+    "text": "absurdo",
+    "start": 458.71,
+    "end": 459.27,
+    "id": "w1213"
+  },
+  {
+    "text": "de",
+    "start": 459.41,
+    "end": 459.48,
+    "id": "w1214"
+  },
+  {
+    "text": "todos.",
+    "start": 459.48,
+    "end": 460.2,
+    "id": "w1215"
+  },
+  {
+    "text": "Las",
+    "start": 460.46,
+    "end": 460.68,
+    "id": "w1216"
+  },
+  {
+    "text": "bebidas.",
+    "start": 460.68,
+    "end": 462.22,
+    "id": "w1217"
+  },
+  {
+    "text": "Cuando",
+    "start": 462.46,
+    "end": 462.52,
+    "id": "w1218"
+  },
+  {
+    "text": "compras",
+    "start": 462.61,
+    "end": 463.02,
+    "id": "w1219"
+  },
+  {
+    "text": "una",
+    "start": 463.02,
+    "end": 463.13,
+    "id": "w1220"
+  },
+  {
+    "text": "bebida",
+    "start": 463.25,
+    "end": 463.58,
+    "id": "w1221"
+  },
+  {
+    "text": "y",
+    "start": 463.58,
+    "end": 463.64,
+    "id": "w1222"
+  },
+  {
+    "text": "el",
+    "start": 463.64,
+    "end": 463.76,
+    "id": "w1223"
+  },
+  {
+    "text": "personaje",
+    "start": 463.76,
+    "end": 464.32,
+    "id": "w1224"
+  },
+  {
+    "text": "la",
+    "start": 464.32,
+    "end": 464.43,
+    "id": "w1225"
+  },
+  {
+    "text": "toma,",
+    "start": 464.46,
+    "end": 464.81,
+    "id": "w1226"
+  },
+  {
+    "text": "el",
+    "start": 464.81,
+    "end": 464.93,
+    "id": "w1227"
+  },
+  {
+    "text": "líquido",
+    "start": 464.93,
+    "end": 465.35,
+    "id": "w1228"
+  },
+  {
+    "text": "baja",
+    "start": 465.41,
+    "end": 465.6,
+    "id": "w1229"
+  },
+  {
+    "text": "de",
+    "start": 465.6,
+    "end": 465.72,
+    "id": "w1230"
+  },
+  {
+    "text": "verdad",
+    "start": 465.72,
+    "end": 466.09,
+    "id": "w1231"
+  },
+  {
+    "text": "dentro",
+    "start": 466.09,
+    "end": 466.46,
+    "id": "w1232"
+  },
+  {
+    "text": "del",
+    "start": 466.46,
+    "end": 466.59,
+    "id": "w1233"
+  },
+  {
+    "text": "vaso.",
+    "start": 466.68,
+    "end": 467.22,
+    "id": "w1234"
+  },
+  {
+    "text": "Con",
+    "start": 467.45,
+    "end": 467.51,
+    "id": "w1235"
+  },
+  {
+    "text": "cada",
+    "start": 467.51,
+    "end": 467.89,
+    "id": "w1236"
+  },
+  {
+    "text": "trago",
+    "start": 467.89,
+    "end": 468.37,
+    "id": "w1237"
+  },
+  {
+    "text": "queda",
+    "start": 468.37,
+    "end": 468.79,
+    "id": "w1238"
+  },
+  {
+    "text": "un",
+    "start": 468.86,
+    "end": 469.04,
+    "id": "w1239"
+  },
+  {
+    "text": "poco",
+    "start": 469.04,
+    "end": 469.42,
+    "id": "w1240"
+  },
+  {
+    "text": "menos.",
+    "start": 469.42,
+    "end": 470.07,
+    "id": "w1241"
+  },
+  {
+    "text": "Ycuando",
+    "start": 470.42,
+    "end": 470.64,
+    "id": "w1242"
+  },
+  {
+    "text": "llega",
+    "start": 470.64,
+    "end": 470.94,
+    "id": "w1243"
+  },
+  {
+    "text": "al",
+    "start": 470.94,
+    "end": 471.06,
+    "id": "w1244"
+  },
+  {
+    "text": "final,",
+    "start": 471.06,
+    "end": 471.48,
+    "id": "w1245"
+  },
+  {
+    "text": "el",
+    "start": 471.48,
+    "end": 471.59,
+    "id": "w1246"
+  },
+  {
+    "text": "personaje",
+    "start": 471.59,
+    "end": 472.15,
+    "id": "w1247"
+  },
+  {
+    "text": "hace",
+    "start": 472.15,
+    "end": 472.39,
+    "id": "w1248"
+  },
+  {
+    "text": "el",
+    "start": 472.39,
+    "end": 472.49,
+    "id": "w1249"
+  },
+  {
+    "text": "ruido",
+    "start": 472.6,
+    "end": 472.81,
+    "id": "w1250"
+  },
+  {
+    "text": "de",
+    "start": 472.81,
+    "end": 472.93,
+    "id": "w1251"
+  },
+  {
+    "text": "sorber",
+    "start": 472.93,
+    "end": 473.27,
+    "id": "w1252"
+  },
+  {
+    "text": "con",
+    "start": 473.41,
+    "end": 473.47,
+    "id": "w1253"
+  },
+  {
+    "text": "la",
+    "start": 473.47,
+    "end": 473.59,
+    "id": "w1254"
+  },
+  {
+    "text": "pajita.",
+    "start": 473.59,
+    "end": 474.2,
+    "id": "w1255"
+  },
+  {
+    "text": "Como",
+    "start": 474.36,
+    "end": 474.42,
+    "id": "w1256"
+  },
+  {
+    "text": "cuando",
+    "start": 474.51,
+    "end": 474.94,
+    "id": "w1257"
+  },
+  {
+    "text": "ya",
+    "start": 474.94,
+    "end": 475.03,
+    "id": "w1258"
+  },
+  {
+    "text": "no",
+    "start": 475.15,
+    "end": 475.22,
+    "id": "w1259"
+  },
+  {
+    "text": "queda",
+    "start": 475.22,
+    "end": 475.58,
+    "id": "w1260"
+  },
+  {
+    "text": "nada.",
+    "start": 475.58,
+    "end": 476.12,
+    "id": "w1261"
+  },
+  {
+    "text": "Yesto",
+    "start": 476.32,
+    "end": 476.64,
+    "id": "w1262"
+  },
+  {
+    "text": "pasa",
+    "start": 476.64,
+    "end": 477,
+    "id": "w1263"
+  },
+  {
+    "text": "con",
+    "start": 477.15,
+    "end": 477.37,
+    "id": "w1264"
+  },
+  {
+    "text": "todo.",
+    "start": 477.37,
+    "end": 478.12,
+    "id": "w1265"
+  },
+  {
+    "text": "Botellas,",
+    "start": 478.35,
+    "end": 478.93,
+    "id": "w1266"
+  },
+  {
+    "text": "vasos",
+    "start": 478.93,
+    "end": 479.34,
+    "id": "w1267"
+  },
+  {
+    "text": "y",
+    "start": 479.34,
+    "end": 479.42,
+    "id": "w1268"
+  },
+  {
+    "text": "tazas.",
+    "start": 479.42,
+    "end": 480.12,
+    "id": "w1269"
+  },
+  {
+    "text": "Rockstar",
+    "start": 480.35,
+    "end": 480.69,
+    "id": "w1270"
+  },
+  {
+    "text": "animó",
+    "start": 480.71,
+    "end": 481.04,
+    "id": "w1271"
+  },
+  {
+    "text": "hasta",
+    "start": 481.15,
+    "end": 481.45,
+    "id": "w1272"
+  },
+  {
+    "text": "el",
+    "start": 481.45,
+    "end": 481.6,
+    "id": "w1273"
+  },
+  {
+    "text": "nivel",
+    "start": 481.6,
+    "end": 481.97,
+    "id": "w1274"
+  },
+  {
+    "text": "de",
+    "start": 481.97,
+    "end": 482.12,
+    "id": "w1275"
+  },
+  {
+    "text": "un",
+    "start": 482.12,
+    "end": 482.27,
+    "id": "w1276"
+  },
+  {
+    "text": "refresco.",
+    "start": 482.27,
+    "end": 482.97,
+    "id": "w1277"
+  },
+  {
+    "text": "Yestos",
+    "start": 483.32,
+    "end": 483.67,
+    "id": "w1278"
+  },
+  {
+    "text": "fueron",
+    "start": 483.67,
+    "end": 484.22,
+    "id": "w1279"
+  },
+  {
+    "text": "19",
+    "start": 484.22,
+    "end": 484.77,
+    "id": "w1280"
+  },
+  {
+    "text": "detalles",
+    "start": 484.77,
+    "end": 485.38,
+    "id": "w1281"
+  },
+  {
+    "text": "de",
+    "start": 485.5,
+    "end": 485.68,
+    "id": "w1282"
+  },
+  {
+    "text": "físicas",
+    "start": 485.68,
+    "end": 485.97,
+    "id": "w1283"
+  },
+  {
+    "text": "y",
+    "start": 486.31,
+    "end": 486.4,
+    "id": "w1284"
+  },
+  {
+    "text": "realismo",
+    "start": 486.4,
+    "end": 487.12,
+    "id": "w1285"
+  },
+  {
+    "text": "de",
+    "start": 487.13,
+    "end": 487.31,
+    "id": "w1286"
+  },
+  {
+    "text": "GTA",
+    "start": 487.31,
+    "end": 487.49,
+    "id": "w1287"
+  },
+  {
+    "text": "VI.¿Cuál",
+    "start": 487.58,
+    "end": 488.54,
+    "id": "w1288"
+  },
+  {
+    "text": "te",
+    "start": 488.54,
+    "end": 488.69,
+    "id": "w1289"
+  },
+  {
+    "text": "sorprendió",
+    "start": 488.71,
+    "end": 489.57,
+    "id": "w1290"
+  },
+  {
+    "text": "más?",
+    "start": 489.57,
+    "end": 490.12,
+    "id": "w1291"
+  },
+  {
+    "text": "Escríbelo",
+    "start": 490.32,
+    "end": 490.74,
+    "id": "w1292"
+  },
+  {
+    "text": "en",
+    "start": 490.74,
+    "end": 490.89,
+    "id": "w1293"
+  },
+  {
+    "text": "los",
+    "start": 490.89,
+    "end": 491.03,
+    "id": "w1294"
+  },
+  {
+    "text": "comentarios.",
+    "start": 491.15,
+    "end": 492.12,
+    "id": "w1295"
+  },
+  {
+    "text": "Yno",
+    "start": 492.32,
+    "end": 492.34,
+    "id": "w1296"
+  },
+  {
+    "text": "te",
+    "start": 492.36,
+    "end": 492.42,
+    "id": "w1297"
+  },
+  {
+    "text": "pierdas",
+    "start": 492.51,
+    "end": 493.03,
+    "id": "w1298"
+  },
+  {
+    "text": "la",
+    "start": 493.03,
+    "end": 493.18,
+    "id": "w1299"
+  },
+  {
+    "text": "próxima",
+    "start": 493.18,
+    "end": 493.69,
+    "id": "w1300"
+  },
+  {
+    "text": "parte,",
+    "start": 493.76,
+    "end": 494.25,
+    "id": "w1301"
+  },
+  {
+    "text": "porque",
+    "start": 494.25,
+    "end": 494.71,
+    "id": "w1302"
+  },
+  {
+    "text": "vamos",
+    "start": 494.71,
+    "end": 494.97,
+    "id": "w1303"
+  },
+  {
+    "text": "a",
+    "start": 495.06,
+    "end": 495.16,
+    "id": "w1304"
+  },
+  {
+    "text": "ver",
+    "start": 495.31,
+    "end": 495.39,
+    "id": "w1305"
+  },
+  {
+    "text": "cómo",
+    "start": 495.39,
+    "end": 495.7,
+    "id": "w1306"
+  },
+  {
+    "text": "piensan",
+    "start": 495.7,
+    "end": 496.15,
+    "id": "w1307"
+  },
+  {
+    "text": "los",
+    "start": 496.27,
+    "end": 496.46,
+    "id": "w1308"
+  },
+  {
+    "text": "personajes",
+    "start": 496.46,
+    "end": 497.23,
+    "id": "w1309"
+  },
+  {
+    "text": "y",
+    "start": 497.23,
+    "end": 497.3,
+    "id": "w1310"
+  },
+  {
+    "text": "los",
+    "start": 497.3,
+    "end": 497.43,
+    "id": "w1311"
+  },
+  {
+    "text": "animales",
+    "start": 497.54,
+    "end": 498.15,
+    "id": "w1312"
+  },
+  {
+    "text": "del",
+    "start": 498.15,
+    "end": 498.36,
+    "id": "w1313"
+  },
+  {
+    "text": "juego.",
+    "start": 498.37,
+    "end": 499.12,
+    "id": "w1314"
+  },
+  {
+    "text": "Síguenos",
+    "start": 499.32,
+    "end": 499.88,
+    "id": "w1315"
+  },
+  {
+    "text": "para",
+    "start": 499.88,
+    "end": 500.26,
+    "id": "w1316"
+  },
+  {
+    "text": "más",
+    "start": 500.26,
+    "end": 500.55,
+    "id": "w1317"
+  },
+  {
+    "text": "datos",
+    "start": 500.55,
+    "end": 501.03,
+    "id": "w1318"
+  },
+  {
+    "text": "curiosos.",
+    "start": 501.03,
+    "end": 501.97,
+    "id": "w1319"
+  }
+]

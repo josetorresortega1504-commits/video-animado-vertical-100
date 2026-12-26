@@ -1,0 +1,620 @@
+[
+  {
+    "text": "GTA",
+    "start": 0.05,
+    "end": 0.18,
+    "id": "w0"
+  },
+  {
+    "text": "VI",
+    "start": 0.18,
+    "end": 0.3,
+    "id": "w1"
+  },
+  {
+    "text": "tiene",
+    "start": 0.3,
+    "end": 0.52,
+    "id": "w2"
+  },
+  {
+    "text": "su",
+    "start": 0.63,
+    "end": 0.73,
+    "id": "w3"
+  },
+  {
+    "text": "propia",
+    "start": 0.73,
+    "end": 1.09,
+    "id": "w4"
+  },
+  {
+    "text": "banda",
+    "start": 1.1,
+    "end": 1.41,
+    "id": "w5"
+  },
+  {
+    "text": "sonora",
+    "start": 1.41,
+    "end": 1.77,
+    "id": "w6"
+  },
+  {
+    "text": "original",
+    "start": 1.77,
+    "end": 2.3,
+    "id": "w7"
+  },
+  {
+    "text": "y",
+    "start": 2.3,
+    "end": 2.36,
+    "id": "w8"
+  },
+  {
+    "text": "ya",
+    "start": 2.36,
+    "end": 2.48,
+    "id": "w9"
+  },
+  {
+    "text": "puedes",
+    "start": 2.49,
+    "end": 2.84,
+    "id": "w10"
+  },
+  {
+    "text": "escucharla",
+    "start": 2.96,
+    "end": 3.58,
+    "id": "w11"
+  },
+  {
+    "text": "entera.",
+    "start": 3.58,
+    "end": 4.22,
+    "id": "w12"
+  },
+  {
+    "text": "La",
+    "start": 4.22,
+    "end": 4.66,
+    "id": "w13"
+  },
+  {
+    "text": "compuso",
+    "start": 4.66,
+    "end": 4.75,
+    "id": "w14"
+  },
+  {
+    "text": "Justice,",
+    "start": 4.83,
+    "end": 5.42,
+    "id": "w15"
+  },
+  {
+    "text": "un",
+    "start": 5.42,
+    "end": 5.55,
+    "id": "w16"
+  },
+  {
+    "text": "dúo",
+    "start": 5.55,
+    "end": 5.74,
+    "id": "w17"
+  },
+  {
+    "text": "francés",
+    "start": 5.74,
+    "end": 6.2,
+    "id": "w18"
+  },
+  {
+    "text": "de",
+    "start": 6.2,
+    "end": 6.33,
+    "id": "w19"
+  },
+  {
+    "text": "música",
+    "start": 6.33,
+    "end": 6.7,
+    "id": "w20"
+  },
+  {
+    "text": "electrónica,",
+    "start": 6.81,
+    "end": 7.66,
+    "id": "w21"
+  },
+  {
+    "text": "y",
+    "start": 7.66,
+    "end": 7.73,
+    "id": "w22"
+  },
+  {
+    "text": "trae",
+    "start": 7.73,
+    "end": 7.97,
+    "id": "w23"
+  },
+  {
+    "text": "una",
+    "start": 8.05,
+    "end": 8.24,
+    "id": "w24"
+  },
+  {
+    "text": "sorpresa,",
+    "start": 8.24,
+    "end": 8.92,
+    "id": "w25"
+  },
+  {
+    "text": "una",
+    "start": 8.92,
+    "end": 9.33,
+    "id": "w26"
+  },
+  {
+    "text": "canción",
+    "start": 9.33,
+    "end": 9.9,
+    "id": "w27"
+  },
+  {
+    "text": "con",
+    "start": 9.9,
+    "end": 10.06,
+    "id": "w28"
+  },
+  {
+    "text": "The",
+    "start": 10.06,
+    "end": 10.16,
+    "id": "w29"
+  },
+  {
+    "text": "Weeknd.",
+    "start": 10.25,
+    "end": 10.72,
+    "id": "w30"
+  },
+  {
+    "text": "Se",
+    "start": 10.72,
+    "end": 11.07,
+    "id": "w31"
+  },
+  {
+    "text": "llama",
+    "start": 11.07,
+    "end": 11.11,
+    "id": "w32"
+  },
+  {
+    "text": "My",
+    "start": 11.19,
+    "end": 11.3,
+    "id": "w33"
+  },
+  {
+    "text": "Only",
+    "start": 11.3,
+    "end": 11.54,
+    "id": "w34"
+  },
+  {
+    "text": "Vice",
+    "start": 11.65,
+    "end": 11.82,
+    "id": "w35"
+  },
+  {
+    "text": "y",
+    "start": 11.82,
+    "end": 11.87,
+    "id": "w36"
+  },
+  {
+    "text": "la",
+    "start": 11.88,
+    "end": 11.93,
+    "id": "w37"
+  },
+  {
+    "text": "escribieron",
+    "start": 12.02,
+    "end": 12.71,
+    "id": "w38"
+  },
+  {
+    "text": "juntos.",
+    "start": 12.71,
+    "end": 13.34,
+    "id": "w39"
+  },
+  {
+    "text": "No",
+    "start": 13.34,
+    "end": 13.483,
+    "id": "w40"
+  },
+  {
+    "text": "es",
+    "start": 13.483,
+    "end": 13.627,
+    "id": "w41"
+  },
+  {
+    "text": "la",
+    "start": 13.627,
+    "end": 13.77,
+    "id": "w42"
+  },
+  {
+    "text": "primera",
+    "start": 13.77,
+    "end": 14.14,
+    "id": "w43"
+  },
+  {
+    "text": "vez,",
+    "start": 14.14,
+    "end": 14.44,
+    "id": "w44"
+  },
+  {
+    "text": "Justice",
+    "start": 14.44,
+    "end": 14.82,
+    "id": "w45"
+  },
+  {
+    "text": "ya",
+    "start": 14.9,
+    "end": 15,
+    "id": "w46"
+  },
+  {
+    "text": "trabajó",
+    "start": 15,
+    "end": 15.42,
+    "id": "w47"
+  },
+  {
+    "text": "en",
+    "start": 15.43,
+    "end": 15.55,
+    "id": "w48"
+  },
+  {
+    "text": "la",
+    "start": 15.55,
+    "end": 15.67,
+    "id": "w49"
+  },
+  {
+    "text": "canción",
+    "start": 15.67,
+    "end": 16.11,
+    "id": "w50"
+  },
+  {
+    "text": "que",
+    "start": 16.11,
+    "end": 16.21,
+    "id": "w51"
+  },
+  {
+    "text": "abre",
+    "start": 16.34,
+    "end": 16.54,
+    "id": "w52"
+  },
+  {
+    "text": "su",
+    "start": 16.54,
+    "end": 16.56,
+    "id": "w53"
+  },
+  {
+    "text": "disco",
+    "start": 16.68,
+    "end": 16.97,
+    "id": "w54"
+  },
+  {
+    "text": "de",
+    "start": 16.97,
+    "end": 17.03,
+    "id": "w55"
+  },
+  {
+    "text": "2025.",
+    "start": 17.11,
+    "end": 17.98,
+    "id": "w56"
+  },
+  {
+    "text": "Además,",
+    "start": 17.98,
+    "end": 18.77,
+    "id": "w57"
+  },
+  {
+    "text": "en",
+    "start": 18.77,
+    "end": 18.8,
+    "id": "w58"
+  },
+  {
+    "text": "las",
+    "start": 18.8,
+    "end": 19,
+    "id": "w59"
+  },
+  {
+    "text": "radios",
+    "start": 19,
+    "end": 19.4,
+    "id": "w60"
+  },
+  {
+    "text": "del",
+    "start": 19.4,
+    "end": 19.59,
+    "id": "w61"
+  },
+  {
+    "text": "juego",
+    "start": 19.6,
+    "end": 19.93,
+    "id": "w62"
+  },
+  {
+    "text": "suena",
+    "start": 19.93,
+    "end": 20.26,
+    "id": "w63"
+  },
+  {
+    "text": "una",
+    "start": 20.26,
+    "end": 20.45,
+    "id": "w64"
+  },
+  {
+    "text": "canción",
+    "start": 20.45,
+    "end": 20.92,
+    "id": "w65"
+  },
+  {
+    "text": "suya",
+    "start": 20.92,
+    "end": 21.19,
+    "id": "w66"
+  },
+  {
+    "text": "de",
+    "start": 21.19,
+    "end": 21.23,
+    "id": "w67"
+  },
+  {
+    "text": "2013,",
+    "start": 21.36,
+    "end": 22.32,
+    "id": "w68"
+  },
+  {
+    "text": "y",
+    "start": 22.32,
+    "end": 22.38,
+    "id": "w69"
+  },
+  {
+    "text": "las",
+    "start": 22.38,
+    "end": 22.58,
+    "id": "w70"
+  },
+  {
+    "text": "canciones",
+    "start": 22.58,
+    "end": 23.02,
+    "id": "w71"
+  },
+  {
+    "text": "de",
+    "start": 23.02,
+    "end": 23.4,
+    "id": "w72"
+  },
+  {
+    "text": "las",
+    "start": 23.4,
+    "end": 23.49,
+    "id": "w73"
+  },
+  {
+    "text": "radios",
+    "start": 23.54,
+    "end": 23.9,
+    "id": "w74"
+  },
+  {
+    "text": "salen",
+    "start": 23.91,
+    "end": 24.24,
+    "id": "w75"
+  },
+  {
+    "text": "en",
+    "start": 24.24,
+    "end": 24.37,
+    "id": "w76"
+  },
+  {
+    "text": "otro",
+    "start": 24.37,
+    "end": 24.63,
+    "id": "w77"
+  },
+  {
+    "text": "disco",
+    "start": 24.63,
+    "end": 24.96,
+    "id": "w78"
+  },
+  {
+    "text": "aparte.¿Qué",
+    "start": 24.96,
+    "end": 25.88,
+    "id": "w79"
+  },
+  {
+    "text": "canción",
+    "start": 25.88,
+    "end": 26.35,
+    "id": "w80"
+  },
+  {
+    "text": "de",
+    "start": 26.35,
+    "end": 26.47,
+    "id": "w81"
+  },
+  {
+    "text": "GTA",
+    "start": 26.48,
+    "end": 26.68,
+    "id": "w82"
+  },
+  {
+    "text": "VI",
+    "start": 26.68,
+    "end": 26.81,
+    "id": "w83"
+  },
+  {
+    "text": "no",
+    "start": 26.81,
+    "end": 26.94,
+    "id": "w84"
+  },
+  {
+    "text": "te",
+    "start": 26.94,
+    "end": 27.07,
+    "id": "w85"
+  },
+  {
+    "text": "sacas",
+    "start": 27.07,
+    "end": 27.4,
+    "id": "w86"
+  },
+  {
+    "text": "de",
+    "start": 27.4,
+    "end": 27.53,
+    "id": "w87"
+  },
+  {
+    "text": "la",
+    "start": 27.53,
+    "end": 27.66,
+    "id": "w88"
+  },
+  {
+    "text": "cabeza?",
+    "start": 27.66,
+    "end": 28.32,
+    "id": "w89"
+  },
+  {
+    "text": "Escríbela",
+    "start": 28.32,
+    "end": 28.86,
+    "id": "w90"
+  },
+  {
+    "text": "en",
+    "start": 28.86,
+    "end": 28.93,
+    "id": "w91"
+  },
+  {
+    "text": "los",
+    "start": 29.01,
+    "end": 29.16,
+    "id": "w92"
+  },
+  {
+    "text": "comentarios.",
+    "start": 29.16,
+    "end": 29.9,
+    "id": "w93"
+  },
+  {
+    "text": "Yno",
+    "start": 29.9,
+    "end": 30.137,
+    "id": "w94"
+  },
+  {
+    "text": "se",
+    "start": 30.137,
+    "end": 30.373,
+    "id": "w95"
+  },
+  {
+    "text": "te",
+    "start": 30.373,
+    "end": 30.61,
+    "id": "w96"
+  },
+  {
+    "text": "olvide",
+    "start": 30.61,
+    "end": 30.97,
+    "id": "w97"
+  },
+  {
+    "text": "seguirme",
+    "start": 30.97,
+    "end": 31.47,
+    "id": "w98"
+  },
+  {
+    "text": "para",
+    "start": 31.56,
+    "end": 31.81,
+    "id": "w99"
+  },
+  {
+    "text": "más",
+    "start": 31.81,
+    "end": 32.02,
+    "id": "w100"
+  },
+  {
+    "text": "datos",
+    "start": 32.02,
+    "end": 32.37,
+    "id": "w101"
+  },
+  {
+    "text": "curiosos.",
+    "start": 32.37,
+    "end": 33.2,
+    "id": "w102"
+  }
+]

@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/js/gsap.min.js"></script>
+<style>
+  @font-face { font-family:"Anton"; src:url("assets/fonts/anton-latin-400-normal.woff2") format("woff2"); }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { width:1920px; height:1080px; overflow:hidden; background:#000; }
+  #root { position:relative; width:1920px; height:1080px; overflow:hidden; }
+  #cam { position:absolute; inset:0; transform-origin:1150px 620px; }
+  #bg { position:absolute; inset:0; width:1920px; height:1080px; }
+  .brillo { position:absolute; left:740px; top:540px; width:1140px; height:530px; overflow:hidden;
+    clip-path:polygon(4% 30%, 20% 4%, 60% 0%, 92% 30%, 100% 62%, 98% 96%, 8% 100%, 0% 70%); mix-blend-mode:screen; }
+  .brillo i { position:absolute; top:-100px; left:-400px; width:160px; height:800px; transform:rotate(22deg);
+    background:linear-gradient(90deg, transparent, rgba(255,255,255,.75), transparent); }
+  .neon { position:absolute; border-radius:50%; mix-blend-mode:screen; filter:blur(18px); }
+  #sol { position:absolute; left:15px; top:225px; width:240px; height:240px; border-radius:50%;
+    background:radial-gradient(circle, rgba(255,240,190,.95), rgba(255,170,60,.45) 45%, transparent 70%); mix-blend-mode:screen; }
+  .polvo { position:absolute; width:7px; height:7px; border-radius:50%; background:rgba(255,230,170,.85); filter:blur(1px); }
+  #vig { position:absolute; inset:0; background:radial-gradient(ellipse at 55% 50%, transparent 55%, rgba(0,0,0,.45)); }
+  #flash { position:absolute; inset:0; background:#fff; }
+  #tag { position:absolute; left:60px; top:50px; display:flex; align-items:center; gap:16px; padding:10px 30px 10px 12px;
+    background:#0a0a0a; border-radius:50px; font-family:"Anton"; font-size:46px; color:#fff; }
+  #tag b { display:inline-block; padding:4px 18px; border-radius:40px; background:#facc15; color:#0a0a0a; font-weight:400; }
+  #circ { position:absolute; left:545px; top:505px; width:180px; height:180px; overflow:visible; }
+  #flecha { position:absolute; left:740px; top:330px; font-family:"Anton"; font-size:54px; color:#fff;
+    -webkit-text-stroke:3px #0a0a0a; paint-order:stroke fill; text-shadow:0 6px 0 rgba(0,0,0,.5); }
+  #flecha svg { display:block; margin:6px 0 0 -40px; }
+  #subs { position:absolute; left:0; right:0; top:905px; text-align:center; font-family:"Anton"; font-size:78px; color:#fff;
+    -webkit-text-stroke:5px #0a0a0a; paint-order:stroke fill; text-shadow:0 7px 0 rgba(0,0,0,.6); }
+  #subs span { opacity:.35; margin:0 10px; }
+  #masc { position:absolute; right:30px; bottom:30px; width:270px; height:330px; border-radius:26px; overflow:hidden;
+    border:7px solid #0a0a0a; background:linear-gradient(160deg,#facc15,#f59e0b); box-shadow:0 12px 0 rgba(0,0,0,.4); }
+  #masc img { position:absolute; left:-25px; top:20px; width:320px; }
+  #masc em { position:absolute; left:0; right:0; bottom:0; padding:6px; background:#0a0a0a; color:#facc15; font-family:"Anton"; font-style:normal; font-size:22px; text-align:center; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="8" data-width="1920" data-height="1080">
+  <div id="cam">
+    <img id="bg" src="assets/escena.png" alt="">
+    <div id="sol"></div>
+    <div class="neon" id="n1" style="left:1400px; top:110px; width:110px; height:240px; background:rgba(255,80,160,.55)"></div>
+    <div class="neon" id="n2" style="left:1610px; top:20px; width:120px; height:300px; background:rgba(60,230,255,.55)"></div>
+    <div class="neon" id="n3" style="left:1770px; top:170px; width:170px; height:140px; background:rgba(190,90,255,.55)"></div>
+    <div class="brillo"><i id="sh"></i></div>
+    <div id="polvo"></div>
+    <svg id="circ" viewBox="0 0 180 180"><circle id="cc" cx="90" cy="90" r="80" fill="none" stroke="#facc15" stroke-width="10" stroke-linecap="round" stroke-dasharray="503" stroke-dashoffset="503"/></svg>
+    <div id="flecha">¡FÍJATE AQUÍ!<svg width="120" height="90" viewBox="0 0 120 90"><path d="M110 8 C 80 20, 50 40, 22 72" stroke="#facc15" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M8 80 L 38 76 L 24 50 Z" fill="#facc15"/></svg></div>
+  </div>
+  <div id="vig"></div>
+  <div id="tag"><b>#1</b>DETALLE INCREÍBLE</div>
+  <div id="subs"></div>
+  <div id="masc"><img src="assets/mascota3d.png" alt=""><em>EL RINCÓN DEL DATO</em></div>
+  <div id="flash"></div>
+  <audio id="musica" class="clip" src="assets/musica.wav" data-start="0" data-duration="8" data-track-index="3" data-volume="0.6"></audio>
+  <audio id="sfx1" class="clip" src="assets/whoosh.mp3" data-start="0" data-duration="1.2" data-track-index="4" data-volume="0.8"></audio>
+  <audio id="sfx2" class="clip" src="assets/pop.mp3" data-start="2.4" data-duration="0.6" data-track-index="5" data-volume="0.9"></audio>
+  <audio id="sfx3" class="clip" src="assets/whoosh.mp3" data-start="5.0" data-duration="1.2" data-track-index="6" data-volume="0.7"></audio>
+</div>
+<script>
+  // partículas deterministas
+  const P = document.getElementById("polvo");
+  let s = 7; const rnd = () => (s = (s * 9301 + 49297) % 233280) / 233280;
+  const motas = [];
+  for (let k = 0; k < 28; k++) {
+    const d = document.createElement("i"); d.className = "polvo"; d.id = "m" + k;
+    d.style.left = (rnd() * 1900) + "px"; d.style.top = (200 + rnd() * 800) + "px";
+    d.style.opacity = (0.3 + rnd() * 0.6).toFixed(2); P.appendChild(d); motas.push([d, rnd(), rnd()]);
+  }
+  const subs = "ASÍ SE VERÍA CADA DETALLE DEL VIDEO".split(" ");
+  document.getElementById("subs").innerHTML = subs.map((w, k) => `<span id="w${k}">${w}</span>`).join("");
+
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#flash", { opacity: 1 }, { opacity: 0, duration: 0.5, ease: "power2.out" }, 0);
+  // cámara: entrada, deriva lenta y empuje hacia la pareja
+  tl.fromTo("#cam", { scale: 1.18, x: -60 }, { scale: 1.04, x: 0, duration: 2.2, ease: "power3.out" }, 0);
+  tl.to("#cam", { scale: 1.07, x: -20, duration: 2.7, ease: "none" }, 2.2);
+  tl.to("#cam", { scale: 1.32, x: -120, y: -40, duration: 1.0, ease: "power3.inOut" }, 4.9);
+  tl.to("#cam", { scale: 1.36, x: -135, y: -45, duration: 2.1, ease: "none" }, 5.9);
+  // sol que respira, neones que parpadean
+  tl.fromTo("#sol", { scale: 0.9, opacity: 0.7 }, { scale: 1.12, opacity: 1, duration: 2, yoyo: true, repeat: 3, ease: "sine.inOut" }, 0);
+  ["#n1", "#n2", "#n3"].forEach((n, k) => {
+    for (let t = 0; t < 8; t += 0.35) tl.set(n, { opacity: ((Math.sin(t * 7 + k * 3) + 1) / 2) > 0.18 ? 0.55 + 0.4 * ((Math.cos(t * 5 + k) + 1) / 2) : 0.1 }, t);
+  });
+  // reflejo que recorre el coche
+  tl.fromTo("#sh", { x: 0 }, { x: 1700, duration: 1.1, ease: "power2.inOut" }, 0.9);
+  tl.fromTo("#sh", { x: 0 }, { x: 1700, duration: 1.1, ease: "power2.inOut", immediateRender: false }, 6.2);
+  // polvo flotando
+  motas.forEach(([d, a, b]) => tl.fromTo(d, { x: 0, y: 0 }, { x: (a - 0.5) * 140, y: -60 - b * 120, duration: 8, ease: "none" }, 0));
+  // etiqueta
+  tl.fromTo("#tag", { x: -500 }, { x: 0, duration: 0.5, ease: "back.out(1.6)" }, 0.35);
+  // círculo y flecha sobre el perro
+  tl.to("#cc", { attr: { "stroke-dashoffset": 0 }, duration: 0.5, ease: "power2.out" }, 2.4);
+  tl.fromTo("#flecha", { opacity: 0, y: -30, scale: 0.6 }, { opacity: 1, y: 0, scale: 1, duration: 0.35, ease: "back.out(2)" }, 2.6);
+  tl.to(["#circ", "#flecha"], { opacity: 0, duration: 0.3 }, 4.8);
+  // subtítulos palabra por palabra
+  subs.forEach((_, k) => {
+    const t = 1.0 + k * 0.42;
+    tl.set(`#w${k}`, { opacity: 1, color: "#facc15" }, t);
+    tl.set(`#w${k}`, { color: "#fff" }, t + 0.42);
+  });
+  // mascota con balanceo
+  tl.fromTo("#masc", { y: 420 }, { y: 0, duration: 0.5, ease: "back.out(1.5)" }, 0.3);
+  tl.fromTo("#masc img", { rotation: -2, y: 0 }, { rotation: 2, y: -8, duration: 0.8, yoyo: true, repeat: 8, ease: "sine.inOut", transformOrigin: "50% 100%" }, 0.8);
+  window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

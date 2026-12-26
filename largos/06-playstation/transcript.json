@@ -1,0 +1,6566 @@
+[
+{
+"text": "Hoy",
+"start": 0.03,
+"end": 0.15,
+"id": "w0"
+},
+{
+"text": "PlayStation",
+"start": 0.15,
+"end": 0.98,
+"id": "w1"
+},
+{
+"text": "es",
+"start": 0.98,
+"end": 1.19,
+"id": "w2"
+},
+{
+"text": "una",
+"start": 1.19,
+"end": 1.36,
+"id": "w3"
+},
+{
+"text": "de",
+"start": 1.36,
+"end": 1.52,
+"id": "w4"
+},
+{
+"text": "las",
+"start": 1.52,
+"end": 1.74,
+"id": "w5"
+},
+{
+"text": "marcas",
+"start": 1.74,
+"end": 2.08,
+"id": "w6"
+},
+{
+"text": "de",
+"start": 2.08,
+"end": 2.28,
+"id": "w7"
+},
+{
+"text": "videojuegos",
+"start": 2.28,
+"end": 3.08,
+"id": "w8"
+},
+{
+"text": "más",
+"start": 3.08,
+"end": 3.41,
+"id": "w9"
+},
+{
+"text": "grandes",
+"start": 3.41,
+"end": 3.77,
+"id": "w10"
+},
+{
+"text": "del",
+"start": 3.77,
+"end": 3.92,
+"id": "w11"
+},
+{
+"text": "mundo.",
+"start": 3.92,
+"end": 4.32,
+"id": "w12"
+},
+{
+"text": "Pero",
+"start": 4.91,
+"end": 4.999,
+"id": "w13"
+},
+{
+"text": "casi",
+"start": 4.999,
+"end": 5.296,
+"id": "w14"
+},
+{
+"text": "nadie",
+"start": 5.296,
+"end": 5.729,
+"id": "w15"
+},
+{
+"text": "sabe",
+"start": 5.729,
+"end": 6.111,
+"id": "w16"
+},
+{
+"text": "que",
+"start": 6.111,
+"end": 6.3,
+"id": "w17"
+},
+{
+"text": "nació",
+"start": 6.3,
+"end": 6.675,
+"id": "w18"
+},
+{
+"text": "por",
+"start": 6.675,
+"end": 6.913,
+"id": "w19"
+},
+{
+"text": "una",
+"start": 6.913,
+"end": 7.154,
+"id": "w20"
+},
+{
+"text": "traición,",
+"start": 7.154,
+"end": 7.823,
+"id": "w21"
+},
+{
+"text": "y",
+"start": 7.823,
+"end": 7.888,
+"id": "w22"
+},
+{
+"text": "que",
+"start": 7.888,
+"end": 8.131,
+"id": "w23"
+},
+{
+"text": "al",
+"start": 8.131,
+"end": 8.28,
+"id": "w24"
+},
+{
+"text": "principio",
+"start": 8.28,
+"end": 8.953,
+"id": "w25"
+},
+{
+"text": "iba",
+"start": 8.953,
+"end": 9.168,
+"id": "w26"
+},
+{
+"text": "a",
+"start": 9.168,
+"end": 9.227,
+"id": "w27"
+},
+{
+"text": "ser",
+"start": 9.227,
+"end": 9.835,
+"id": "w28"
+},
+{
+"text": "una",
+"start": 9.835,
+"end": 9.899,
+"id": "w29"
+},
+{
+"text": "máquina",
+"start": 9.899,
+"end": 10.259,
+"id": "w30"
+},
+{
+"text": "de",
+"start": 10.259,
+"end": 10.363,
+"id": "w31"
+},
+{
+"text": "Nintendo.",
+"start": 10.363,
+"end": 10.925,
+"id": "w32"
+},
+{
+"text": "Hoy",
+"start": 11.23,
+"end": 11.286,
+"id": "w33"
+},
+{
+"text": "te",
+"start": 11.286,
+"end": 11.323,
+"id": "w34"
+},
+{
+"text": "traigo",
+"start": 11.323,
+"end": 12.038,
+"id": "w35"
+},
+{
+"text": "dieciocho",
+"start": 12.038,
+"end": 12.589,
+"id": "w36"
+},
+{
+"text": "datos",
+"start": 12.589,
+"end": 12.837,
+"id": "w37"
+},
+{
+"text": "curiosos",
+"start": 12.837,
+"end": 13.301,
+"id": "w38"
+},
+{
+"text": "de",
+"start": 13.301,
+"end": 13.424,
+"id": "w39"
+},
+{
+"text": "la",
+"start": 13.424,
+"end": 13.547,
+"id": "w40"
+},
+{
+"text": "historia",
+"start": 13.547,
+"end": 14.033,
+"id": "w41"
+},
+{
+"text": "de",
+"start": 14.033,
+"end": 14.156,
+"id": "w42"
+},
+{
+"text": "PlayStation.",
+"start": 14.156,
+"end": 15.14,
+"id": "w43"
+},
+{
+"text": "Y",
+"start": 15.79,
+"end": 15.842,
+"id": "w44"
+},
+{
+"text": "quédate",
+"start": 15.842,
+"end": 16.231,
+"id": "w45"
+},
+{
+"text": "hasta",
+"start": 16.231,
+"end": 16.543,
+"id": "w46"
+},
+{
+"text": "el",
+"start": 16.543,
+"end": 16.669,
+"id": "w47"
+},
+{
+"text": "final,",
+"start": 16.669,
+"end": 16.985,
+"id": "w48"
+},
+{
+"text": "porque",
+"start": 16.985,
+"end": 17.364,
+"id": "w49"
+},
+{
+"text": "el",
+"start": 17.364,
+"end": 17.491,
+"id": "w50"
+},
+{
+"text": "último",
+"start": 17.491,
+"end": 17.867,
+"id": "w51"
+},
+{
+"text": "es",
+"start": 17.867,
+"end": 17.985,
+"id": "w52"
+},
+{
+"text": "una",
+"start": 17.985,
+"end": 18.166,
+"id": "w53"
+},
+{
+"text": "cifra",
+"start": 18.166,
+"end": 18.537,
+"id": "w54"
+},
+{
+"text": "de",
+"start": 18.537,
+"end": 18.656,
+"id": "w55"
+},
+{
+"text": "locos.",
+"start": 18.656,
+"end": 19.17,
+"id": "w56"
+},
+{
+"text": "Empezamos.",
+"start": 19.92,
+"end": 20.52,
+"id": "w57"
+},
+{
+"text": "Dato",
+"start": 21.19,
+"end": 21.356,
+"id": "w58"
+},
+{
+"text": "número",
+"start": 21.356,
+"end": 22.095,
+"id": "w59"
+},
+{
+"text": "uno:",
+"start": 22.095,
+"end": 22.38,
+"id": "w60"
+},
+{
+"text": "el",
+"start": 22.674,
+"end": 22.871,
+"id": "w61"
+},
+{
+"text": "chip",
+"start": 22.889,
+"end": 23.199,
+"id": "w62"
+},
+{
+"text": "secreto.",
+"start": 23.226,
+"end": 23.705,
+"id": "w63"
+},
+{
+"text": "A",
+"start": 24.26,
+"end": 24.265,
+"id": "w64"
+},
+{
+"text": "finales",
+"start": 24.265,
+"end": 24.318,
+"id": "w65"
+},
+{
+"text": "de",
+"start": 24.318,
+"end": 24.509,
+"id": "w66"
+},
+{
+"text": "los",
+"start": 24.509,
+"end": 24.674,
+"id": "w67"
+},
+{
+"text": "años",
+"start": 24.674,
+"end": 24.911,
+"id": "w68"
+},
+{
+"text": "ochenta,",
+"start": 24.911,
+"end": 25.887,
+"id": "w69"
+},
+{
+"text": "Sony",
+"start": 25.887,
+"end": 26.146,
+"id": "w70"
+},
+{
+"text": "y",
+"start": 26.146,
+"end": 26.212,
+"id": "w71"
+},
+{
+"text": "Nintendo",
+"start": 26.212,
+"end": 26.787,
+"id": "w72"
+},
+{
+"text": "eran",
+"start": 26.787,
+"end": 27.192,
+"id": "w73"
+},
+{
+"text": "socios.",
+"start": 27.192,
+"end": 27.78,
+"id": "w74"
+},
+{
+"text": "Un",
+"start": 28.43,
+"end": 28.528,
+"id": "w75"
+},
+{
+"text": "ingeniero",
+"start": 28.528,
+"end": 29.234,
+"id": "w76"
+},
+{
+"text": "de",
+"start": 29.234,
+"end": 29.359,
+"id": "w77"
+},
+{
+"text": "Sony",
+"start": 29.359,
+"end": 29.608,
+"id": "w78"
+},
+{
+"text": "llamado",
+"start": 29.608,
+"end": 30.063,
+"id": "w79"
+},
+{
+"text": "Ken",
+"start": 30.063,
+"end": 30.26,
+"id": "w80"
+},
+{
+"text": "Kutaragi",
+"start": 30.26,
+"end": 30.863,
+"id": "w81"
+},
+{
+"text": "diseñó",
+"start": 30.863,
+"end": 31.241,
+"id": "w82"
+},
+{
+"text": "el",
+"start": 31.241,
+"end": 31.366,
+"id": "w83"
+},
+{
+"text": "chip",
+"start": 31.366,
+"end": 31.614,
+"id": "w84"
+},
+{
+"text": "de",
+"start": 31.614,
+"end": 31.739,
+"id": "w85"
+},
+{
+"text": "sonido",
+"start": 31.739,
+"end": 32.034,
+"id": "w86"
+},
+{
+"text": "de",
+"start": 32.034,
+"end": 32.041,
+"id": "w87"
+},
+{
+"text": "la",
+"start": 32.041,
+"end": 32.048,
+"id": "w88"
+},
+{
+"text": "Super",
+"start": 32.048,
+"end": 32.925,
+"id": "w89"
+},
+{
+"text": "Nintendo.",
+"start": 32.925,
+"end": 33.575,
+"id": "w90"
+},
+{
+"text": "Y",
+"start": 33.87,
+"end": 33.921,
+"id": "w91"
+},
+{
+"text": "lo",
+"start": 33.921,
+"end": 34.024,
+"id": "w92"
+},
+{
+"text": "hizo",
+"start": 34.024,
+"end": 34.252,
+"id": "w93"
+},
+{
+"text": "casi",
+"start": 34.252,
+"end": 34.485,
+"id": "w94"
+},
+{
+"text": "a",
+"start": 34.485,
+"end": 34.544,
+"id": "w95"
+},
+{
+"text": "escondidas",
+"start": 34.544,
+"end": 35.186,
+"id": "w96"
+},
+{
+"text": "de",
+"start": 35.186,
+"end": 35.399,
+"id": "w97"
+},
+{
+"text": "sus",
+"start": 35.399,
+"end": 35.594,
+"id": "w98"
+},
+{
+"text": "propios",
+"start": 35.594,
+"end": 36.055,
+"id": "w99"
+},
+{
+"text": "jefes,",
+"start": 36.055,
+"end": 36.389,
+"id": "w100"
+},
+{
+"text": "porque",
+"start": 36.389,
+"end": 36.787,
+"id": "w101"
+},
+{
+"text": "Sony",
+"start": 36.787,
+"end": 37.061,
+"id": "w102"
+},
+{
+"text": "no",
+"start": 37.061,
+"end": 37.194,
+"id": "w103"
+},
+{
+"text": "hacía",
+"start": 37.194,
+"end": 37.525,
+"id": "w104"
+},
+{
+"text": "videojuegos.",
+"start": 37.525,
+"end": 38.25,
+"id": "w105"
+},
+{
+"text": "Ese",
+"start": 39.18,
+"end": 39.265,
+"id": "w106"
+},
+{
+"text": "ingeniero",
+"start": 39.265,
+"end": 39.617,
+"id": "w107"
+},
+{
+"text": "acabaría",
+"start": 39.617,
+"end": 40.151,
+"id": "w108"
+},
+{
+"text": "siendo",
+"start": 40.151,
+"end": 40.558,
+"id": "w109"
+},
+{
+"text": "conocido",
+"start": 40.558,
+"end": 41.088,
+"id": "w110"
+},
+{
+"text": "como",
+"start": 41.088,
+"end": 41.387,
+"id": "w111"
+},
+{
+"text": "el",
+"start": 41.387,
+"end": 41.497,
+"id": "w112"
+},
+{
+"text": "padre",
+"start": 41.497,
+"end": 41.793,
+"id": "w113"
+},
+{
+"text": "de",
+"start": 41.793,
+"end": 41.97,
+"id": "w114"
+},
+{
+"text": "PlayStation.",
+"start": 41.97,
+"end": 43.0,
+"id": "w115"
+},
+{
+"text": "Dato",
+"start": 43.73,
+"end": 43.81,
+"id": "w116"
+},
+{
+"text": "número",
+"start": 43.81,
+"end": 44.72,
+"id": "w117"
+},
+{
+"text": "dos:",
+"start": 44.72,
+"end": 44.99,
+"id": "w118"
+},
+{
+"text": "la",
+"start": 45.273,
+"end": 45.456,
+"id": "w119"
+},
+{
+"text": "Play",
+"start": 45.472,
+"end": 45.759,
+"id": "w120"
+},
+{
+"text": "Station",
+"start": 45.784,
+"end": 46.229,
+"id": "w121"
+},
+{
+"text": "de",
+"start": 46.267,
+"end": 46.45,
+"id": "w122"
+},
+{
+"text": "Nintendo.",
+"start": 46.466,
+"end": 46.963,
+"id": "w123"
+},
+{
+"text": "Después,",
+"start": 47.54,
+"end": 47.595,
+"id": "w124"
+},
+{
+"text": "Sony",
+"start": 47.595,
+"end": 47.898,
+"id": "w125"
+},
+{
+"text": "y",
+"start": 47.898,
+"end": 47.974,
+"id": "w126"
+},
+{
+"text": "Nintendo",
+"start": 47.974,
+"end": 48.788,
+"id": "w127"
+},
+{
+"text": "empezaron",
+"start": 48.788,
+"end": 49.354,
+"id": "w128"
+},
+{
+"text": "a",
+"start": 49.354,
+"end": 49.434,
+"id": "w129"
+},
+{
+"text": "trabajar",
+"start": 49.434,
+"end": 50.086,
+"id": "w130"
+},
+{
+"text": "juntas",
+"start": 50.086,
+"end": 50.564,
+"id": "w131"
+},
+{
+"text": "en",
+"start": 50.564,
+"end": 50.723,
+"id": "w132"
+},
+{
+"text": "un",
+"start": 50.723,
+"end": 50.882,
+"id": "w133"
+},
+{
+"text": "nuevo",
+"start": 50.882,
+"end": 51.393,
+"id": "w134"
+},
+{
+"text": "aparato.",
+"start": 51.393,
+"end": 52.18,
+"id": "w135"
+},
+{
+"text": "Era",
+"start": 52.84,
+"end": 52.977,
+"id": "w136"
+},
+{
+"text": "un",
+"start": 52.977,
+"end": 53.108,
+"id": "w137"
+},
+{
+"text": "lector",
+"start": 53.108,
+"end": 53.498,
+"id": "w138"
+},
+{
+"text": "de",
+"start": 53.498,
+"end": 53.625,
+"id": "w139"
+},
+{
+"text": "discos",
+"start": 53.625,
+"end": 53.982,
+"id": "w140"
+},
+{
+"text": "para",
+"start": 53.982,
+"end": 54.304,
+"id": "w141"
+},
+{
+"text": "la",
+"start": 54.304,
+"end": 54.436,
+"id": "w142"
+},
+{
+"text": "Super",
+"start": 54.436,
+"end": 54.764,
+"id": "w143"
+},
+{
+"text": "Nintendo,",
+"start": 54.764,
+"end": 55.269,
+"id": "w144"
+},
+{
+"text": "para",
+"start": 55.269,
+"end": 55.578,
+"id": "w145"
+},
+{
+"text": "jugar",
+"start": 55.578,
+"end": 55.879,
+"id": "w146"
+},
+{
+"text": "con",
+"start": 55.879,
+"end": 56.067,
+"id": "w147"
+},
+{
+"text": "CD",
+"start": 56.067,
+"end": 56.192,
+"id": "w148"
+},
+{
+"text": "además",
+"start": 56.192,
+"end": 56.757,
+"id": "w149"
+},
+{
+"text": "de",
+"start": 56.757,
+"end": 57.029,
+"id": "w150"
+},
+{
+"text": "con",
+"start": 57.029,
+"end": 57.236,
+"id": "w151"
+},
+{
+"text": "cartuchos.",
+"start": 57.236,
+"end": 57.83,
+"id": "w152"
+},
+{
+"text": "Y",
+"start": 58.29,
+"end": 58.352,
+"id": "w153"
+},
+{
+"text": "su",
+"start": 58.352,
+"end": 58.475,
+"id": "w154"
+},
+{
+"text": "nombre",
+"start": 58.475,
+"end": 58.928,
+"id": "w155"
+},
+{
+"text": "era",
+"start": 58.928,
+"end": 59.141,
+"id": "w156"
+},
+{
+"text": "Play",
+"start": 59.141,
+"end": 59.424,
+"id": "w157"
+},
+{
+"text": "Station,",
+"start": 59.424,
+"end": 59.857,
+"id": "w158"
+},
+{
+"text": "separado",
+"start": 59.857,
+"end": 60.272,
+"id": "w159"
+},
+{
+"text": "en",
+"start": 60.272,
+"end": 60.512,
+"id": "w160"
+},
+{
+"text": "dos",
+"start": 60.512,
+"end": 60.786,
+"id": "w161"
+},
+{
+"text": "palabras.",
+"start": 60.786,
+"end": 61.635,
+"id": "w162"
+},
+{
+"text": "En",
+"start": 61.97,
+"end": 62.042,
+"id": "w163"
+},
+{
+"text": "junio",
+"start": 62.042,
+"end": 63.242,
+"id": "w164"
+},
+{
+"text": "de",
+"start": 63.242,
+"end": 63.394,
+"id": "w165"
+},
+{
+"text": "1991,",
+"start": 63.394,
+"end": 63.698,
+"id": "w166"
+},
+{
+"text": "Sony",
+"start": 63.698,
+"end": 63.998,
+"id": "w167"
+},
+{
+"text": "lo",
+"start": 63.998,
+"end": 64.147,
+"id": "w168"
+},
+{
+"text": "presentó",
+"start": 64.147,
+"end": 64.778,
+"id": "w169"
+},
+{
+"text": "con",
+"start": 64.778,
+"end": 64.985,
+"id": "w170"
+},
+{
+"text": "orgullo",
+"start": 64.985,
+"end": 65.509,
+"id": "w171"
+},
+{
+"text": "en",
+"start": 65.509,
+"end": 65.64,
+"id": "w172"
+},
+{
+"text": "una",
+"start": 65.64,
+"end": 65.866,
+"id": "w173"
+},
+{
+"text": "gran",
+"start": 65.866,
+"end": 66.134,
+"id": "w174"
+},
+{
+"text": "feria",
+"start": 66.134,
+"end": 66.775,
+"id": "w175"
+},
+{
+"text": "de",
+"start": 66.775,
+"end": 66.943,
+"id": "w176"
+},
+{
+"text": "Estados",
+"start": 66.943,
+"end": 67.25,
+"id": "w177"
+},
+{
+"text": "Unidos.",
+"start": 67.25,
+"end": 68.01,
+"id": "w178"
+},
+{
+"text": "Dato",
+"start": 68.67,
+"end": 68.811,
+"id": "w179"
+},
+{
+"text": "número",
+"start": 68.811,
+"end": 69.249,
+"id": "w180"
+},
+{
+"text": "tres:",
+"start": 69.249,
+"end": 69.62,
+"id": "w181"
+},
+{
+"text": "la",
+"start": 70.226,
+"end": 70.427,
+"id": "w182"
+},
+{
+"text": "traición.",
+"start": 70.445,
+"end": 70.991,
+"id": "w183"
+},
+{
+"text": "Pero",
+"start": 71.59,
+"end": 71.877,
+"id": "w184"
+},
+{
+"text": "al",
+"start": 71.877,
+"end": 72.02,
+"id": "w185"
+},
+{
+"text": "día",
+"start": 72.02,
+"end": 72.235,
+"id": "w186"
+},
+{
+"text": "siguiente,",
+"start": 72.235,
+"end": 72.852,
+"id": "w187"
+},
+{
+"text": "en",
+"start": 72.852,
+"end": 72.95,
+"id": "w188"
+},
+{
+"text": "la",
+"start": 72.95,
+"end": 73.048,
+"id": "w189"
+},
+{
+"text": "misma",
+"start": 73.048,
+"end": 73.454,
+"id": "w190"
+},
+{
+"text": "feria,",
+"start": 73.454,
+"end": 73.776,
+"id": "w191"
+},
+{
+"text": "pasó",
+"start": 73.776,
+"end": 74.041,
+"id": "w192"
+},
+{
+"text": "algo",
+"start": 74.041,
+"end": 74.323,
+"id": "w193"
+},
+{
+"text": "increíble.",
+"start": 74.323,
+"end": 75.09,
+"id": "w194"
+},
+{
+"text": "Nintendo",
+"start": 75.73,
+"end": 76.192,
+"id": "w195"
+},
+{
+"text": "anunció",
+"start": 76.192,
+"end": 76.614,
+"id": "w196"
+},
+{
+"text": "que",
+"start": 76.614,
+"end": 76.97,
+"id": "w197"
+},
+{
+"text": "ya",
+"start": 76.97,
+"end": 77.062,
+"id": "w198"
+},
+{
+"text": "no",
+"start": 77.062,
+"end": 77.155,
+"id": "w199"
+},
+{
+"text": "trabajaría",
+"start": 77.155,
+"end": 77.703,
+"id": "w200"
+},
+{
+"text": "con",
+"start": 77.703,
+"end": 77.974,
+"id": "w201"
+},
+{
+"text": "Sony,",
+"start": 77.974,
+"end": 78.238,
+"id": "w202"
+},
+{
+"text": "sino",
+"start": 78.238,
+"end": 78.535,
+"id": "w203"
+},
+{
+"text": "con",
+"start": 78.535,
+"end": 78.708,
+"id": "w204"
+},
+{
+"text": "otra",
+"start": 78.708,
+"end": 78.994,
+"id": "w205"
+},
+{
+"text": "empresa:",
+"start": 78.994,
+"end": 79.69,
+"id": "w206"
+},
+{
+"text": "Philips.",
+"start": 80.22,
+"end": 80.905,
+"id": "w207"
+},
+{
+"text": "Sony",
+"start": 81.15,
+"end": 81.398,
+"id": "w208"
+},
+{
+"text": "se",
+"start": 81.398,
+"end": 81.522,
+"id": "w209"
+},
+{
+"text": "enteró",
+"start": 81.522,
+"end": 81.919,
+"id": "w210"
+},
+{
+"text": "prácticamente",
+"start": 81.919,
+"end": 82.832,
+"id": "w211"
+},
+{
+"text": "a",
+"start": 82.832,
+"end": 82.9,
+"id": "w212"
+},
+{
+"text": "la",
+"start": 82.9,
+"end": 83.03,
+"id": "w213"
+},
+{
+"text": "vez",
+"start": 83.03,
+"end": 83.243,
+"id": "w214"
+},
+{
+"text": "que",
+"start": 83.243,
+"end": 83.514,
+"id": "w215"
+},
+{
+"text": "el",
+"start": 83.514,
+"end": 83.724,
+"id": "w216"
+},
+{
+"text": "público.",
+"start": 83.724,
+"end": 84.45,
+"id": "w217"
+},
+{
+"text": "Fue",
+"start": 84.78,
+"end": 84.894,
+"id": "w218"
+},
+{
+"text": "una",
+"start": 84.894,
+"end": 85.009,
+"id": "w219"
+},
+{
+"text": "humillación",
+"start": 85.009,
+"end": 85.545,
+"id": "w220"
+},
+{
+"text": "delante",
+"start": 85.545,
+"end": 86.048,
+"id": "w221"
+},
+{
+"text": "de",
+"start": 86.048,
+"end": 86.174,
+"id": "w222"
+},
+{
+"text": "todo",
+"start": 86.174,
+"end": 86.425,
+"id": "w223"
+},
+{
+"text": "el",
+"start": 86.425,
+"end": 86.595,
+"id": "w224"
+},
+{
+"text": "mundo.",
+"start": 86.595,
+"end": 87.14,
+"id": "w225"
+},
+{
+"text": "Dato",
+"start": 87.67,
+"end": 87.93,
+"id": "w226"
+},
+{
+"text": "número",
+"start": 87.93,
+"end": 88.354,
+"id": "w227"
+},
+{
+"text": "cuatro:",
+"start": 88.354,
+"end": 89.24,
+"id": "w228"
+},
+{
+"text": "la",
+"start": 89.455,
+"end": 89.663,
+"id": "w229"
+},
+{
+"text": "venganza.",
+"start": 89.681,
+"end": 90.244,
+"id": "w230"
+},
+{
+"text": "Ken",
+"start": 90.82,
+"end": 90.874,
+"id": "w231"
+},
+{
+"text": "Kutaragi",
+"start": 90.874,
+"end": 91.229,
+"id": "w232"
+},
+{
+"text": "convenció",
+"start": 91.229,
+"end": 91.814,
+"id": "w233"
+},
+{
+"text": "al",
+"start": 91.814,
+"end": 91.957,
+"id": "w234"
+},
+{
+"text": "presidente",
+"start": 91.957,
+"end": 92.654,
+"id": "w235"
+},
+{
+"text": "de",
+"start": 92.654,
+"end": 92.89,
+"id": "w236"
+},
+{
+"text": "Sony,",
+"start": 92.89,
+"end": 93.246,
+"id": "w237"
+},
+{
+"text": "Norio",
+"start": 93.246,
+"end": 93.684,
+"id": "w238"
+},
+{
+"text": "Ohga,",
+"start": 93.684,
+"end": 94.001,
+"id": "w239"
+},
+{
+"text": "de",
+"start": 94.001,
+"end": 94.159,
+"id": "w240"
+},
+{
+"text": "no",
+"start": 94.159,
+"end": 94.381,
+"id": "w241"
+},
+{
+"text": "rendirse.",
+"start": 94.381,
+"end": 95.18,
+"id": "w242"
+},
+{
+"text": "En",
+"start": 95.53,
+"end": 95.663,
+"id": "w243"
+},
+{
+"text": "lugar",
+"start": 95.663,
+"end": 96.047,
+"id": "w244"
+},
+{
+"text": "de",
+"start": 96.047,
+"end": 96.201,
+"id": "w245"
+},
+{
+"text": "abandonar,",
+"start": 96.201,
+"end": 96.847,
+"id": "w246"
+},
+{
+"text": "Sony",
+"start": 96.847,
+"end": 97.059,
+"id": "w247"
+},
+{
+"text": "decidió",
+"start": 97.059,
+"end": 97.595,
+"id": "w248"
+},
+{
+"text": "hacer",
+"start": 97.595,
+"end": 97.977,
+"id": "w249"
+},
+{
+"text": "su",
+"start": 97.977,
+"end": 98.085,
+"id": "w250"
+},
+{
+"text": "propia",
+"start": 98.085,
+"end": 98.495,
+"id": "w251"
+},
+{
+"text": "consola,",
+"start": 98.495,
+"end": 98.958,
+"id": "w252"
+},
+{
+"text": "sin",
+"start": 98.958,
+"end": 99.175,
+"id": "w253"
+},
+{
+"text": "Nintendo.",
+"start": 99.175,
+"end": 99.88,
+"id": "w254"
+},
+{
+"text": "Y",
+"start": 100.31,
+"end": 100.345,
+"id": "w255"
+},
+{
+"text": "así,",
+"start": 100.345,
+"end": 100.562,
+"id": "w256"
+},
+{
+"text": "de",
+"start": 100.562,
+"end": 100.713,
+"id": "w257"
+},
+{
+"text": "una",
+"start": 100.713,
+"end": 100.938,
+"id": "w258"
+},
+{
+"text": "traición,",
+"start": 100.938,
+"end": 101.486,
+"id": "w259"
+},
+{
+"text": "nació",
+"start": 101.486,
+"end": 101.81,
+"id": "w260"
+},
+{
+"text": "la",
+"start": 101.81,
+"end": 101.928,
+"id": "w261"
+},
+{
+"text": "PlayStation",
+"start": 101.928,
+"end": 102.622,
+"id": "w262"
+},
+{
+"text": "que",
+"start": 102.622,
+"end": 102.851,
+"id": "w263"
+},
+{
+"text": "conocemos.",
+"start": 102.851,
+"end": 103.68,
+"id": "w264"
+},
+{
+"text": "Dato",
+"start": 104.31,
+"end": 104.434,
+"id": "w265"
+},
+{
+"text": "número",
+"start": 104.434,
+"end": 104.62,
+"id": "w266"
+},
+{
+"text": "cinco:",
+"start": 104.62,
+"end": 105.26,
+"id": "w267"
+},
+{
+"text": "el",
+"start": 105.938,
+"end": 106.128,
+"id": "w268"
+},
+{
+"text": "prototipo",
+"start": 106.145,
+"end": 106.716,
+"id": "w269"
+},
+{
+"text": "perdido.",
+"start": 106.766,
+"end": 107.228,
+"id": "w270"
+},
+{
+"text": "De",
+"start": 107.78,
+"end": 107.792,
+"id": "w271"
+},
+{
+"text": "aquella",
+"start": 107.792,
+"end": 107.884,
+"id": "w272"
+},
+{
+"text": "Play",
+"start": 107.884,
+"end": 108.126,
+"id": "w273"
+},
+{
+"text": "Station",
+"start": 108.126,
+"end": 108.549,
+"id": "w274"
+},
+{
+"text": "de",
+"start": 108.549,
+"end": 108.67,
+"id": "w275"
+},
+{
+"text": "Nintendo",
+"start": 108.67,
+"end": 109.264,
+"id": "w276"
+},
+{
+"text": "se",
+"start": 109.264,
+"end": 109.418,
+"id": "w277"
+},
+{
+"text": "fabricaron",
+"start": 109.418,
+"end": 110.019,
+"id": "w278"
+},
+{
+"text": "unos",
+"start": 110.019,
+"end": 110.261,
+"id": "w279"
+},
+{
+"text": "doscientos",
+"start": 110.261,
+"end": 111.387,
+"id": "w280"
+},
+{
+"text": "prototipos.",
+"start": 111.387,
+"end": 112.13,
+"id": "w281"
+},
+{
+"text": "Durante",
+"start": 112.79,
+"end": 113.38,
+"id": "w282"
+},
+{
+"text": "años",
+"start": 113.38,
+"end": 113.597,
+"id": "w283"
+},
+{
+"text": "se",
+"start": 113.597,
+"end": 113.677,
+"id": "w284"
+},
+{
+"text": "pensó",
+"start": 113.677,
+"end": 114.112,
+"id": "w285"
+},
+{
+"text": "que",
+"start": 114.112,
+"end": 114.275,
+"id": "w286"
+},
+{
+"text": "habían",
+"start": 114.275,
+"end": 114.678,
+"id": "w287"
+},
+{
+"text": "desaparecido",
+"start": 114.678,
+"end": 115.736,
+"id": "w288"
+},
+{
+"text": "todos.",
+"start": 115.736,
+"end": 116.105,
+"id": "w289"
+},
+{
+"text": "Pero",
+"start": 116.39,
+"end": 116.573,
+"id": "w290"
+},
+{
+"text": "uno",
+"start": 116.573,
+"end": 116.71,
+"id": "w291"
+},
+{
+"text": "apareció",
+"start": 116.71,
+"end": 117.192,
+"id": "w292"
+},
+{
+"text": "en",
+"start": 117.192,
+"end": 117.402,
+"id": "w293"
+},
+{
+"text": "una",
+"start": 117.402,
+"end": 117.695,
+"id": "w294"
+},
+{
+"text": "caja,",
+"start": 117.695,
+"end": 117.934,
+"id": "w295"
+},
+{
+"text": "en",
+"start": 117.934,
+"end": 118.064,
+"id": "w296"
+},
+{
+"text": "una",
+"start": 118.064,
+"end": 118.259,
+"id": "w297"
+},
+{
+"text": "subasta",
+"start": 118.259,
+"end": 118.86,
+"id": "w298"
+},
+{
+"text": "de",
+"start": 118.86,
+"end": 118.944,
+"id": "w299"
+},
+{
+"text": "objetos",
+"start": 118.944,
+"end": 119.285,
+"id": "w300"
+},
+{
+"text": "de",
+"start": 119.285,
+"end": 119.392,
+"id": "w301"
+},
+{
+"text": "una",
+"start": 119.392,
+"end": 119.615,
+"id": "w302"
+},
+{
+"text": "antigua",
+"start": 119.615,
+"end": 120.088,
+"id": "w303"
+},
+{
+"text": "empresa.",
+"start": 120.088,
+"end": 120.8,
+"id": "w304"
+},
+{
+"text": "En",
+"start": 121.428,
+"end": 121.643,
+"id": "w305"
+},
+{
+"text": "2020",
+"start": 121.662,
+"end": 121.999,
+"id": "w306"
+},
+{
+"text": "se",
+"start": 122.029,
+"end": 122.244,
+"id": "w307"
+},
+{
+"text": "subastó",
+"start": 122.262,
+"end": 122.784,
+"id": "w308"
+},
+{
+"text": "por",
+"start": 122.83,
+"end": 123.106,
+"id": "w309"
+},
+{
+"text": "trescientos",
+"start": 123.13,
+"end": 123.898,
+"id": "w310"
+},
+{
+"text": "sesenta",
+"start": 123.965,
+"end": 124.487,
+"id": "w311"
+},
+{
+"text": "mil",
+"start": 124.532,
+"end": 124.809,
+"id": "w312"
+},
+{
+"text": "dólares.",
+"start": 124.833,
+"end": 125.355,
+"id": "w313"
+},
+{
+"text": "Dato",
+"start": 125.99,
+"end": 126.114,
+"id": "w314"
+},
+{
+"text": "número",
+"start": 126.114,
+"end": 126.529,
+"id": "w315"
+},
+{
+"text": "seis:",
+"start": 126.529,
+"end": 126.94,
+"id": "w316"
+},
+{
+"text": "el",
+"start": 127.51,
+"end": 127.715,
+"id": "w317"
+},
+{
+"text": "gran",
+"start": 127.733,
+"end": 128.056,
+"id": "w318"
+},
+{
+"text": "estreno.",
+"start": 128.084,
+"end": 128.583,
+"id": "w319"
+},
+{
+"text": "La",
+"start": 129.19,
+"end": 129.203,
+"id": "w320"
+},
+{
+"text": "primera",
+"start": 129.203,
+"end": 129.466,
+"id": "w321"
+},
+{
+"text": "PlayStation",
+"start": 129.466,
+"end": 130.435,
+"id": "w322"
+},
+{
+"text": "salió",
+"start": 130.435,
+"end": 130.883,
+"id": "w323"
+},
+{
+"text": "a",
+"start": 130.883,
+"end": 130.973,
+"id": "w324"
+},
+{
+"text": "la",
+"start": 130.973,
+"end": 131.153,
+"id": "w325"
+},
+{
+"text": "venta",
+"start": 131.153,
+"end": 131.591,
+"id": "w326"
+},
+{
+"text": "en",
+"start": 131.591,
+"end": 131.747,
+"id": "w327"
+},
+{
+"text": "Japón",
+"start": 131.747,
+"end": 132.362,
+"id": "w328"
+},
+{
+"text": "el",
+"start": 132.362,
+"end": 132.53,
+"id": "w329"
+},
+{
+"text": "tres",
+"start": 132.53,
+"end": 132.866,
+"id": "w330"
+},
+{
+"text": "de",
+"start": 132.866,
+"end": 133.083,
+"id": "w331"
+},
+{
+"text": "diciembre",
+"start": 133.083,
+"end": 134.862,
+"id": "w332"
+},
+{
+"text": "de",
+"start": 134.862,
+"end": 135.001,
+"id": "w333"
+},
+{
+"text": "1994.",
+"start": 135.001,
+"end": 135.267,
+"id": "w334"
+},
+{
+"text": "Usaba",
+"start": 135.63,
+"end": 135.898,
+"id": "w335"
+},
+{
+"text": "discos",
+"start": 135.898,
+"end": 136.409,
+"id": "w336"
+},
+{
+"text": "CD",
+"start": 136.409,
+"end": 136.556,
+"id": "w337"
+},
+{
+"text": "en",
+"start": 136.556,
+"end": 136.703,
+"id": "w338"
+},
+{
+"text": "lugar",
+"start": 136.703,
+"end": 137.07,
+"id": "w339"
+},
+{
+"text": "de",
+"start": 137.07,
+"end": 137.213,
+"id": "w340"
+},
+{
+"text": "cartuchos,",
+"start": 137.213,
+"end": 137.827,
+"id": "w341"
+},
+{
+"text": "que",
+"start": 137.827,
+"end": 138.018,
+"id": "w342"
+},
+{
+"text": "eran",
+"start": 138.018,
+"end": 138.286,
+"id": "w343"
+},
+{
+"text": "más",
+"start": 138.286,
+"end": 138.487,
+"id": "w344"
+},
+{
+"text": "baratos",
+"start": 138.487,
+"end": 138.98,
+"id": "w345"
+},
+{
+"text": "de",
+"start": 138.98,
+"end": 139.106,
+"id": "w346"
+},
+{
+"text": "fabricar",
+"start": 139.106,
+"end": 139.609,
+"id": "w347"
+},
+{
+"text": "y",
+"start": 139.609,
+"end": 139.67,
+"id": "w348"
+},
+{
+"text": "tenían",
+"start": 139.67,
+"end": 139.933,
+"id": "w349"
+},
+{
+"text": "mucho",
+"start": 139.933,
+"end": 140.303,
+"id": "w350"
+},
+{
+"text": "más",
+"start": 140.303,
+"end": 140.701,
+"id": "w351"
+},
+{
+"text": "espacio.",
+"start": 140.701,
+"end": 141.48,
+"id": "w352"
+},
+{
+"text": "Y",
+"start": 142.05,
+"end": 142.089,
+"id": "w353"
+},
+{
+"text": "eso",
+"start": 142.089,
+"end": 142.205,
+"id": "w354"
+},
+{
+"text": "convenció",
+"start": 142.205,
+"end": 142.642,
+"id": "w355"
+},
+{
+"text": "a",
+"start": 142.642,
+"end": 142.71,
+"id": "w356"
+},
+{
+"text": "muchos",
+"start": 142.71,
+"end": 143.112,
+"id": "w357"
+},
+{
+"text": "estudios",
+"start": 143.112,
+"end": 143.631,
+"id": "w358"
+},
+{
+"text": "de",
+"start": 143.631,
+"end": 143.772,
+"id": "w359"
+},
+{
+"text": "hacer",
+"start": 143.772,
+"end": 144.104,
+"id": "w360"
+},
+{
+"text": "juegos",
+"start": 144.104,
+"end": 144.489,
+"id": "w361"
+},
+{
+"text": "para",
+"start": 144.489,
+"end": 144.815,
+"id": "w362"
+},
+{
+"text": "ella.",
+"start": 144.815,
+"end": 145.32,
+"id": "w363"
+},
+{
+"text": "Dato",
+"start": 145.972,
+"end": 146.306,
+"id": "w364"
+},
+{
+"text": "número",
+"start": 146.335,
+"end": 146.79,
+"id": "w365"
+},
+{
+"text": "siete:",
+"start": 146.829,
+"end": 147.224,
+"id": "w366"
+},
+{
+"text": "el",
+"start": 147.65,
+"end": 147.74,
+"id": "w367"
+},
+{
+"text": "discurso",
+"start": 147.74,
+"end": 148.22,
+"id": "w368"
+},
+{
+"text": "más",
+"start": 148.22,
+"end": 148.31,
+"id": "w369"
+},
+{
+"text": "corto",
+"start": 148.41,
+"end": 148.7,
+"id": "w370"
+},
+{
+"text": "de",
+"start": 148.81,
+"end": 148.82,
+"id": "w371"
+},
+{
+"text": "la",
+"start": 148.82,
+"end": 148.94,
+"id": "w372"
+},
+{
+"text": "historia.",
+"start": 148.94,
+"end": 149.62,
+"id": "w373"
+},
+{
+"text": "En",
+"start": 150.318,
+"end": 150.529,
+"id": "w374"
+},
+{
+"text": "1995,",
+"start": 150.548,
+"end": 150.879,
+"id": "w375"
+},
+{
+"text": "en",
+"start": 150.908,
+"end": 151.119,
+"id": "w376"
+},
+{
+"text": "una",
+"start": 151.138,
+"end": 151.409,
+"id": "w377"
+},
+{
+"text": "feria",
+"start": 151.433,
+"end": 151.825,
+"id": "w378"
+},
+{
+"text": "de",
+"start": 151.859,
+"end": 152.07,
+"id": "w379"
+},
+{
+"text": "videojuegos,",
+"start": 152.088,
+"end": 152.843,
+"id": "w380"
+},
+{
+"text": "Sega",
+"start": 152.908,
+"end": 153.24,
+"id": "w381"
+},
+{
+"text": "acababa",
+"start": 153.269,
+"end": 153.782,
+"id": "w382"
+},
+{
+"text": "de",
+"start": 153.826,
+"end": 154.037,
+"id": "w383"
+},
+{
+"text": "anunciar",
+"start": 154.056,
+"end": 154.629,
+"id": "w384"
+},
+{
+"text": "su",
+"start": 154.679,
+"end": 154.89,
+"id": "w385"
+},
+{
+"text": "consola",
+"start": 154.908,
+"end": 155.421,
+"id": "w386"
+},
+{
+"text": "a",
+"start": 155.465,
+"end": 155.616,
+"id": "w387"
+},
+{
+"text": "trescientos",
+"start": 155.629,
+"end": 156.384,
+"id": "w388"
+},
+{
+"text": "noventa",
+"start": 156.449,
+"end": 156.962,
+"id": "w389"
+},
+{
+"text": "y",
+"start": 157.006,
+"end": 157.157,
+"id": "w390"
+},
+{
+"text": "nueve",
+"start": 157.17,
+"end": 157.563,
+"id": "w391"
+},
+{
+"text": "dólares.",
+"start": 157.597,
+"end": 158.109,
+"id": "w392"
+},
+{
+"text": "Entonces",
+"start": 158.67,
+"end": 159.092,
+"id": "w393"
+},
+{
+"text": "subió",
+"start": 159.092,
+"end": 159.342,
+"id": "w394"
+},
+{
+"text": "al",
+"start": 159.342,
+"end": 159.441,
+"id": "w395"
+},
+{
+"text": "escenario",
+"start": 159.441,
+"end": 160.056,
+"id": "w396"
+},
+{
+"text": "un",
+"start": 160.056,
+"end": 160.171,
+"id": "w397"
+},
+{
+"text": "directivo",
+"start": 160.171,
+"end": 160.775,
+"id": "w398"
+},
+{
+"text": "de",
+"start": 160.775,
+"end": 160.956,
+"id": "w399"
+},
+{
+"text": "Sony,",
+"start": 160.956,
+"end": 161.243,
+"id": "w400"
+},
+{
+"text": "Steve",
+"start": 161.243,
+"end": 161.63,
+"id": "w401"
+},
+{
+"text": "Race.",
+"start": 161.63,
+"end": 162.05,
+"id": "w402"
+},
+{
+"text": "Dijo",
+"start": 162.69,
+"end": 162.75,
+"id": "w403"
+},
+{
+"text": "una",
+"start": 162.75,
+"end": 162.969,
+"id": "w404"
+},
+{
+"text": "sola",
+"start": 162.969,
+"end": 163.345,
+"id": "w405"
+},
+{
+"text": "cifra:",
+"start": 163.345,
+"end": 163.96,
+"id": "w406"
+},
+{
+"text": "doscientos",
+"start": 164.416,
+"end": 165.047,
+"id": "w407"
+},
+{
+"text": "noventa",
+"start": 165.102,
+"end": 165.569,
+"id": "w408"
+},
+{
+"text": "y",
+"start": 165.609,
+"end": 165.746,
+"id": "w409"
+},
+{
+"text": "nueve.",
+"start": 165.758,
+"end": 166.115,
+"id": "w410"
+},
+{
+"text": "Y",
+"start": 166.696,
+"end": 166.826,
+"id": "w411"
+},
+{
+"text": "se",
+"start": 166.837,
+"end": 167.019,
+"id": "w412"
+},
+{
+"text": "fue",
+"start": 167.035,
+"end": 167.269,
+"id": "w413"
+},
+{
+"text": "del",
+"start": 167.29,
+"end": 167.524,
+"id": "w414"
+},
+{
+"text": "escenario.",
+"start": 167.544,
+"end": 168.09,
+"id": "w415"
+},
+{
+"text": "El",
+"start": 168.69,
+"end": 168.724,
+"id": "w416"
+},
+{
+"text": "público",
+"start": 168.724,
+"end": 169.125,
+"id": "w417"
+},
+{
+"text": "se",
+"start": 169.125,
+"end": 169.217,
+"id": "w418"
+},
+{
+"text": "volvió",
+"start": 169.217,
+"end": 169.527,
+"id": "w419"
+},
+{
+"text": "loco,",
+"start": 169.527,
+"end": 169.634,
+"id": "w420"
+},
+{
+"text": "porque",
+"start": 169.634,
+"end": 170.194,
+"id": "w421"
+},
+{
+"text": "la",
+"start": 170.194,
+"end": 170.311,
+"id": "w422"
+},
+{
+"text": "PlayStation",
+"start": 170.311,
+"end": 170.938,
+"id": "w423"
+},
+{
+"text": "iba",
+"start": 170.938,
+"end": 171.144,
+"id": "w424"
+},
+{
+"text": "a",
+"start": 171.144,
+"end": 171.203,
+"id": "w425"
+},
+{
+"text": "costar",
+"start": 171.203,
+"end": 171.75,
+"id": "w426"
+},
+{
+"text": "cien",
+"start": 171.75,
+"end": 172.254,
+"id": "w427"
+},
+{
+"text": "dólares",
+"start": 172.254,
+"end": 172.651,
+"id": "w428"
+},
+{
+"text": "menos.",
+"start": 172.651,
+"end": 173.05,
+"id": "w429"
+},
+{
+"text": "Dato",
+"start": 173.83,
+"end": 174.049,
+"id": "w430"
+},
+{
+"text": "número",
+"start": 174.049,
+"end": 175.02,
+"id": "w431"
+},
+{
+"text": "ocho:",
+"start": 175.02,
+"end": 175.23,
+"id": "w432"
+},
+{
+"text": "los",
+"start": 175.509,
+"end": 175.757,
+"id": "w433"
+},
+{
+"text": "botones",
+"start": 175.779,
+"end": 176.248,
+"id": "w434"
+},
+{
+"text": "con",
+"start": 176.289,
+"end": 176.537,
+"id": "w435"
+},
+{
+"text": "significado.",
+"start": 176.558,
+"end": 177.248,
+"id": "w436"
+},
+{
+"text": "Los",
+"start": 177.86,
+"end": 178.021,
+"id": "w437"
+},
+{
+"text": "símbolos",
+"start": 178.021,
+"end": 178.558,
+"id": "w438"
+},
+{
+"text": "de",
+"start": 178.558,
+"end": 178.59,
+"id": "w439"
+},
+{
+"text": "los",
+"start": 178.59,
+"end": 178.959,
+"id": "w440"
+},
+{
+"text": "botones",
+"start": 178.959,
+"end": 179.393,
+"id": "w441"
+},
+{
+"text": "los",
+"start": 179.393,
+"end": 179.623,
+"id": "w442"
+},
+{
+"text": "diseñó",
+"start": 179.623,
+"end": 180.03,
+"id": "w443"
+},
+{
+"text": "Teiyu",
+"start": 180.03,
+"end": 180.43,
+"id": "w444"
+},
+{
+"text": "Goto,",
+"start": 180.43,
+"end": 180.641,
+"id": "w445"
+},
+{
+"text": "y",
+"start": 180.641,
+"end": 180.71,
+"id": "w446"
+},
+{
+"text": "cada",
+"start": 180.71,
+"end": 180.987,
+"id": "w447"
+},
+{
+"text": "uno",
+"start": 180.987,
+"end": 181.196,
+"id": "w448"
+},
+{
+"text": "significa",
+"start": 181.196,
+"end": 181.84,
+"id": "w449"
+},
+{
+"text": "algo.",
+"start": 181.84,
+"end": 182.42,
+"id": "w450"
+},
+{
+"text": "El",
+"start": 182.98,
+"end": 183.012,
+"id": "w451"
+},
+{
+"text": "triángulo",
+"start": 183.012,
+"end": 183.323,
+"id": "w452"
+},
+{
+"text": "representa",
+"start": 183.323,
+"end": 183.921,
+"id": "w453"
+},
+{
+"text": "un",
+"start": 183.921,
+"end": 184.206,
+"id": "w454"
+},
+{
+"text": "punto",
+"start": 184.206,
+"end": 184.384,
+"id": "w455"
+},
+{
+"text": "de",
+"start": 184.384,
+"end": 184.541,
+"id": "w456"
+},
+{
+"text": "vista,",
+"start": 184.541,
+"end": 184.972,
+"id": "w457"
+},
+{
+"text": "como",
+"start": 184.972,
+"end": 185.232,
+"id": "w458"
+},
+{
+"text": "la",
+"start": 185.232,
+"end": 185.36,
+"id": "w459"
+},
+{
+"text": "dirección",
+"start": 185.36,
+"end": 185.951,
+"id": "w460"
+},
+{
+"text": "hacia",
+"start": 185.951,
+"end": 186.281,
+"id": "w461"
+},
+{
+"text": "donde",
+"start": 186.281,
+"end": 186.62,
+"id": "w462"
+},
+{
+"text": "miras.",
+"start": 186.62,
+"end": 187.24,
+"id": "w463"
+},
+{
+"text": "El",
+"start": 187.82,
+"end": 187.856,
+"id": "w464"
+},
+{
+"text": "cuadrado",
+"start": 187.856,
+"end": 188.159,
+"id": "w465"
+},
+{
+"text": "representa",
+"start": 188.159,
+"end": 188.736,
+"id": "w466"
+},
+{
+"text": "una",
+"start": 188.736,
+"end": 189.051,
+"id": "w467"
+},
+{
+"text": "hoja",
+"start": 189.051,
+"end": 189.293,
+"id": "w468"
+},
+{
+"text": "de",
+"start": 189.293,
+"end": 189.397,
+"id": "w469"
+},
+{
+"text": "papel,",
+"start": 189.397,
+"end": 189.852,
+"id": "w470"
+},
+{
+"text": "como",
+"start": 189.852,
+"end": 190.119,
+"id": "w471"
+},
+{
+"text": "un",
+"start": 190.119,
+"end": 190.265,
+"id": "w472"
+},
+{
+"text": "menú.",
+"start": 190.265,
+"end": 190.78,
+"id": "w473"
+},
+{
+"text": "Y",
+"start": 191.32,
+"end": 191.339,
+"id": "w474"
+},
+{
+"text": "el",
+"start": 191.339,
+"end": 191.378,
+"id": "w475"
+},
+{
+"text": "círculo",
+"start": 191.378,
+"end": 191.636,
+"id": "w476"
+},
+{
+"text": "y",
+"start": 191.636,
+"end": 191.7,
+"id": "w477"
+},
+{
+"text": "la",
+"start": 191.7,
+"end": 191.832,
+"id": "w478"
+},
+{
+"text": "equis",
+"start": 191.832,
+"end": 192.163,
+"id": "w479"
+},
+{
+"text": "significan",
+"start": 192.163,
+"end": 192.93,
+"id": "w480"
+},
+{
+"text": "sí",
+"start": 192.93,
+"end": 193.082,
+"id": "w481"
+},
+{
+"text": "y",
+"start": 193.082,
+"end": 193.148,
+"id": "w482"
+},
+{
+"text": "no,",
+"start": 193.148,
+"end": 193.28,
+"id": "w483"
+},
+{
+"text": "como",
+"start": 193.28,
+"end": 193.637,
+"id": "w484"
+},
+{
+"text": "en",
+"start": 193.637,
+"end": 193.79,
+"id": "w485"
+},
+{
+"text": "Japón,",
+"start": 193.79,
+"end": 194.142,
+"id": "w486"
+},
+{
+"text": "donde",
+"start": 194.142,
+"end": 194.497,
+"id": "w487"
+},
+{
+"text": "el",
+"start": 194.497,
+"end": 194.619,
+"id": "w488"
+},
+{
+"text": "círculo",
+"start": 194.619,
+"end": 195.057,
+"id": "w489"
+},
+{
+"text": "quiere",
+"start": 195.057,
+"end": 195.441,
+"id": "w490"
+},
+{
+"text": "decir",
+"start": 195.441,
+"end": 196.292,
+"id": "w491"
+},
+{
+"text": "correcto.",
+"start": 196.292,
+"end": 196.71,
+"id": "w492"
+},
+{
+"text": "Dato",
+"start": 197.258,
+"end": 197.581,
+"id": "w493"
+},
+{
+"text": "número",
+"start": 197.609,
+"end": 198.049,
+"id": "w494"
+},
+{
+"text": "nueve:",
+"start": 198.087,
+"end": 198.469,
+"id": "w495"
+},
+{
+"text": "los",
+"start": 198.89,
+"end": 199.01,
+"id": "w496"
+},
+{
+"text": "discos",
+"start": 199.01,
+"end": 199.32,
+"id": "w497"
+},
+{
+"text": "negros.",
+"start": 199.32,
+"end": 199.84,
+"id": "w498"
+},
+{
+"text": "Los",
+"start": 200.57,
+"end": 200.616,
+"id": "w499"
+},
+{
+"text": "juegos",
+"start": 200.616,
+"end": 200.889,
+"id": "w500"
+},
+{
+"text": "de",
+"start": 200.889,
+"end": 201.035,
+"id": "w501"
+},
+{
+"text": "la",
+"start": 201.035,
+"end": 201.182,
+"id": "w502"
+},
+{
+"text": "primera",
+"start": 201.182,
+"end": 201.701,
+"id": "w503"
+},
+{
+"text": "PlayStation",
+"start": 201.701,
+"end": 202.491,
+"id": "w504"
+},
+{
+"text": "venían",
+"start": 202.491,
+"end": 202.932,
+"id": "w505"
+},
+{
+"text": "en",
+"start": 202.932,
+"end": 203.052,
+"id": "w506"
+},
+{
+"text": "discos",
+"start": 203.052,
+"end": 203.535,
+"id": "w507"
+},
+{
+"text": "negros",
+"start": 203.535,
+"end": 203.93,
+"id": "w508"
+},
+{
+"text": "por",
+"start": 203.93,
+"end": 204.201,
+"id": "w509"
+},
+{
+"text": "la",
+"start": 204.201,
+"end": 204.345,
+"id": "w510"
+},
+{
+"text": "parte",
+"start": 204.345,
+"end": 204.756,
+"id": "w511"
+},
+{
+"text": "de",
+"start": 204.756,
+"end": 204.937,
+"id": "w512"
+},
+{
+"text": "abajo.",
+"start": 204.937,
+"end": 205.55,
+"id": "w513"
+},
+{
+"text": "Así",
+"start": 206.28,
+"end": 206.607,
+"id": "w514"
+},
+{
+"text": "se",
+"start": 206.607,
+"end": 206.72,
+"id": "w515"
+},
+{
+"text": "diferenciaban",
+"start": 206.72,
+"end": 207.701,
+"id": "w516"
+},
+{
+"text": "a",
+"start": 207.701,
+"end": 207.753,
+"id": "w517"
+},
+{
+"text": "simple",
+"start": 207.753,
+"end": 208.052,
+"id": "w518"
+},
+{
+"text": "vista",
+"start": 208.052,
+"end": 208.33,
+"id": "w519"
+},
+{
+"text": "de",
+"start": 208.33,
+"end": 208.435,
+"id": "w520"
+},
+{
+"text": "cualquier",
+"start": 208.435,
+"end": 208.911,
+"id": "w521"
+},
+{
+"text": "CD",
+"start": 208.911,
+"end": 209.018,
+"id": "w522"
+},
+{
+"text": "de",
+"start": 209.018,
+"end": 209.124,
+"id": "w523"
+},
+{
+"text": "música",
+"start": 209.124,
+"end": 209.461,
+"id": "w524"
+},
+{
+"text": "normal.",
+"start": 209.461,
+"end": 209.98,
+"id": "w525"
+},
+{
+"text": "Y",
+"start": 210.52,
+"end": 210.559,
+"id": "w526"
+},
+{
+"text": "se",
+"start": 210.559,
+"end": 210.638,
+"id": "w527"
+},
+{
+"text": "convirtieron",
+"start": 210.638,
+"end": 211.322,
+"id": "w528"
+},
+{
+"text": "en",
+"start": 211.322,
+"end": 211.429,
+"id": "w529"
+},
+{
+"text": "uno",
+"start": 211.429,
+"end": 211.499,
+"id": "w530"
+},
+{
+"text": "de",
+"start": 211.499,
+"end": 211.808,
+"id": "w531"
+},
+{
+"text": "los",
+"start": 211.808,
+"end": 211.998,
+"id": "w532"
+},
+{
+"text": "detalles",
+"start": 211.998,
+"end": 212.577,
+"id": "w533"
+},
+{
+"text": "más",
+"start": 212.577,
+"end": 212.794,
+"id": "w534"
+},
+{
+"text": "recordados",
+"start": 212.794,
+"end": 213.511,
+"id": "w535"
+},
+{
+"text": "de",
+"start": 213.511,
+"end": 213.686,
+"id": "w536"
+},
+{
+"text": "la",
+"start": 213.686,
+"end": 213.815,
+"id": "w537"
+},
+{
+"text": "consola.",
+"start": 213.815,
+"end": 214.62,
+"id": "w538"
+},
+{
+"text": "Dato",
+"start": 215.13,
+"end": 215.282,
+"id": "w539"
+},
+{
+"text": "número",
+"start": 215.282,
+"end": 215.511,
+"id": "w540"
+},
+{
+"text": "diez:",
+"start": 215.511,
+"end": 216.38,
+"id": "w541"
+},
+{
+"text": "la",
+"start": 216.73,
+"end": 216.789,
+"id": "w542"
+},
+{
+"text": "primera",
+"start": 216.789,
+"end": 217.031,
+"id": "w543"
+},
+{
+"text": "en",
+"start": 217.031,
+"end": 217.133,
+"id": "w544"
+},
+{
+"text": "llegar",
+"start": 217.133,
+"end": 217.505,
+"id": "w545"
+},
+{
+"text": "a",
+"start": 217.505,
+"end": 217.575,
+"id": "w546"
+},
+{
+"text": "cien",
+"start": 217.575,
+"end": 218.213,
+"id": "w547"
+},
+{
+"text": "millones.",
+"start": 218.213,
+"end": 218.78,
+"id": "w548"
+},
+{
+"text": "La",
+"start": 219.41,
+"end": 219.445,
+"id": "w549"
+},
+{
+"text": "primera",
+"start": 219.445,
+"end": 219.765,
+"id": "w550"
+},
+{
+"text": "PlayStation",
+"start": 219.765,
+"end": 220.695,
+"id": "w551"
+},
+{
+"text": "fue",
+"start": 220.695,
+"end": 220.926,
+"id": "w552"
+},
+{
+"text": "un",
+"start": 220.926,
+"end": 221.09,
+"id": "w553"
+},
+{
+"text": "éxito",
+"start": 221.09,
+"end": 221.588,
+"id": "w554"
+},
+{
+"text": "gigantesco.",
+"start": 221.588,
+"end": 222.675,
+"id": "w555"
+},
+{
+"text": "Fue",
+"start": 222.95,
+"end": 223.063,
+"id": "w556"
+},
+{
+"text": "la",
+"start": 223.063,
+"end": 223.138,
+"id": "w557"
+},
+{
+"text": "primera",
+"start": 223.138,
+"end": 223.512,
+"id": "w558"
+},
+{
+"text": "consola",
+"start": 223.512,
+"end": 223.889,
+"id": "w559"
+},
+{
+"text": "de",
+"start": 223.889,
+"end": 224.18,
+"id": "w560"
+},
+{
+"text": "la",
+"start": 224.18,
+"end": 224.282,
+"id": "w561"
+},
+{
+"text": "historia",
+"start": 224.282,
+"end": 224.72,
+"id": "w562"
+},
+{
+"text": "en",
+"start": 224.72,
+"end": 224.847,
+"id": "w563"
+},
+{
+"text": "superar",
+"start": 224.847,
+"end": 225.287,
+"id": "w564"
+},
+{
+"text": "los",
+"start": 225.287,
+"end": 225.616,
+"id": "w565"
+},
+{
+"text": "cien",
+"start": 225.616,
+"end": 226.172,
+"id": "w566"
+},
+{
+"text": "millones",
+"start": 226.172,
+"end": 226.66,
+"id": "w567"
+},
+{
+"text": "de",
+"start": 226.66,
+"end": 226.79,
+"id": "w568"
+},
+{
+"text": "unidades.",
+"start": 226.79,
+"end": 227.38,
+"id": "w569"
+},
+{
+"text": "Y",
+"start": 227.93,
+"end": 227.948,
+"id": "w570"
+},
+{
+"text": "su",
+"start": 227.948,
+"end": 227.985,
+"id": "w571"
+},
+{
+"text": "juego",
+"start": 227.985,
+"end": 228.217,
+"id": "w572"
+},
+{
+"text": "más",
+"start": 228.217,
+"end": 228.437,
+"id": "w573"
+},
+{
+"text": "vendido",
+"start": 228.437,
+"end": 228.855,
+"id": "w574"
+},
+{
+"text": "fue",
+"start": 228.855,
+"end": 229.184,
+"id": "w575"
+},
+{
+"text": "Gran",
+"start": 229.184,
+"end": 229.492,
+"id": "w576"
+},
+{
+"text": "Turismo,",
+"start": 229.492,
+"end": 230.191,
+"id": "w577"
+},
+{
+"text": "con",
+"start": 230.191,
+"end": 230.365,
+"id": "w578"
+},
+{
+"text": "más",
+"start": 230.365,
+"end": 230.521,
+"id": "w579"
+},
+{
+"text": "de",
+"start": 230.521,
+"end": 230.658,
+"id": "w580"
+},
+{
+"text": "diez",
+"start": 230.658,
+"end": 231.122,
+"id": "w581"
+},
+{
+"text": "millones",
+"start": 231.122,
+"end": 231.57,
+"id": "w582"
+},
+{
+"text": "de",
+"start": 231.57,
+"end": 231.7,
+"id": "w583"
+},
+{
+"text": "copias.",
+"start": 231.7,
+"end": 232.25,
+"id": "w584"
+},
+{
+"text": "Dato",
+"start": 232.83,
+"end": 232.979,
+"id": "w585"
+},
+{
+"text": "número",
+"start": 232.979,
+"end": 233.201,
+"id": "w586"
+},
+{
+"text": "once:",
+"start": 233.201,
+"end": 234.1,
+"id": "w587"
+},
+{
+"text": "la",
+"start": 234.49,
+"end": 234.606,
+"id": "w588"
+},
+{
+"text": "consola",
+"start": 234.606,
+"end": 235.023,
+"id": "w589"
+},
+{
+"text": "que",
+"start": 235.023,
+"end": 235.34,
+"id": "w590"
+},
+{
+"text": "también",
+"start": 235.34,
+"end": 235.955,
+"id": "w591"
+},
+{
+"text": "era",
+"start": 235.955,
+"end": 236.17,
+"id": "w592"
+},
+{
+"text": "un",
+"start": 236.17,
+"end": 236.392,
+"id": "w593"
+},
+{
+"text": "DVD.",
+"start": 236.392,
+"end": 236.92,
+"id": "w594"
+},
+{
+"text": "En",
+"start": 237.49,
+"end": 237.578,
+"id": "w595"
+},
+{
+"text": "el",
+"start": 237.578,
+"end": 237.74,
+"id": "w596"
+},
+{
+"text": "año",
+"start": 237.74,
+"end": 238.13,
+"id": "w597"
+},
+{
+"text": "2000",
+"start": 238.13,
+"end": 238.773,
+"id": "w598"
+},
+{
+"text": "llegó",
+"start": 238.773,
+"end": 239.106,
+"id": "w599"
+},
+{
+"text": "la",
+"start": 239.106,
+"end": 239.238,
+"id": "w600"
+},
+{
+"text": "PlayStation",
+"start": 239.238,
+"end": 240.312,
+"id": "w601"
+},
+{
+"text": "2.",
+"start": 240.312,
+"end": 240.375,
+"id": "w602"
+},
+{
+"text": "Además",
+"start": 240.69,
+"end": 241.258,
+"id": "w603"
+},
+{
+"text": "de",
+"start": 241.258,
+"end": 241.398,
+"id": "w604"
+},
+{
+"text": "juegos,",
+"start": 241.398,
+"end": 241.974,
+"id": "w605"
+},
+{
+"text": "podía",
+"start": 241.974,
+"end": 242.258,
+"id": "w606"
+},
+{
+"text": "reproducir",
+"start": 242.258,
+"end": 242.926,
+"id": "w607"
+},
+{
+"text": "películas",
+"start": 242.926,
+"end": 243.822,
+"id": "w608"
+},
+{
+"text": "en",
+"start": 243.822,
+"end": 243.933,
+"id": "w609"
+},
+{
+"text": "DVD,",
+"start": 243.933,
+"end": 244.151,
+"id": "w610"
+},
+{
+"text": "que",
+"start": 244.151,
+"end": 244.322,
+"id": "w611"
+},
+{
+"text": "en",
+"start": 244.322,
+"end": 244.437,
+"id": "w612"
+},
+{
+"text": "aquella",
+"start": 244.437,
+"end": 244.856,
+"id": "w613"
+},
+{
+"text": "época",
+"start": 244.856,
+"end": 245.044,
+"id": "w614"
+},
+{
+"text": "eran",
+"start": 245.044,
+"end": 245.63,
+"id": "w615"
+},
+{
+"text": "muy",
+"start": 245.63,
+"end": 245.831,
+"id": "w616"
+},
+{
+"text": "caros.",
+"start": 245.831,
+"end": 246.22,
+"id": "w617"
+},
+{
+"text": "Así",
+"start": 246.49,
+"end": 246.661,
+"id": "w618"
+},
+{
+"text": "que",
+"start": 246.661,
+"end": 246.833,
+"id": "w619"
+},
+{
+"text": "mucha",
+"start": 246.833,
+"end": 247.127,
+"id": "w620"
+},
+{
+"text": "gente",
+"start": 247.127,
+"end": 247.663,
+"id": "w621"
+},
+{
+"text": "se",
+"start": 247.663,
+"end": 247.755,
+"id": "w622"
+},
+{
+"text": "la",
+"start": 247.755,
+"end": 247.847,
+"id": "w623"
+},
+{
+"text": "compró",
+"start": 247.847,
+"end": 248.204,
+"id": "w624"
+},
+{
+"text": "también",
+"start": 248.204,
+"end": 248.686,
+"id": "w625"
+},
+{
+"text": "para",
+"start": 248.686,
+"end": 248.961,
+"id": "w626"
+},
+{
+"text": "ver",
+"start": 248.961,
+"end": 249.165,
+"id": "w627"
+},
+{
+"text": "películas",
+"start": 249.165,
+"end": 249.776,
+"id": "w628"
+},
+{
+"text": "en",
+"start": 249.776,
+"end": 250.01,
+"id": "w629"
+},
+{
+"text": "casa.",
+"start": 250.01,
+"end": 250.5,
+"id": "w630"
+},
+{
+"text": "Dato",
+"start": 251.19,
+"end": 251.293,
+"id": "w631"
+},
+{
+"text": "número",
+"start": 251.293,
+"end": 251.447,
+"id": "w632"
+},
+{
+"text": "doce:",
+"start": 251.447,
+"end": 252.14,
+"id": "w633"
+},
+{
+"text": "la",
+"start": 252.81,
+"end": 252.817,
+"id": "w634"
+},
+{
+"text": "más",
+"start": 252.817,
+"end": 253.089,
+"id": "w635"
+},
+{
+"text": "vendida.",
+"start": 253.089,
+"end": 254.085,
+"id": "w636"
+},
+{
+"text": "La",
+"start": 254.41,
+"end": 254.497,
+"id": "w637"
+},
+{
+"text": "PlayStation",
+"start": 254.497,
+"end": 255.151,
+"id": "w638"
+},
+{
+"text": "2",
+"start": 255.151,
+"end": 255.194,
+"id": "w639"
+},
+{
+"text": "vendió",
+"start": 255.194,
+"end": 255.655,
+"id": "w640"
+},
+{
+"text": "más",
+"start": 255.655,
+"end": 255.798,
+"id": "w641"
+},
+{
+"text": "de",
+"start": 255.798,
+"end": 256.014,
+"id": "w642"
+},
+{
+"text": "ciento",
+"start": 256.014,
+"end": 256.75,
+"id": "w643"
+},
+{
+"text": "sesenta",
+"start": 256.75,
+"end": 257.176,
+"id": "w644"
+},
+{
+"text": "millones",
+"start": 257.176,
+"end": 257.729,
+"id": "w645"
+},
+{
+"text": "de",
+"start": 257.729,
+"end": 257.878,
+"id": "w646"
+},
+{
+"text": "unidades,",
+"start": 257.878,
+"end": 258.407,
+"id": "w647"
+},
+{
+"text": "según",
+"start": 258.407,
+"end": 258.941,
+"id": "w648"
+},
+{
+"text": "Sony.",
+"start": 258.941,
+"end": 259.317,
+"id": "w649"
+},
+{
+"text": "Es",
+"start": 259.71,
+"end": 259.782,
+"id": "w650"
+},
+{
+"text": "una",
+"start": 259.782,
+"end": 260.003,
+"id": "w651"
+},
+{
+"text": "de",
+"start": 260.003,
+"end": 260.102,
+"id": "w652"
+},
+{
+"text": "las",
+"start": 260.102,
+"end": 260.251,
+"id": "w653"
+},
+{
+"text": "consolas",
+"start": 260.251,
+"end": 260.985,
+"id": "w654"
+},
+{
+"text": "más",
+"start": 260.985,
+"end": 261.124,
+"id": "w655"
+},
+{
+"text": "vendidas",
+"start": 261.124,
+"end": 261.598,
+"id": "w656"
+},
+{
+"text": "de",
+"start": 261.598,
+"end": 261.792,
+"id": "w657"
+},
+{
+"text": "la",
+"start": 261.792,
+"end": 261.986,
+"id": "w658"
+},
+{
+"text": "historia.",
+"start": 261.986,
+"end": 262.71,
+"id": "w659"
+},
+{
+"text": "Y",
+"start": 263.23,
+"end": 263.28,
+"id": "w660"
+},
+{
+"text": "su",
+"start": 263.28,
+"end": 263.38,
+"id": "w661"
+},
+{
+"text": "juego",
+"start": 263.38,
+"end": 263.834,
+"id": "w662"
+},
+{
+"text": "más",
+"start": 263.834,
+"end": 263.979,
+"id": "w663"
+},
+{
+"text": "vendido",
+"start": 263.979,
+"end": 264.439,
+"id": "w664"
+},
+{
+"text": "fue",
+"start": 264.439,
+"end": 264.652,
+"id": "w665"
+},
+{
+"text": "precisamente",
+"start": 264.652,
+"end": 265.499,
+"id": "w666"
+},
+{
+"text": "un",
+"start": 265.499,
+"end": 265.702,
+"id": "w667"
+},
+{
+"text": "GTA:",
+"start": 265.702,
+"end": 266.16,
+"id": "w668"
+},
+{
+"text": "GTA",
+"start": 266.61,
+"end": 266.798,
+"id": "w669"
+},
+{
+"text": "San",
+"start": 266.798,
+"end": 267.299,
+"id": "w670"
+},
+{
+"text": "Andreas.",
+"start": 267.299,
+"end": 268.15,
+"id": "w671"
+},
+{
+"text": "Y",
+"start": 268.655,
+"end": 268.794,
+"id": "w672"
+},
+{
+"text": "se",
+"start": 268.807,
+"end": 269.002,
+"id": "w673"
+},
+{
+"text": "siguió",
+"start": 269.019,
+"end": 269.437,
+"id": "w674"
+},
+{
+"text": "fabricando",
+"start": 269.474,
+"end": 270.115,
+"id": "w675"
+},
+{
+"text": "hasta",
+"start": 270.171,
+"end": 270.534,
+"id": "w676"
+},
+{
+"text": "2013,",
+"start": 270.566,
+"end": 270.872,
+"id": "w677"
+},
+{
+"text": "¡trece",
+"start": 270.899,
+"end": 271.262,
+"id": "w678"
+},
+{
+"text": "años",
+"start": 271.293,
+"end": 271.6,
+"id": "w679"
+},
+{
+"text": "después",
+"start": 271.627,
+"end": 272.101,
+"id": "w680"
+},
+{
+"text": "de",
+"start": 272.142,
+"end": 272.338,
+"id": "w681"
+},
+{
+"text": "salir!",
+"start": 272.355,
+"end": 272.717,
+"id": "w682"
+},
+{
+"text": "Dato",
+"start": 273.299,
+"end": 273.65,
+"id": "w683"
+},
+{
+"text": "número",
+"start": 273.68,
+"end": 274.158,
+"id": "w684"
+},
+{
+"text": "trece:",
+"start": 274.2,
+"end": 274.614,
+"id": "w685"
+},
+{
+"text": "el",
+"start": 275.03,
+"end": 275.112,
+"id": "w686"
+},
+{
+"text": "precio",
+"start": 275.112,
+"end": 275.385,
+"id": "w687"
+},
+{
+"text": "que",
+"start": 275.385,
+"end": 275.652,
+"id": "w688"
+},
+{
+"text": "nadie",
+"start": 275.652,
+"end": 276.009,
+"id": "w689"
+},
+{
+"text": "olvidó.",
+"start": 276.009,
+"end": 276.7,
+"id": "w690"
+},
+{
+"text": "En",
+"start": 277.25,
+"end": 277.535,
+"id": "w691"
+},
+{
+"text": "2006",
+"start": 277.535,
+"end": 277.971,
+"id": "w692"
+},
+{
+"text": "llegó",
+"start": 277.971,
+"end": 278.391,
+"id": "w693"
+},
+{
+"text": "la",
+"start": 278.391,
+"end": 278.544,
+"id": "w694"
+},
+{
+"text": "PlayStation",
+"start": 278.544,
+"end": 279.728,
+"id": "w695"
+},
+{
+"text": "3,",
+"start": 279.728,
+"end": 279.774,
+"id": "w696"
+},
+{
+"text": "con",
+"start": 279.774,
+"end": 280.032,
+"id": "w697"
+},
+{
+"text": "un",
+"start": 280.032,
+"end": 280.156,
+"id": "w698"
+},
+{
+"text": "procesador",
+"start": 280.156,
+"end": 280.844,
+"id": "w699"
+},
+{
+"text": "muy",
+"start": 280.844,
+"end": 281.051,
+"id": "w700"
+},
+{
+"text": "potente",
+"start": 281.051,
+"end": 281.477,
+"id": "w701"
+},
+{
+"text": "llamado",
+"start": 281.477,
+"end": 282.264,
+"id": "w702"
+},
+{
+"text": "Cell.",
+"start": 282.264,
+"end": 282.525,
+"id": "w703"
+},
+{
+"text": "Pero",
+"start": 282.79,
+"end": 283.028,
+"id": "w704"
+},
+{
+"text": "su",
+"start": 283.028,
+"end": 283.147,
+"id": "w705"
+},
+{
+"text": "precio",
+"start": 283.147,
+"end": 283.57,
+"id": "w706"
+},
+{
+"text": "dio",
+"start": 283.57,
+"end": 283.66,
+"id": "w707"
+},
+{
+"text": "mucho",
+"start": 283.66,
+"end": 284.056,
+"id": "w708"
+},
+{
+"text": "que",
+"start": 284.056,
+"end": 284.34,
+"id": "w709"
+},
+{
+"text": "hablar:",
+"start": 284.34,
+"end": 284.84,
+"id": "w710"
+},
+{
+"text": "el",
+"start": 285.257,
+"end": 285.433,
+"id": "w711"
+},
+{
+"text": "modelo",
+"start": 285.448,
+"end": 285.826,
+"id": "w712"
+},
+{
+"text": "grande",
+"start": 285.859,
+"end": 286.236,
+"id": "w713"
+},
+{
+"text": "costaba",
+"start": 286.269,
+"end": 286.696,
+"id": "w714"
+},
+{
+"text": "quinientos",
+"start": 286.733,
+"end": 287.312,
+"id": "w715"
+},
+{
+"text": "noventa",
+"start": 287.362,
+"end": 287.79,
+"id": "w716"
+},
+{
+"text": "y",
+"start": 287.827,
+"end": 287.953,
+"id": "w717"
+},
+{
+"text": "nueve",
+"start": 287.964,
+"end": 288.291,
+"id": "w718"
+},
+{
+"text": "dólares.",
+"start": 288.319,
+"end": 288.747,
+"id": "w719"
+},
+{
+"text": "La",
+"start": 289.35,
+"end": 289.46,
+"id": "w720"
+},
+{
+"text": "forma",
+"start": 289.46,
+"end": 289.793,
+"id": "w721"
+},
+{
+"text": "en",
+"start": 289.793,
+"end": 289.99,
+"id": "w722"
+},
+{
+"text": "que",
+"start": 289.99,
+"end": 290.19,
+"id": "w723"
+},
+{
+"text": "se",
+"start": 290.19,
+"end": 290.323,
+"id": "w724"
+},
+{
+"text": "anunció",
+"start": 290.323,
+"end": 290.831,
+"id": "w725"
+},
+{
+"text": "ese",
+"start": 290.831,
+"end": 291.069,
+"id": "w726"
+},
+{
+"text": "precio",
+"start": 291.069,
+"end": 291.476,
+"id": "w727"
+},
+{
+"text": "se",
+"start": 291.476,
+"end": 291.608,
+"id": "w728"
+},
+{
+"text": "convirtió",
+"start": 291.608,
+"end": 292.17,
+"id": "w729"
+},
+{
+"text": "en",
+"start": 292.17,
+"end": 292.281,
+"id": "w730"
+},
+{
+"text": "uno",
+"start": 292.281,
+"end": 292.475,
+"id": "w731"
+},
+{
+"text": "de",
+"start": 292.475,
+"end": 292.603,
+"id": "w732"
+},
+{
+"text": "los",
+"start": 292.603,
+"end": 292.795,
+"id": "w733"
+},
+{
+"text": "memes",
+"start": 292.795,
+"end": 293.3,
+"id": "w734"
+},
+{
+"text": "más",
+"start": 293.3,
+"end": 293.507,
+"id": "w735"
+},
+{
+"text": "famosos",
+"start": 293.507,
+"end": 294.028,
+"id": "w736"
+},
+{
+"text": "de",
+"start": 294.028,
+"end": 294.144,
+"id": "w737"
+},
+{
+"text": "los",
+"start": 294.144,
+"end": 294.329,
+"id": "w738"
+},
+{
+"text": "videojuegos.",
+"start": 294.329,
+"end": 294.96,
+"id": "w739"
+},
+{
+"text": "Eso",
+"start": 295.46,
+"end": 295.558,
+"id": "w740"
+},
+{
+"text": "sí,",
+"start": 295.558,
+"end": 295.705,
+"id": "w741"
+},
+{
+"text": "traía",
+"start": 295.705,
+"end": 296.073,
+"id": "w742"
+},
+{
+"text": "lector",
+"start": 296.073,
+"end": 296.679,
+"id": "w743"
+},
+{
+"text": "de",
+"start": 296.679,
+"end": 296.894,
+"id": "w744"
+},
+{
+"text": "Blu-ray,",
+"start": 296.894,
+"end": 297.682,
+"id": "w745"
+},
+{
+"text": "y",
+"start": 297.682,
+"end": 297.691,
+"id": "w746"
+},
+{
+"text": "ayudó",
+"start": 297.691,
+"end": 297.843,
+"id": "w747"
+},
+{
+"text": "a",
+"start": 297.843,
+"end": 297.907,
+"id": "w748"
+},
+{
+"text": "que",
+"start": 297.907,
+"end": 298.088,
+"id": "w749"
+},
+{
+"text": "ese",
+"start": 298.088,
+"end": 298.344,
+"id": "w750"
+},
+{
+"text": "formato",
+"start": 298.344,
+"end": 298.732,
+"id": "w751"
+},
+{
+"text": "ganara",
+"start": 298.732,
+"end": 299.147,
+"id": "w752"
+},
+{
+"text": "la",
+"start": 299.147,
+"end": 299.248,
+"id": "w753"
+},
+{
+"text": "guerra",
+"start": 299.248,
+"end": 299.632,
+"id": "w754"
+},
+{
+"text": "de",
+"start": 299.632,
+"end": 299.759,
+"id": "w755"
+},
+{
+"text": "los",
+"start": 299.759,
+"end": 299.95,
+"id": "w756"
+},
+{
+"text": "discos",
+"start": 299.95,
+"end": 300.413,
+"id": "w757"
+},
+{
+"text": "de",
+"start": 300.413,
+"end": 300.452,
+"id": "w758"
+},
+{
+"text": "alta",
+"start": 300.452,
+"end": 300.714,
+"id": "w759"
+},
+{
+"text": "definición.",
+"start": 300.714,
+"end": 301.63,
+"id": "w760"
+},
+{
+"text": "Dato",
+"start": 302.156,
+"end": 302.499,
+"id": "w761"
+},
+{
+"text": "número",
+"start": 302.528,
+"end": 302.996,
+"id": "w762"
+},
+{
+"text": "catorce:",
+"start": 303.036,
+"end": 303.566,
+"id": "w763"
+},
+{
+"text": "el",
+"start": 304.01,
+"end": 304.122,
+"id": "w764"
+},
+{
+"text": "superordenador",
+"start": 304.122,
+"end": 304.899,
+"id": "w765"
+},
+{
+"text": "de",
+"start": 304.899,
+"end": 305.195,
+"id": "w766"
+},
+{
+"text": "PlayStation.",
+"start": 305.195,
+"end": 306.06,
+"id": "w767"
+},
+{
+"text": "El",
+"start": 306.65,
+"end": 306.718,
+"id": "w768"
+},
+{
+"text": "procesador",
+"start": 306.718,
+"end": 307.099,
+"id": "w769"
+},
+{
+"text": "de",
+"start": 307.099,
+"end": 307.279,
+"id": "w770"
+},
+{
+"text": "la",
+"start": 307.279,
+"end": 307.415,
+"id": "w771"
+},
+{
+"text": "PlayStation",
+"start": 307.415,
+"end": 308.376,
+"id": "w772"
+},
+{
+"text": "3",
+"start": 308.376,
+"end": 308.45,
+"id": "w773"
+},
+{
+"text": "era",
+"start": 308.45,
+"end": 308.673,
+"id": "w774"
+},
+{
+"text": "tan",
+"start": 308.673,
+"end": 308.88,
+"id": "w775"
+},
+{
+"text": "potente",
+"start": 308.88,
+"end": 309.426,
+"id": "w776"
+},
+{
+"text": "que",
+"start": 309.426,
+"end": 309.626,
+"id": "w777"
+},
+{
+"text": "se",
+"start": 309.626,
+"end": 309.801,
+"id": "w778"
+},
+{
+"text": "usó",
+"start": 309.801,
+"end": 309.992,
+"id": "w779"
+},
+{
+"text": "para",
+"start": 309.992,
+"end": 310.283,
+"id": "w780"
+},
+{
+"text": "algo",
+"start": 310.283,
+"end": 310.575,
+"id": "w781"
+},
+{
+"text": "más",
+"start": 310.575,
+"end": 310.795,
+"id": "w782"
+},
+{
+"text": "que",
+"start": 310.795,
+"end": 310.991,
+"id": "w783"
+},
+{
+"text": "jugar.",
+"start": 310.991,
+"end": 311.7,
+"id": "w784"
+},
+{
+"text": "La",
+"start": 312.221,
+"end": 312.408,
+"id": "w785"
+},
+{
+"text": "Fuerza",
+"start": 312.424,
+"end": 312.824,
+"id": "w786"
+},
+{
+"text": "Aérea",
+"start": 312.859,
+"end": 313.205,
+"id": "w787"
+},
+{
+"text": "de",
+"start": 313.235,
+"end": 313.422,
+"id": "w788"
+},
+{
+"text": "Estados",
+"start": 313.438,
+"end": 313.891,
+"id": "w789"
+},
+{
+"text": "Unidos",
+"start": 313.931,
+"end": 314.331,
+"id": "w790"
+},
+{
+"text": "unió",
+"start": 314.365,
+"end": 314.659,
+"id": "w791"
+},
+{
+"text": "mil",
+"start": 314.684,
+"end": 314.924,
+"id": "w792"
+},
+{
+"text": "setecientas",
+"start": 314.945,
+"end": 315.611,
+"id": "w793"
+},
+{
+"text": "sesenta",
+"start": 315.669,
+"end": 316.123,
+"id": "w794"
+},
+{
+"text": "consolas",
+"start": 316.162,
+"end": 316.669,
+"id": "w795"
+},
+{
+"text": "PlayStation",
+"start": 316.713,
+"end": 317.379,
+"id": "w796"
+},
+{
+"text": "3.",
+"start": 317.437,
+"end": 317.57,
+"id": "w797"
+},
+{
+"text": "Y",
+"start": 318.17,
+"end": 318.191,
+"id": "w798"
+},
+{
+"text": "con",
+"start": 318.191,
+"end": 318.252,
+"id": "w799"
+},
+{
+"text": "ellas",
+"start": 318.252,
+"end": 318.526,
+"id": "w800"
+},
+{
+"text": "creó",
+"start": 318.526,
+"end": 318.803,
+"id": "w801"
+},
+{
+"text": "un",
+"start": 318.803,
+"end": 318.941,
+"id": "w802"
+},
+{
+"text": "superordenador,",
+"start": 318.941,
+"end": 319.9,
+"id": "w803"
+},
+{
+"text": "para",
+"start": 319.9,
+"end": 320.168,
+"id": "w804"
+},
+{
+"text": "analizar",
+"start": 320.168,
+"end": 320.713,
+"id": "w805"
+},
+{
+"text": "imágenes",
+"start": 320.713,
+"end": 321.264,
+"id": "w806"
+},
+{
+"text": "por",
+"start": 321.264,
+"end": 321.491,
+"id": "w807"
+},
+{
+"text": "satélite.",
+"start": 321.491,
+"end": 322.34,
+"id": "w808"
+},
+{
+"text": "Dato",
+"start": 322.849,
+"end": 323.177,
+"id": "w809"
+},
+{
+"text": "número",
+"start": 323.206,
+"end": 323.653,
+"id": "w810"
+},
+{
+"text": "quince:",
+"start": 323.692,
+"end": 324.139,
+"id": "w811"
+},
+{
+"text": "PlayStation",
+"start": 324.57,
+"end": 325.343,
+"id": "w812"
+},
+{
+"text": "en",
+"start": 325.343,
+"end": 325.401,
+"id": "w813"
+},
+{
+"text": "el",
+"start": 325.401,
+"end": 325.565,
+"id": "w814"
+},
+{
+"text": "bolsillo.",
+"start": 325.565,
+"end": 326.3,
+"id": "w815"
+},
+{
+"text": "En",
+"start": 326.85,
+"end": 326.96,
+"id": "w816"
+},
+{
+"text": "2004,",
+"start": 326.96,
+"end": 327.8,
+"id": "w817"
+},
+{
+"text": "Sony",
+"start": 328.01,
+"end": 328.18,
+"id": "w818"
+},
+{
+"text": "lanzó",
+"start": 328.27,
+"end": 328.57,
+"id": "w819"
+},
+{
+"text": "su",
+"start": 328.57,
+"end": 328.66,
+"id": "w820"
+},
+{
+"text": "primera",
+"start": 328.71,
+"end": 329.19,
+"id": "w821"
+},
+{
+"text": "consola",
+"start": 329.2,
+"end": 329.69,
+"id": "w822"
+},
+{
+"text": "portátil,",
+"start": 329.69,
+"end": 330.39,
+"id": "w823"
+},
+{
+"text": "la",
+"start": 330.39,
+"end": 330.53,
+"id": "w824"
+},
+{
+"text": "PSP.",
+"start": 330.53,
+"end": 330.98,
+"id": "w825"
+},
+{
+"text": "Usaba",
+"start": 331.55,
+"end": 331.723,
+"id": "w826"
+},
+{
+"text": "unos",
+"start": 331.723,
+"end": 332.011,
+"id": "w827"
+},
+{
+"text": "discos",
+"start": 332.011,
+"end": 332.436,
+"id": "w828"
+},
+{
+"text": "pequeñitos",
+"start": 332.436,
+"end": 333.208,
+"id": "w829"
+},
+{
+"text": "llamados",
+"start": 333.208,
+"end": 333.737,
+"id": "w830"
+},
+{
+"text": "UMD,",
+"start": 333.737,
+"end": 333.972,
+"id": "w831"
+},
+{
+"text": "y",
+"start": 333.972,
+"end": 334.042,
+"id": "w832"
+},
+{
+"text": "también",
+"start": 334.042,
+"end": 334.535,
+"id": "w833"
+},
+{
+"text": "servía",
+"start": 334.535,
+"end": 334.968,
+"id": "w834"
+},
+{
+"text": "para",
+"start": 334.968,
+"end": 335.252,
+"id": "w835"
+},
+{
+"text": "ver",
+"start": 335.252,
+"end": 335.487,
+"id": "w836"
+},
+{
+"text": "películas",
+"start": 335.487,
+"end": 336.43,
+"id": "w837"
+},
+{
+"text": "y",
+"start": 336.43,
+"end": 336.5,
+"id": "w838"
+},
+{
+"text": "escuchar",
+"start": 336.5,
+"end": 336.802,
+"id": "w839"
+},
+{
+"text": "música.",
+"start": 336.802,
+"end": 337.59,
+"id": "w840"
+},
+{
+"text": "Años",
+"start": 338.27,
+"end": 338.42,
+"id": "w841"
+},
+{
+"text": "después",
+"start": 338.42,
+"end": 338.819,
+"id": "w842"
+},
+{
+"text": "llegó",
+"start": 338.819,
+"end": 339.304,
+"id": "w843"
+},
+{
+"text": "su",
+"start": 339.304,
+"end": 339.513,
+"id": "w844"
+},
+{
+"text": "sucesora,",
+"start": 339.513,
+"end": 340.263,
+"id": "w845"
+},
+{
+"text": "la",
+"start": 340.263,
+"end": 340.591,
+"id": "w846"
+},
+{
+"text": "PS",
+"start": 340.591,
+"end": 340.872,
+"id": "w847"
+},
+{
+"text": "Vita.",
+"start": 340.872,
+"end": 341.15,
+"id": "w848"
+},
+{
+"text": "Y",
+"start": 341.84,
+"end": 341.868,
+"id": "w849"
+},
+{
+"text": "la",
+"start": 341.868,
+"end": 341.925,
+"id": "w850"
+},
+{
+"text": "PSP",
+"start": 341.925,
+"end": 342.336,
+"id": "w851"
+},
+{
+"text": "vendió",
+"start": 342.336,
+"end": 342.788,
+"id": "w852"
+},
+{
+"text": "unos",
+"start": 342.788,
+"end": 343.005,
+"id": "w853"
+},
+{
+"text": "ochenta",
+"start": 343.005,
+"end": 343.462,
+"id": "w854"
+},
+{
+"text": "millones",
+"start": 343.462,
+"end": 344.009,
+"id": "w855"
+},
+{
+"text": "de",
+"start": 344.009,
+"end": 344.122,
+"id": "w856"
+},
+{
+"text": "unidades,",
+"start": 344.122,
+"end": 344.573,
+"id": "w857"
+},
+{
+"text": "todo",
+"start": 344.573,
+"end": 344.796,
+"id": "w858"
+},
+{
+"text": "un",
+"start": 344.796,
+"end": 344.904,
+"id": "w859"
+},
+{
+"text": "éxito",
+"start": 344.904,
+"end": 345.194,
+"id": "w860"
+},
+{
+"text": "para",
+"start": 345.194,
+"end": 345.513,
+"id": "w861"
+},
+{
+"text": "una",
+"start": 345.513,
+"end": 345.755,
+"id": "w862"
+},
+{
+"text": "portátil.",
+"start": 345.755,
+"end": 346.585,
+"id": "w863"
+},
+{
+"text": "Dato",
+"start": 347.143,
+"end": 347.475,
+"id": "w864"
+},
+{
+"text": "número",
+"start": 347.504,
+"end": 347.957,
+"id": "w865"
+},
+{
+"text": "dieciséis:",
+"start": 347.996,
+"end": 348.63,
+"id": "w866"
+},
+{
+"text": "la",
+"start": 349.055,
+"end": 349.255,
+"id": "w867"
+},
+{
+"text": "revancha",
+"start": 349.273,
+"end": 349.817,
+"id": "w868"
+},
+{
+"text": "de",
+"start": 349.864,
+"end": 350.064,
+"id": "w869"
+},
+{
+"text": "la",
+"start": 350.082,
+"end": 350.282,
+"id": "w870"
+},
+{
+"text": "PlayStation",
+"start": 350.3,
+"end": 351.015,
+"id": "w871"
+},
+{
+"text": "4.",
+"start": 351.077,
+"end": 351.221,
+"id": "w872"
+},
+{
+"text": "En",
+"start": 351.75,
+"end": 351.957,
+"id": "w873"
+},
+{
+"text": "2013",
+"start": 351.957,
+"end": 352.315,
+"id": "w874"
+},
+{
+"text": "llegó",
+"start": 352.315,
+"end": 352.671,
+"id": "w875"
+},
+{
+"text": "la",
+"start": 352.671,
+"end": 352.952,
+"id": "w876"
+},
+{
+"text": "PlayStation",
+"start": 352.952,
+"end": 353.791,
+"id": "w877"
+},
+{
+"text": "4,",
+"start": 353.791,
+"end": 353.885,
+"id": "w878"
+},
+{
+"text": "y",
+"start": 353.885,
+"end": 353.955,
+"id": "w879"
+},
+{
+"text": "esta",
+"start": 353.955,
+"end": 354.22,
+"id": "w880"
+},
+{
+"text": "vez",
+"start": 354.22,
+"end": 354.517,
+"id": "w881"
+},
+{
+"text": "Sony",
+"start": 354.517,
+"end": 354.758,
+"id": "w882"
+},
+{
+"text": "aprendió",
+"start": 354.758,
+"end": 355.345,
+"id": "w883"
+},
+{
+"text": "la",
+"start": 355.345,
+"end": 355.494,
+"id": "w884"
+},
+{
+"text": "lección.",
+"start": 355.494,
+"end": 356.11,
+"id": "w885"
+},
+{
+"text": "Salió",
+"start": 356.926,
+"end": 357.235,
+"id": "w886"
+},
+{
+"text": "a",
+"start": 357.262,
+"end": 357.381,
+"id": "w887"
+},
+{
+"text": "trescientos",
+"start": 357.391,
+"end": 357.986,
+"id": "w888"
+},
+{
+"text": "noventa",
+"start": 358.038,
+"end": 358.442,
+"id": "w889"
+},
+{
+"text": "y",
+"start": 358.477,
+"end": 358.596,
+"id": "w890"
+},
+{
+"text": "nueve",
+"start": 358.606,
+"end": 358.915,
+"id": "w891"
+},
+{
+"text": "dólares,",
+"start": 358.942,
+"end": 359.347,
+"id": "w892"
+},
+{
+"text": "cien",
+"start": 359.382,
+"end": 359.643,
+"id": "w893"
+},
+{
+"text": "menos",
+"start": 359.666,
+"end": 359.975,
+"id": "w894"
+},
+{
+"text": "que",
+"start": 360.002,
+"end": 360.216,
+"id": "w895"
+},
+{
+"text": "su",
+"start": 360.235,
+"end": 360.401,
+"id": "w896"
+},
+{
+"text": "gran",
+"start": 360.416,
+"end": 360.677,
+"id": "w897"
+},
+{
+"text": "rival.",
+"start": 360.7,
+"end": 361.009,
+"id": "w898"
+},
+{
+"text": "Y",
+"start": 361.586,
+"end": 361.707,
+"id": "w899"
+},
+{
+"text": "vendió",
+"start": 361.717,
+"end": 362.079,
+"id": "w900"
+},
+{
+"text": "más",
+"start": 362.111,
+"end": 362.328,
+"id": "w901"
+},
+{
+"text": "de",
+"start": 362.347,
+"end": 362.515,
+"id": "w902"
+},
+{
+"text": "ciento",
+"start": 362.53,
+"end": 362.892,
+"id": "w903"
+},
+{
+"text": "diecisiete",
+"start": 362.924,
+"end": 363.479,
+"id": "w904"
+},
+{
+"text": "millones",
+"start": 363.527,
+"end": 363.985,
+"id": "w905"
+},
+{
+"text": "de",
+"start": 364.025,
+"end": 364.194,
+"id": "w906"
+},
+{
+"text": "unidades.",
+"start": 364.209,
+"end": 364.667,
+"id": "w907"
+},
+{
+"text": "Además,",
+"start": 365.23,
+"end": 365.507,
+"id": "w908"
+},
+{
+"text": "su",
+"start": 365.507,
+"end": 365.636,
+"id": "w909"
+},
+{
+"text": "mando",
+"start": 365.636,
+"end": 365.889,
+"id": "w910"
+},
+{
+"text": "fue",
+"start": 365.889,
+"end": 366.174,
+"id": "w911"
+},
+{
+"text": "el",
+"start": 366.174,
+"end": 366.297,
+"id": "w912"
+},
+{
+"text": "primero",
+"start": 366.297,
+"end": 366.767,
+"id": "w913"
+},
+{
+"text": "de",
+"start": 366.767,
+"end": 366.872,
+"id": "w914"
+},
+{
+"text": "PlayStation",
+"start": 366.872,
+"end": 367.58,
+"id": "w915"
+},
+{
+"text": "con",
+"start": 367.58,
+"end": 367.783,
+"id": "w916"
+},
+{
+"text": "un",
+"start": 367.783,
+"end": 367.912,
+"id": "w917"
+},
+{
+"text": "botón",
+"start": 367.912,
+"end": 368.229,
+"id": "w918"
+},
+{
+"text": "para",
+"start": 368.229,
+"end": 368.495,
+"id": "w919"
+},
+{
+"text": "compartir",
+"start": 368.495,
+"end": 369.081,
+"id": "w920"
+},
+{
+"text": "capturas",
+"start": 369.081,
+"end": 369.583,
+"id": "w921"
+},
+{
+"text": "y",
+"start": 369.583,
+"end": 370.069,
+"id": "w922"
+},
+{
+"text": "vídeos.",
+"start": 370.069,
+"end": 370.29,
+"id": "w923"
+},
+{
+"text": "Dato",
+"start": 370.998,
+"end": 371.321,
+"id": "w924"
+},
+{
+"text": "número",
+"start": 371.349,
+"end": 371.79,
+"id": "w925"
+},
+{
+"text": "diecisiete:",
+"start": 371.828,
+"end": 372.503,
+"id": "w926"
+},
+{
+"text": "la",
+"start": 372.89,
+"end": 372.959,
+"id": "w927"
+},
+{
+"text": "consola",
+"start": 372.959,
+"end": 373.29,
+"id": "w928"
+},
+{
+"text": "que",
+"start": 373.29,
+"end": 373.534,
+"id": "w929"
+},
+{
+"text": "nadie",
+"start": 373.534,
+"end": 374.0,
+"id": "w930"
+},
+{
+"text": "encontraba.",
+"start": 374.0,
+"end": 375.175,
+"id": "w931"
+},
+{
+"text": "La",
+"start": 375.47,
+"end": 375.562,
+"id": "w932"
+},
+{
+"text": "PlayStation",
+"start": 375.562,
+"end": 376.343,
+"id": "w933"
+},
+{
+"text": "5",
+"start": 376.343,
+"end": 376.382,
+"id": "w934"
+},
+{
+"text": "salió",
+"start": 376.382,
+"end": 376.832,
+"id": "w935"
+},
+{
+"text": "en",
+"start": 376.832,
+"end": 376.94,
+"id": "w936"
+},
+{
+"text": "noviembre",
+"start": 376.94,
+"end": 378.114,
+"id": "w937"
+},
+{
+"text": "de",
+"start": 378.114,
+"end": 378.356,
+"id": "w938"
+},
+{
+"text": "2020,",
+"start": 378.356,
+"end": 378.631,
+"id": "w939"
+},
+{
+"text": "en",
+"start": 378.631,
+"end": 378.777,
+"id": "w940"
+},
+{
+"text": "plena",
+"start": 378.777,
+"end": 379.298,
+"id": "w941"
+},
+{
+"text": "pandemia.",
+"start": 379.298,
+"end": 379.955,
+"id": "w942"
+},
+{
+"text": "Había",
+"start": 380.31,
+"end": 380.562,
+"id": "w943"
+},
+{
+"text": "tan",
+"start": 380.562,
+"end": 380.759,
+"id": "w944"
+},
+{
+"text": "pocas",
+"start": 380.759,
+"end": 381.102,
+"id": "w945"
+},
+{
+"text": "unidades",
+"start": 381.102,
+"end": 381.685,
+"id": "w946"
+},
+{
+"text": "que",
+"start": 381.685,
+"end": 381.875,
+"id": "w947"
+},
+{
+"text": "durante",
+"start": 381.875,
+"end": 382.356,
+"id": "w948"
+},
+{
+"text": "meses",
+"start": 382.356,
+"end": 382.709,
+"id": "w949"
+},
+{
+"text": "fue",
+"start": 382.709,
+"end": 382.913,
+"id": "w950"
+},
+{
+"text": "casi",
+"start": 382.913,
+"end": 383.193,
+"id": "w951"
+},
+{
+"text": "imposible",
+"start": 383.193,
+"end": 383.921,
+"id": "w952"
+},
+{
+"text": "comprarla.",
+"start": 383.921,
+"end": 384.76,
+"id": "w953"
+},
+{
+"text": "La",
+"start": 385.11,
+"end": 385.234,
+"id": "w954"
+},
+{
+"text": "gente",
+"start": 385.234,
+"end": 385.502,
+"id": "w955"
+},
+{
+"text": "hacía",
+"start": 385.502,
+"end": 385.867,
+"id": "w956"
+},
+{
+"text": "cola",
+"start": 385.867,
+"end": 386.188,
+"id": "w957"
+},
+{
+"text": "en",
+"start": 386.188,
+"end": 386.361,
+"id": "w958"
+},
+{
+"text": "internet",
+"start": 386.361,
+"end": 386.98,
+"id": "w959"
+},
+{
+"text": "durante",
+"start": 386.98,
+"end": 387.521,
+"id": "w960"
+},
+{
+"text": "horas,",
+"start": 387.521,
+"end": 387.952,
+"id": "w961"
+},
+{
+"text": "y",
+"start": 387.952,
+"end": 387.996,
+"id": "w962"
+},
+{
+"text": "aun",
+"start": 387.996,
+"end": 388.18,
+"id": "w963"
+},
+{
+"text": "así",
+"start": 388.18,
+"end": 388.378,
+"id": "w964"
+},
+{
+"text": "se",
+"start": 388.378,
+"end": 388.509,
+"id": "w965"
+},
+{
+"text": "quedaba",
+"start": 388.509,
+"end": 388.969,
+"id": "w966"
+},
+{
+"text": "sin",
+"start": 388.969,
+"end": 389.177,
+"id": "w967"
+},
+{
+"text": "ella.",
+"start": 389.177,
+"end": 389.54,
+"id": "w968"
+},
+{
+"text": "Y",
+"start": 390.11,
+"end": 390.131,
+"id": "w969"
+},
+{
+"text": "su",
+"start": 390.131,
+"end": 390.174,
+"id": "w970"
+},
+{
+"text": "mando",
+"start": 390.174,
+"end": 390.418,
+"id": "w971"
+},
+{
+"text": "trajo",
+"start": 390.418,
+"end": 390.883,
+"id": "w972"
+},
+{
+"text": "vibraciones",
+"start": 390.883,
+"end": 391.807,
+"id": "w973"
+},
+{
+"text": "mucho",
+"start": 391.807,
+"end": 392.23,
+"id": "w974"
+},
+{
+"text": "más",
+"start": 392.23,
+"end": 392.5,
+"id": "w975"
+},
+{
+"text": "precisas",
+"start": 392.5,
+"end": 393.202,
+"id": "w976"
+},
+{
+"text": "y",
+"start": 393.202,
+"end": 393.271,
+"id": "w977"
+},
+{
+"text": "gatillos",
+"start": 393.271,
+"end": 393.811,
+"id": "w978"
+},
+{
+"text": "que",
+"start": 393.811,
+"end": 394.027,
+"id": "w979"
+},
+{
+"text": "se",
+"start": 394.027,
+"end": 394.154,
+"id": "w980"
+},
+{
+"text": "ponen",
+"start": 394.154,
+"end": 394.485,
+"id": "w981"
+},
+{
+"text": "duros,",
+"start": 394.485,
+"end": 395.047,
+"id": "w982"
+},
+{
+"text": "para",
+"start": 395.047,
+"end": 395.166,
+"id": "w983"
+},
+{
+"text": "que",
+"start": 395.166,
+"end": 395.397,
+"id": "w984"
+},
+{
+"text": "notes",
+"start": 395.397,
+"end": 395.769,
+"id": "w985"
+},
+{
+"text": "lo",
+"start": 395.769,
+"end": 395.866,
+"id": "w986"
+},
+{
+"text": "que",
+"start": 395.866,
+"end": 396.031,
+"id": "w987"
+},
+{
+"text": "pasa",
+"start": 396.031,
+"end": 396.217,
+"id": "w988"
+},
+{
+"text": "en",
+"start": 396.217,
+"end": 396.357,
+"id": "w989"
+},
+{
+"text": "el",
+"start": 396.357,
+"end": 396.421,
+"id": "w990"
+},
+{
+"text": "juego.",
+"start": 396.421,
+"end": 396.76,
+"id": "w991"
+},
+{
+"text": "Dato",
+"start": 397.495,
+"end": 397.823,
+"id": "w992"
+},
+{
+"text": "número",
+"start": 397.851,
+"end": 398.298,
+"id": "w993"
+},
+{
+"text": "dieciocho:",
+"start": 398.337,
+"end": 398.963,
+"id": "w994"
+},
+{
+"text": "la",
+"start": 399.36,
+"end": 399.408,
+"id": "w995"
+},
+{
+"text": "cifra",
+"start": 399.408,
+"end": 399.6,
+"id": "w996"
+},
+{
+"text": "de",
+"start": 399.6,
+"end": 399.791,
+"id": "w997"
+},
+{
+"text": "locos.",
+"start": 399.791,
+"end": 400.34,
+"id": "w998"
+},
+{
+"text": "Y",
+"start": 401.1,
+"end": 401.13,
+"id": "w999"
+},
+{
+"text": "llegamos",
+"start": 401.13,
+"end": 401.37,
+"id": "w1000"
+},
+{
+"text": "al",
+"start": 401.37,
+"end": 401.56,
+"id": "w1001"
+},
+{
+"text": "último",
+"start": 401.56,
+"end": 402.08,
+"id": "w1002"
+},
+{
+"text": "dato.",
+"start": 402.08,
+"end": 402.84,
+"id": "w1003"
+},
+{
+"text": "En",
+"start": 403.46,
+"end": 403.491,
+"id": "w1004"
+},
+{
+"text": "noviembre",
+"start": 403.491,
+"end": 403.75,
+"id": "w1005"
+},
+{
+"text": "de",
+"start": 403.75,
+"end": 404.24,
+"id": "w1006"
+},
+{
+"text": "2026,",
+"start": 404.24,
+"end": 404.87,
+"id": "w1007"
+},
+{
+"text": "Sony",
+"start": 404.87,
+"end": 405.15,
+"id": "w1008"
+},
+{
+"text": "anunció",
+"start": 405.15,
+"end": 405.64,
+"id": "w1009"
+},
+{
+"text": "que",
+"start": 405.64,
+"end": 405.84,
+"id": "w1010"
+},
+{
+"text": "la",
+"start": 405.84,
+"end": 405.97,
+"id": "w1011"
+},
+{
+"text": "PlayStation",
+"start": 405.97,
+"end": 406.9,
+"id": "w1012"
+},
+{
+"text": "5",
+"start": 406.9,
+"end": 406.97,
+"id": "w1013"
+},
+{
+"text": "ya",
+"start": 406.97,
+"end": 407.098,
+"id": "w1014"
+},
+{
+"text": "había",
+"start": 407.098,
+"end": 407.462,
+"id": "w1015"
+},
+{
+"text": "superado",
+"start": 407.462,
+"end": 408.217,
+"id": "w1016"
+},
+{
+"text": "los",
+"start": 408.217,
+"end": 408.617,
+"id": "w1017"
+},
+{
+"text": "cien",
+"start": 408.617,
+"end": 408.923,
+"id": "w1018"
+},
+{
+"text": "millones",
+"start": 408.923,
+"end": 409.528,
+"id": "w1019"
+},
+{
+"text": "de",
+"start": 409.528,
+"end": 409.743,
+"id": "w1020"
+},
+{
+"text": "unidades.",
+"start": 409.743,
+"end": 410.53,
+"id": "w1021"
+},
+{
+"text": "Y",
+"start": 411.13,
+"end": 411.21,
+"id": "w1022"
+},
+{
+"text": "si",
+"start": 411.21,
+"end": 411.37,
+"id": "w1023"
+},
+{
+"text": "sumamos",
+"start": 411.37,
+"end": 411.967,
+"id": "w1024"
+},
+{
+"text": "todas",
+"start": 411.967,
+"end": 412.49,
+"id": "w1025"
+},
+{
+"text": "sus",
+"start": 412.49,
+"end": 412.753,
+"id": "w1026"
+},
+{
+"text": "consolas,",
+"start": 412.753,
+"end": 413.233,
+"id": "w1027"
+},
+{
+"text": "PlayStation",
+"start": 413.233,
+"end": 413.853,
+"id": "w1028"
+},
+{
+"text": "ha",
+"start": 413.853,
+"end": 413.967,
+"id": "w1029"
+},
+{
+"text": "vendido",
+"start": 413.967,
+"end": 414.367,
+"id": "w1030"
+},
+{
+"text": "cientos",
+"start": 414.367,
+"end": 414.591,
+"id": "w1031"
+},
+{
+"text": "de",
+"start": 414.591,
+"end": 414.631,
+"id": "w1032"
+},
+{
+"text": "millones",
+"start": 414.631,
+"end": 415.397,
+"id": "w1033"
+},
+{
+"text": "de",
+"start": 415.397,
+"end": 415.483,
+"id": "w1034"
+},
+{
+"text": "máquinas",
+"start": 415.483,
+"end": 415.902,
+"id": "w1035"
+},
+{
+"text": "en",
+"start": 415.902,
+"end": 416.012,
+"id": "w1036"
+},
+{
+"text": "todo",
+"start": 416.012,
+"end": 416.374,
+"id": "w1037"
+},
+{
+"text": "el",
+"start": 416.374,
+"end": 416.586,
+"id": "w1038"
+},
+{
+"text": "mundo.",
+"start": 416.586,
+"end": 416.99,
+"id": "w1039"
+},
+{
+"text": "Todo",
+"start": 417.48,
+"end": 417.871,
+"id": "w1040"
+},
+{
+"text": "empezó",
+"start": 417.871,
+"end": 418.238,
+"id": "w1041"
+},
+{
+"text": "con",
+"start": 418.238,
+"end": 418.487,
+"id": "w1042"
+},
+{
+"text": "una",
+"start": 418.487,
+"end": 418.735,
+"id": "w1043"
+},
+{
+"text": "traición,",
+"start": 418.735,
+"end": 419.285,
+"id": "w1044"
+},
+{
+"text": "y",
+"start": 419.285,
+"end": 419.346,
+"id": "w1045"
+},
+{
+"text": "terminó",
+"start": 419.346,
+"end": 419.744,
+"id": "w1046"
+},
+{
+"text": "siendo",
+"start": 419.744,
+"end": 420.158,
+"id": "w1047"
+},
+{
+"text": "una",
+"start": 420.158,
+"end": 420.324,
+"id": "w1048"
+},
+{
+"text": "de",
+"start": 420.324,
+"end": 420.444,
+"id": "w1049"
+},
+{
+"text": "las",
+"start": 420.444,
+"end": 420.627,
+"id": "w1050"
+},
+{
+"text": "mayores",
+"start": 420.627,
+"end": 421.054,
+"id": "w1051"
+},
+{
+"text": "historias",
+"start": 421.054,
+"end": 421.612,
+"id": "w1052"
+},
+{
+"text": "de",
+"start": 421.612,
+"end": 421.694,
+"id": "w1053"
+},
+{
+"text": "los",
+"start": 421.694,
+"end": 421.948,
+"id": "w1054"
+},
+{
+"text": "videojuegos.",
+"start": 421.948,
+"end": 422.68,
+"id": "w1055"
+},
+{
+"text": "Y",
+"start": 423.281,
+"end": 423.399,
+"id": "w1056"
+},
+{
+"text": "estos",
+"start": 423.409,
+"end": 423.715,
+"id": "w1057"
+},
+{
+"text": "fueron",
+"start": 423.742,
+"end": 424.096,
+"id": "w1058"
+},
+{
+"text": "dieciocho",
+"start": 424.126,
+"end": 424.621,
+"id": "w1059"
+},
+{
+"text": "datos",
+"start": 424.664,
+"end": 424.971,
+"id": "w1060"
+},
+{
+"text": "curiosos",
+"start": 424.997,
+"end": 425.445,
+"id": "w1061"
+},
+{
+"text": "de",
+"start": 425.484,
+"end": 425.649,
+"id": "w1062"
+},
+{
+"text": "la",
+"start": 425.663,
+"end": 425.828,
+"id": "w1063"
+},
+{
+"text": "historia",
+"start": 425.843,
+"end": 426.29,
+"id": "w1064"
+},
+{
+"text": "de",
+"start": 426.329,
+"end": 426.494,
+"id": "w1065"
+},
+{
+"text": "PlayStation.",
+"start": 426.509,
+"end": 427.098,
+"id": "w1066"
+},
+{
+"text": "¿Cuál",
+"start": 427.68,
+"end": 427.804,
+"id": "w1067"
+},
+{
+"text": "te",
+"start": 427.804,
+"end": 427.932,
+"id": "w1068"
+},
+{
+"text": "sorprendió",
+"start": 427.932,
+"end": 428.629,
+"id": "w1069"
+},
+{
+"text": "más?",
+"start": 428.629,
+"end": 429.04,
+"id": "w1070"
+},
+{
+"text": "Escríbelo",
+"start": 429.74,
+"end": 429.835,
+"id": "w1071"
+},
+{
+"text": "en",
+"start": 429.835,
+"end": 430.046,
+"id": "w1072"
+},
+{
+"text": "los",
+"start": 430.046,
+"end": 430.3,
+"id": "w1073"
+},
+{
+"text": "comentarios.",
+"start": 430.3,
+"end": 431.61,
+"id": "w1074"
+},
+{
+"text": "Y",
+"start": 431.98,
+"end": 431.992,
+"id": "w1075"
+},
+{
+"text": "si",
+"start": 431.992,
+"end": 432.017,
+"id": "w1076"
+},
+{
+"text": "te",
+"start": 432.017,
+"end": 432.041,
+"id": "w1077"
+},
+{
+"text": "gustan",
+"start": 432.041,
+"end": 432.361,
+"id": "w1078"
+},
+{
+"text": "estos",
+"start": 432.361,
+"end": 432.752,
+"id": "w1079"
+},
+{
+"text": "vídeos,",
+"start": 432.752,
+"end": 433.332,
+"id": "w1080"
+},
+{
+"text": "tienes",
+"start": 433.332,
+"end": 433.677,
+"id": "w1081"
+},
+{
+"text": "muchos",
+"start": 433.677,
+"end": 434.022,
+"id": "w1082"
+},
+{
+"text": "más",
+"start": 434.022,
+"end": 434.253,
+"id": "w1083"
+},
+{
+"text": "de",
+"start": 434.253,
+"end": 434.417,
+"id": "w1084"
+},
+{
+"text": "videojuegos",
+"start": 434.417,
+"end": 435.173,
+"id": "w1085"
+},
+{
+"text": "en",
+"start": 435.173,
+"end": 435.299,
+"id": "w1086"
+},
+{
+"text": "el",
+"start": 435.299,
+"end": 435.511,
+"id": "w1087"
+},
+{
+"text": "canal.",
+"start": 435.511,
+"end": 436.06,
+"id": "w1088"
+},
+{
+"text": "Síguenos",
+"start": 436.68,
+"end": 436.74,
+"id": "w1089"
+},
+{
+"text": "para",
+"start": 436.74,
+"end": 437.08,
+"id": "w1090"
+},
+{
+"text": "más",
+"start": 437.08,
+"end": 437.33,
+"id": "w1091"
+},
+{
+"text": "datos",
+"start": 437.33,
+"end": 437.66,
+"id": "w1092"
+},
+{
+"text": "curiosos.",
+"start": 437.87,
+"end": 438.7,
+"id": "w1093"
+}
+]

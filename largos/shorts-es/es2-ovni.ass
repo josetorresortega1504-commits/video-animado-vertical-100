@@ -1,0 +1,84 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Anton,108,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,9,5,8,60,60,1330,1
+Style: Tit,Anton,124,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,11,7,8,50,50,250,1
+Style: Tag,Anton,62,&H000A0A0A,&H000A0A0A,&H0015CCFA,&H0015CCFA,0,0,0,0,100,100,2,0,3,16,0,8,50,50,120,1
+Style: Cta,Anton,64,&H000A0A0A,&H000A0A0A,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,2,0,3,18,0,2,50,50,140,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:25.11,Tag,,0,0,0,,GTA 6 · EASTER EGG #5
+Dialogue: 1,0:00:00.00,0:00:25.11,Tit,,0,0,0,,{\c&HFFFFFF&}GTA 6 TIENE\N{\c&H15CCFA&}UN OVNI SECRETO
+Dialogue: 1,0:00:00.00,0:00:25.11,Cta,,0,0,0,,VÍDEO COMPLETO EN EL CANAL
+Dialogue: 0,0:00:00.17,0:00:00.35,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DETALLE{\c&HFFFFFF&\fscx100\fscy100} NÚMERO CINCO:
+Dialogue: 0,0:00:00.35,0:00:00.72,Sub,,0,0,0,,DETALLE {\c&H15CCFA&\fscx108\fscy108}NÚMERO{\c&HFFFFFF&\fscx100\fscy100} CINCO:
+Dialogue: 0,0:00:00.72,0:00:01.98,Sub,,0,0,0,,DETALLE NÚMERO {\c&H15CCFA&\fscx108\fscy108}CINCO:{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.98,0:00:02.25,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}EL{\c&HFFFFFF&\fscx100\fscy100} OVNI. DE
+Dialogue: 0,0:00:02.25,0:00:03.23,Sub,,0,0,0,,EL {\c&H15CCFA&\fscx108\fscy108}OVNI.{\c&HFFFFFF&\fscx100\fscy100} DE
+Dialogue: 0,0:00:03.23,0:00:03.27,Sub,,0,0,0,,EL OVNI. {\c&H15CCFA&\fscx108\fscy108}DE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.27,0:00:03.55,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}NOCHE,{\c&HFFFFFF&\fscx100\fscy100} PASADAS LAS
+Dialogue: 0,0:00:03.55,0:00:04.02,Sub,,0,0,0,,NOCHE, {\c&H15CCFA&\fscx108\fscy108}PASADAS{\c&HFFFFFF&\fscx100\fscy100} LAS
+Dialogue: 0,0:00:04.02,0:00:04.38,Sub,,0,0,0,,NOCHE, PASADAS {\c&H15CCFA&\fscx108\fscy108}LAS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.38,0:00:04.59,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DOS{\c&HFFFFFF&\fscx100\fscy100} DE LA
+Dialogue: 0,0:00:04.59,0:00:04.77,Sub,,0,0,0,,DOS {\c&H15CCFA&\fscx108\fscy108}DE{\c&HFFFFFF&\fscx100\fscy100} LA
+Dialogue: 0,0:00:04.77,0:00:04.95,Sub,,0,0,0,,DOS DE {\c&H15CCFA&\fscx108\fscy108}LA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.95,0:00:05.67,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}MADRUGADA,{\c&HFFFFFF&\fscx100\fscy100} EN UNA
+Dialogue: 0,0:00:05.67,0:00:05.79,Sub,,0,0,0,,MADRUGADA, {\c&H15CCFA&\fscx108\fscy108}EN{\c&HFFFFFF&\fscx100\fscy100} UNA
+Dialogue: 0,0:00:05.79,0:00:05.96,Sub,,0,0,0,,MADRUGADA, EN {\c&H15CCFA&\fscx108\fscy108}UNA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.96,0:00:06.47,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}CARRETERA{\c&HFFFFFF&\fscx100\fscy100} RURAL DEL
+Dialogue: 0,0:00:06.47,0:00:06.83,Sub,,0,0,0,,CARRETERA {\c&H15CCFA&\fscx108\fscy108}RURAL{\c&HFFFFFF&\fscx100\fscy100} DEL
+Dialogue: 0,0:00:06.83,0:00:07.01,Sub,,0,0,0,,CARRETERA RURAL {\c&H15CCFA&\fscx108\fscy108}DEL{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.01,0:00:07.39,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}CONDADO{\c&HFFFFFF&\fscx100\fscy100} DE KELLY,
+Dialogue: 0,0:00:07.39,0:00:07.60,Sub,,0,0,0,,CONDADO {\c&H15CCFA&\fscx108\fscy108}DE{\c&HFFFFFF&\fscx100\fscy100} KELLY,
+Dialogue: 0,0:00:07.60,0:00:08.11,Sub,,0,0,0,,CONDADO DE {\c&H15CCFA&\fscx108\fscy108}KELLY,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.11,0:00:08.35,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}PUEDE{\c&HFFFFFF&\fscx100\fscy100} APARECER UNA
+Dialogue: 0,0:00:08.35,0:00:08.68,Sub,,0,0,0,,PUEDE {\c&H15CCFA&\fscx108\fscy108}APARECER{\c&HFFFFFF&\fscx100\fscy100} UNA
+Dialogue: 0,0:00:08.68,0:00:09.17,Sub,,0,0,0,,PUEDE APARECER {\c&H15CCFA&\fscx108\fscy108}UNA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.17,0:00:09.23,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}LUZ{\c&HFFFFFF&\fscx100\fscy100} EXTRAÑA EN
+Dialogue: 0,0:00:09.23,0:00:09.65,Sub,,0,0,0,,LUZ {\c&H15CCFA&\fscx108\fscy108}EXTRAÑA{\c&HFFFFFF&\fscx100\fscy100} EN
+Dialogue: 0,0:00:09.65,0:00:09.77,Sub,,0,0,0,,LUZ EXTRAÑA {\c&H15CCFA&\fscx108\fscy108}EN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.77,0:00:09.93,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}EL{\c&HFFFFFF&\fscx100\fscy100} BOSQUE. SI
+Dialogue: 0,0:00:09.93,0:00:11.04,Sub,,0,0,0,,EL {\c&H15CCFA&\fscx108\fscy108}BOSQUE.{\c&HFFFFFF&\fscx100\fscy100} SI
+Dialogue: 0,0:00:11.04,0:00:11.14,Sub,,0,0,0,,EL BOSQUE. {\c&H15CCFA&\fscx108\fscy108}SI{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.14,0:00:11.44,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}VAS{\c&HFFFFFF&\fscx100\fscy100} A INVESTIGAR,
+Dialogue: 0,0:00:11.44,0:00:11.54,Sub,,0,0,0,,VAS {\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} INVESTIGAR,
+Dialogue: 0,0:00:11.54,0:00:12.39,Sub,,0,0,0,,VAS A {\c&H15CCFA&\fscx108\fscy108}INVESTIGAR,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.39,0:00:12.84,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}PRESENCIAS{\c&HFFFFFF&\fscx100\fscy100} UNA ABDUCCIÓN
+Dialogue: 0,0:00:12.84,0:00:13.07,Sub,,0,0,0,,PRESENCIAS {\c&H15CCFA&\fscx108\fscy108}UNA{\c&HFFFFFF&\fscx100\fscy100} ABDUCCIÓN
+Dialogue: 0,0:00:13.07,0:00:13.48,Sub,,0,0,0,,PRESENCIAS UNA {\c&H15CCFA&\fscx108\fscy108}ABDUCCIÓN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.48,0:00:15.05,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}EXTRATERRESTRE.{\c&HFFFFFF&\fscx100\fscy100} Y SI
+Dialogue: 0,0:00:15.05,0:00:15.11,Sub,,0,0,0,,EXTRATERRESTRE. {\c&H15CCFA&\fscx108\fscy108}Y{\c&HFFFFFF&\fscx100\fscy100} SI
+Dialogue: 0,0:00:15.11,0:00:15.24,Sub,,0,0,0,,EXTRATERRESTRE. Y {\c&H15CCFA&\fscx108\fscy108}SI{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.24,0:00:15.89,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}COMPLETAS{\c&HFFFFFF&\fscx100\fscy100} EL ENCUENTRO,
+Dialogue: 0,0:00:15.89,0:00:16.07,Sub,,0,0,0,,COMPLETAS {\c&H15CCFA&\fscx108\fscy108}EL{\c&HFFFFFF&\fscx100\fscy100} ENCUENTRO,
+Dialogue: 0,0:00:16.07,0:00:17.01,Sub,,0,0,0,,COMPLETAS EL {\c&H15CCFA&\fscx108\fscy108}ENCUENTRO,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.01,0:00:17.69,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DESBLOQUEAS{\c&HFFFFFF&\fscx100\fscy100} UN TROFEO
+Dialogue: 0,0:00:17.69,0:00:17.83,Sub,,0,0,0,,DESBLOQUEAS {\c&H15CCFA&\fscx108\fscy108}UN{\c&HFFFFFF&\fscx100\fscy100} TROFEO
+Dialogue: 0,0:00:17.83,0:00:18.26,Sub,,0,0,0,,DESBLOQUEAS UN {\c&H15CCFA&\fscx108\fscy108}TROFEO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.26,0:00:18.67,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}SECRETO{\c&HFFFFFF&\fscx100\fscy100} LLAMADO LA
+Dialogue: 0,0:00:18.67,0:00:19.15,Sub,,0,0,0,,SECRETO {\c&H15CCFA&\fscx108\fscy108}LLAMADO{\c&HFFFFFF&\fscx100\fscy100} LA
+Dialogue: 0,0:00:19.15,0:00:19.27,Sub,,0,0,0,,SECRETO LLAMADO {\c&H15CCFA&\fscx108\fscy108}LA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:19.27,0:00:19.64,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}VERDAD{\c&HFFFFFF&\fscx100\fscy100} ESTÁ AHÍ
+Dialogue: 0,0:00:19.64,0:00:19.86,Sub,,0,0,0,,VERDAD {\c&H15CCFA&\fscx108\fscy108}ESTÁ{\c&HFFFFFF&\fscx100\fscy100} AHÍ
+Dialogue: 0,0:00:19.86,0:00:20.18,Sub,,0,0,0,,VERDAD ESTÁ {\c&H15CCFA&\fscx108\fscy108}AHÍ{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.18,0:00:20.98,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}FUERA.{\c&HFFFFFF&\fscx100\fscy100} ES UN
+Dialogue: 0,0:00:20.98,0:00:21.09,Sub,,0,0,0,,FUERA. {\c&H15CCFA&\fscx108\fscy108}ES{\c&HFFFFFF&\fscx100\fscy100} UN
+Dialogue: 0,0:00:21.09,0:00:21.19,Sub,,0,0,0,,FUERA. ES {\c&H15CCFA&\fscx108\fscy108}UN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:21.19,0:00:21.75,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}HOMENAJE{\c&HFFFFFF&\fscx100\fscy100} A LA
+Dialogue: 0,0:00:21.75,0:00:21.81,Sub,,0,0,0,,HOMENAJE {\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} LA
+Dialogue: 0,0:00:21.81,0:00:21.94,Sub,,0,0,0,,HOMENAJE A {\c&H15CCFA&\fscx108\fscy108}LA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:21.94,0:00:22.28,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}FRASE{\c&HFFFFFF&\fscx100\fscy100} MÁS FAMOSA
+Dialogue: 0,0:00:22.28,0:00:22.50,Sub,,0,0,0,,FRASE {\c&H15CCFA&\fscx108\fscy108}MÁS{\c&HFFFFFF&\fscx100\fscy100} FAMOSA
+Dialogue: 0,0:00:22.50,0:00:22.86,Sub,,0,0,0,,FRASE MÁS {\c&H15CCFA&\fscx108\fscy108}FAMOSA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:22.86,0:00:23.09,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DE{\c&HFFFFFF&\fscx100\fscy100} LA SERIE
+Dialogue: 0,0:00:23.09,0:00:23.26,Sub,,0,0,0,,DE {\c&H15CCFA&\fscx108\fscy108}LA{\c&HFFFFFF&\fscx100\fscy100} SERIE
+Dialogue: 0,0:00:23.26,0:00:23.59,Sub,,0,0,0,,DE LA {\c&H15CCFA&\fscx108\fscy108}SERIE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:23.59,0:00:24.39,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}EXPEDIENTE{\c&HFFFFFF&\fscx100\fscy100} X. DETALLE
+Dialogue: 0,0:00:24.39,0:00:25.11,Sub,,0,0,0,,EXPEDIENTE {\c&H15CCFA&\fscx108\fscy108}X.{\c&HFFFFFF&\fscx100\fscy100} DETALLE
+Dialogue: 0,0:00:25.19,0:00:25.11,Sub,,0,0,0,,EXPEDIENTE X. {\c&H15CCFA&\fscx108\fscy108}DETALLE{\c&HFFFFFF&\fscx100\fscy100}

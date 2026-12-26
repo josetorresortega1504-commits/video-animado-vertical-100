@@ -1,0 +1,68 @@
+[
+ {
+  "quien": "narrador",
+  "ini": 0.0,
+  "fin": 2.624,
+  "texto": "Hay un planeta donde un día dura más que un año."
+ },
+ {
+  "quien": "narrador",
+  "ini": 2.962,
+  "fin": 3.725,
+  "texto": "Es Venus."
+ },
+ {
+  "quien": "narrador",
+  "ini": 4.063,
+  "fin": 9.139,
+  "texto": "Venus tarda doscientos cuarenta y tres días terrestres en dar una vuelta sobre sí mismo."
+ },
+ {
+  "quien": "narrador",
+  "ini": 9.477,
+  "fin": 12.702,
+  "texto": "Pero solo doscientos veinticinco en dar la vuelta al Sol."
+ },
+ {
+  "quien": "narrador",
+  "ini": 13.04,
+  "fin": 13.724,
+  "texto": "O sea:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 13.927,
+  "fin": 17.468,
+  "texto": "en Venus pasa un año entero antes de que termine un solo día."
+ },
+ {
+  "quien": "narrador",
+  "ini": 17.806,
+  "fin": 18.611,
+  "texto": "Y hay más."
+ },
+ {
+  "quien": "narrador",
+  "ini": 18.948,
+  "fin": 20.906,
+  "texto": "Venus gira al revés que la Tierra."
+ },
+ {
+  "quien": "narrador",
+  "ini": 21.243,
+  "fin": 23.502,
+  "texto": "Por eso allí el Sol sale por el oeste."
+ },
+ {
+  "quien": "narrador",
+  "ini": 23.84,
+  "fin": 24.673,
+  "texto": "¿Lo sabías?"
+ },
+ {
+  "quien": "narrador",
+  "ini": 25.056,
+  "fin": 27.184,
+  "texto": "Síguenos para más datos curiosos."
+ }
+]

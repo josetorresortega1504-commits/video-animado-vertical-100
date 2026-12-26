@@ -1,0 +1,704 @@
+[
+ {
+  "quien": "narrador",
+  "ini": 0.0,
+  "fin": 4.459,
+  "texto": "Hoy PlayStation es una de las marcas de videojuegos más grandes del mundo."
+ },
+ {
+  "quien": "narrador",
+  "ini": 4.909,
+  "fin": 10.765,
+  "texto": "Pero casi nadie sabe que nació por una traición, y que al principio iba a ser una máquina de Nintendo."
+ },
+ {
+  "quien": "narrador",
+  "ini": 11.215,
+  "fin": 15.289,
+  "texto": "Hoy te traigo dieciocho datos curiosos de la historia de PlayStation."
+ },
+ {
+  "quien": "narrador",
+  "ini": 15.739,
+  "fin": 19.259,
+  "texto": "Y quédate hasta el final, porque el último es una cifra de locos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 19.709,
+  "fin": 20.645,
+  "texto": "Empezamos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 21.095,
+  "fin": 22.354,
+  "texto": "Dato número uno:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 22.624,
+  "fin": 23.797,
+  "texto": "el chip secreto."
+ },
+ {
+  "quien": "narrador",
+  "ini": 24.247,
+  "fin": 27.719,
+  "texto": "A finales de los años ochenta, Sony y Nintendo eran socios."
+ },
+ {
+  "quien": "narrador",
+  "ini": 28.169,
+  "fin": 33.417,
+  "texto": "Un ingeniero de Sony llamado Ken Kutaragi diseñó el chip de sonido de la Super Nintendo."
+ },
+ {
+  "quien": "narrador",
+  "ini": 33.867,
+  "fin": 38.688,
+  "texto": "Y lo hizo casi a escondidas de sus propios jefes, porque Sony no hacía videojuegos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 39.138,
+  "fin": 43.213,
+  "texto": "Ese ingeniero acabaría siendo conocido como el padre de PlayStation."
+ },
+ {
+  "quien": "narrador",
+  "ini": 43.663,
+  "fin": 44.953,
+  "texto": "Dato número dos:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 45.223,
+  "fin": 47.056,
+  "texto": "la Play Station de Nintendo."
+ },
+ {
+  "quien": "narrador",
+  "ini": 47.506,
+  "fin": 52.071,
+  "texto": "Después, Sony y Nintendo empezaron a trabajar juntas en un nuevo aparato."
+ },
+ {
+  "quien": "narrador",
+  "ini": 52.521,
+  "fin": 57.812,
+  "texto": "Era un lector de discos para la Super Nintendo, para jugar con CD además de con cartuchos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 58.262,
+  "fin": 61.483,
+  "texto": "Y su nombre era Play Station, separado en dos palabras."
+ },
+ {
+  "quien": "narrador",
+  "ini": 61.933,
+  "fin": 68.141,
+  "texto": "En junio de 1991, Sony lo presentó con orgullo en una gran feria de Estados Unidos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 68.591,
+  "fin": 69.906,
+  "texto": "Dato número tres:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 70.176,
+  "fin": 71.089,
+  "texto": "la traición."
+ },
+ {
+  "quien": "narrador",
+  "ini": 71.539,
+  "fin": 75.209,
+  "texto": "Pero al día siguiente, en la misma feria, pasó algo increíble."
+ },
+ {
+  "quien": "narrador",
+  "ini": 75.659,
+  "fin": 79.879,
+  "texto": "Nintendo anunció que ya no trabajaría con Sony, sino con otra empresa:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 80.149,
+  "fin": 80.834,
+  "texto": "Philips."
+ },
+ {
+  "quien": "narrador",
+  "ini": 81.284,
+  "fin": 84.289,
+  "texto": "Sony se enteró prácticamente a la vez que el público."
+ },
+ {
+  "quien": "narrador",
+  "ini": 84.739,
+  "fin": 87.299,
+  "texto": "Fue una humillación delante de todo el mundo."
+ },
+ {
+  "quien": "narrador",
+  "ini": 87.749,
+  "fin": 89.135,
+  "texto": "Dato número cuatro:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 89.405,
+  "fin": 90.343,
+  "texto": "la venganza."
+ },
+ {
+  "quien": "narrador",
+  "ini": 90.793,
+  "fin": 95.165,
+  "texto": "Ken Kutaragi convenció al presidente de Sony, Norio Ohga, de no rendirse."
+ },
+ {
+  "quien": "narrador",
+  "ini": 95.615,
+  "fin": 99.834,
+  "texto": "En lugar de abandonar, Sony decidió hacer su propia consola, sin Nintendo."
+ },
+ {
+  "quien": "narrador",
+  "ini": 100.284,
+  "fin": 103.783,
+  "texto": "Y así, de una traición, nació la PlayStation que conocemos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 104.233,
+  "fin": 105.618,
+  "texto": "Dato número cinco:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 105.888,
+  "fin": 107.318,
+  "texto": "el prototipo perdido."
+ },
+ {
+  "quien": "narrador",
+  "ini": 107.768,
+  "fin": 112.269,
+  "texto": "De aquella Play Station de Nintendo se fabricaron unos doscientos prototipos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 112.719,
+  "fin": 115.94,
+  "texto": "Durante años se pensó que habían desaparecido todos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 116.39,
+  "fin": 120.928,
+  "texto": "Pero uno apareció en una caja, en una subasta de objetos de una antigua empresa."
+ },
+ {
+  "quien": "narrador",
+  "ini": 121.378,
+  "fin": 125.45,
+  "texto": "En 2020 se subastó por trescientos sesenta mil dólares."
+ },
+ {
+  "quien": "narrador",
+  "ini": 125.9,
+  "fin": 127.19,
+  "texto": "Dato número seis:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 127.46,
+  "fin": 128.676,
+  "texto": "el gran estreno."
+ },
+ {
+  "quien": "narrador",
+  "ini": 129.126,
+  "fin": 135.142,
+  "texto": "La primera PlayStation salió a la venta en Japón el tres de diciembre de 1994."
+ },
+ {
+  "quien": "narrador",
+  "ini": 135.592,
+  "fin": 141.608,
+  "texto": "Usaba discos CD en lugar de cartuchos, que eran más baratos de fabricar y tenían mucho más espacio."
+ },
+ {
+  "quien": "narrador",
+  "ini": 142.058,
+  "fin": 145.472,
+  "texto": "Y eso convenció a muchos estudios de hacer juegos para ella."
+ },
+ {
+  "quien": "narrador",
+  "ini": 145.922,
+  "fin": 147.308,
+  "texto": "Dato número siete:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 147.578,
+  "fin": 149.818,
+  "texto": "el discurso más corto de la historia."
+ },
+ {
+  "quien": "narrador",
+  "ini": 150.268,
+  "fin": 158.204,
+  "texto": "En 1995, en una feria de videojuegos, Sega acababa de anunciar su consola a trescientos noventa y nueve dólares."
+ },
+ {
+  "quien": "narrador",
+  "ini": 158.654,
+  "fin": 162.195,
+  "texto": "Entonces subió al escenario un directivo de Sony, Steve Race."
+ },
+ {
+  "quien": "narrador",
+  "ini": 162.645,
+  "fin": 164.096,
+  "texto": "Dijo una sola cifra:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 164.366,
+  "fin": 166.196,
+  "texto": "doscientos noventa y nueve."
+ },
+ {
+  "quien": "narrador",
+  "ini": 166.646,
+  "fin": 168.188,
+  "texto": "Y se fue del escenario."
+ },
+ {
+  "quien": "narrador",
+  "ini": 168.638,
+  "fin": 173.31,
+  "texto": "El público se volvió loco, porque la PlayStation iba a costar cien dólares menos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 173.76,
+  "fin": 175.189,
+  "texto": "Dato número ocho:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 175.459,
+  "fin": 177.358,
+  "texto": "los botones con significado."
+ },
+ {
+  "quien": "narrador",
+  "ini": 177.808,
+  "fin": 182.523,
+  "texto": "Los símbolos de los botones los diseñó Teiyu Goto, y cada uno significa algo."
+ },
+ {
+  "quien": "narrador",
+  "ini": 182.973,
+  "fin": 187.367,
+  "texto": "El triángulo representa un punto de vista, como la dirección hacia donde miras."
+ },
+ {
+  "quien": "narrador",
+  "ini": 187.817,
+  "fin": 190.868,
+  "texto": "El cuadrado representa una hoja de papel, como un menú."
+ },
+ {
+  "quien": "narrador",
+  "ini": 191.318,
+  "fin": 196.758,
+  "texto": "Y el círculo y la equis significan sí y no, como en Japón, donde el círculo quiere decir correcto."
+ },
+ {
+  "quien": "narrador",
+  "ini": 197.208,
+  "fin": 198.552,
+  "texto": "Dato número nueve:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 198.822,
+  "fin": 200.12,
+  "texto": "los discos negros."
+ },
+ {
+  "quien": "narrador",
+  "ini": 200.57,
+  "fin": 205.367,
+  "texto": "Los juegos de la primera PlayStation venían en discos negros por la parte de abajo."
+ },
+ {
+  "quien": "narrador",
+  "ini": 205.817,
+  "fin": 210.029,
+  "texto": "Así se diferenciaban a simple vista de cualquier CD de música normal."
+ },
+ {
+  "quien": "narrador",
+  "ini": 210.479,
+  "fin": 214.617,
+  "texto": "Y se convirtieron en uno de los detalles más recordados de la consola."
+ },
+ {
+  "quien": "narrador",
+  "ini": 215.067,
+  "fin": 216.408,
+  "texto": "Dato número diez:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 216.678,
+  "fin": 218.897,
+  "texto": "la primera en llegar a cien millones."
+ },
+ {
+  "quien": "narrador",
+  "ini": 219.347,
+  "fin": 222.44,
+  "texto": "La primera PlayStation fue un éxito gigantesco."
+ },
+ {
+  "quien": "narrador",
+  "ini": 222.89,
+  "fin": 227.412,
+  "texto": "Fue la primera consola de la historia en superar los cien millones de unidades."
+ },
+ {
+  "quien": "narrador",
+  "ini": 227.862,
+  "fin": 232.299,
+  "texto": "Y su juego más vendido fue Gran Turismo, con más de diez millones de copias."
+ },
+ {
+  "quien": "narrador",
+  "ini": 232.749,
+  "fin": 234.156,
+  "texto": "Dato número once:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 234.426,
+  "fin": 236.965,
+  "texto": "la consola que también era un DVD."
+ },
+ {
+  "quien": "narrador",
+  "ini": 237.415,
+  "fin": 240.209,
+  "texto": "En el año 2000 llegó la PlayStation 2."
+ },
+ {
+  "quien": "narrador",
+  "ini": 240.659,
+  "fin": 246.01,
+  "texto": "Además de juegos, podía reproducir películas en DVD, que en aquella época eran muy caros."
+ },
+ {
+  "quien": "narrador",
+  "ini": 246.46,
+  "fin": 250.656,
+  "texto": "Así que mucha gente se la compró también para ver películas en casa."
+ },
+ {
+  "quien": "narrador",
+  "ini": 251.106,
+  "fin": 252.512,
+  "texto": "Dato número doce:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 252.782,
+  "fin": 253.923,
+  "texto": "la más vendida."
+ },
+ {
+  "quien": "narrador",
+  "ini": 254.373,
+  "fin": 259.243,
+  "texto": "La PlayStation 2 vendió más de ciento sesenta millones de unidades, según Sony."
+ },
+ {
+  "quien": "narrador",
+  "ini": 259.693,
+  "fin": 262.658,
+  "texto": "Es una de las consolas más vendidas de la historia."
+ },
+ {
+  "quien": "narrador",
+  "ini": 263.108,
+  "fin": 266.33,
+  "texto": "Y su juego más vendido fue precisamente un GTA:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 266.6,
+  "fin": 268.155,
+  "texto": "GTA San Andreas."
+ },
+ {
+  "quien": "narrador",
+  "ini": 268.605,
+  "fin": 272.799,
+  "texto": "Y se siguió fabricando hasta 2013, ¡trece años después de salir!"
+ },
+ {
+  "quien": "narrador",
+  "ini": 273.249,
+  "fin": 274.7,
+  "texto": "Dato número trece:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 274.97,
+  "fin": 276.741,
+  "texto": "el precio que nadie olvidó."
+ },
+ {
+  "quien": "narrador",
+  "ini": 277.191,
+  "fin": 282.29,
+  "texto": "En 2006 llegó la PlayStation 3, con un procesador muy potente llamado Cell."
+ },
+ {
+  "quien": "narrador",
+  "ini": 282.74,
+  "fin": 284.937,
+  "texto": "Pero su precio dio mucho que hablar:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 285.207,
+  "fin": 288.834,
+  "texto": "el modelo grande costaba quinientos noventa y nueve dólares."
+ },
+ {
+  "quien": "narrador",
+  "ini": 289.284,
+  "fin": 294.98,
+  "texto": "La forma en que se anunció ese precio se convirtió en uno de los memes más famosos de los videojuegos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 295.43,
+  "fin": 301.656,
+  "texto": "Eso sí, traía lector de Blu-ray, y ayudó a que ese formato ganara la guerra de los discos de alta definición."
+ },
+ {
+  "quien": "narrador",
+  "ini": 302.106,
+  "fin": 303.662,
+  "texto": "Dato número catorce:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 303.932,
+  "fin": 306.13,
+  "texto": "el superordenador de PlayStation."
+ },
+ {
+  "quien": "narrador",
+  "ini": 306.58,
+  "fin": 311.721,
+  "texto": "El procesador de la PlayStation 3 era tan potente que se usó para algo más que jugar."
+ },
+ {
+  "quien": "narrador",
+  "ini": 312.171,
+  "fin": 317.632,
+  "texto": "La Fuerza Aérea de Estados Unidos unió mil setecientas sesenta consolas PlayStation 3."
+ },
+ {
+  "quien": "narrador",
+  "ini": 318.082,
+  "fin": 322.349,
+  "texto": "Y con ellas creó un superordenador, para analizar imágenes por satélite."
+ },
+ {
+  "quien": "narrador",
+  "ini": 322.799,
+  "fin": 324.228,
+  "texto": "Dato número quince:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 324.498,
+  "fin": 326.33,
+  "texto": "PlayStation en el bolsillo."
+ },
+ {
+  "quien": "narrador",
+  "ini": 326.78,
+  "fin": 331.068,
+  "texto": "En 2004, Sony lanzó su primera consola portátil, la PSP."
+ },
+ {
+  "quien": "narrador",
+  "ini": 331.518,
+  "fin": 337.764,
+  "texto": "Usaba unos discos pequeñitos llamados UMD, y también servía para ver películas y escuchar música."
+ },
+ {
+  "quien": "narrador",
+  "ini": 338.214,
+  "fin": 341.137,
+  "texto": "Años después llegó su sucesora, la PS Vita."
+ },
+ {
+  "quien": "narrador",
+  "ini": 341.587,
+  "fin": 346.643,
+  "texto": "Y la PSP vendió unos ochenta millones de unidades, todo un éxito para una portátil."
+ },
+ {
+  "quien": "narrador",
+  "ini": 347.093,
+  "fin": 348.735,
+  "texto": "Dato número dieciséis:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 349.005,
+  "fin": 351.283,
+  "texto": "la revancha de la PlayStation 4."
+ },
+ {
+  "quien": "narrador",
+  "ini": 351.733,
+  "fin": 356.426,
+  "texto": "En 2013 llegó la PlayStation 4, y esta vez Sony aprendió la lección."
+ },
+ {
+  "quien": "narrador",
+  "ini": 356.876,
+  "fin": 361.086,
+  "texto": "Salió a trescientos noventa y nueve dólares, cien menos que su gran rival."
+ },
+ {
+  "quien": "narrador",
+  "ini": 361.536,
+  "fin": 364.757,
+  "texto": "Y vendió más de ciento diecisiete millones de unidades."
+ },
+ {
+  "quien": "narrador",
+  "ini": 365.207,
+  "fin": 370.498,
+  "texto": "Además, su mando fue el primero de PlayStation con un botón para compartir capturas y vídeos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 370.948,
+  "fin": 372.612,
+  "texto": "Dato número diecisiete:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 372.882,
+  "fin": 374.973,
+  "texto": "la consola que nadie encontraba."
+ },
+ {
+  "quien": "narrador",
+  "ini": 375.423,
+  "fin": 379.816,
+  "texto": "La PlayStation 5 salió en noviembre de 2020, en plena pandemia."
+ },
+ {
+  "quien": "narrador",
+  "ini": 380.266,
+  "fin": 384.682,
+  "texto": "Había tan pocas unidades que durante meses fue casi imposible comprarla."
+ },
+ {
+  "quien": "narrador",
+  "ini": 385.132,
+  "fin": 389.633,
+  "texto": "La gente hacía cola en internet durante horas, y aun así se quedaba sin ella."
+ },
+ {
+  "quien": "narrador",
+  "ini": 390.083,
+  "fin": 396.995,
+  "texto": "Y su mando trajo vibraciones mucho más precisas y gatillos que se ponen duros, para que notes lo que pasa en el juego."
+ },
+ {
+  "quien": "narrador",
+  "ini": 397.445,
+  "fin": 399.067,
+  "texto": "Dato número dieciocho:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 399.337,
+  "fin": 400.629,
+  "texto": "la cifra de locos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 401.079,
+  "fin": 402.999,
+  "texto": "Y llegamos al último dato."
+ },
+ {
+  "quien": "narrador",
+  "ini": 403.449,
+  "fin": 410.489,
+  "texto": "En noviembre de 2026, Sony anunció que la PlayStation 5 ya había superado los cien millones de unidades."
+ },
+ {
+  "quien": "narrador",
+  "ini": 410.939,
+  "fin": 416.869,
+  "texto": "Y si sumamos todas sus consolas, PlayStation ha vendido cientos de millones de máquinas en todo el mundo."
+ },
+ {
+  "quien": "narrador",
+  "ini": 417.319,
+  "fin": 422.781,
+  "texto": "Todo empezó con una traición, y terminó siendo una de las mayores historias de los videojuegos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 423.231,
+  "fin": 427.199,
+  "texto": "Y estos fueron dieciocho datos curiosos de la historia de PlayStation."
+ },
+ {
+  "quien": "narrador",
+  "ini": 427.649,
+  "fin": 429.234,
+  "texto": "¿Cuál te sorprendió más?"
+ },
+ {
+  "quien": "narrador",
+  "ini": 429.744,
+  "fin": 431.504,
+  "texto": "Escríbelo en los comentarios."
+ },
+ {
+  "quien": "narrador",
+  "ini": 431.954,
+  "fin": 436.19,
+  "texto": "Y si te gustan estos vídeos, tienes muchos más de videojuegos en el canal."
+ },
+ {
+  "quien": "narrador",
+  "ini": 436.64,
+  "fin": 438.774,
+  "texto": "Síguenos para más datos curiosos."
+ }
+]

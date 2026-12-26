@@ -1,0 +1,14 @@
+[narrador] Lo que pasó. Dani es repartidor. Su GPS lo mandó a San Albino, un pueblo que no aparece en ningún mapa. Todos los relojes marcan las seis y cuatro. Y un niño le dijo: llevas aquí desde ayer.
+[narrador] Ganó la opción a.
+[dani] Entrego el paquete y me largo. Diez minutos y estoy fuera de aquí.
+[narrador] Dani llama a la puerta. Una anciana abre.
+[anciana] Gracias, Dani.
+[dani] ¿Cómo sabe mi nombre?
+[narrador] Dani mira la etiqueta. El paquete está dirigido a él mismo. Con fecha de ayer.
+[dani] Es mi nombre. Es mi dirección. Yo no he pedido nada.
+[narrador] No hay cobertura. El reloj del móvil también marca las seis y cuatro.
+[dani] Venga, una raya de señal. Solo una.
+[narrador] En el bar, una mujer le sirve un café sin que lo pida. Y le dice:
+[camarera] Aquí nadie llega por casualidad. Esta noche es la fiesta. Y la fiesta necesita un invitado.
+[dani] ¿Un invitado? ¿Por qué me miran todos así?
+[narrador] ¿Qué hace Dani? Opción a: se queda a la fiesta. Opción be: se esconde en la furgoneta hasta que amanezca. Vota en los comentarios. La más votada decide la siguiente parte.

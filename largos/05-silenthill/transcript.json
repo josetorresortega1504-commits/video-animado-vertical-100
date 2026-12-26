@@ -1,0 +1,6890 @@
+[
+{
+"text": "Un",
+"start": 0.03,
+"end": 0.11,
+"id": "w0"
+},
+{
+"text": "pueblo",
+"start": 0.11,
+"end": 0.46,
+"id": "w1"
+},
+{
+"text": "cubierto",
+"start": 0.46,
+"end": 0.86,
+"id": "w2"
+},
+{
+"text": "de",
+"start": 0.94,
+"end": 1.02,
+"id": "w3"
+},
+{
+"text": "niebla,",
+"start": 1.03,
+"end": 1.52,
+"id": "w4"
+},
+{
+"text": "una",
+"start": 1.52,
+"end": 1.59,
+"id": "w5"
+},
+{
+"text": "radio",
+"start": 1.91,
+"end": 2.1,
+"id": "w6"
+},
+{
+"text": "que",
+"start": 2.1,
+"end": 2.29,
+"id": "w7"
+},
+{
+"text": "hace",
+"start": 2.32,
+"end": 2.61,
+"id": "w8"
+},
+{
+"text": "ruido",
+"start": 2.61,
+"end": 2.97,
+"id": "w9"
+},
+{
+"text": "cuando",
+"start": 2.97,
+"end": 3.44,
+"id": "w10"
+},
+{
+"text": "algo",
+"start": 3.44,
+"end": 3.72,
+"id": "w11"
+},
+{
+"text": "se",
+"start": 3.72,
+"end": 3.86,
+"id": "w12"
+},
+{
+"text": "acerca,",
+"start": 3.86,
+"end": 4.28,
+"id": "w13"
+},
+{
+"text": "y",
+"start": 4.28,
+"end": 4.82,
+"id": "w14"
+},
+{
+"text": "monstruos",
+"start": 4.82,
+"end": 5.33,
+"id": "w15"
+},
+{
+"text": "que",
+"start": 5.42,
+"end": 5.52,
+"id": "w16"
+},
+{
+"text": "salen",
+"start": 5.52,
+"end": 5.84,
+"id": "w17"
+},
+{
+"text": "de",
+"start": 5.84,
+"end": 5.93,
+"id": "w18"
+},
+{
+"text": "tu",
+"start": 5.93,
+"end": 6.04,
+"id": "w19"
+},
+{
+"text": "propia",
+"start": 6.04,
+"end": 6.28,
+"id": "w20"
+},
+{
+"text": "mente.",
+"start": 6.36,
+"end": 6.81,
+"id": "w21"
+},
+{
+"text": "Silent",
+"start": 7.47,
+"end": 7.587,
+"id": "w22"
+},
+{
+"text": "Hill",
+"start": 7.587,
+"end": 7.886,
+"id": "w23"
+},
+{
+"text": "es",
+"start": 7.886,
+"end": 8.061,
+"id": "w24"
+},
+{
+"text": "una",
+"start": 8.061,
+"end": 8.233,
+"id": "w25"
+},
+{
+"text": "de",
+"start": 8.233,
+"end": 8.365,
+"id": "w26"
+},
+{
+"text": "las",
+"start": 8.365,
+"end": 8.564,
+"id": "w27"
+},
+{
+"text": "sagas",
+"start": 8.564,
+"end": 8.837,
+"id": "w28"
+},
+{
+"text": "de",
+"start": 8.837,
+"end": 8.929,
+"id": "w29"
+},
+{
+"text": "terror",
+"start": 8.929,
+"end": 9.432,
+"id": "w30"
+},
+{
+"text": "más",
+"start": 9.432,
+"end": 9.627,
+"id": "w31"
+},
+{
+"text": "famosas",
+"start": 9.627,
+"end": 10.091,
+"id": "w32"
+},
+{
+"text": "de",
+"start": 10.091,
+"end": 10.266,
+"id": "w33"
+},
+{
+"text": "la",
+"start": 10.266,
+"end": 10.458,
+"id": "w34"
+},
+{
+"text": "historia.",
+"start": 10.458,
+"end": 11.25,
+"id": "w35"
+},
+{
+"text": "Hoy",
+"start": 11.58,
+"end": 11.645,
+"id": "w36"
+},
+{
+"text": "te",
+"start": 11.645,
+"end": 11.688,
+"id": "w37"
+},
+{
+"text": "traigo",
+"start": 11.688,
+"end": 12.344,
+"id": "w38"
+},
+{
+"text": "dieciocho",
+"start": 12.344,
+"end": 12.879,
+"id": "w39"
+},
+{
+"text": "datos",
+"start": 12.879,
+"end": 13.132,
+"id": "w40"
+},
+{
+"text": "curiosos",
+"start": 13.132,
+"end": 13.781,
+"id": "w41"
+},
+{
+"text": "de",
+"start": 13.781,
+"end": 13.908,
+"id": "w42"
+},
+{
+"text": "Silent",
+"start": 13.908,
+"end": 14.295,
+"id": "w43"
+},
+{
+"text": "Hill",
+"start": 14.295,
+"end": 14.546,
+"id": "w44"
+},
+{
+"text": "que",
+"start": 14.546,
+"end": 14.691,
+"id": "w45"
+},
+{
+"text": "casi",
+"start": 14.691,
+"end": 15.001,
+"id": "w46"
+},
+{
+"text": "nadie",
+"start": 15.001,
+"end": 15.377,
+"id": "w47"
+},
+{
+"text": "conoce.",
+"start": 15.377,
+"end": 15.96,
+"id": "w48"
+},
+{
+"text": "Y",
+"start": 16.59,
+"end": 16.643,
+"id": "w49"
+},
+{
+"text": "quédate",
+"start": 16.643,
+"end": 17.028,
+"id": "w50"
+},
+{
+"text": "hasta",
+"start": 17.028,
+"end": 17.383,
+"id": "w51"
+},
+{
+"text": "el",
+"start": 17.383,
+"end": 17.587,
+"id": "w52"
+},
+{
+"text": "final,",
+"start": 17.587,
+"end": 17.883,
+"id": "w53"
+},
+{
+"text": "porque",
+"start": 17.883,
+"end": 18.081,
+"id": "w54"
+},
+{
+"text": "el",
+"start": 18.081,
+"end": 18.111,
+"id": "w55"
+},
+{
+"text": "último",
+"start": 18.111,
+"end": 18.72,
+"id": "w56"
+},
+{
+"text": "demuestra",
+"start": 18.72,
+"end": 19.25,
+"id": "w57"
+},
+{
+"text": "que",
+"start": 19.25,
+"end": 19.425,
+"id": "w58"
+},
+{
+"text": "la",
+"start": 19.425,
+"end": 19.545,
+"id": "w59"
+},
+{
+"text": "saga",
+"start": 19.545,
+"end": 19.785,
+"id": "w60"
+},
+{
+"text": "está",
+"start": 19.785,
+"end": 20.023,
+"id": "w61"
+},
+{
+"text": "más",
+"start": 20.023,
+"end": 20.198,
+"id": "w62"
+},
+{
+"text": "viva",
+"start": 20.198,
+"end": 20.447,
+"id": "w63"
+},
+{
+"text": "que",
+"start": 20.447,
+"end": 20.663,
+"id": "w64"
+},
+{
+"text": "nunca.",
+"start": 20.663,
+"end": 21.32,
+"id": "w65"
+},
+{
+"text": "Empezamos.",
+"start": 22.14,
+"end": 22.64,
+"id": "w66"
+},
+{
+"text": "Dato",
+"start": 23.41,
+"end": 23.572,
+"id": "w67"
+},
+{
+"text": "número",
+"start": 23.572,
+"end": 24.361,
+"id": "w68"
+},
+{
+"text": "uno:",
+"start": 24.361,
+"end": 24.56,
+"id": "w69"
+},
+{
+"text": "un",
+"start": 24.94,
+"end": 25.19,
+"id": "w70"
+},
+{
+"text": "equipo",
+"start": 25.19,
+"end": 25.638,
+"id": "w71"
+},
+{
+"text": "de",
+"start": 25.638,
+"end": 25.772,
+"id": "w72"
+},
+{
+"text": "descartados.",
+"start": 25.772,
+"end": 26.48,
+"id": "w73"
+},
+{
+"text": "El",
+"start": 27.0,
+"end": 27.148,
+"id": "w74"
+},
+{
+"text": "primer",
+"start": 27.148,
+"end": 27.603,
+"id": "w75"
+},
+{
+"text": "Silent",
+"start": 27.603,
+"end": 28.053,
+"id": "w76"
+},
+{
+"text": "Hill",
+"start": 28.053,
+"end": 28.342,
+"id": "w77"
+},
+{
+"text": "salió",
+"start": 28.342,
+"end": 29.306,
+"id": "w78"
+},
+{
+"text": "en",
+"start": 29.306,
+"end": 29.559,
+"id": "w79"
+},
+{
+"text": "1999,",
+"start": 29.559,
+"end": 29.854,
+"id": "w80"
+},
+{
+"text": "para",
+"start": 29.854,
+"end": 30.135,
+"id": "w81"
+},
+{
+"text": "la",
+"start": 30.135,
+"end": 30.264,
+"id": "w82"
+},
+{
+"text": "primera",
+"start": 30.264,
+"end": 30.682,
+"id": "w83"
+},
+{
+"text": "PlayStation.",
+"start": 30.682,
+"end": 31.997,
+"id": "w84"
+},
+{
+"text": "Lo",
+"start": 32.43,
+"end": 32.531,
+"id": "w85"
+},
+{
+"text": "creó",
+"start": 32.531,
+"end": 32.733,
+"id": "w86"
+},
+{
+"text": "un",
+"start": 32.733,
+"end": 32.835,
+"id": "w87"
+},
+{
+"text": "pequeño",
+"start": 32.835,
+"end": 33.268,
+"id": "w88"
+},
+{
+"text": "grupo",
+"start": 33.268,
+"end": 33.578,
+"id": "w89"
+},
+{
+"text": "dentro",
+"start": 33.578,
+"end": 34.014,
+"id": "w90"
+},
+{
+"text": "de",
+"start": 34.014,
+"end": 34.176,
+"id": "w91"
+},
+{
+"text": "Konami,",
+"start": 34.176,
+"end": 34.601,
+"id": "w92"
+},
+{
+"text": "que",
+"start": 34.601,
+"end": 34.779,
+"id": "w93"
+},
+{
+"text": "después",
+"start": 34.779,
+"end": 35.196,
+"id": "w94"
+},
+{
+"text": "se",
+"start": 35.196,
+"end": 35.308,
+"id": "w95"
+},
+{
+"text": "conoció",
+"start": 35.308,
+"end": 35.781,
+"id": "w96"
+},
+{
+"text": "como",
+"start": 35.781,
+"end": 35.993,
+"id": "w97"
+},
+{
+"text": "el",
+"start": 35.993,
+"end": 36.132,
+"id": "w98"
+},
+{
+"text": "Team",
+"start": 36.132,
+"end": 36.392,
+"id": "w99"
+},
+{
+"text": "Silent.",
+"start": 36.392,
+"end": 36.79,
+"id": "w100"
+},
+{
+"text": "Y",
+"start": 37.67,
+"end": 37.707,
+"id": "w101"
+},
+{
+"text": "según",
+"start": 37.707,
+"end": 37.891,
+"id": "w102"
+},
+{
+"text": "contaron",
+"start": 37.891,
+"end": 38.37,
+"id": "w103"
+},
+{
+"text": "sus",
+"start": 38.37,
+"end": 38.559,
+"id": "w104"
+},
+{
+"text": "propios",
+"start": 38.559,
+"end": 39.089,
+"id": "w105"
+},
+{
+"text": "miembros,",
+"start": 39.089,
+"end": 39.741,
+"id": "w106"
+},
+{
+"text": "muchos",
+"start": 39.741,
+"end": 40.1,
+"id": "w107"
+},
+{
+"text": "venían",
+"start": 40.1,
+"end": 40.498,
+"id": "w108"
+},
+{
+"text": "de",
+"start": 40.498,
+"end": 40.631,
+"id": "w109"
+},
+{
+"text": "proyectos",
+"start": 40.631,
+"end": 41.232,
+"id": "w110"
+},
+{
+"text": "que",
+"start": 41.232,
+"end": 41.422,
+"id": "w111"
+},
+{
+"text": "no",
+"start": 41.422,
+"end": 41.539,
+"id": "w112"
+},
+{
+"text": "habían",
+"start": 41.539,
+"end": 41.959,
+"id": "w113"
+},
+{
+"text": "salido",
+"start": 41.959,
+"end": 42.398,
+"id": "w114"
+},
+{
+"text": "bien.",
+"start": 42.398,
+"end": 42.96,
+"id": "w115"
+},
+{
+"text": "Silent",
+"start": 43.59,
+"end": 43.793,
+"id": "w116"
+},
+{
+"text": "Hill",
+"start": 43.793,
+"end": 44.047,
+"id": "w117"
+},
+{
+"text": "era",
+"start": 44.047,
+"end": 44.228,
+"id": "w118"
+},
+{
+"text": "casi",
+"start": 44.228,
+"end": 44.497,
+"id": "w119"
+},
+{
+"text": "su",
+"start": 44.497,
+"end": 44.622,
+"id": "w120"
+},
+{
+"text": "última",
+"start": 44.622,
+"end": 45.043,
+"id": "w121"
+},
+{
+"text": "oportunidad.",
+"start": 45.043,
+"end": 45.96,
+"id": "w122"
+},
+{
+"text": "Y",
+"start": 46.73,
+"end": 46.772,
+"id": "w123"
+},
+{
+"text": "la",
+"start": 46.772,
+"end": 46.857,
+"id": "w124"
+},
+{
+"text": "aprovecharon",
+"start": 46.857,
+"end": 47.406,
+"id": "w125"
+},
+{
+"text": "de",
+"start": 47.406,
+"end": 47.602,
+"id": "w126"
+},
+{
+"text": "sobra.",
+"start": 47.602,
+"end": 48.25,
+"id": "w127"
+},
+{
+"text": "Dato",
+"start": 48.93,
+"end": 49.064,
+"id": "w128"
+},
+{
+"text": "número",
+"start": 49.064,
+"end": 49.718,
+"id": "w129"
+},
+{
+"text": "dos:",
+"start": 49.718,
+"end": 49.99,
+"id": "w130"
+},
+{
+"text": "la",
+"start": 50.81,
+"end": 50.871,
+"id": "w131"
+},
+{
+"text": "niebla",
+"start": 50.871,
+"end": 51.115,
+"id": "w132"
+},
+{
+"text": "tenía",
+"start": 51.115,
+"end": 51.661,
+"id": "w133"
+},
+{
+"text": "truco.",
+"start": 51.661,
+"end": 52.0,
+"id": "w134"
+},
+{
+"text": "La",
+"start": 52.38,
+"end": 52.434,
+"id": "w135"
+},
+{
+"text": "niebla",
+"start": 52.434,
+"end": 52.817,
+"id": "w136"
+},
+{
+"text": "es",
+"start": 52.817,
+"end": 52.927,
+"id": "w137"
+},
+{
+"text": "el",
+"start": 52.927,
+"end": 53.038,
+"id": "w138"
+},
+{
+"text": "símbolo",
+"start": 53.038,
+"end": 53.395,
+"id": "w139"
+},
+{
+"text": "de",
+"start": 53.395,
+"end": 53.495,
+"id": "w140"
+},
+{
+"text": "Silent",
+"start": 53.495,
+"end": 54.001,
+"id": "w141"
+},
+{
+"text": "Hill,",
+"start": 54.001,
+"end": 54.21,
+"id": "w142"
+},
+{
+"text": "pero",
+"start": 54.21,
+"end": 54.368,
+"id": "w143"
+},
+{
+"text": "nació",
+"start": 54.368,
+"end": 54.73,
+"id": "w144"
+},
+{
+"text": "por",
+"start": 54.73,
+"end": 54.898,
+"id": "w145"
+},
+{
+"text": "un",
+"start": 54.898,
+"end": 55.013,
+"id": "w146"
+},
+{
+"text": "problema",
+"start": 55.013,
+"end": 55.597,
+"id": "w147"
+},
+{
+"text": "técnico.",
+"start": 55.597,
+"end": 56.46,
+"id": "w148"
+},
+{
+"text": "La",
+"start": 57.26,
+"end": 57.384,
+"id": "w149"
+},
+{
+"text": "primera",
+"start": 57.384,
+"end": 57.814,
+"id": "w150"
+},
+{
+"text": "PlayStation",
+"start": 57.814,
+"end": 58.461,
+"id": "w151"
+},
+{
+"text": "no",
+"start": 58.461,
+"end": 58.568,
+"id": "w152"
+},
+{
+"text": "tenía",
+"start": 58.568,
+"end": 58.947,
+"id": "w153"
+},
+{
+"text": "potencia",
+"start": 58.947,
+"end": 59.415,
+"id": "w154"
+},
+{
+"text": "para",
+"start": 59.415,
+"end": 59.659,
+"id": "w155"
+},
+{
+"text": "dibujar",
+"start": 59.659,
+"end": 60.091,
+"id": "w156"
+},
+{
+"text": "el",
+"start": 60.091,
+"end": 60.216,
+"id": "w157"
+},
+{
+"text": "pueblo",
+"start": 60.216,
+"end": 60.591,
+"id": "w158"
+},
+{
+"text": "entero",
+"start": 60.591,
+"end": 61.158,
+"id": "w159"
+},
+{
+"text": "a",
+"start": 61.158,
+"end": 61.266,
+"id": "w160"
+},
+{
+"text": "lo",
+"start": 61.266,
+"end": 61.481,
+"id": "w161"
+},
+{
+"text": "lejos.",
+"start": 61.481,
+"end": 61.8,
+"id": "w162"
+},
+{
+"text": "Así",
+"start": 62.36,
+"end": 62.558,
+"id": "w163"
+},
+{
+"text": "que",
+"start": 62.558,
+"end": 62.755,
+"id": "w164"
+},
+{
+"text": "los",
+"start": 62.755,
+"end": 62.953,
+"id": "w165"
+},
+{
+"text": "creadores",
+"start": 62.953,
+"end": 63.656,
+"id": "w166"
+},
+{
+"text": "lo",
+"start": 63.656,
+"end": 63.73,
+"id": "w167"
+},
+{
+"text": "taparon",
+"start": 63.73,
+"end": 64.125,
+"id": "w168"
+},
+{
+"text": "con",
+"start": 64.125,
+"end": 64.32,
+"id": "w169"
+},
+{
+"text": "una",
+"start": 64.32,
+"end": 64.515,
+"id": "w170"
+},
+{
+"text": "niebla",
+"start": 64.515,
+"end": 64.905,
+"id": "w171"
+},
+{
+"text": "muy",
+"start": 64.905,
+"end": 65.158,
+"id": "w172"
+},
+{
+"text": "espesa.",
+"start": 65.158,
+"end": 65.8,
+"id": "w173"
+},
+{
+"text": "Y",
+"start": 66.07,
+"end": 66.126,
+"id": "w174"
+},
+{
+"text": "lo",
+"start": 66.126,
+"end": 66.237,
+"id": "w175"
+},
+{
+"text": "que",
+"start": 66.237,
+"end": 66.443,
+"id": "w176"
+},
+{
+"text": "era",
+"start": 66.443,
+"end": 66.648,
+"id": "w177"
+},
+{
+"text": "un",
+"start": 66.648,
+"end": 66.782,
+"id": "w178"
+},
+{
+"text": "límite",
+"start": 66.782,
+"end": 67.199,
+"id": "w179"
+},
+{
+"text": "de",
+"start": 67.199,
+"end": 67.341,
+"id": "w180"
+},
+{
+"text": "la",
+"start": 67.341,
+"end": 67.49,
+"id": "w181"
+},
+{
+"text": "consola",
+"start": 67.49,
+"end": 68.019,
+"id": "w182"
+},
+{
+"text": "se",
+"start": 68.019,
+"end": 68.165,
+"id": "w183"
+},
+{
+"text": "convirtió",
+"start": 68.165,
+"end": 68.825,
+"id": "w184"
+},
+{
+"text": "en",
+"start": 68.825,
+"end": 68.972,
+"id": "w185"
+},
+{
+"text": "lo",
+"start": 68.972,
+"end": 69.123,
+"id": "w186"
+},
+{
+"text": "que",
+"start": 69.123,
+"end": 69.349,
+"id": "w187"
+},
+{
+"text": "más",
+"start": 69.349,
+"end": 69.574,
+"id": "w188"
+},
+{
+"text": "miedo",
+"start": 69.574,
+"end": 70.007,
+"id": "w189"
+},
+{
+"text": "daba:",
+"start": 70.007,
+"end": 70.62,
+"id": "w190"
+},
+{
+"text": "no",
+"start": 70.717,
+"end": 70.889,
+"id": "w191"
+},
+{
+"text": "ver",
+"start": 70.904,
+"end": 71.125,
+"id": "w192"
+},
+{
+"text": "lo",
+"start": 71.144,
+"end": 71.316,
+"id": "w193"
+},
+{
+"text": "que",
+"start": 71.331,
+"end": 71.552,
+"id": "w194"
+},
+{
+"text": "viene.",
+"start": 71.571,
+"end": 71.89,
+"id": "w195"
+},
+{
+"text": "Dato",
+"start": 72.39,
+"end": 72.719,
+"id": "w196"
+},
+{
+"text": "número",
+"start": 72.719,
+"end": 73.238,
+"id": "w197"
+},
+{
+"text": "tres:",
+"start": 73.238,
+"end": 73.59,
+"id": "w198"
+},
+{
+"text": "la",
+"start": 74.36,
+"end": 74.46,
+"id": "w199"
+},
+{
+"text": "radio",
+"start": 74.49,
+"end": 74.81,
+"id": "w200"
+},
+{
+"text": "del",
+"start": 74.92,
+"end": 75.02,
+"id": "w201"
+},
+{
+"text": "miedo.",
+"start": 75.02,
+"end": 75.36,
+"id": "w202"
+},
+{
+"text": "Al",
+"start": 75.74,
+"end": 75.915,
+"id": "w203"
+},
+{
+"text": "principio",
+"start": 75.93,
+"end": 76.456,
+"id": "w204"
+},
+{
+"text": "del",
+"start": 76.502,
+"end": 76.727,
+"id": "w205"
+},
+{
+"text": "juego",
+"start": 76.747,
+"end": 77.072,
+"id": "w206"
+},
+{
+"text": "encuentras",
+"start": 77.1,
+"end": 77.676,
+"id": "w207"
+},
+{
+"text": "una",
+"start": 77.726,
+"end": 77.951,
+"id": "w208"
+},
+{
+"text": "radio",
+"start": 77.971,
+"end": 78.296,
+"id": "w209"
+},
+{
+"text": "de",
+"start": 78.325,
+"end": 78.5,
+"id": "w210"
+},
+{
+"text": "bolsillo.",
+"start": 78.515,
+"end": 78.991,
+"id": "w211"
+},
+{
+"text": "No",
+"start": 79.39,
+"end": 79.505,
+"id": "w212"
+},
+{
+"text": "pone",
+"start": 79.505,
+"end": 79.752,
+"id": "w213"
+},
+{
+"text": "música:",
+"start": 79.752,
+"end": 80.15,
+"id": "w214"
+},
+{
+"text": "cuando",
+"start": 81.068,
+"end": 81.44,
+"id": "w215"
+},
+{
+"text": "un",
+"start": 81.472,
+"end": 81.646,
+"id": "w216"
+},
+{
+"text": "monstruo",
+"start": 81.661,
+"end": 82.133,
+"id": "w217"
+},
+{
+"text": "se",
+"start": 82.174,
+"end": 82.347,
+"id": "w218"
+},
+{
+"text": "acerca,",
+"start": 82.362,
+"end": 82.734,
+"id": "w219"
+},
+{
+"text": "empieza",
+"start": 82.767,
+"end": 83.188,
+"id": "w220"
+},
+{
+"text": "a",
+"start": 83.225,
+"end": 83.349,
+"id": "w221"
+},
+{
+"text": "hacer",
+"start": 83.36,
+"end": 83.682,
+"id": "w222"
+},
+{
+"text": "ruido.",
+"start": 83.71,
+"end": 84.033,
+"id": "w223"
+},
+{
+"text": "Cuanto",
+"start": 84.611,
+"end": 84.997,
+"id": "w224"
+},
+{
+"text": "más",
+"start": 85.03,
+"end": 85.261,
+"id": "w225"
+},
+{
+"text": "cerca",
+"start": 85.282,
+"end": 85.616,
+"id": "w226"
+},
+{
+"text": "está,",
+"start": 85.645,
+"end": 85.928,
+"id": "w227"
+},
+{
+"text": "más",
+"start": 85.952,
+"end": 86.184,
+"id": "w228"
+},
+{
+"text": "fuerte",
+"start": 86.204,
+"end": 86.589,
+"id": "w229"
+},
+{
+"text": "suena.",
+"start": 86.623,
+"end": 86.957,
+"id": "w230"
+},
+{
+"text": "Así",
+"start": 87.536,
+"end": 87.757,
+"id": "w231"
+},
+{
+"text": "que",
+"start": 87.776,
+"end": 87.997,
+"id": "w232"
+},
+{
+"text": "muchas",
+"start": 88.016,
+"end": 88.384,
+"id": "w233"
+},
+{
+"text": "veces",
+"start": 88.416,
+"end": 88.735,
+"id": "w234"
+},
+{
+"text": "oyes",
+"start": 88.763,
+"end": 89.033,
+"id": "w235"
+},
+{
+"text": "al",
+"start": 89.056,
+"end": 89.228,
+"id": "w236"
+},
+{
+"text": "monstruo",
+"start": 89.243,
+"end": 89.709,
+"id": "w237"
+},
+{
+"text": "mucho",
+"start": 89.749,
+"end": 90.068,
+"id": "w238"
+},
+{
+"text": "antes",
+"start": 90.096,
+"end": 90.415,
+"id": "w239"
+},
+{
+"text": "de",
+"start": 90.443,
+"end": 90.614,
+"id": "w240"
+},
+{
+"text": "verlo.",
+"start": 90.629,
+"end": 90.948,
+"id": "w241"
+},
+{
+"text": "Dato",
+"start": 91.53,
+"end": 91.636,
+"id": "w242"
+},
+{
+"text": "número",
+"start": 91.636,
+"end": 91.998,
+"id": "w243"
+},
+{
+"text": "cuatro:",
+"start": 91.998,
+"end": 92.77,
+"id": "w244"
+},
+{
+"text": "un",
+"start": 93.182,
+"end": 93.364,
+"id": "w245"
+},
+{
+"text": "padre",
+"start": 93.38,
+"end": 93.719,
+"id": "w246"
+},
+{
+"text": "buscando",
+"start": 93.748,
+"end": 94.244,
+"id": "w247"
+},
+{
+"text": "a",
+"start": 94.287,
+"end": 94.417,
+"id": "w248"
+},
+{
+"text": "su",
+"start": 94.428,
+"end": 94.611,
+"id": "w249"
+},
+{
+"text": "hija.",
+"start": 94.626,
+"end": 94.913,
+"id": "w250"
+},
+{
+"text": "El",
+"start": 95.53,
+"end": 95.581,
+"id": "w251"
+},
+{
+"text": "protagonista",
+"start": 95.581,
+"end": 96.065,
+"id": "w252"
+},
+{
+"text": "del",
+"start": 96.065,
+"end": 96.187,
+"id": "w253"
+},
+{
+"text": "primer",
+"start": 96.187,
+"end": 96.427,
+"id": "w254"
+},
+{
+"text": "juego",
+"start": 96.427,
+"end": 96.626,
+"id": "w255"
+},
+{
+"text": "es",
+"start": 96.626,
+"end": 96.705,
+"id": "w256"
+},
+{
+"text": "Harry",
+"start": 96.705,
+"end": 96.9,
+"id": "w257"
+},
+{
+"text": "Mason,",
+"start": 96.9,
+"end": 97.046,
+"id": "w258"
+},
+{
+"text": "un",
+"start": 97.046,
+"end": 97.388,
+"id": "w259"
+},
+{
+"text": "padre",
+"start": 97.388,
+"end": 97.533,
+"id": "w260"
+},
+{
+"text": "normal",
+"start": 97.533,
+"end": 98.121,
+"id": "w261"
+},
+{
+"text": "y",
+"start": 98.121,
+"end": 98.219,
+"id": "w262"
+},
+{
+"text": "corriente.",
+"start": 98.219,
+"end": 99.1,
+"id": "w263"
+},
+{
+"text": "Después",
+"start": 100.53,
+"end": 100.897,
+"id": "w264"
+},
+{
+"text": "de",
+"start": 100.897,
+"end": 101.002,
+"id": "w265"
+},
+{
+"text": "un",
+"start": 101.002,
+"end": 101.108,
+"id": "w266"
+},
+{
+"text": "accidente",
+"start": 101.108,
+"end": 101.6,
+"id": "w267"
+},
+{
+"text": "de",
+"start": 101.6,
+"end": 101.71,
+"id": "w268"
+},
+{
+"text": "coche,",
+"start": 101.71,
+"end": 101.982,
+"id": "w269"
+},
+{
+"text": "se",
+"start": 101.982,
+"end": 102.151,
+"id": "w270"
+},
+{
+"text": "despierta",
+"start": 102.151,
+"end": 102.781,
+"id": "w271"
+},
+{
+"text": "y",
+"start": 102.781,
+"end": 102.839,
+"id": "w272"
+},
+{
+"text": "su",
+"start": 102.839,
+"end": 102.955,
+"id": "w273"
+},
+{
+"text": "hija",
+"start": 102.955,
+"end": 103.187,
+"id": "w274"
+},
+{
+"text": "Cheryl",
+"start": 103.187,
+"end": 103.531,
+"id": "w275"
+},
+{
+"text": "ha",
+"start": 103.531,
+"end": 103.645,
+"id": "w276"
+},
+{
+"text": "desaparecido.",
+"start": 103.645,
+"end": 104.34,
+"id": "w277"
+},
+{
+"text": "No",
+"start": 105.53,
+"end": 105.66,
+"id": "w278"
+},
+{
+"text": "es",
+"start": 105.66,
+"end": 105.82,
+"id": "w279"
+},
+{
+"text": "un",
+"start": 105.82,
+"end": 105.98,
+"id": "w280"
+},
+{
+"text": "soldado",
+"start": 105.98,
+"end": 106.53,
+"id": "w281"
+},
+{
+"text": "ni",
+"start": 106.54,
+"end": 106.7,
+"id": "w282"
+},
+{
+"text": "un",
+"start": 106.7,
+"end": 106.86,
+"id": "w283"
+},
+{
+"text": "policía,",
+"start": 106.86,
+"end": 107.42,
+"id": "w284"
+},
+{
+"text": "y",
+"start": 107.42,
+"end": 107.5,
+"id": "w285"
+},
+{
+"text": "eso",
+"start": 107.5,
+"end": 107.74,
+"id": "w286"
+},
+{
+"text": "se",
+"start": 107.74,
+"end": 107.9,
+"id": "w287"
+},
+{
+"text": "nota:",
+"start": 107.9,
+"end": 108.5,
+"id": "w288"
+},
+{
+"text": "apunta",
+"start": 108.87,
+"end": 109.372,
+"id": "w289"
+},
+{
+"text": "mal,",
+"start": 109.372,
+"end": 109.562,
+"id": "w290"
+},
+{
+"text": "corre",
+"start": 109.562,
+"end": 109.87,
+"id": "w291"
+},
+{
+"text": "poco",
+"start": 109.87,
+"end": 110.272,
+"id": "w292"
+},
+{
+"text": "y",
+"start": 110.272,
+"end": 110.386,
+"id": "w293"
+},
+{
+"text": "se",
+"start": 110.386,
+"end": 110.612,
+"id": "w294"
+},
+{
+"text": "cansa.",
+"start": 110.612,
+"end": 111.0,
+"id": "w295"
+},
+{
+"text": "Y",
+"start": 111.346,
+"end": 111.481,
+"id": "w296"
+},
+{
+"text": "eso",
+"start": 111.492,
+"end": 111.734,
+"id": "w297"
+},
+{
+"text": "lo",
+"start": 111.756,
+"end": 111.944,
+"id": "w298"
+},
+{
+"text": "hace",
+"start": 111.96,
+"end": 112.256,
+"id": "w299"
+},
+{
+"text": "todavía",
+"start": 112.282,
+"end": 112.74,
+"id": "w300"
+},
+{
+"text": "más",
+"start": 112.779,
+"end": 113.022,
+"id": "w301"
+},
+{
+"text": "aterrador.",
+"start": 113.043,
+"end": 113.608,
+"id": "w302"
+},
+{
+"text": "Dato",
+"start": 114.207,
+"end": 114.54,
+"id": "w303"
+},
+{
+"text": "número",
+"start": 114.569,
+"end": 115.024,
+"id": "w304"
+},
+{
+"text": "cinco:",
+"start": 115.064,
+"end": 115.458,
+"id": "w305"
+},
+{
+"text": "las",
+"start": 115.75,
+"end": 115.995,
+"id": "w306"
+},
+{
+"text": "calles",
+"start": 115.995,
+"end": 116.483,
+"id": "w307"
+},
+{
+"text": "de",
+"start": 116.483,
+"end": 116.65,
+"id": "w308"
+},
+{
+"text": "los",
+"start": 116.65,
+"end": 116.905,
+"id": "w309"
+},
+{
+"text": "escritores.",
+"start": 116.905,
+"end": 117.66,
+"id": "w310"
+},
+{
+"text": "Las",
+"start": 118.1,
+"end": 118.247,
+"id": "w311"
+},
+{
+"text": "calles",
+"start": 118.247,
+"end": 118.617,
+"id": "w312"
+},
+{
+"text": "del",
+"start": 118.617,
+"end": 118.803,
+"id": "w313"
+},
+{
+"text": "pueblo",
+"start": 118.803,
+"end": 119.173,
+"id": "w314"
+},
+{
+"text": "tienen",
+"start": 119.173,
+"end": 119.542,
+"id": "w315"
+},
+{
+"text": "nombres",
+"start": 119.542,
+"end": 120.095,
+"id": "w316"
+},
+{
+"text": "muy",
+"start": 120.095,
+"end": 120.348,
+"id": "w317"
+},
+{
+"text": "especiales.",
+"start": 120.348,
+"end": 121.18,
+"id": "w318"
+},
+{
+"text": "Muchas",
+"start": 121.571,
+"end": 121.936,
+"id": "w319"
+},
+{
+"text": "se",
+"start": 121.968,
+"end": 122.138,
+"id": "w320"
+},
+{
+"text": "llaman",
+"start": 122.153,
+"end": 122.518,
+"id": "w321"
+},
+{
+"text": "como",
+"start": 122.549,
+"end": 122.817,
+"id": "w322"
+},
+{
+"text": "escritores",
+"start": 122.84,
+"end": 123.4,
+"id": "w323"
+},
+{
+"text": "famosos",
+"start": 123.448,
+"end": 123.862,
+"id": "w324"
+},
+{
+"text": "de",
+"start": 123.898,
+"end": 124.068,
+"id": "w325"
+},
+{
+"text": "terror",
+"start": 124.083,
+"end": 124.448,
+"id": "w326"
+},
+{
+"text": "y",
+"start": 124.479,
+"end": 124.601,
+"id": "w327"
+},
+{
+"text": "de",
+"start": 124.612,
+"end": 124.782,
+"id": "w328"
+},
+{
+"text": "suspense.",
+"start": 124.797,
+"end": 125.259,
+"id": "w329"
+},
+{
+"text": "Por",
+"start": 125.65,
+"end": 125.861,
+"id": "w330"
+},
+{
+"text": "ejemplo,",
+"start": 125.861,
+"end": 126.295,
+"id": "w331"
+},
+{
+"text": "hay",
+"start": 126.295,
+"end": 126.461,
+"id": "w332"
+},
+{
+"text": "calles",
+"start": 126.461,
+"end": 126.781,
+"id": "w333"
+},
+{
+"text": "con",
+"start": 126.781,
+"end": 126.939,
+"id": "w334"
+},
+{
+"text": "los",
+"start": 126.939,
+"end": 127.106,
+"id": "w335"
+},
+{
+"text": "apellidos",
+"start": 127.106,
+"end": 127.762,
+"id": "w336"
+},
+{
+"text": "de",
+"start": 127.762,
+"end": 127.967,
+"id": "w337"
+},
+{
+"text": "Ray",
+"start": 127.967,
+"end": 128.276,
+"id": "w338"
+},
+{
+"text": "Bradbury,",
+"start": 128.276,
+"end": 128.958,
+"id": "w339"
+},
+{
+"text": "Dean",
+"start": 128.958,
+"end": 129.232,
+"id": "w340"
+},
+{
+"text": "Koontz",
+"start": 129.232,
+"end": 129.654,
+"id": "w341"
+},
+{
+"text": "o",
+"start": 129.654,
+"end": 129.832,
+"id": "w342"
+},
+{
+"text": "Richard",
+"start": 129.832,
+"end": 130.562,
+"id": "w343"
+},
+{
+"text": "Matheson.",
+"start": 130.562,
+"end": 131.17,
+"id": "w344"
+},
+{
+"text": "Y",
+"start": 131.456,
+"end": 131.574,
+"id": "w345"
+},
+{
+"text": "hasta",
+"start": 131.584,
+"end": 131.89,
+"id": "w346"
+},
+{
+"text": "hay",
+"start": 131.917,
+"end": 132.128,
+"id": "w347"
+},
+{
+"text": "una",
+"start": 132.147,
+"end": 132.359,
+"id": "w348"
+},
+{
+"text": "calle",
+"start": 132.377,
+"end": 132.683,
+"id": "w349"
+},
+{
+"text": "Bachman,",
+"start": 132.71,
+"end": 133.11,
+"id": "w350"
+},
+{
+"text": "el",
+"start": 133.145,
+"end": 133.31,
+"id": "w351"
+},
+{
+"text": "nombre",
+"start": 133.324,
+"end": 133.677,
+"id": "w352"
+},
+{
+"text": "falso",
+"start": 133.708,
+"end": 134.014,
+"id": "w353"
+},
+{
+"text": "con",
+"start": 134.041,
+"end": 134.252,
+"id": "w354"
+},
+{
+"text": "el",
+"start": 134.271,
+"end": 134.436,
+"id": "w355"
+},
+{
+"text": "que",
+"start": 134.45,
+"end": 134.662,
+"id": "w356"
+},
+{
+"text": "Stephen",
+"start": 134.68,
+"end": 135.08,
+"id": "w357"
+},
+{
+"text": "King",
+"start": 135.115,
+"end": 135.374,
+"id": "w358"
+},
+{
+"text": "publicaba",
+"start": 135.397,
+"end": 135.891,
+"id": "w359"
+},
+{
+"text": "algunos",
+"start": 135.934,
+"end": 136.334,
+"id": "w360"
+},
+{
+"text": "libros.",
+"start": 136.369,
+"end": 136.722,
+"id": "w361"
+},
+{
+"text": "Dato",
+"start": 137.41,
+"end": 137.556,
+"id": "w362"
+},
+{
+"text": "número",
+"start": 137.556,
+"end": 137.969,
+"id": "w363"
+},
+{
+"text": "seis:",
+"start": 137.969,
+"end": 138.44,
+"id": "w364"
+},
+{
+"text": "un",
+"start": 138.96,
+"end": 139.083,
+"id": "w365"
+},
+{
+"text": "pueblo",
+"start": 139.083,
+"end": 139.442,
+"id": "w366"
+},
+{
+"text": "de",
+"start": 139.442,
+"end": 139.561,
+"id": "w367"
+},
+{
+"text": "Estados",
+"start": 139.561,
+"end": 140.097,
+"id": "w368"
+},
+{
+"text": "Unidos",
+"start": 140.097,
+"end": 140.496,
+"id": "w369"
+},
+{
+"text": "hecho",
+"start": 140.496,
+"end": 140.81,
+"id": "w370"
+},
+{
+"text": "en",
+"start": 140.81,
+"end": 141.064,
+"id": "w371"
+},
+{
+"text": "Japón.",
+"start": 141.064,
+"end": 141.55,
+"id": "w372"
+},
+{
+"text": "Silent",
+"start": 142.17,
+"end": 142.514,
+"id": "w373"
+},
+{
+"text": "Hill",
+"start": 142.514,
+"end": 142.843,
+"id": "w374"
+},
+{
+"text": "parece",
+"start": 142.843,
+"end": 143.083,
+"id": "w375"
+},
+{
+"text": "un",
+"start": 143.083,
+"end": 143.141,
+"id": "w376"
+},
+{
+"text": "pueblo",
+"start": 143.141,
+"end": 143.506,
+"id": "w377"
+},
+{
+"text": "típico",
+"start": 143.506,
+"end": 143.916,
+"id": "w378"
+},
+{
+"text": "de",
+"start": 143.916,
+"end": 144.039,
+"id": "w379"
+},
+{
+"text": "Estados",
+"start": 144.039,
+"end": 144.52,
+"id": "w380"
+},
+{
+"text": "Unidos,",
+"start": 144.52,
+"end": 145.137,
+"id": "w381"
+},
+{
+"text": "pero",
+"start": 145.137,
+"end": 145.286,
+"id": "w382"
+},
+{
+"text": "lo",
+"start": 145.286,
+"end": 145.418,
+"id": "w383"
+},
+{
+"text": "hizo",
+"start": 145.418,
+"end": 145.641,
+"id": "w384"
+},
+{
+"text": "un",
+"start": 145.641,
+"end": 145.852,
+"id": "w385"
+},
+{
+"text": "equipo",
+"start": 145.852,
+"end": 146.228,
+"id": "w386"
+},
+{
+"text": "japonés.",
+"start": 146.228,
+"end": 146.85,
+"id": "w387"
+},
+{
+"text": "Querían",
+"start": 147.38,
+"end": 147.975,
+"id": "w388"
+},
+{
+"text": "que",
+"start": 147.975,
+"end": 148.067,
+"id": "w389"
+},
+{
+"text": "el",
+"start": 148.067,
+"end": 148.154,
+"id": "w390"
+},
+{
+"text": "juego",
+"start": 148.154,
+"end": 148.451,
+"id": "w391"
+},
+{
+"text": "gustara",
+"start": 148.451,
+"end": 148.938,
+"id": "w392"
+},
+{
+"text": "mucho",
+"start": 148.938,
+"end": 149.377,
+"id": "w393"
+},
+{
+"text": "fuera",
+"start": 149.377,
+"end": 149.785,
+"id": "w394"
+},
+{
+"text": "de",
+"start": 149.785,
+"end": 149.984,
+"id": "w395"
+},
+{
+"text": "Japón.",
+"start": 149.984,
+"end": 150.32,
+"id": "w396"
+},
+{
+"text": "Por",
+"start": 150.58,
+"end": 150.764,
+"id": "w397"
+},
+{
+"text": "eso",
+"start": 150.764,
+"end": 150.947,
+"id": "w398"
+},
+{
+"text": "se",
+"start": 150.947,
+"end": 151.07,
+"id": "w399"
+},
+{
+"text": "inspiraron",
+"start": 151.07,
+"end": 151.683,
+"id": "w400"
+},
+{
+"text": "en",
+"start": 151.683,
+"end": 151.805,
+"id": "w401"
+},
+{
+"text": "películas",
+"start": 151.805,
+"end": 152.356,
+"id": "w402"
+},
+{
+"text": "y",
+"start": 152.356,
+"end": 152.417,
+"id": "w403"
+},
+{
+"text": "novelas",
+"start": 152.417,
+"end": 152.839,
+"id": "w404"
+},
+{
+"text": "de",
+"start": 152.839,
+"end": 152.969,
+"id": "w405"
+},
+{
+"text": "terror",
+"start": 152.969,
+"end": 153.34,
+"id": "w406"
+},
+{
+"text": "norteamericanas,",
+"start": 153.34,
+"end": 154.381,
+"id": "w407"
+},
+{
+"text": "como",
+"start": 154.381,
+"end": 154.64,
+"id": "w408"
+},
+{
+"text": "las",
+"start": 154.64,
+"end": 154.824,
+"id": "w409"
+},
+{
+"text": "de",
+"start": 154.824,
+"end": 154.946,
+"id": "w410"
+},
+{
+"text": "Stephen",
+"start": 154.946,
+"end": 155.505,
+"id": "w411"
+},
+{
+"text": "King.",
+"start": 155.505,
+"end": 155.74,
+"id": "w412"
+},
+{
+"text": "Dato",
+"start": 156.41,
+"end": 156.696,
+"id": "w413"
+},
+{
+"text": "número",
+"start": 156.696,
+"end": 157.129,
+"id": "w414"
+},
+{
+"text": "siete:",
+"start": 157.129,
+"end": 157.9,
+"id": "w415"
+},
+{
+"text": "el",
+"start": 158.4,
+"end": 158.523,
+"id": "w416"
+},
+{
+"text": "músico",
+"start": 158.523,
+"end": 158.885,
+"id": "w417"
+},
+{
+"text": "que",
+"start": 158.885,
+"end": 159.066,
+"id": "w418"
+},
+{
+"text": "se",
+"start": 159.066,
+"end": 159.186,
+"id": "w419"
+},
+{
+"text": "volvió",
+"start": 159.186,
+"end": 159.551,
+"id": "w420"
+},
+{
+"text": "jefe.",
+"start": 159.551,
+"end": 160.03,
+"id": "w421"
+},
+{
+"text": "La",
+"start": 160.53,
+"end": 160.659,
+"id": "w422"
+},
+{
+"text": "música",
+"start": 160.659,
+"end": 161.045,
+"id": "w423"
+},
+{
+"text": "de",
+"start": 161.045,
+"end": 161.253,
+"id": "w424"
+},
+{
+"text": "Silent",
+"start": 161.253,
+"end": 161.59,
+"id": "w425"
+},
+{
+"text": "Hill",
+"start": 161.59,
+"end": 161.812,
+"id": "w426"
+},
+{
+"text": "la",
+"start": 161.812,
+"end": 161.913,
+"id": "w427"
+},
+{
+"text": "compuso",
+"start": 161.913,
+"end": 162.625,
+"id": "w428"
+},
+{
+"text": "Akira",
+"start": 162.625,
+"end": 162.952,
+"id": "w429"
+},
+{
+"text": "Yamaoka.",
+"start": 162.952,
+"end": 163.54,
+"id": "w430"
+},
+{
+"text": "Mezclaba",
+"start": 164.33,
+"end": 164.672,
+"id": "w431"
+},
+{
+"text": "melodías",
+"start": 164.672,
+"end": 165.185,
+"id": "w432"
+},
+{
+"text": "tristes",
+"start": 165.185,
+"end": 165.648,
+"id": "w433"
+},
+{
+"text": "con",
+"start": 165.648,
+"end": 165.846,
+"id": "w434"
+},
+{
+"text": "ruidos",
+"start": 165.846,
+"end": 166.237,
+"id": "w435"
+},
+{
+"text": "metálicos",
+"start": 166.237,
+"end": 166.873,
+"id": "w436"
+},
+{
+"text": "e",
+"start": 166.873,
+"end": 166.933,
+"id": "w437"
+},
+{
+"text": "industriales,",
+"start": 166.933,
+"end": 167.681,
+"id": "w438"
+},
+{
+"text": "que",
+"start": 167.681,
+"end": 167.886,
+"id": "w439"
+},
+{
+"text": "te",
+"start": 167.886,
+"end": 168.038,
+"id": "w440"
+},
+{
+"text": "ponían",
+"start": 168.038,
+"end": 168.485,
+"id": "w441"
+},
+{
+"text": "los",
+"start": 168.485,
+"end": 168.673,
+"id": "w442"
+},
+{
+"text": "pelos",
+"start": 168.673,
+"end": 168.916,
+"id": "w443"
+},
+{
+"text": "de",
+"start": 168.916,
+"end": 169.064,
+"id": "w444"
+},
+{
+"text": "punta.",
+"start": 169.064,
+"end": 169.64,
+"id": "w445"
+},
+{
+"text": "Su",
+"start": 170.36,
+"end": 170.485,
+"id": "w446"
+},
+{
+"text": "trabajo",
+"start": 170.485,
+"end": 170.917,
+"id": "w447"
+},
+{
+"text": "gustó",
+"start": 170.917,
+"end": 171.2,
+"id": "w448"
+},
+{
+"text": "tanto",
+"start": 171.2,
+"end": 171.545,
+"id": "w449"
+},
+{
+"text": "que",
+"start": 171.545,
+"end": 171.732,
+"id": "w450"
+},
+{
+"text": "acabó",
+"start": 171.732,
+"end": 172.044,
+"id": "w451"
+},
+{
+"text": "siendo",
+"start": 172.044,
+"end": 172.418,
+"id": "w452"
+},
+{
+"text": "también",
+"start": 172.418,
+"end": 172.855,
+"id": "w453"
+},
+{
+"text": "el",
+"start": 172.855,
+"end": 172.98,
+"id": "w454"
+},
+{
+"text": "productor",
+"start": 172.98,
+"end": 173.541,
+"id": "w455"
+},
+{
+"text": "de",
+"start": 173.541,
+"end": 173.666,
+"id": "w456"
+},
+{
+"text": "la",
+"start": 173.666,
+"end": 173.791,
+"id": "w457"
+},
+{
+"text": "saga.",
+"start": 173.791,
+"end": 174.04,
+"id": "w458"
+},
+{
+"text": "Dato",
+"start": 174.6,
+"end": 174.844,
+"id": "w459"
+},
+{
+"text": "número",
+"start": 174.844,
+"end": 175.229,
+"id": "w460"
+},
+{
+"text": "ocho:",
+"start": 175.229,
+"end": 175.73,
+"id": "w461"
+},
+{
+"text": "el",
+"start": 176.61,
+"end": 176.729,
+"id": "w462"
+},
+{
+"text": "final",
+"start": 176.729,
+"end": 177.034,
+"id": "w463"
+},
+{
+"text": "de",
+"start": 177.034,
+"end": 177.159,
+"id": "w464"
+},
+{
+"text": "los",
+"start": 177.159,
+"end": 177.37,
+"id": "w465"
+},
+{
+"text": "extraterrestres.",
+"start": 177.37,
+"end": 178.5,
+"id": "w466"
+},
+{
+"text": "Silent",
+"start": 178.91,
+"end": 179.289,
+"id": "w467"
+},
+{
+"text": "Hill",
+"start": 179.289,
+"end": 179.541,
+"id": "w468"
+},
+{
+"text": "tiene",
+"start": 179.541,
+"end": 179.849,
+"id": "w469"
+},
+{
+"text": "varios",
+"start": 179.849,
+"end": 180.22,
+"id": "w470"
+},
+{
+"text": "finales,",
+"start": 180.22,
+"end": 180.662,
+"id": "w471"
+},
+{
+"text": "y",
+"start": 180.662,
+"end": 180.718,
+"id": "w472"
+},
+{
+"text": "uno",
+"start": 180.718,
+"end": 180.862,
+"id": "w473"
+},
+{
+"text": "de",
+"start": 180.862,
+"end": 180.909,
+"id": "w474"
+},
+{
+"text": "ellos",
+"start": 180.909,
+"end": 181.352,
+"id": "w475"
+},
+{
+"text": "es",
+"start": 181.352,
+"end": 181.488,
+"id": "w476"
+},
+{
+"text": "completamente",
+"start": 181.488,
+"end": 182.434,
+"id": "w477"
+},
+{
+"text": "de",
+"start": 182.434,
+"end": 182.75,
+"id": "w478"
+},
+{
+"text": "broma.",
+"start": 182.75,
+"end": 183.3,
+"id": "w479"
+},
+{
+"text": "Si",
+"start": 183.574,
+"end": 183.76,
+"id": "w480"
+},
+{
+"text": "haces",
+"start": 183.777,
+"end": 184.123,
+"id": "w481"
+},
+{
+"text": "unas",
+"start": 184.153,
+"end": 184.446,
+"id": "w482"
+},
+{
+"text": "cosas",
+"start": 184.471,
+"end": 184.818,
+"id": "w483"
+},
+{
+"text": "muy",
+"start": 184.848,
+"end": 185.087,
+"id": "w484"
+},
+{
+"text": "concretas,",
+"start": 185.108,
+"end": 185.668,
+"id": "w485"
+},
+{
+"text": "al",
+"start": 185.716,
+"end": 185.903,
+"id": "w486"
+},
+{
+"text": "final",
+"start": 185.919,
+"end": 186.265,
+"id": "w487"
+},
+{
+"text": "aparecen",
+"start": 186.295,
+"end": 186.801,
+"id": "w488"
+},
+{
+"text": "unos",
+"start": 186.845,
+"end": 187.138,
+"id": "w489"
+},
+{
+"text": "extraterrestres.",
+"start": 187.164,
+"end": 188.043,
+"id": "w490"
+},
+{
+"text": "Y",
+"start": 188.5,
+"end": 188.544,
+"id": "w491"
+},
+{
+"text": "se",
+"start": 188.544,
+"end": 188.744,
+"id": "w492"
+},
+{
+"text": "llevan",
+"start": 188.744,
+"end": 189.281,
+"id": "w493"
+},
+{
+"text": "a",
+"start": 189.281,
+"end": 189.358,
+"id": "w494"
+},
+{
+"text": "Harry",
+"start": 189.358,
+"end": 189.716,
+"id": "w495"
+},
+{
+"text": "en",
+"start": 189.716,
+"end": 189.819,
+"id": "w496"
+},
+{
+"text": "su",
+"start": 189.819,
+"end": 189.943,
+"id": "w497"
+},
+{
+"text": "nave",
+"start": 189.943,
+"end": 190.283,
+"id": "w498"
+},
+{
+"text": "espacial.",
+"start": 190.283,
+"end": 190.96,
+"id": "w499"
+},
+{
+"text": "Después",
+"start": 191.594,
+"end": 192.002,
+"id": "w500"
+},
+{
+"text": "de",
+"start": 192.037,
+"end": 192.205,
+"id": "w501"
+},
+{
+"text": "tanto",
+"start": 192.22,
+"end": 192.532,
+"id": "w502"
+},
+{
+"text": "miedo,",
+"start": 192.559,
+"end": 192.87,
+"id": "w503"
+},
+{
+"text": "un",
+"start": 192.898,
+"end": 193.065,
+"id": "w504"
+},
+{
+"text": "final",
+"start": 193.08,
+"end": 193.392,
+"id": "w505"
+},
+{
+"text": "así",
+"start": 193.419,
+"end": 193.635,
+"id": "w506"
+},
+{
+"text": "es",
+"start": 193.654,
+"end": 193.821,
+"id": "w507"
+},
+{
+"text": "lo",
+"start": 193.836,
+"end": 194.004,
+"id": "w508"
+},
+{
+"text": "último",
+"start": 194.019,
+"end": 194.378,
+"id": "w509"
+},
+{
+"text": "que",
+"start": 194.41,
+"end": 194.626,
+"id": "w510"
+},
+{
+"text": "te",
+"start": 194.644,
+"end": 194.812,
+"id": "w511"
+},
+{
+"text": "esperas.",
+"start": 194.827,
+"end": 195.235,
+"id": "w512"
+},
+{
+"text": "Dato",
+"start": 195.72,
+"end": 195.962,
+"id": "w513"
+},
+{
+"text": "número",
+"start": 195.962,
+"end": 196.358,
+"id": "w514"
+},
+{
+"text": "nueve:",
+"start": 196.358,
+"end": 197.22,
+"id": "w515"
+},
+{
+"text": "la",
+"start": 197.41,
+"end": 197.575,
+"id": "w516"
+},
+{
+"text": "carta",
+"start": 197.575,
+"end": 198.021,
+"id": "w517"
+},
+{
+"text": "imposible.",
+"start": 198.021,
+"end": 199.01,
+"id": "w518"
+},
+{
+"text": "Silent",
+"start": 199.84,
+"end": 200.064,
+"id": "w519"
+},
+{
+"text": "Hill",
+"start": 200.064,
+"end": 200.37,
+"id": "w520"
+},
+{
+"text": "2",
+"start": 200.37,
+"end": 200.408,
+"id": "w521"
+},
+{
+"text": "salió",
+"start": 200.408,
+"end": 200.763,
+"id": "w522"
+},
+{
+"text": "en",
+"start": 200.763,
+"end": 201.107,
+"id": "w523"
+},
+{
+"text": "2001,",
+"start": 201.107,
+"end": 201.588,
+"id": "w524"
+},
+{
+"text": "y",
+"start": 201.588,
+"end": 201.644,
+"id": "w525"
+},
+{
+"text": "para",
+"start": 201.644,
+"end": 201.853,
+"id": "w526"
+},
+{
+"text": "muchos",
+"start": 201.853,
+"end": 202.019,
+"id": "w527"
+},
+{
+"text": "es",
+"start": 202.019,
+"end": 202.4,
+"id": "w528"
+},
+{
+"text": "el",
+"start": 202.4,
+"end": 202.439,
+"id": "w529"
+},
+{
+"text": "mejor",
+"start": 202.439,
+"end": 202.72,
+"id": "w530"
+},
+{
+"text": "juego",
+"start": 202.72,
+"end": 203.005,
+"id": "w531"
+},
+{
+"text": "de",
+"start": 203.005,
+"end": 203.119,
+"id": "w532"
+},
+{
+"text": "terror",
+"start": 203.119,
+"end": 203.456,
+"id": "w533"
+},
+{
+"text": "de",
+"start": 203.456,
+"end": 203.57,
+"id": "w534"
+},
+{
+"text": "la",
+"start": 203.57,
+"end": 203.683,
+"id": "w535"
+},
+{
+"text": "historia.",
+"start": 203.683,
+"end": 204.11,
+"id": "w536"
+},
+{
+"text": "Empieza",
+"start": 205.13,
+"end": 205.399,
+"id": "w537"
+},
+{
+"text": "con",
+"start": 205.399,
+"end": 205.496,
+"id": "w538"
+},
+{
+"text": "James",
+"start": 205.496,
+"end": 205.914,
+"id": "w539"
+},
+{
+"text": "Sunderland,",
+"start": 205.914,
+"end": 206.579,
+"id": "w540"
+},
+{
+"text": "que",
+"start": 206.579,
+"end": 206.822,
+"id": "w541"
+},
+{
+"text": "recibe",
+"start": 206.822,
+"end": 207.355,
+"id": "w542"
+},
+{
+"text": "una",
+"start": 207.355,
+"end": 207.565,
+"id": "w543"
+},
+{
+"text": "carta",
+"start": 207.565,
+"end": 207.936,
+"id": "w544"
+},
+{
+"text": "de",
+"start": 207.936,
+"end": 208.084,
+"id": "w545"
+},
+{
+"text": "su",
+"start": 208.084,
+"end": 208.232,
+"id": "w546"
+},
+{
+"text": "mujer,",
+"start": 208.232,
+"end": 208.645,
+"id": "w547"
+},
+{
+"text": "Mary.",
+"start": 208.645,
+"end": 209.06,
+"id": "w548"
+},
+{
+"text": "El",
+"start": 209.62,
+"end": 209.784,
+"id": "w549"
+},
+{
+"text": "problema",
+"start": 209.784,
+"end": 210.442,
+"id": "w550"
+},
+{
+"text": "es",
+"start": 210.442,
+"end": 210.607,
+"id": "w551"
+},
+{
+"text": "que",
+"start": 210.607,
+"end": 210.853,
+"id": "w552"
+},
+{
+"text": "Mary",
+"start": 210.853,
+"end": 211.173,
+"id": "w553"
+},
+{
+"text": "murió",
+"start": 211.173,
+"end": 211.785,
+"id": "w554"
+},
+{
+"text": "hace",
+"start": 211.785,
+"end": 211.907,
+"id": "w555"
+},
+{
+"text": "tres",
+"start": 211.907,
+"end": 212.267,
+"id": "w556"
+},
+{
+"text": "años.",
+"start": 212.267,
+"end": 212.58,
+"id": "w557"
+},
+{
+"text": "Y",
+"start": 212.74,
+"end": 212.807,
+"id": "w558"
+},
+{
+"text": "en",
+"start": 212.807,
+"end": 212.945,
+"id": "w559"
+},
+{
+"text": "la",
+"start": 212.945,
+"end": 213.092,
+"id": "w560"
+},
+{
+"text": "carta",
+"start": 213.092,
+"end": 213.519,
+"id": "w561"
+},
+{
+"text": "le",
+"start": 213.519,
+"end": 213.646,
+"id": "w562"
+},
+{
+"text": "pide",
+"start": 213.646,
+"end": 213.923,
+"id": "w563"
+},
+{
+"text": "que",
+"start": 213.923,
+"end": 214.132,
+"id": "w564"
+},
+{
+"text": "vaya",
+"start": 214.132,
+"end": 214.409,
+"id": "w565"
+},
+{
+"text": "a",
+"start": 214.409,
+"end": 214.477,
+"id": "w566"
+},
+{
+"text": "buscarla",
+"start": 214.477,
+"end": 215.028,
+"id": "w567"
+},
+{
+"text": "a",
+"start": 215.028,
+"end": 215.097,
+"id": "w568"
+},
+{
+"text": "Silent",
+"start": 215.097,
+"end": 215.522,
+"id": "w569"
+},
+{
+"text": "Hill.",
+"start": 215.522,
+"end": 215.79,
+"id": "w570"
+},
+{
+"text": "Dato",
+"start": 216.37,
+"end": 216.653,
+"id": "w571"
+},
+{
+"text": "número",
+"start": 216.653,
+"end": 217.081,
+"id": "w572"
+},
+{
+"text": "diez:",
+"start": 217.081,
+"end": 217.79,
+"id": "w573"
+},
+{
+"text": "monstruos",
+"start": 218.11,
+"end": 218.69,
+"id": "w574"
+},
+{
+"text": "de",
+"start": 218.69,
+"end": 218.85,
+"id": "w575"
+},
+{
+"text": "tu",
+"start": 218.85,
+"end": 219,
+"id": "w576"
+},
+{
+"text": "mente.",
+"start": 219.01,
+"end": 219.68,
+"id": "w577"
+},
+{
+"text": "En",
+"start": 220.064,
+"end": 220.251,
+"id": "w578"
+},
+{
+"text": "Silent",
+"start": 220.268,
+"end": 220.669,
+"id": "w579"
+},
+{
+"text": "Hill",
+"start": 220.704,
+"end": 220.998,
+"id": "w580"
+},
+{
+"text": "2,",
+"start": 221.023,
+"end": 221.157,
+"id": "w581"
+},
+{
+"text": "los",
+"start": 221.169,
+"end": 221.41,
+"id": "w582"
+},
+{
+"text": "monstruos",
+"start": 221.43,
+"end": 221.992,
+"id": "w583"
+},
+{
+"text": "no",
+"start": 222.041,
+"end": 222.228,
+"id": "w584"
+},
+{
+"text": "son",
+"start": 222.245,
+"end": 222.485,
+"id": "w585"
+},
+{
+"text": "simples",
+"start": 222.506,
+"end": 222.961,
+"id": "w586"
+},
+{
+"text": "monstruos.",
+"start": 223.0,
+"end": 223.562,
+"id": "w587"
+},
+{
+"text": "Cada",
+"start": 224.3,
+"end": 224.507,
+"id": "w588"
+},
+{
+"text": "criatura",
+"start": 224.507,
+"end": 225.005,
+"id": "w589"
+},
+{
+"text": "está",
+"start": 225.005,
+"end": 225.166,
+"id": "w590"
+},
+{
+"text": "relacionada",
+"start": 225.166,
+"end": 225.715,
+"id": "w591"
+},
+{
+"text": "con",
+"start": 225.715,
+"end": 225.872,
+"id": "w592"
+},
+{
+"text": "los",
+"start": 225.872,
+"end": 226.168,
+"id": "w593"
+},
+{
+"text": "miedos",
+"start": 226.168,
+"end": 226.693,
+"id": "w594"
+},
+{
+"text": "y",
+"start": 226.693,
+"end": 226.773,
+"id": "w595"
+},
+{
+"text": "la",
+"start": 226.773,
+"end": 226.945,
+"id": "w596"
+},
+{
+"text": "culpa",
+"start": 226.945,
+"end": 227.387,
+"id": "w597"
+},
+{
+"text": "del",
+"start": 227.387,
+"end": 227.662,
+"id": "w598"
+},
+{
+"text": "protagonista.",
+"start": 227.662,
+"end": 228.81,
+"id": "w599"
+},
+{
+"text": "Por",
+"start": 228.92,
+"end": 229.127,
+"id": "w600"
+},
+{
+"text": "eso",
+"start": 229.127,
+"end": 229.336,
+"id": "w601"
+},
+{
+"text": "el",
+"start": 229.336,
+"end": 229.474,
+"id": "w602"
+},
+{
+"text": "pueblo",
+"start": 229.474,
+"end": 229.891,
+"id": "w603"
+},
+{
+"text": "es",
+"start": 229.891,
+"end": 230.029,
+"id": "w604"
+},
+{
+"text": "distinto",
+"start": 230.029,
+"end": 230.573,
+"id": "w605"
+},
+{
+"text": "para",
+"start": 230.573,
+"end": 231.063,
+"id": "w606"
+},
+{
+"text": "cada",
+"start": 231.063,
+"end": 231.142,
+"id": "w607"
+},
+{
+"text": "personaje",
+"start": 231.142,
+"end": 231.826,
+"id": "w608"
+},
+{
+"text": "que",
+"start": 231.826,
+"end": 232.074,
+"id": "w609"
+},
+{
+"text": "llega.",
+"start": 232.074,
+"end": 232.29,
+"id": "w610"
+},
+{
+"text": "El",
+"start": 232.96,
+"end": 232.997,
+"id": "w611"
+},
+{
+"text": "verdadero",
+"start": 232.997,
+"end": 233.352,
+"id": "w612"
+},
+{
+"text": "terror",
+"start": 233.352,
+"end": 233.75,
+"id": "w613"
+},
+{
+"text": "no",
+"start": 233.75,
+"end": 233.894,
+"id": "w614"
+},
+{
+"text": "está",
+"start": 233.894,
+"end": 234.194,
+"id": "w615"
+},
+{
+"text": "en",
+"start": 234.194,
+"end": 234.358,
+"id": "w616"
+},
+{
+"text": "la",
+"start": 234.358,
+"end": 234.551,
+"id": "w617"
+},
+{
+"text": "niebla,",
+"start": 234.551,
+"end": 235.071,
+"id": "w618"
+},
+{
+"text": "sino",
+"start": 235.071,
+"end": 235.362,
+"id": "w619"
+},
+{
+"text": "dentro",
+"start": 235.362,
+"end": 235.779,
+"id": "w620"
+},
+{
+"text": "de",
+"start": 235.779,
+"end": 235.947,
+"id": "w621"
+},
+{
+"text": "la",
+"start": 235.947,
+"end": 236.096,
+"id": "w622"
+},
+{
+"text": "cabeza",
+"start": 236.096,
+"end": 236.647,
+"id": "w623"
+},
+{
+"text": "de",
+"start": 236.647,
+"end": 236.924,
+"id": "w624"
+},
+{
+"text": "James.",
+"start": 236.924,
+"end": 237.34,
+"id": "w625"
+},
+{
+"text": "Dato",
+"start": 237.67,
+"end": 237.8,
+"id": "w626"
+},
+{
+"text": "número",
+"start": 237.8,
+"end": 237.994,
+"id": "w627"
+},
+{
+"text": "once:",
+"start": 237.994,
+"end": 238.89,
+"id": "w628"
+},
+{
+"text": "el",
+"start": 239.55,
+"end": 239.668,
+"id": "w629"
+},
+{
+"text": "perro",
+"start": 239.668,
+"end": 239.943,
+"id": "w630"
+},
+{
+"text": "que",
+"start": 239.943,
+"end": 240.175,
+"id": "w631"
+},
+{
+"text": "lo",
+"start": 240.175,
+"end": 240.294,
+"id": "w632"
+},
+{
+"text": "controlaba",
+"start": 240.294,
+"end": 240.948,
+"id": "w633"
+},
+{
+"text": "todo.",
+"start": 240.948,
+"end": 241.41,
+"id": "w634"
+},
+{
+"text": "Silent",
+"start": 241.83,
+"end": 242.343,
+"id": "w635"
+},
+{
+"text": "Hill",
+"start": 242.343,
+"end": 242.592,
+"id": "w636"
+},
+{
+"text": "2",
+"start": 242.592,
+"end": 242.654,
+"id": "w637"
+},
+{
+"text": "también",
+"start": 242.654,
+"end": 243.082,
+"id": "w638"
+},
+{
+"text": "tiene",
+"start": 243.082,
+"end": 243.401,
+"id": "w639"
+},
+{
+"text": "un",
+"start": 243.401,
+"end": 243.526,
+"id": "w640"
+},
+{
+"text": "final",
+"start": 243.526,
+"end": 243.828,
+"id": "w641"
+},
+{
+"text": "de",
+"start": 243.828,
+"end": 243.956,
+"id": "w642"
+},
+{
+"text": "broma,",
+"start": 243.956,
+"end": 244.289,
+"id": "w643"
+},
+{
+"text": "y",
+"start": 244.289,
+"end": 244.338,
+"id": "w644"
+},
+{
+"text": "es",
+"start": 244.338,
+"end": 244.461,
+"id": "w645"
+},
+{
+"text": "todavía",
+"start": 244.461,
+"end": 245.013,
+"id": "w646"
+},
+{
+"text": "más",
+"start": 245.013,
+"end": 245.246,
+"id": "w647"
+},
+{
+"text": "loco.",
+"start": 245.246,
+"end": 245.45,
+"id": "w648"
+},
+{
+"text": "Si",
+"start": 246.27,
+"end": 246.395,
+"id": "w649"
+},
+{
+"text": "consigues",
+"start": 246.395,
+"end": 246.961,
+"id": "w650"
+},
+{
+"text": "una",
+"start": 246.961,
+"end": 247.154,
+"id": "w651"
+},
+{
+"text": "llave",
+"start": 247.154,
+"end": 247.502,
+"id": "w652"
+},
+{
+"text": "especial,",
+"start": 247.502,
+"end": 248.219,
+"id": "w653"
+},
+{
+"text": "descubres",
+"start": 248.219,
+"end": 248.732,
+"id": "w654"
+},
+{
+"text": "una",
+"start": 248.732,
+"end": 248.924,
+"id": "w655"
+},
+{
+"text": "sala",
+"start": 248.924,
+"end": 249.18,
+"id": "w656"
+},
+{
+"text": "llena",
+"start": 249.18,
+"end": 249.536,
+"id": "w657"
+},
+{
+"text": "de",
+"start": 249.536,
+"end": 249.633,
+"id": "w658"
+},
+{
+"text": "botones",
+"start": 249.633,
+"end": 250.091,
+"id": "w659"
+},
+{
+"text": "y",
+"start": 250.091,
+"end": 250.164,
+"id": "w660"
+},
+{
+"text": "pantallas.",
+"start": 250.164,
+"end": 250.95,
+"id": "w661"
+},
+{
+"text": "Y",
+"start": 251.38,
+"end": 251.425,
+"id": "w662"
+},
+{
+"text": "quien",
+"start": 251.425,
+"end": 251.791,
+"id": "w663"
+},
+{
+"text": "está",
+"start": 251.791,
+"end": 252.205,
+"id": "w664"
+},
+{
+"text": "a",
+"start": 252.205,
+"end": 252.263,
+"id": "w665"
+},
+{
+"text": "los",
+"start": 252.263,
+"end": 252.44,
+"id": "w666"
+},
+{
+"text": "mandos",
+"start": 252.44,
+"end": 252.833,
+"id": "w667"
+},
+{
+"text": "de",
+"start": 252.833,
+"end": 252.909,
+"id": "w668"
+},
+{
+"text": "todo",
+"start": 252.909,
+"end": 253.201,
+"id": "w669"
+},
+{
+"text": "el",
+"start": 253.201,
+"end": 253.325,
+"id": "w670"
+},
+{
+"text": "pueblo",
+"start": 253.325,
+"end": 253.704,
+"id": "w671"
+},
+{
+"text": "es",
+"start": 253.704,
+"end": 253.902,
+"id": "w672"
+},
+{
+"text": "un",
+"start": 253.902,
+"end": 254.1,
+"id": "w673"
+},
+{
+"text": "perro.",
+"start": 254.1,
+"end": 254.53,
+"id": "w674"
+},
+{
+"text": "Sí,",
+"start": 254.64,
+"end": 254.742,
+"id": "w675"
+},
+{
+"text": "un",
+"start": 254.742,
+"end": 254.844,
+"id": "w676"
+},
+{
+"text": "perro,",
+"start": 254.844,
+"end": 255.132,
+"id": "w677"
+},
+{
+"text": "que",
+"start": 255.132,
+"end": 255.311,
+"id": "w678"
+},
+{
+"text": "lo",
+"start": 255.311,
+"end": 255.433,
+"id": "w679"
+},
+{
+"text": "controlaba",
+"start": 255.433,
+"end": 256.043,
+"id": "w680"
+},
+{
+"text": "todo",
+"start": 256.043,
+"end": 256.269,
+"id": "w681"
+},
+{
+"text": "desde",
+"start": 256.269,
+"end": 256.585,
+"id": "w682"
+},
+{
+"text": "el",
+"start": 256.585,
+"end": 256.864,
+"id": "w683"
+},
+{
+"text": "principio.",
+"start": 256.864,
+"end": 257.6,
+"id": "w684"
+},
+{
+"text": "Dato",
+"start": 258.65,
+"end": 258.821,
+"id": "w685"
+},
+{
+"text": "número",
+"start": 258.821,
+"end": 259.079,
+"id": "w686"
+},
+{
+"text": "doce:",
+"start": 259.079,
+"end": 259.82,
+"id": "w687"
+},
+{
+"text": "el",
+"start": 259.82,
+"end": 259.98,
+"id": "w688"
+},
+{
+"text": "juego",
+"start": 259.98,
+"end": 260.19,
+"id": "w689"
+},
+{
+"text": "que",
+"start": 260.53,
+"end": 260.62,
+"id": "w690"
+},
+{
+"text": "no",
+"start": 260.62,
+"end": 260.76,
+"id": "w691"
+},
+{
+"text": "iba",
+"start": 260.78,
+"end": 261.02,
+"id": "w692"
+},
+{
+"text": "a",
+"start": 261.02,
+"end": 261.07,
+"id": "w693"
+},
+{
+"text": "ser",
+"start": 261.18,
+"end": 261.34,
+"id": "w694"
+},
+{
+"text": "Silent",
+"start": 261.34,
+"end": 261.8,
+"id": "w695"
+},
+{
+"text": "Hill.",
+"start": 261.89,
+"end": 262.38,
+"id": "w696"
+},
+{
+"text": "Silent",
+"start": 262.86,
+"end": 263.602,
+"id": "w697"
+},
+{
+"text": "Hill",
+"start": 263.602,
+"end": 263.96,
+"id": "w698"
+},
+{
+"text": "4,",
+"start": 263.96,
+"end": 264.05,
+"id": "w699"
+},
+{
+"text": "The",
+"start": 264.05,
+"end": 264.312,
+"id": "w700"
+},
+{
+"text": "Room,",
+"start": 264.312,
+"end": 264.543,
+"id": "w701"
+},
+{
+"text": "empezó",
+"start": 264.543,
+"end": 265.008,
+"id": "w702"
+},
+{
+"text": "como",
+"start": 265.008,
+"end": 265.299,
+"id": "w703"
+},
+{
+"text": "un",
+"start": 265.299,
+"end": 265.345,
+"id": "w704"
+},
+{
+"text": "proyecto",
+"start": 265.345,
+"end": 265.813,
+"id": "w705"
+},
+{
+"text": "distinto.",
+"start": 265.813,
+"end": 266.5,
+"id": "w706"
+},
+{
+"text": "Va",
+"start": 266.8,
+"end": 266.943,
+"id": "w707"
+},
+{
+"text": "de",
+"start": 266.943,
+"end": 267.038,
+"id": "w708"
+},
+{
+"text": "un",
+"start": 267.038,
+"end": 267.13,
+"id": "w709"
+},
+{
+"text": "hombre",
+"start": 267.13,
+"end": 267.653,
+"id": "w710"
+},
+{
+"text": "que",
+"start": 267.653,
+"end": 267.864,
+"id": "w711"
+},
+{
+"text": "no",
+"start": 267.864,
+"end": 268.001,
+"id": "w712"
+},
+{
+"text": "puede",
+"start": 268.001,
+"end": 268.413,
+"id": "w713"
+},
+{
+"text": "salir",
+"start": 268.413,
+"end": 268.736,
+"id": "w714"
+},
+{
+"text": "de",
+"start": 268.736,
+"end": 268.879,
+"id": "w715"
+},
+{
+"text": "su",
+"start": 268.879,
+"end": 269.022,
+"id": "w716"
+},
+{
+"text": "propio",
+"start": 269.022,
+"end": 269.442,
+"id": "w717"
+},
+{
+"text": "apartamento,",
+"start": 269.442,
+"end": 270.295,
+"id": "w718"
+},
+{
+"text": "y",
+"start": 270.295,
+"end": 270.376,
+"id": "w719"
+},
+{
+"text": "un",
+"start": 270.376,
+"end": 270.481,
+"id": "w720"
+},
+{
+"text": "día",
+"start": 270.481,
+"end": 270.648,
+"id": "w721"
+},
+{
+"text": "aparece",
+"start": 270.648,
+"end": 271.24,
+"id": "w722"
+},
+{
+"text": "un",
+"start": 271.24,
+"end": 271.404,
+"id": "w723"
+},
+{
+"text": "agujero",
+"start": 271.404,
+"end": 271.89,
+"id": "w724"
+},
+{
+"text": "en",
+"start": 271.89,
+"end": 272.006,
+"id": "w725"
+},
+{
+"text": "la",
+"start": 272.006,
+"end": 272.119,
+"id": "w726"
+},
+{
+"text": "pared",
+"start": 272.119,
+"end": 272.464,
+"id": "w727"
+},
+{
+"text": "del",
+"start": 272.464,
+"end": 272.683,
+"id": "w728"
+},
+{
+"text": "baño.",
+"start": 272.683,
+"end": 273.15,
+"id": "w729"
+},
+{
+"text": "Por",
+"start": 273.37,
+"end": 273.863,
+"id": "w730"
+},
+{
+"text": "el",
+"start": 273.863,
+"end": 273.941,
+"id": "w731"
+},
+{
+"text": "camino,",
+"start": 273.941,
+"end": 274.249,
+"id": "w732"
+},
+{
+"text": "se",
+"start": 274.249,
+"end": 274.382,
+"id": "w733"
+},
+{
+"text": "convirtió",
+"start": 274.382,
+"end": 274.977,
+"id": "w734"
+},
+{
+"text": "en",
+"start": 274.977,
+"end": 275.087,
+"id": "w735"
+},
+{
+"text": "el",
+"start": 275.087,
+"end": 275.286,
+"id": "w736"
+},
+{
+"text": "cuarto",
+"start": 275.286,
+"end": 275.669,
+"id": "w737"
+},
+{
+"text": "juego",
+"start": 275.669,
+"end": 275.987,
+"id": "w738"
+},
+{
+"text": "de",
+"start": 275.987,
+"end": 276.118,
+"id": "w739"
+},
+{
+"text": "la",
+"start": 276.118,
+"end": 276.263,
+"id": "w740"
+},
+{
+"text": "saga.",
+"start": 276.263,
+"end": 276.73,
+"id": "w741"
+},
+{
+"text": "Y",
+"start": 277.03,
+"end": 277.152,
+"id": "w742"
+},
+{
+"text": "fue",
+"start": 277.162,
+"end": 277.382,
+"id": "w743"
+},
+{
+"text": "el",
+"start": 277.401,
+"end": 277.571,
+"id": "w744"
+},
+{
+"text": "último",
+"start": 277.586,
+"end": 277.951,
+"id": "w745"
+},
+{
+"text": "que",
+"start": 277.983,
+"end": 278.202,
+"id": "w746"
+},
+{
+"text": "hizo",
+"start": 278.221,
+"end": 278.489,
+"id": "w747"
+},
+{
+"text": "el",
+"start": 278.512,
+"end": 278.683,
+"id": "w748"
+},
+{
+"text": "Team",
+"start": 278.698,
+"end": 278.965,
+"id": "w749"
+},
+{
+"text": "Silent",
+"start": 278.989,
+"end": 279.354,
+"id": "w750"
+},
+{
+"text": "antes",
+"start": 279.386,
+"end": 279.702,
+"id": "w751"
+},
+{
+"text": "de",
+"start": 279.73,
+"end": 279.9,
+"id": "w752"
+},
+{
+"text": "separarse.",
+"start": 279.915,
+"end": 280.427,
+"id": "w753"
+},
+{
+"text": "Dato",
+"start": 280.87,
+"end": 281.169,
+"id": "w754"
+},
+{
+"text": "número",
+"start": 281.169,
+"end": 281.617,
+"id": "w755"
+},
+{
+"text": "trece:",
+"start": 281.617,
+"end": 282.43,
+"id": "w756"
+},
+{
+"text": "la",
+"start": 282.75,
+"end": 282.923,
+"id": "w757"
+},
+{
+"text": "película.",
+"start": 282.923,
+"end": 283.62,
+"id": "w758"
+},
+{
+"text": "En",
+"start": 284.85,
+"end": 284.868,
+"id": "w759"
+},
+{
+"text": "2006,",
+"start": 284.868,
+"end": 284.904,
+"id": "w760"
+},
+{
+"text": "Silent",
+"start": 284.904,
+"end": 285.677,
+"id": "w761"
+},
+{
+"text": "Hill",
+"start": 285.677,
+"end": 285.862,
+"id": "w762"
+},
+{
+"text": "llegó",
+"start": 285.862,
+"end": 286.167,
+"id": "w763"
+},
+{
+"text": "al",
+"start": 286.167,
+"end": 286.296,
+"id": "w764"
+},
+{
+"text": "cine.",
+"start": 286.296,
+"end": 286.49,
+"id": "w765"
+},
+{
+"text": "La",
+"start": 287.1,
+"end": 287.133,
+"id": "w766"
+},
+{
+"text": "dirigió",
+"start": 287.133,
+"end": 287.354,
+"id": "w767"
+},
+{
+"text": "el",
+"start": 287.354,
+"end": 287.508,
+"id": "w768"
+},
+{
+"text": "francés",
+"start": 287.508,
+"end": 288.041,
+"id": "w769"
+},
+{
+"text": "Christophe",
+"start": 288.041,
+"end": 288.913,
+"id": "w770"
+},
+{
+"text": "Gans,",
+"start": 288.913,
+"end": 289.294,
+"id": "w771"
+},
+{
+"text": "que",
+"start": 289.294,
+"end": 289.518,
+"id": "w772"
+},
+{
+"text": "era",
+"start": 289.518,
+"end": 289.749,
+"id": "w773"
+},
+{
+"text": "un",
+"start": 289.749,
+"end": 289.904,
+"id": "w774"
+},
+{
+"text": "gran",
+"start": 289.904,
+"end": 290.212,
+"id": "w775"
+},
+{
+"text": "fan",
+"start": 290.212,
+"end": 290.443,
+"id": "w776"
+},
+{
+"text": "del",
+"start": 290.443,
+"end": 290.682,
+"id": "w777"
+},
+{
+"text": "juego.",
+"start": 290.682,
+"end": 291.26,
+"id": "w778"
+},
+{
+"text": "Estuvo",
+"start": 291.34,
+"end": 291.78,
+"id": "w779"
+},
+{
+"text": "años",
+"start": 291.81,
+"end": 292.1,
+"id": "w780"
+},
+{
+"text": "insistiendo",
+"start": 292.1,
+"end": 293.03,
+"id": "w781"
+},
+{
+"text": "a",
+"start": 293.11,
+"end": 293.18,
+"id": "w782"
+},
+{
+"text": "Konami",
+"start": 293.27,
+"end": 293.66,
+"id": "w783"
+},
+{
+"text": "para",
+"start": 293.66,
+"end": 293.93,
+"id": "w784"
+},
+{
+"text": "conseguir",
+"start": 293.93,
+"end": 294.57,
+"id": "w785"
+},
+{
+"text": "los",
+"start": 294.57,
+"end": 294.78,
+"id": "w786"
+},
+{
+"text": "derechos.",
+"start": 294.78,
+"end": 295.53,
+"id": "w787"
+},
+{
+"text": "Y",
+"start": 295.9,
+"end": 295.957,
+"id": "w788"
+},
+{
+"text": "para",
+"start": 295.957,
+"end": 296.177,
+"id": "w789"
+},
+{
+"text": "la",
+"start": 296.177,
+"end": 296.284,
+"id": "w790"
+},
+{
+"text": "música",
+"start": 296.284,
+"end": 296.647,
+"id": "w791"
+},
+{
+"text": "de",
+"start": 296.647,
+"end": 296.766,
+"id": "w792"
+},
+{
+"text": "la",
+"start": 296.766,
+"end": 296.901,
+"id": "w793"
+},
+{
+"text": "película",
+"start": 296.901,
+"end": 297.493,
+"id": "w794"
+},
+{
+"text": "usaron",
+"start": 297.493,
+"end": 297.616,
+"id": "w795"
+},
+{
+"text": "las",
+"start": 297.616,
+"end": 298.026,
+"id": "w796"
+},
+{
+"text": "canciones",
+"start": 298.026,
+"end": 298.539,
+"id": "w797"
+},
+{
+"text": "originales",
+"start": 298.539,
+"end": 299.205,
+"id": "w798"
+},
+{
+"text": "de",
+"start": 299.205,
+"end": 299.335,
+"id": "w799"
+},
+{
+"text": "Akira",
+"start": 299.335,
+"end": 299.66,
+"id": "w800"
+},
+{
+"text": "Yamaoka.",
+"start": 299.66,
+"end": 300.12,
+"id": "w801"
+},
+{
+"text": "Dato",
+"start": 300.96,
+"end": 301.149,
+"id": "w802"
+},
+{
+"text": "número",
+"start": 301.149,
+"end": 301.646,
+"id": "w803"
+},
+{
+"text": "catorce:",
+"start": 301.646,
+"end": 302.7,
+"id": "w804"
+},
+{
+"text": "el",
+"start": 302.933,
+"end": 303.114,
+"id": "w805"
+},
+{
+"text": "tráiler",
+"start": 303.13,
+"end": 303.57,
+"id": "w806"
+},
+{
+"text": "que",
+"start": 303.608,
+"end": 303.841,
+"id": "w807"
+},
+{
+"text": "desapareció.",
+"start": 303.861,
+"end": 304.508,
+"id": "w808"
+},
+{
+"text": "En",
+"start": 306.16,
+"end": 306.213,
+"id": "w809"
+},
+{
+"text": "2014",
+"start": 306.213,
+"end": 306.318,
+"id": "w810"
+},
+{
+"text": "apareció",
+"start": 306.318,
+"end": 306.912,
+"id": "w811"
+},
+{
+"text": "en",
+"start": 306.912,
+"end": 306.967,
+"id": "w812"
+},
+{
+"text": "PlayStation",
+"start": 306.967,
+"end": 308.326,
+"id": "w813"
+},
+{
+"text": "4",
+"start": 308.326,
+"end": 308.379,
+"id": "w814"
+},
+{
+"text": "una",
+"start": 308.379,
+"end": 308.536,
+"id": "w815"
+},
+{
+"text": "demo",
+"start": 308.536,
+"end": 308.747,
+"id": "w816"
+},
+{
+"text": "gratuita",
+"start": 308.747,
+"end": 309.118,
+"id": "w817"
+},
+{
+"text": "de",
+"start": 309.118,
+"end": 309.178,
+"id": "w818"
+},
+{
+"text": "terror",
+"start": 309.178,
+"end": 309.708,
+"id": "w819"
+},
+{
+"text": "llamada",
+"start": 309.708,
+"end": 309.991,
+"id": "w820"
+},
+{
+"text": "P.",
+"start": 309.991,
+"end": 310.17,
+"id": "w821"
+},
+{
+"text": "T.",
+"start": 310.61,
+"end": 311.27,
+"id": "w822"
+},
+{
+"text": "Era",
+"start": 311.684,
+"end": 311.907,
+"id": "w823"
+},
+{
+"text": "solo",
+"start": 311.926,
+"end": 312.199,
+"id": "w824"
+},
+{
+"text": "un",
+"start": 312.223,
+"end": 312.396,
+"id": "w825"
+},
+{
+"text": "pasillo",
+"start": 312.411,
+"end": 312.832,
+"id": "w826"
+},
+{
+"text": "que",
+"start": 312.869,
+"end": 313.092,
+"id": "w827"
+},
+{
+"text": "se",
+"start": 313.111,
+"end": 313.285,
+"id": "w828"
+},
+{
+"text": "repetía",
+"start": 313.3,
+"end": 313.721,
+"id": "w829"
+},
+{
+"text": "una",
+"start": 313.758,
+"end": 313.981,
+"id": "w830"
+},
+{
+"text": "y",
+"start": 314.0,
+"end": 314.124,
+"id": "w831"
+},
+{
+"text": "otra",
+"start": 314.135,
+"end": 314.407,
+"id": "w832"
+},
+{
+"text": "vez,",
+"start": 314.431,
+"end": 314.654,
+"id": "w833"
+},
+{
+"text": "cada",
+"start": 314.674,
+"end": 314.946,
+"id": "w834"
+},
+{
+"text": "vez",
+"start": 314.97,
+"end": 315.193,
+"id": "w835"
+},
+{
+"text": "más",
+"start": 315.212,
+"end": 315.435,
+"id": "w836"
+},
+{
+"text": "terrorífico.",
+"start": 315.455,
+"end": 316.074,
+"id": "w837"
+},
+{
+"text": "Al",
+"start": 317.01,
+"end": 317.111,
+"id": "w838"
+},
+{
+"text": "final,",
+"start": 317.111,
+"end": 317.364,
+"id": "w839"
+},
+{
+"text": "revelaba",
+"start": 317.364,
+"end": 317.824,
+"id": "w840"
+},
+{
+"text": "que",
+"start": 317.824,
+"end": 318.005,
+"id": "w841"
+},
+{
+"text": "era",
+"start": 318.005,
+"end": 318.182,
+"id": "w842"
+},
+{
+"text": "el",
+"start": 318.182,
+"end": 318.3,
+"id": "w843"
+},
+{
+"text": "anuncio",
+"start": 318.3,
+"end": 318.728,
+"id": "w844"
+},
+{
+"text": "de",
+"start": 318.728,
+"end": 318.848,
+"id": "w845"
+},
+{
+"text": "un",
+"start": 318.848,
+"end": 318.969,
+"id": "w846"
+},
+{
+"text": "nuevo",
+"start": 318.969,
+"end": 319.244,
+"id": "w847"
+},
+{
+"text": "Silent",
+"start": 319.244,
+"end": 319.819,
+"id": "w848"
+},
+{
+"text": "Hill,",
+"start": 319.819,
+"end": 319.872,
+"id": "w849"
+},
+{
+"text": "de",
+"start": 319.872,
+"end": 319.993,
+"id": "w850"
+},
+{
+"text": "Hideo",
+"start": 319.993,
+"end": 320.294,
+"id": "w851"
+},
+{
+"text": "Kojima",
+"start": 320.294,
+"end": 320.721,
+"id": "w852"
+},
+{
+"text": "y",
+"start": 320.721,
+"end": 320.794,
+"id": "w853"
+},
+{
+"text": "Guillermo",
+"start": 320.794,
+"end": 321.488,
+"id": "w854"
+},
+{
+"text": "del",
+"start": 321.488,
+"end": 321.669,
+"id": "w855"
+},
+{
+"text": "Toro.",
+"start": 321.669,
+"end": 321.9,
+"id": "w856"
+},
+{
+"text": "Pero",
+"start": 322.42,
+"end": 322.61,
+"id": "w857"
+},
+{
+"text": "el",
+"start": 322.61,
+"end": 322.95,
+"id": "w858"
+},
+{
+"text": "proyecto",
+"start": 322.95,
+"end": 323.47,
+"id": "w859"
+},
+{
+"text": "se",
+"start": 323.47,
+"end": 323.62,
+"id": "w860"
+},
+{
+"text": "canceló,",
+"start": 323.62,
+"end": 324.13,
+"id": "w861"
+},
+{
+"text": "y",
+"start": 324.14,
+"end": 324.21,
+"id": "w862"
+},
+{
+"text": "la",
+"start": 324.21,
+"end": 324.36,
+"id": "w863"
+},
+{
+"text": "demo",
+"start": 324.36,
+"end": 324.66,
+"id": "w864"
+},
+{
+"text": "se",
+"start": 324.66,
+"end": 324.81,
+"id": "w865"
+},
+{
+"text": "borró",
+"start": 324.81,
+"end": 325.17,
+"id": "w866"
+},
+{
+"text": "de",
+"start": 325.17,
+"end": 325.32,
+"id": "w867"
+},
+{
+"text": "la",
+"start": 325.32,
+"end": 325.43,
+"id": "w868"
+},
+{
+"text": "tienda.",
+"start": 325.54,
+"end": 326.08,
+"id": "w869"
+},
+{
+"text": "Y",
+"start": 326.46,
+"end": 326.53,
+"id": "w870"
+},
+{
+"text": "las",
+"start": 326.53,
+"end": 326.74,
+"id": "w871"
+},
+{
+"text": "consolas",
+"start": 326.74,
+"end": 327.275,
+"id": "w872"
+},
+{
+"text": "que",
+"start": 327.275,
+"end": 327.501,
+"id": "w873"
+},
+{
+"text": "todavía",
+"start": 327.501,
+"end": 327.979,
+"id": "w874"
+},
+{
+"text": "la",
+"start": 327.979,
+"end": 328.085,
+"id": "w875"
+},
+{
+"text": "tenían",
+"start": 328.085,
+"end": 328.482,
+"id": "w876"
+},
+{
+"text": "instalada",
+"start": 328.482,
+"end": 329.205,
+"id": "w877"
+},
+{
+"text": "se",
+"start": 329.205,
+"end": 329.359,
+"id": "w878"
+},
+{
+"text": "llegaron",
+"start": 329.359,
+"end": 329.89,
+"id": "w879"
+},
+{
+"text": "a",
+"start": 329.89,
+"end": 329.957,
+"id": "w880"
+},
+{
+"text": "vender",
+"start": 329.957,
+"end": 330.349,
+"id": "w881"
+},
+{
+"text": "por",
+"start": 330.349,
+"end": 330.547,
+"id": "w882"
+},
+{
+"text": "mucho",
+"start": 330.547,
+"end": 330.878,
+"id": "w883"
+},
+{
+"text": "más",
+"start": 330.878,
+"end": 331.074,
+"id": "w884"
+},
+{
+"text": "dinero.",
+"start": 331.074,
+"end": 331.47,
+"id": "w885"
+},
+{
+"text": "Dato",
+"start": 332.16,
+"end": 332.325,
+"id": "w886"
+},
+{
+"text": "número",
+"start": 332.325,
+"end": 332.737,
+"id": "w887"
+},
+{
+"text": "quince:",
+"start": 332.737,
+"end": 333.61,
+"id": "w888"
+},
+{
+"text": "Silent",
+"start": 334.1,
+"end": 334.819,
+"id": "w889"
+},
+{
+"text": "Hill",
+"start": 334.819,
+"end": 335.072,
+"id": "w890"
+},
+{
+"text": "2",
+"start": 335.072,
+"end": 335.133,
+"id": "w891"
+},
+{
+"text": "vuelve.",
+"start": 335.133,
+"end": 335.55,
+"id": "w892"
+},
+{
+"text": "En",
+"start": 336.82,
+"end": 337.038,
+"id": "w893"
+},
+{
+"text": "2024",
+"start": 337.038,
+"end": 337.462,
+"id": "w894"
+},
+{
+"text": "salió",
+"start": 337.462,
+"end": 337.706,
+"id": "w895"
+},
+{
+"text": "un",
+"start": 337.706,
+"end": 337.805,
+"id": "w896"
+},
+{
+"text": "remake",
+"start": 337.805,
+"end": 338.23,
+"id": "w897"
+},
+{
+"text": "de",
+"start": 338.23,
+"end": 338.352,
+"id": "w898"
+},
+{
+"text": "Silent",
+"start": 338.352,
+"end": 338.719,
+"id": "w899"
+},
+{
+"text": "Hill",
+"start": 338.719,
+"end": 339.341,
+"id": "w900"
+},
+{
+"text": "2,",
+"start": 339.341,
+"end": 339.363,
+"id": "w901"
+},
+{
+"text": "hecho",
+"start": 339.363,
+"end": 339.585,
+"id": "w902"
+},
+{
+"text": "por",
+"start": 339.585,
+"end": 339.768,
+"id": "w903"
+},
+{
+"text": "el",
+"start": 339.768,
+"end": 339.891,
+"id": "w904"
+},
+{
+"text": "estudio",
+"start": 339.891,
+"end": 340.319,
+"id": "w905"
+},
+{
+"text": "polaco",
+"start": 340.319,
+"end": 340.677,
+"id": "w906"
+},
+{
+"text": "Bloober",
+"start": 340.677,
+"end": 341.154,
+"id": "w907"
+},
+{
+"text": "Team.",
+"start": 341.154,
+"end": 341.56,
+"id": "w908"
+},
+{
+"text": "Muchos",
+"start": 342.314,
+"end": 342.676,
+"id": "w909"
+},
+{
+"text": "fans",
+"start": 342.707,
+"end": 342.972,
+"id": "w910"
+},
+{
+"text": "tenían",
+"start": 342.995,
+"end": 343.357,
+"id": "w911"
+},
+{
+"text": "miedo",
+"start": 343.388,
+"end": 343.702,
+"id": "w912"
+},
+{
+"text": "de",
+"start": 343.729,
+"end": 343.898,
+"id": "w913"
+},
+{
+"text": "que",
+"start": 343.913,
+"end": 344.13,
+"id": "w914"
+},
+{
+"text": "lo",
+"start": 344.148,
+"end": 344.317,
+"id": "w915"
+},
+{
+"text": "estropearan.",
+"start": 344.332,
+"end": 344.935,
+"id": "w916"
+},
+{
+"text": "Pero",
+"start": 345.46,
+"end": 345.61,
+"id": "w917"
+},
+{
+"text": "fue",
+"start": 345.93,
+"end": 345.99,
+"id": "w918"
+},
+{
+"text": "un",
+"start": 345.99,
+"end": 346.12,
+"id": "w919"
+},
+{
+"text": "éxito",
+"start": 346.15,
+"end": 346.47,
+"id": "w920"
+},
+{
+"text": "enorme:",
+"start": 346.58,
+"end": 347.2,
+"id": "w921"
+},
+{
+"text": "hasta",
+"start": 347.58,
+"end": 347.873,
+"id": "w922"
+},
+{
+"text": "abril",
+"start": 347.873,
+"end": 348.469,
+"id": "w923"
+},
+{
+"text": "de",
+"start": 348.469,
+"end": 348.908,
+"id": "w924"
+},
+{
+"text": "2026",
+"start": 348.908,
+"end": 349.36,
+"id": "w925"
+},
+{
+"text": "ya",
+"start": 349.36,
+"end": 349.487,
+"id": "w926"
+},
+{
+"text": "superaba",
+"start": 349.487,
+"end": 349.98,
+"id": "w927"
+},
+{
+"text": "los",
+"start": 349.98,
+"end": 350.253,
+"id": "w928"
+},
+{
+"text": "seis",
+"start": 350.253,
+"end": 350.55,
+"id": "w929"
+},
+{
+"text": "millones",
+"start": 350.55,
+"end": 351.239,
+"id": "w930"
+},
+{
+"text": "de",
+"start": 351.239,
+"end": 351.484,
+"id": "w931"
+},
+{
+"text": "copias.",
+"start": 351.484,
+"end": 351.71,
+"id": "w932"
+},
+{
+"text": "Dato",
+"start": 352.35,
+"end": 352.502,
+"id": "w933"
+},
+{
+"text": "número",
+"start": 352.502,
+"end": 353.235,
+"id": "w934"
+},
+{
+"text": "dieciséis:",
+"start": 353.235,
+"end": 353.88,
+"id": "w935"
+},
+{
+"text": "Silent",
+"start": 354.23,
+"end": 354.504,
+"id": "w936"
+},
+{
+"text": "Hill",
+"start": 354.504,
+"end": 354.887,
+"id": "w937"
+},
+{
+"text": "en",
+"start": 354.887,
+"end": 355.116,
+"id": "w938"
+},
+{
+"text": "Japón.",
+"start": 355.116,
+"end": 355.5,
+"id": "w939"
+},
+{
+"text": "En",
+"start": 357.03,
+"end": 357.082,
+"id": "w940"
+},
+{
+"text": "2025",
+"start": 357.082,
+"end": 357.204,
+"id": "w941"
+},
+{
+"text": "llegó",
+"start": 357.204,
+"end": 357.619,
+"id": "w942"
+},
+{
+"text": "Silent",
+"start": 357.619,
+"end": 358.118,
+"id": "w943"
+},
+{
+"text": "Hill",
+"start": 358.118,
+"end": 358.454,
+"id": "w944"
+},
+{
+"text": "f,",
+"start": 358.454,
+"end": 358.532,
+"id": "w945"
+},
+{
+"text": "y",
+"start": 358.532,
+"end": 358.611,
+"id": "w946"
+},
+{
+"text": "cambió",
+"start": 358.611,
+"end": 359.03,
+"id": "w947"
+},
+{
+"text": "todo",
+"start": 359.03,
+"end": 359.702,
+"id": "w948"
+},
+{
+"text": "lo",
+"start": 359.702,
+"end": 359.773,
+"id": "w949"
+},
+{
+"text": "que",
+"start": 359.773,
+"end": 359.871,
+"id": "w950"
+},
+{
+"text": "conocíamos.",
+"start": 359.871,
+"end": 360.37,
+"id": "w951"
+},
+{
+"text": "Por",
+"start": 361.09,
+"end": 361.114,
+"id": "w952"
+},
+{
+"text": "primera",
+"start": 361.114,
+"end": 361.423,
+"id": "w953"
+},
+{
+"text": "vez,",
+"start": 361.423,
+"end": 361.664,
+"id": "w954"
+},
+{
+"text": "la",
+"start": 361.664,
+"end": 361.796,
+"id": "w955"
+},
+{
+"text": "historia",
+"start": 361.796,
+"end": 362.324,
+"id": "w956"
+},
+{
+"text": "no",
+"start": 362.324,
+"end": 362.428,
+"id": "w957"
+},
+{
+"text": "ocurre",
+"start": 362.428,
+"end": 362.778,
+"id": "w958"
+},
+{
+"text": "en",
+"start": 362.778,
+"end": 363.012,
+"id": "w959"
+},
+{
+"text": "Estados",
+"start": 363.012,
+"end": 363.46,
+"id": "w960"
+},
+{
+"text": "Unidos,",
+"start": 363.46,
+"end": 363.999,
+"id": "w961"
+},
+{
+"text": "sino",
+"start": 363.999,
+"end": 364.216,
+"id": "w962"
+},
+{
+"text": "en",
+"start": 364.216,
+"end": 364.411,
+"id": "w963"
+},
+{
+"text": "un",
+"start": 364.411,
+"end": 364.537,
+"id": "w964"
+},
+{
+"text": "pueblo",
+"start": 364.537,
+"end": 364.942,
+"id": "w965"
+},
+{
+"text": "de",
+"start": 364.942,
+"end": 365.076,
+"id": "w966"
+},
+{
+"text": "Japón,",
+"start": 365.076,
+"end": 365.35,
+"id": "w967"
+},
+{
+"text": "en",
+"start": 365.35,
+"end": 365.541,
+"id": "w968"
+},
+{
+"text": "los",
+"start": 365.541,
+"end": 365.804,
+"id": "w969"
+},
+{
+"text": "años",
+"start": 365.804,
+"end": 366.051,
+"id": "w970"
+},
+{
+"text": "sesenta.",
+"start": 366.051,
+"end": 367.24,
+"id": "w971"
+},
+{
+"text": "El",
+"start": 367.68,
+"end": 367.788,
+"id": "w972"
+},
+{
+"text": "guion",
+"start": 367.788,
+"end": 368.145,
+"id": "w973"
+},
+{
+"text": "lo",
+"start": 368.145,
+"end": 368.289,
+"id": "w974"
+},
+{
+"text": "escribió",
+"start": 368.289,
+"end": 368.866,
+"id": "w975"
+},
+{
+"text": "Ryukishi07,",
+"start": 368.866,
+"end": 370.062,
+"id": "w976"
+},
+{
+"text": "un",
+"start": 370.062,
+"end": 370.203,
+"id": "w977"
+},
+{
+"text": "autor",
+"start": 370.203,
+"end": 370.571,
+"id": "w978"
+},
+{
+"text": "muy",
+"start": 370.571,
+"end": 370.783,
+"id": "w979"
+},
+{
+"text": "famoso",
+"start": 370.783,
+"end": 371.244,
+"id": "w980"
+},
+{
+"text": "de",
+"start": 371.244,
+"end": 371.324,
+"id": "w981"
+},
+{
+"text": "historias",
+"start": 371.324,
+"end": 371.761,
+"id": "w982"
+},
+{
+"text": "de",
+"start": 371.761,
+"end": 371.864,
+"id": "w983"
+},
+{
+"text": "terror",
+"start": 371.864,
+"end": 372.156,
+"id": "w984"
+},
+{
+"text": "japonesas.",
+"start": 372.156,
+"end": 372.76,
+"id": "w985"
+},
+{
+"text": "Y",
+"start": 373.382,
+"end": 373.519,
+"id": "w986"
+},
+{
+"text": "también",
+"start": 373.531,
+"end": 373.998,
+"id": "w987"
+},
+{
+"text": "fue",
+"start": 374.038,
+"end": 374.285,
+"id": "w988"
+},
+{
+"text": "un",
+"start": 374.307,
+"end": 374.499,
+"id": "w989"
+},
+{
+"text": "éxito:",
+"start": 374.515,
+"end": 374.872,
+"id": "w990"
+},
+{
+"text": "superó",
+"start": 375.273,
+"end": 375.672,
+"id": "w991"
+},
+{
+"text": "los",
+"start": 375.707,
+"end": 375.946,
+"id": "w992"
+},
+{
+"text": "dos",
+"start": 375.967,
+"end": 376.207,
+"id": "w993"
+},
+{
+"text": "millones",
+"start": 376.227,
+"end": 376.733,
+"id": "w994"
+},
+{
+"text": "de",
+"start": 376.777,
+"end": 376.963,
+"id": "w995"
+},
+{
+"text": "copias.",
+"start": 376.979,
+"end": 377.378,
+"id": "w996"
+},
+{
+"text": "Dato",
+"start": 377.963,
+"end": 378.286,
+"id": "w997"
+},
+{
+"text": "número",
+"start": 378.314,
+"end": 378.755,
+"id": "w998"
+},
+{
+"text": "diecisiete:",
+"start": 378.793,
+"end": 379.468,
+"id": "w999"
+},
+{
+"text": "el",
+"start": 379.897,
+"end": 380.072,
+"id": "w1000"
+},
+{
+"text": "creador",
+"start": 380.087,
+"end": 380.511,
+"id": "w1001"
+},
+{
+"text": "que",
+"start": 380.548,
+"end": 380.773,
+"id": "w1002"
+},
+{
+"text": "se",
+"start": 380.792,
+"end": 380.967,
+"id": "w1003"
+},
+{
+"text": "fue.",
+"start": 380.982,
+"end": 381.206,
+"id": "w1004"
+},
+{
+"text": "Keiichiro",
+"start": 382.31,
+"end": 382.967,
+"id": "w1005"
+},
+{
+"text": "Toyama,",
+"start": 382.967,
+"end": 383.352,
+"id": "w1006"
+},
+{
+"text": "el",
+"start": 383.352,
+"end": 383.478,
+"id": "w1007"
+},
+{
+"text": "director",
+"start": 383.478,
+"end": 383.978,
+"id": "w1008"
+},
+{
+"text": "del",
+"start": 383.978,
+"end": 384.167,
+"id": "w1009"
+},
+{
+"text": "primer",
+"start": 384.167,
+"end": 384.546,
+"id": "w1010"
+},
+{
+"text": "Silent",
+"start": 384.546,
+"end": 385.057,
+"id": "w1011"
+},
+{
+"text": "Hill,",
+"start": 385.057,
+"end": 385.299,
+"id": "w1012"
+},
+{
+"text": "se",
+"start": 385.299,
+"end": 385.409,
+"id": "w1013"
+},
+{
+"text": "fue",
+"start": 385.409,
+"end": 385.622,
+"id": "w1014"
+},
+{
+"text": "de",
+"start": 385.622,
+"end": 385.728,
+"id": "w1015"
+},
+{
+"text": "Konami",
+"start": 385.728,
+"end": 386.101,
+"id": "w1016"
+},
+{
+"text": "después",
+"start": 386.101,
+"end": 386.57,
+"id": "w1017"
+},
+{
+"text": "de",
+"start": 386.57,
+"end": 386.699,
+"id": "w1018"
+},
+{
+"text": "terminarlo.",
+"start": 386.699,
+"end": 387.51,
+"id": "w1019"
+},
+{
+"text": "Se",
+"start": 387.7,
+"end": 387.863,
+"id": "w1020"
+},
+{
+"text": "unió",
+"start": 387.863,
+"end": 388.252,
+"id": "w1021"
+},
+{
+"text": "a",
+"start": 388.252,
+"end": 388.32,
+"id": "w1022"
+},
+{
+"text": "Sony,",
+"start": 388.32,
+"end": 388.863,
+"id": "w1023"
+},
+{
+"text": "y",
+"start": 388.863,
+"end": 388.92,
+"id": "w1024"
+},
+{
+"text": "allí",
+"start": 388.92,
+"end": 389.147,
+"id": "w1025"
+},
+{
+"text": "creó",
+"start": 389.147,
+"end": 389.458,
+"id": "w1026"
+},
+{
+"text": "otra",
+"start": 389.458,
+"end": 389.668,
+"id": "w1027"
+},
+{
+"text": "saga",
+"start": 389.668,
+"end": 389.928,
+"id": "w1028"
+},
+{
+"text": "de",
+"start": 389.928,
+"end": 390.054,
+"id": "w1029"
+},
+{
+"text": "terror,",
+"start": 390.054,
+"end": 390.704,
+"id": "w1030"
+},
+{
+"text": "llamada",
+"start": 390.704,
+"end": 390.912,
+"id": "w1031"
+},
+{
+"text": "Siren.",
+"start": 390.912,
+"end": 391.43,
+"id": "w1032"
+},
+{
+"text": "Y",
+"start": 391.77,
+"end": 391.845,
+"id": "w1033"
+},
+{
+"text": "años",
+"start": 391.845,
+"end": 392.147,
+"id": "w1034"
+},
+{
+"text": "después,",
+"start": 392.147,
+"end": 392.612,
+"id": "w1035"
+},
+{
+"text": "también",
+"start": 392.612,
+"end": 393.052,
+"id": "w1036"
+},
+{
+"text": "el",
+"start": 393.052,
+"end": 393.101,
+"id": "w1037"
+},
+{
+"text": "juego",
+"start": 393.101,
+"end": 393.576,
+"id": "w1038"
+},
+{
+"text": "Gravity",
+"start": 393.576,
+"end": 393.906,
+"id": "w1039"
+},
+{
+"text": "Rush.",
+"start": 393.906,
+"end": 394.46,
+"id": "w1040"
+},
+{
+"text": "Dato",
+"start": 395.068,
+"end": 395.396,
+"id": "w1041"
+},
+{
+"text": "número",
+"start": 395.424,
+"end": 395.871,
+"id": "w1042"
+},
+{
+"text": "dieciocho:",
+"start": 395.909,
+"end": 396.535,
+"id": "w1043"
+},
+{
+"text": "la",
+"start": 396.79,
+"end": 396.91,
+"id": "w1044"
+},
+{
+"text": "saga",
+"start": 396.91,
+"end": 397.21,
+"id": "w1045"
+},
+{
+"text": "más",
+"start": 397.21,
+"end": 397.43,
+"id": "w1046"
+},
+{
+"text": "viva",
+"start": 397.43,
+"end": 397.72,
+"id": "w1047"
+},
+{
+"text": "que",
+"start": 397.72,
+"end": 397.94,
+"id": "w1048"
+},
+{
+"text": "nunca.",
+"start": 397.94,
+"end": 398.35,
+"id": "w1049"
+},
+{
+"text": "Y",
+"start": 399.265,
+"end": 399.412,
+"id": "w1050"
+},
+{
+"text": "llegamos",
+"start": 399.425,
+"end": 399.983,
+"id": "w1051"
+},
+{
+"text": "al",
+"start": 400.031,
+"end": 400.237,
+"id": "w1052"
+},
+{
+"text": "último",
+"start": 400.255,
+"end": 400.695,
+"id": "w1053"
+},
+{
+"text": "dato.",
+"start": 400.734,
+"end": 401.057,
+"id": "w1054"
+},
+{
+"text": "Después",
+"start": 401.53,
+"end": 401.967,
+"id": "w1055"
+},
+{
+"text": "de",
+"start": 401.967,
+"end": 402.084,
+"id": "w1056"
+},
+{
+"text": "muchos",
+"start": 402.084,
+"end": 402.568,
+"id": "w1057"
+},
+{
+"text": "años",
+"start": 402.568,
+"end": 402.872,
+"id": "w1058"
+},
+{
+"text": "casi",
+"start": 402.872,
+"end": 403.228,
+"id": "w1059"
+},
+{
+"text": "olvidada,",
+"start": 403.228,
+"end": 404.245,
+"id": "w1060"
+},
+{
+"text": "Silent",
+"start": 404.245,
+"end": 404.395,
+"id": "w1061"
+},
+{
+"text": "Hill",
+"start": 404.395,
+"end": 404.713,
+"id": "w1062"
+},
+{
+"text": "ha",
+"start": 404.713,
+"end": 404.831,
+"id": "w1063"
+},
+{
+"text": "vuelto",
+"start": 404.831,
+"end": 405.186,
+"id": "w1064"
+},
+{
+"text": "con",
+"start": 405.186,
+"end": 405.397,
+"id": "w1065"
+},
+{
+"text": "fuerza.",
+"start": 405.397,
+"end": 405.96,
+"id": "w1066"
+},
+{
+"text": "En",
+"start": 406.1,
+"end": 406.595,
+"id": "w1067"
+},
+{
+"text": "2026",
+"start": 406.595,
+"end": 407.129,
+"id": "w1068"
+},
+{
+"text": "se",
+"start": 407.129,
+"end": 407.374,
+"id": "w1069"
+},
+{
+"text": "estrenó",
+"start": 407.374,
+"end": 407.849,
+"id": "w1070"
+},
+{
+"text": "en",
+"start": 407.849,
+"end": 408.001,
+"id": "w1071"
+},
+{
+"text": "cines",
+"start": 408.001,
+"end": 408.356,
+"id": "w1072"
+},
+{
+"text": "Return",
+"start": 408.356,
+"end": 408.779,
+"id": "w1073"
+},
+{
+"text": "to",
+"start": 408.779,
+"end": 408.873,
+"id": "w1074"
+},
+{
+"text": "Silent",
+"start": 408.873,
+"end": 409.499,
+"id": "w1075"
+},
+{
+"text": "Hill,",
+"start": 409.499,
+"end": 409.773,
+"id": "w1076"
+},
+{
+"text": "otra",
+"start": 409.773,
+"end": 410.057,
+"id": "w1077"
+},
+{
+"text": "vez",
+"start": 410.057,
+"end": 410.266,
+"id": "w1078"
+},
+{
+"text": "dirigida",
+"start": 410.266,
+"end": 410.903,
+"id": "w1079"
+},
+{
+"text": "por",
+"start": 410.903,
+"end": 411.227,
+"id": "w1080"
+},
+{
+"text": "Christophe",
+"start": 411.227,
+"end": 411.929,
+"id": "w1081"
+},
+{
+"text": "Gans,",
+"start": 411.929,
+"end": 412.215,
+"id": "w1082"
+},
+{
+"text": "y",
+"start": 412.215,
+"end": 412.284,
+"id": "w1083"
+},
+{
+"text": "basada",
+"start": 412.284,
+"end": 412.673,
+"id": "w1084"
+},
+{
+"text": "en",
+"start": 412.673,
+"end": 413.016,
+"id": "w1085"
+},
+{
+"text": "Silent",
+"start": 413.016,
+"end": 413.294,
+"id": "w1086"
+},
+{
+"text": "Hill",
+"start": 413.294,
+"end": 413.664,
+"id": "w1087"
+},
+{
+"text": "2.",
+"start": 413.664,
+"end": 414.01,
+"id": "w1088"
+},
+{
+"text": "Y",
+"start": 414.73,
+"end": 414.791,
+"id": "w1089"
+},
+{
+"text": "en",
+"start": 414.791,
+"end": 414.911,
+"id": "w1090"
+},
+{
+"text": "total,",
+"start": 414.911,
+"end": 415.192,
+"id": "w1091"
+},
+{
+"text": "la",
+"start": 415.192,
+"end": 415.348,
+"id": "w1092"
+},
+{
+"text": "saga",
+"start": 415.348,
+"end": 415.569,
+"id": "w1093"
+},
+{
+"text": "ya",
+"start": 415.569,
+"end": 415.68,
+"id": "w1094"
+},
+{
+"text": "supera",
+"start": 415.68,
+"end": 416.157,
+"id": "w1095"
+},
+{
+"text": "los",
+"start": 416.157,
+"end": 416.505,
+"id": "w1096"
+},
+{
+"text": "diez",
+"start": 416.505,
+"end": 416.744,
+"id": "w1097"
+},
+{
+"text": "millones",
+"start": 416.744,
+"end": 417.328,
+"id": "w1098"
+},
+{
+"text": "de",
+"start": 417.328,
+"end": 417.403,
+"id": "w1099"
+},
+{
+"text": "copias",
+"start": 417.403,
+"end": 417.747,
+"id": "w1100"
+},
+{
+"text": "vendidas.",
+"start": 417.747,
+"end": 418.42,
+"id": "w1101"
+},
+{
+"text": "Más",
+"start": 418.68,
+"end": 418.881,
+"id": "w1102"
+},
+{
+"text": "de",
+"start": 418.881,
+"end": 419.101,
+"id": "w1103"
+},
+{
+"text": "veinticinco",
+"start": 419.101,
+"end": 420.084,
+"id": "w1104"
+},
+{
+"text": "años",
+"start": 420.084,
+"end": 420.396,
+"id": "w1105"
+},
+{
+"text": "después,",
+"start": 420.396,
+"end": 420.822,
+"id": "w1106"
+},
+{
+"text": "la",
+"start": 420.822,
+"end": 420.943,
+"id": "w1107"
+},
+{
+"text": "niebla",
+"start": 420.943,
+"end": 421.308,
+"id": "w1108"
+},
+{
+"text": "sigue",
+"start": 421.308,
+"end": 421.564,
+"id": "w1109"
+},
+{
+"text": "dando",
+"start": 421.564,
+"end": 421.974,
+"id": "w1110"
+},
+{
+"text": "miedo.",
+"start": 421.974,
+"end": 422.46,
+"id": "w1111"
+},
+{
+"text": "Y",
+"start": 422.77,
+"end": 422.896,
+"id": "w1112"
+},
+{
+"text": "estos",
+"start": 422.907,
+"end": 423.236,
+"id": "w1113"
+},
+{
+"text": "fueron",
+"start": 423.264,
+"end": 423.644,
+"id": "w1114"
+},
+{
+"text": "dieciocho",
+"start": 423.677,
+"end": 424.207,
+"id": "w1115"
+},
+{
+"text": "datos",
+"start": 424.253,
+"end": 424.582,
+"id": "w1116"
+},
+{
+"text": "curiosos",
+"start": 424.611,
+"end": 425.091,
+"id": "w1117"
+},
+{
+"text": "de",
+"start": 425.132,
+"end": 425.309,
+"id": "w1118"
+},
+{
+"text": "Silent",
+"start": 425.325,
+"end": 425.704,
+"id": "w1119"
+},
+{
+"text": "Hill.",
+"start": 425.737,
+"end": 426.015,
+"id": "w1120"
+},
+{
+"text": "¿Cuál",
+"start": 426.76,
+"end": 426.966,
+"id": "w1121"
+},
+{
+"text": "te",
+"start": 426.966,
+"end": 427.071,
+"id": "w1122"
+},
+{
+"text": "sorprendió",
+"start": 427.071,
+"end": 427.641,
+"id": "w1123"
+},
+{
+"text": "más?",
+"start": 427.641,
+"end": 427.98,
+"id": "w1124"
+},
+{
+"text": "Escríbelo",
+"start": 428.64,
+"end": 429.196,
+"id": "w1125"
+},
+{
+"text": "en",
+"start": 429.196,
+"end": 429.349,
+"id": "w1126"
+},
+{
+"text": "los",
+"start": 429.349,
+"end": 429.579,
+"id": "w1127"
+},
+{
+"text": "comentarios.",
+"start": 429.579,
+"end": 430.51,
+"id": "w1128"
+},
+{
+"text": "Y",
+"start": 430.77,
+"end": 430.878,
+"id": "w1129"
+},
+{
+"text": "si",
+"start": 430.878,
+"end": 431.095,
+"id": "w1130"
+},
+{
+"text": "te",
+"start": 431.095,
+"end": 431.312,
+"id": "w1131"
+},
+{
+"text": "gustan",
+"start": 431.312,
+"end": 431.735,
+"id": "w1132"
+},
+{
+"text": "estos",
+"start": 431.735,
+"end": 432.091,
+"id": "w1133"
+},
+{
+"text": "vídeos,",
+"start": 432.091,
+"end": 432.661,
+"id": "w1134"
+},
+{
+"text": "tienes",
+"start": 432.661,
+"end": 432.87,
+"id": "w1135"
+},
+{
+"text": "muchos",
+"start": 432.87,
+"end": 433.313,
+"id": "w1136"
+},
+{
+"text": "más",
+"start": 433.313,
+"end": 433.453,
+"id": "w1137"
+},
+{
+"text": "de",
+"start": 433.453,
+"end": 433.64,
+"id": "w1138"
+},
+{
+"text": "videojuegos",
+"start": 433.64,
+"end": 434.312,
+"id": "w1139"
+},
+{
+"text": "en",
+"start": 434.312,
+"end": 434.543,
+"id": "w1140"
+},
+{
+"text": "el",
+"start": 434.543,
+"end": 434.67,
+"id": "w1141"
+},
+{
+"text": "canal.",
+"start": 434.67,
+"end": 435.21,
+"id": "w1142"
+},
+{
+"text": "Síguenos",
+"start": 435.581,
+"end": 436.082,
+"id": "w1143"
+},
+{
+"text": "para",
+"start": 436.125,
+"end": 436.415,
+"id": "w1144"
+},
+{
+"text": "más",
+"start": 436.44,
+"end": 436.677,
+"id": "w1145"
+},
+{
+"text": "datos",
+"start": 436.698,
+"end": 437.04,
+"id": "w1146"
+},
+{
+"text": "curiosos.",
+"start": 437.07,
+"end": 437.57,
+"id": "w1147"
+}
+]

@@ -1,0 +1,254 @@
+[
+ {
+  "tipo": "golpe",
+  "t": 0
+ },
+ {
+  "tipo": "pop",
+  "t": 1.41
+ },
+ {
+  "tipo": "monedas",
+  "t": 1.99
+ },
+ {
+  "tipo": "pop",
+  "t": 2.83
+ },
+ {
+  "tipo": "clic",
+  "t": 3.44
+ },
+ {
+  "tipo": "whoosh",
+  "t": 5.33
+ },
+ {
+  "tipo": "pop",
+  "t": 4.52
+ },
+ {
+  "tipo": "golpe-suave",
+  "t": 6
+ },
+ {
+  "tipo": "pop",
+  "t": 6.56
+ },
+ {
+  "tipo": "pop",
+  "t": 9.07
+ },
+ {
+  "tipo": "whoosh",
+  "t": 9.69
+ },
+ {
+  "tipo": "pop",
+  "t": 10.09
+ },
+ {
+  "tipo": "pop",
+  "t": 10.16
+ },
+ {
+  "tipo": "pop",
+  "t": 10.32
+ },
+ {
+  "tipo": "pop",
+  "t": 10.6
+ },
+ {
+  "tipo": "whoosh",
+  "t": 10.84
+ },
+ {
+  "tipo": "pop",
+  "t": 12.13
+ },
+ {
+  "tipo": "pop",
+  "t": 12.28
+ },
+ {
+  "tipo": "clic",
+  "t": 13.04
+ },
+ {
+  "tipo": "pop",
+  "t": 13.52
+ },
+ {
+  "tipo": "rodillo",
+  "t": 13.83
+ },
+ {
+  "tipo": "golpe",
+  "t": 17.33
+ },
+ {
+  "tipo": "pasos",
+  "t": 21.94
+ },
+ {
+  "tipo": "notificacion",
+  "t": 23.8
+ },
+ {
+  "tipo": "whoosh",
+  "t": 24.52
+ },
+ {
+  "tipo": "pop",
+  "t": 25.94
+ },
+ {
+  "tipo": "subida",
+  "t": 26.8
+ },
+ {
+  "tipo": "pop",
+  "t": 27.84
+ },
+ {
+  "tipo": "rodillo",
+  "t": 29.14
+ },
+ {
+  "tipo": "pop",
+  "t": 32.4
+ },
+ {
+  "tipo": "pop",
+  "t": 32.8
+ },
+ {
+  "tipo": "pop",
+  "t": 32.95
+ },
+ {
+  "tipo": "pop",
+  "t": 33.04
+ },
+ {
+  "tipo": "whoosh",
+  "t": 34.04
+ },
+ {
+  "tipo": "pop",
+  "t": 35.22
+ },
+ {
+  "tipo": "clic",
+  "t": 36.64
+ },
+ {
+  "tipo": "notificacion",
+  "t": 36.76
+ },
+ {
+  "tipo": "clic",
+  "t": 40.24
+ },
+ {
+  "tipo": "notificacion",
+  "t": 40.36
+ },
+ {
+  "tipo": "clic",
+  "t": 40.96
+ },
+ {
+  "tipo": "notificacion",
+  "t": 41.08
+ },
+ {
+  "tipo": "pop",
+  "t": 37.23
+ },
+ {
+  "tipo": "rodillo",
+  "t": 37.28
+ },
+ {
+  "tipo": "pop",
+  "t": 39.5
+ },
+ {
+  "tipo": "whoosh",
+  "t": 41.56
+ },
+ {
+  "tipo": "golpe",
+  "t": 42.8
+ },
+ {
+  "tipo": "pasos",
+  "t": 43.68
+ },
+ {
+  "tipo": "pop",
+  "t": 44.08
+ },
+ {
+  "tipo": "rodillo",
+  "t": 45.54
+ },
+ {
+  "tipo": "pop",
+  "t": 48.51
+ },
+ {
+  "tipo": "pasos",
+  "t": 49.23
+ },
+ {
+  "tipo": "pop",
+  "t": 49.68
+ },
+ {
+  "tipo": "subida",
+  "t": 50.96
+ },
+ {
+  "tipo": "impacto",
+  "t": 52.64
+ },
+ {
+  "tipo": "whoosh",
+  "t": 53.1
+ },
+ {
+  "tipo": "whoosh",
+  "t": 56.3
+ },
+ {
+  "tipo": "pop",
+  "t": 56.75
+ },
+ {
+  "tipo": "teclado",
+  "t": 57.13
+ },
+ {
+  "tipo": "clic",
+  "t": 58.13
+ },
+ {
+  "tipo": "pop",
+  "t": 58.35
+ },
+ {
+  "tipo": "pasos",
+  "t": 58.05
+ },
+ {
+  "tipo": "clic",
+  "t": 59.01
+ },
+ {
+  "tipo": "notificacion",
+  "t": 59.95
+ }
+]

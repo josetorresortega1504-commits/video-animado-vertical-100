@@ -1,0 +1,224 @@
+[
+ {
+  "quien": "narrador",
+  "ini": 0.0,
+  "fin": 1.045,
+  "texto": "Lo que pasó."
+ },
+ {
+  "quien": "narrador",
+  "ini": 1.795,
+  "fin": 3.477,
+  "texto": "Dani es repartidor."
+ },
+ {
+  "quien": "narrador",
+  "ini": 4.227,
+  "fin": 9.112,
+  "texto": "Su GPS lo mandó a San Albino, un pueblo que no aparece en ningún mapa."
+ },
+ {
+  "quien": "narrador",
+  "ini": 9.862,
+  "fin": 12.818,
+  "texto": "Todos los relojes marcan las seis y cuatro."
+ },
+ {
+  "quien": "narrador",
+  "ini": 13.568,
+  "fin": 15.083,
+  "texto": "Y un niño le dijo:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 15.533,
+  "fin": 17.282,
+  "texto": "llevas aquí desde ayer."
+ },
+ {
+  "quien": "narrador",
+  "ini": 18.032,
+  "fin": 19.588,
+  "texto": "Ganó la opción a."
+ },
+ {
+  "quien": "dani",
+  "ini": 20.588,
+  "fin": 22.53,
+  "texto": "Entrego el paquete y me largo."
+ },
+ {
+  "quien": "dani",
+  "ini": 23.28,
+  "fin": 25.449,
+  "texto": "Diez minutos y estoy fuera de aquí."
+ },
+ {
+  "quien": "narrador",
+  "ini": 26.449,
+  "fin": 28.22,
+  "texto": "Dani llama a la puerta."
+ },
+ {
+  "quien": "narrador",
+  "ini": 28.97,
+  "fin": 30.423,
+  "texto": "Una anciana abre."
+ },
+ {
+  "quien": "anciana",
+  "ini": 31.423,
+  "fin": 32.851,
+  "texto": "Gracias, Dani."
+ },
+ {
+  "quien": "dani",
+  "ini": 33.851,
+  "fin": 35.302,
+  "texto": "¿Cómo sabe mi nombre?"
+ },
+ {
+  "quien": "narrador",
+  "ini": 36.402,
+  "fin": 38.087,
+  "texto": "Dani mira la etiqueta."
+ },
+ {
+  "quien": "narrador",
+  "ini": 38.837,
+  "fin": 41.525,
+  "texto": "El paquete está dirigido a él mismo."
+ },
+ {
+  "quien": "narrador",
+  "ini": 42.275,
+  "fin": 43.77,
+  "texto": "Con fecha de ayer."
+ },
+ {
+  "quien": "dani",
+  "ini": 44.77,
+  "fin": 45.787,
+  "texto": "Es mi nombre."
+ },
+ {
+  "quien": "dani",
+  "ini": 46.537,
+  "fin": 47.727,
+  "texto": "Es mi dirección."
+ },
+ {
+  "quien": "dani",
+  "ini": 48.477,
+  "fin": 50.004,
+  "texto": "Yo no he pedido nada."
+ },
+ {
+  "quien": "narrador",
+  "ini": 51.004,
+  "fin": 52.326,
+  "texto": "No hay cobertura."
+ },
+ {
+  "quien": "narrador",
+  "ini": 53.076,
+  "fin": 56.441,
+  "texto": "El reloj del móvil también marca las seis y cuatro."
+ },
+ {
+  "quien": "dani",
+  "ini": 57.441,
+  "fin": 59.137,
+  "texto": "Venga, una raya de señal."
+ },
+ {
+  "quien": "dani",
+  "ini": 59.887,
+  "fin": 60.734,
+  "texto": "Solo una."
+ },
+ {
+  "quien": "narrador",
+  "ini": 61.734,
+  "fin": 65.041,
+  "texto": "En el bar, una mujer le sirve un café sin que lo pida."
+ },
+ {
+  "quien": "narrador",
+  "ini": 65.791,
+  "fin": 66.823,
+  "texto": "Y le dice:"
+ },
+ {
+  "quien": "camarera",
+  "ini": 67.523,
+  "fin": 69.849,
+  "texto": "Aquí nadie llega por casualidad."
+ },
+ {
+  "quien": "camarera",
+  "ini": 70.599,
+  "fin": 72.43,
+  "texto": "Esta noche es la fiesta."
+ },
+ {
+  "quien": "camarera",
+  "ini": 73.18,
+  "fin": 75.506,
+  "texto": "Y la fiesta necesita un invitado."
+ },
+ {
+  "quien": "dani",
+  "ini": 76.506,
+  "fin": 77.526,
+  "texto": "¿Un invitado?"
+ },
+ {
+  "quien": "dani",
+  "ini": 78.376,
+  "fin": 80.246,
+  "texto": "¿Por qué me miran todos así?"
+ },
+ {
+  "quien": "narrador",
+  "ini": 81.346,
+  "fin": 82.581,
+  "texto": "¿Qué hace Dani?"
+ },
+ {
+  "quien": "narrador",
+  "ini": 83.431,
+  "fin": 84.496,
+  "texto": "Opción a:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 84.946,
+  "fin": 86.461,
+  "texto": "se queda a la fiesta."
+ },
+ {
+  "quien": "narrador",
+  "ini": 87.211,
+  "fin": 88.253,
+  "texto": "Opción be:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 88.703,
+  "fin": 91.668,
+  "texto": "se esconde en la furgoneta hasta que amanezca."
+ },
+ {
+  "quien": "narrador",
+  "ini": 92.418,
+  "fin": 94.189,
+  "texto": "Vota en los comentarios."
+ },
+ {
+  "quien": "narrador",
+  "ini": 94.939,
+  "fin": 97.858,
+  "texto": "La más votada decide la siguiente parte."
+ }
+]

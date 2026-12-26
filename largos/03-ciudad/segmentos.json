@@ -1,0 +1,848 @@
+[
+ {
+  "quien": "narrador",
+  "ini": 0.0,
+  "fin": 3.264,
+  "texto": "La ciudad de GTA 6 no es solo un decorado bonito."
+ },
+ {
+  "quien": "narrador",
+  "ini": 3.714,
+  "fin": 10.199,
+  "texto": "Tiene peajes que cobran, puentes que se abren, autobuses con horario, y hasta secretos escondidos bajo el agua."
+ },
+ {
+  "quien": "narrador",
+  "ini": 10.649,
+  "fin": 17.412,
+  "texto": "Hoy te traigo diecinueve detalles de la ciudad, los transportes y los secretos de GTA 6 que casi nadie conoce."
+ },
+ {
+  "quien": "narrador",
+  "ini": 17.862,
+  "fin": 22.662,
+  "texto": "Y quédate hasta el final, porque el último es el lugar más escondido de todo el mapa."
+ },
+ {
+  "quien": "narrador",
+  "ini": 23.112,
+  "fin": 24.048,
+  "texto": "Empezamos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 24.498,
+  "fin": 25.959,
+  "texto": "Detalle número uno:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 26.229,
+  "fin": 27.135,
+  "texto": "los peajes."
+ },
+ {
+  "quien": "narrador",
+  "ini": 27.585,
+  "fin": 30.353,
+  "texto": "Por todo el mapa hay peajes, y no son de adorno."
+ },
+ {
+  "quien": "narrador",
+  "ini": 30.803,
+  "fin": 34.643,
+  "texto": "Cada vez que pasas por uno con tu coche, te cobran cinco dólares."
+ },
+ {
+  "quien": "narrador",
+  "ini": 35.093,
+  "fin": 38.095,
+  "texto": "Y te los cobran siempre, todas las veces que pases."
+ },
+ {
+  "quien": "narrador",
+  "ini": 38.545,
+  "fin": 43.089,
+  "texto": "Así que, si vas y vienes por la misma autopista, lo vas a notar en la cartera."
+ },
+ {
+  "quien": "narrador",
+  "ini": 43.539,
+  "fin": 45.02,
+  "texto": "Detalle número dos:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 45.29,
+  "fin": 46.762,
+  "texto": "el truco del peaje."
+ },
+ {
+  "quien": "narrador",
+  "ini": 47.212,
+  "fin": 48.94,
+  "texto": "Pero aquí viene lo curioso."
+ },
+ {
+  "quien": "narrador",
+  "ini": 49.39,
+  "fin": 52.547,
+  "texto": "El peaje solo te cobra si vas en tu propio vehículo."
+ },
+ {
+  "quien": "narrador",
+  "ini": 52.997,
+  "fin": 57.136,
+  "texto": "Si robas un coche que no es tuyo y pasas por el peaje, no te cobran nada."
+ },
+ {
+  "quien": "narrador",
+  "ini": 57.586,
+  "fin": 60.53,
+  "texto": "Y tiene sentido, porque el coche no está a tu nombre."
+ },
+ {
+  "quien": "narrador",
+  "ini": 60.98,
+  "fin": 63.536,
+  "texto": "Un detalle pequeño, pero con mucha lógica."
+ },
+ {
+  "quien": "narrador",
+  "ini": 63.986,
+  "fin": 65.495,
+  "texto": "Detalle número tres:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 65.765,
+  "fin": 67.279,
+  "texto": "los puentes levadizos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 67.729,
+  "fin": 71.975,
+  "texto": "Los puentes del juego se levantan de verdad para dejar pasar a los barcos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 72.425,
+  "fin": 76.877,
+  "texto": "Puedes ver cómo un barco espera en el agua, mientras el puente sube poco a poco."
+ },
+ {
+  "quien": "narrador",
+  "ini": 77.327,
+  "fin": 80.527,
+  "texto": "Cuando el puente está arriba, el barco pasa por debajo."
+ },
+ {
+  "quien": "narrador",
+  "ini": 80.977,
+  "fin": 84.348,
+  "texto": "Y después, el puente vuelve a bajar para que pasen los coches."
+ },
+ {
+  "quien": "narrador",
+  "ini": 84.798,
+  "fin": 86.398,
+  "texto": "Detalle número cuatro:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 86.668,
+  "fin": 88.158,
+  "texto": "el operario del puente."
+ },
+ {
+  "quien": "narrador",
+  "ini": 88.608,
+  "fin": 90.635,
+  "texto": "Este detalle es todavía mejor."
+ },
+ {
+  "quien": "narrador",
+  "ini": 91.085,
+  "fin": 94.37,
+  "texto": "Puedes entrar en la sala de máquinas que controla el puente."
+ },
+ {
+  "quien": "narrador",
+  "ini": 94.82,
+  "fin": 100.175,
+  "texto": "Arriba del todo encuentras a los operarios, las personas que se encargan de subirlo y bajarlo."
+ },
+ {
+  "quien": "narrador",
+  "ini": 100.625,
+  "fin": 104.614,
+  "texto": "Y si te pones tú en los mandos, puedes controlar el puente con un botón."
+ },
+ {
+  "quien": "narrador",
+  "ini": 105.064,
+  "fin": 105.89,
+  "texto": "Pero ojo:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 106.16,
+  "fin": 109.773,
+  "texto": "si en la sala no queda nadie, el puente deja de moverse solo."
+ },
+ {
+  "quien": "narrador",
+  "ini": 110.223,
+  "fin": 113.568,
+  "texto": "Porque en GTA 6, el puente no sube por arte de magia:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 113.838,
+  "fin": 115.929,
+  "texto": "siempre hay una persona que lo activa."
+ },
+ {
+  "quien": "narrador",
+  "ini": 116.379,
+  "fin": 117.923,
+  "texto": "Detalle número cinco:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 118.193,
+  "fin": 119.514,
+  "texto": "te abren el puente."
+ },
+ {
+  "quien": "narrador",
+  "ini": 119.964,
+  "fin": 121.862,
+  "texto": "Y también funciona al revés."
+ },
+ {
+  "quien": "narrador",
+  "ini": 122.312,
+  "fin": 129.928,
+  "texto": "Si eres tú el que va en un barco muy alto, y te acercas a un puente levadizo, empieza a sonar la alarma y lo suben para dejarte pasar."
+ },
+ {
+  "quien": "narrador",
+  "ini": 130.378,
+  "fin": 132.981,
+  "texto": "Así que, si vas en barco, no te preocupes:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 133.251,
+  "fin": 135.256,
+  "texto": "el puente se abrirá cuando llegues."
+ },
+ {
+  "quien": "narrador",
+  "ini": 135.706,
+  "fin": 137.2,
+  "texto": "Detalle número seis:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 137.47,
+  "fin": 139.006,
+  "texto": "las paradas de autobús."
+ },
+ {
+  "quien": "narrador",
+  "ini": 139.456,
+  "fin": 143.552,
+  "texto": "En GTA 6 el transporte público está completamente diseñado."
+ },
+ {
+  "quien": "narrador",
+  "ini": 144.002,
+  "fin": 148.204,
+  "texto": "Si te acercas a una parada de autobús, te dice a qué hora llega el próximo."
+ },
+ {
+  "quien": "narrador",
+  "ini": 148.654,
+  "fin": 155.204,
+  "texto": "Y además te enseña el recorrido de cada línea, para que sepas qué autobús tienes que coger según a dónde quieras ir."
+ },
+ {
+  "quien": "narrador",
+  "ini": 155.654,
+  "fin": 157.208,
+  "texto": "Detalle número siete:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 157.478,
+  "fin": 158.817,
+  "texto": "viajar en autobús."
+ },
+ {
+  "quien": "narrador",
+  "ini": 159.267,
+  "fin": 163.065,
+  "texto": "Cuando llega la hora, el autobús aparece y para justo donde estás."
+ },
+ {
+  "quien": "narrador",
+  "ini": 163.515,
+  "fin": 166.544,
+  "texto": "Te subes, y te cobran el billete, como en la vida real."
+ },
+ {
+  "quien": "narrador",
+  "ini": 166.994,
+  "fin": 170.087,
+  "texto": "Luego tienes que buscar un asiento libre y sentarte."
+ },
+ {
+  "quien": "narrador",
+  "ini": 170.537,
+  "fin": 171.455,
+  "texto": "Y lo mejor:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 171.725,
+  "fin": 174.925,
+  "texto": "puedes hablar con los demás pasajeros durante el viaje."
+ },
+ {
+  "quien": "narrador",
+  "ini": 175.375,
+  "fin": 176.979,
+  "texto": "Detalle número ocho:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 177.249,
+  "fin": 178.362,
+  "texto": "trenes y metro."
+ },
+ {
+  "quien": "narrador",
+  "ini": 178.812,
+  "fin": 181.756,
+  "texto": "El autobús no es el único transporte público."
+ },
+ {
+  "quien": "narrador",
+  "ini": 182.206,
+  "fin": 186.257,
+  "texto": "Hay varios trenes de pasajeros que puedes usar para moverte por el mapa."
+ },
+ {
+  "quien": "narrador",
+  "ini": 186.707,
+  "fin": 191.251,
+  "texto": "Y en el centro de la ciudad hay un metro, que te lleva por las zonas más céntricas."
+ },
+ {
+  "quien": "narrador",
+  "ini": 191.701,
+  "fin": 193.266,
+  "texto": "Detalle número nueve:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 193.536,
+  "fin": 194.269,
+  "texto": "el ferry."
+ },
+ {
+  "quien": "narrador",
+  "ini": 194.719,
+  "fin": 197.492,
+  "texto": "Hay islas a las que no se puede llegar en coche."
+ },
+ {
+  "quien": "narrador",
+  "ini": 197.942,
+  "fin": 199.602,
+  "texto": "Para eso existe el ferry."
+ },
+ {
+  "quien": "narrador",
+  "ini": 200.052,
+  "fin": 204.825,
+  "texto": "Por solo cincuenta dólares, te lleva hasta la isla y te deja allí para que la explores."
+ },
+ {
+  "quien": "narrador",
+  "ini": 205.275,
+  "fin": 206.754,
+  "texto": "Detalle número diez:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 207.024,
+  "fin": 209.028,
+  "texto": "comer sin bajarte del coche."
+ },
+ {
+  "quien": "narrador",
+  "ini": 209.478,
+  "fin": 213.745,
+  "texto": "En los restaurantes de comida rápida puedes entrar y pedir como siempre."
+ },
+ {
+  "quien": "narrador",
+  "ini": 214.195,
+  "fin": 216.645,
+  "texto": "Pero también puedes pedir desde el coche."
+ },
+ {
+  "quien": "narrador",
+  "ini": 217.095,
+  "fin": 221.765,
+  "texto": "Hay máquinas en las que hablas, haces tu pedido, y te lo entregan por la ventanilla."
+ },
+ {
+  "quien": "narrador",
+  "ini": 222.215,
+  "fin": 224.839,
+  "texto": "Luego te lo vas comiendo dentro del coche."
+ },
+ {
+  "quien": "narrador",
+  "ini": 225.289,
+  "fin": 229.254,
+  "texto": "Y funciona en todos los restaurantes de comida rápida del juego."
+ },
+ {
+  "quien": "narrador",
+  "ini": 229.704,
+  "fin": 231.264,
+  "texto": "Detalle número once:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 231.534,
+  "fin": 232.579,
+  "texto": "la excavadora."
+ },
+ {
+  "quien": "narrador",
+  "ini": 233.029,
+  "fin": 236.4,
+  "texto": "Todas las máquinas de obra del juego funcionan de verdad."
+ },
+ {
+  "quien": "narrador",
+  "ini": 236.85,
+  "fin": 238.681,
+  "texto": "La primera es la excavadora."
+ },
+ {
+  "quien": "narrador",
+  "ini": 239.131,
+  "fin": 243.547,
+  "texto": "Puedes moverla con total libertad, bajar la pala y recogerla hacia dentro."
+ },
+ {
+  "quien": "narrador",
+  "ini": 243.997,
+  "fin": 246.358,
+  "texto": "Y con esa pala puedes recoger piedras…"
+ },
+ {
+  "quien": "narrador",
+  "ini": 246.898,
+  "fin": 249.818,
+  "texto": "y hasta agarrar a personas y llevártelas de paseo."
+ },
+ {
+  "quien": "narrador",
+  "ini": 250.268,
+  "fin": 251.829,
+  "texto": "Detalle número doce:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 252.099,
+  "fin": 253.101,
+  "texto": "el buldócer."
+ },
+ {
+  "quien": "narrador",
+  "ini": 253.551,
+  "fin": 257.647,
+  "texto": "El buldócer tiene una pala enorme delante, que se puede subir y bajar."
+ },
+ {
+  "quien": "narrador",
+  "ini": 258.097,
+  "fin": 262.236,
+  "texto": "Y con ella puedes aplastar coches de policía como si fueran de juguete."
+ },
+ {
+  "quien": "narrador",
+  "ini": 262.686,
+  "fin": 264.841,
+  "texto": "Además, puedes combinar las máquinas:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 265.111,
+  "fin": 268.78,
+  "texto": "recoger piedras con una y cargarlas en otra para transportarlas."
+ },
+ {
+  "quien": "narrador",
+  "ini": 269.23,
+  "fin": 273.049,
+  "texto": "Es prácticamente un simulador de construcción dentro de GTA."
+ },
+ {
+  "quien": "narrador",
+  "ini": 273.499,
+  "fin": 275.102,
+  "texto": "Detalle número trece:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 275.372,
+  "fin": 276.588,
+  "texto": "la grúa gigante."
+ },
+ {
+  "quien": "narrador",
+  "ini": 277.038,
+  "fin": 280.004,
+  "texto": "En otra parte de la ciudad hay una grúa inmensa."
+ },
+ {
+  "quien": "narrador",
+  "ini": 280.454,
+  "fin": 285.514,
+  "texto": "Puedes subirte, bajar el gancho y enganchar contenedores, coches y todo tipo de objetos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 285.964,
+  "fin": 288.759,
+  "texto": "Y luego llevarlos por el aire a donde tú quieras."
+ },
+ {
+  "quien": "narrador",
+  "ini": 289.209,
+  "fin": 290.919,
+  "texto": "Detalle número catorce:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 291.189,
+  "fin": 292.85,
+  "texto": "las cámaras de seguridad."
+ },
+ {
+  "quien": "narrador",
+  "ini": 293.3,
+  "fin": 299.167,
+  "texto": "Si robas en una tienda normal que tiene cámaras, aparece un icono que te avisa de que te están grabando."
+ },
+ {
+  "quien": "narrador",
+  "ini": 299.617,
+  "fin": 300.79,
+  "texto": "Pero hay solución."
+ },
+ {
+  "quien": "narrador",
+  "ini": 301.24,
+  "fin": 305.4,
+  "texto": "Si entras en la sala donde se guardan las grabaciones, puedes destruirlas."
+ },
+ {
+  "quien": "narrador",
+  "ini": 305.85,
+  "fin": 311.245,
+  "texto": "Y en cuanto lo haces, el icono rojo de la cámara desaparece, porque ya no queda ninguna prueba."
+ },
+ {
+  "quien": "narrador",
+  "ini": 311.695,
+  "fin": 315.556,
+  "texto": "Pero en sitios más profesionales, como una joyería, la cosa cambia."
+ },
+ {
+  "quien": "narrador",
+  "ini": 316.006,
+  "fin": 319.078,
+  "texto": "Allí, junto al icono de la cámara aparece una nube."
+ },
+ {
+  "quien": "narrador",
+  "ini": 319.528,
+  "fin": 324.051,
+  "texto": "Eso significa que la grabación se sube a internet, y es imposible destruirla."
+ },
+ {
+  "quien": "narrador",
+  "ini": 324.501,
+  "fin": 329.535,
+  "texto": "La forma de evitar que te reconozcan es taparte la cara con un pañuelo o una máscara."
+ },
+ {
+  "quien": "narrador",
+  "ini": 329.985,
+  "fin": 331.589,
+  "texto": "Detalle número quince:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 331.859,
+  "fin": 333.736,
+  "texto": "la primera persona escondida."
+ },
+ {
+  "quien": "narrador",
+  "ini": 334.186,
+  "fin": 339.133,
+  "texto": "GTA 6 tiene todo un sistema de cámara en primera persona, pero está desactivado."
+ },
+ {
+  "quien": "narrador",
+  "ini": 339.583,
+  "fin": 344.468,
+  "texto": "Solo lo puedes ver por momentos, por ejemplo cuando miras el móvil mientras vas en moto."
+ },
+ {
+  "quien": "narrador",
+  "ini": 344.918,
+  "fin": 350.273,
+  "texto": "Y los jugadores han descubierto un fallo que deja la cámara en primera persona para siempre."
+ },
+ {
+  "quien": "narrador",
+  "ini": 350.723,
+  "fin": 352.814,
+  "texto": "Y está completamente terminada:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 353.084,
+  "fin": 358.396,
+  "texto": "el interior de los coches tiene todo el detalle, y se ven las manos del personaje conduciendo."
+ },
+ {
+  "quien": "narrador",
+  "ini": 358.846,
+  "fin": 360.702,
+  "texto": "Detalle número dieciséis:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 360.972,
+  "fin": 362.828,
+  "texto": "los mil botones del coche."
+ },
+ {
+  "quien": "narrador",
+  "ini": 363.278,
+  "fin": 366.41,
+  "texto": "Los coches tienen un montón de opciones que puedes tocar."
+ },
+ {
+  "quien": "narrador",
+  "ini": 366.86,
+  "fin": 371.542,
+  "texto": "Puedes encender las luces cortas o las largas, y poner las luces de emergencia."
+ },
+ {
+  "quien": "narrador",
+  "ini": 371.992,
+  "fin": 377.81,
+  "texto": "Puedes apagar el motor o dejarlo encendido, algo muy útil para escapar rápido después de un golpe."
+ },
+ {
+  "quien": "narrador",
+  "ini": 378.26,
+  "fin": 382.161,
+  "texto": "También puedes abrir el maletero, y subir o bajar las ventanillas."
+ },
+ {
+  "quien": "narrador",
+  "ini": 382.611,
+  "fin": 387.624,
+  "texto": "Y en los coches antiguos, la ventanilla se baja a mano, dándole vueltas a la manivela."
+ },
+ {
+  "quien": "narrador",
+  "ini": 388.074,
+  "fin": 389.909,
+  "texto": "Detalle número diecisiete:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 390.179,
+  "fin": 391.497,
+  "texto": "el motor por dentro."
+ },
+ {
+  "quien": "narrador",
+  "ini": 391.947,
+  "fin": 394.315,
+  "texto": "Si abres el capó, puedes ver el motor."
+ },
+ {
+  "quien": "narrador",
+  "ini": 394.765,
+  "fin": 397.066,
+  "texto": "Y está detallado a un nivel absurdo:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 397.336,
+  "fin": 399.166,
+  "texto": "se ve cada una de sus piezas."
+ },
+ {
+  "quien": "narrador",
+  "ini": 399.616,
+  "fin": 403.787,
+  "texto": "Pero lo mejor es que, si mejoras el coche, esas piezas cambian de verdad."
+ },
+ {
+  "quien": "narrador",
+  "ini": 404.237,
+  "fin": 407.459,
+  "texto": "Las mejores piezas tienen otro aspecto y otros colores."
+ },
+ {
+  "quien": "narrador",
+  "ini": 407.909,
+  "fin": 409.701,
+  "texto": "Detalle número dieciocho:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 409.971,
+  "fin": 411.288,
+  "texto": "los códigos QR."
+ },
+ {
+  "quien": "narrador",
+  "ini": 411.738,
+  "fin": 416.239,
+  "texto": "Si exploras el mapa, puedes encontrar códigos QR que se pueden escanear."
+ },
+ {
+  "quien": "narrador",
+  "ini": 416.689,
+  "fin": 422.662,
+  "texto": "Algunos te llevan a una página que está censurada por el gobierno de Leonida, así que no puedes entrar."
+ },
+ {
+  "quien": "narrador",
+  "ini": 423.112,
+  "fin": 427.153,
+  "texto": "Pero otros funcionan, y te llevan a páginas permitidas en el estado."
+ },
+ {
+  "quien": "narrador",
+  "ini": 427.603,
+  "fin": 431.954,
+  "texto": "Y uno de ellos es el comienzo de un gran misterio que tendrás que resolver."
+ },
+ {
+  "quien": "narrador",
+  "ini": 432.404,
+  "fin": 435.498,
+  "texto": "Todo empieza por escanear un simple código QR."
+ },
+ {
+  "quien": "narrador",
+  "ini": 435.948,
+  "fin": 437.74,
+  "texto": "Detalle número diecinueve:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 438.01,
+  "fin": 439.311,
+  "texto": "la cueva submarina."
+ },
+ {
+  "quien": "narrador",
+  "ini": 439.761,
+  "fin": 443.132,
+  "texto": "En el centro del mapa hay una cueva en la que te puedes meter."
+ },
+ {
+  "quien": "narrador",
+  "ini": 443.582,
+  "fin": 448.318,
+  "texto": "Dentro te pones un equipo de buceo, y te sumerges en un sistema de cuevas enorme."
+ },
+ {
+  "quien": "narrador",
+  "ini": 448.768,
+  "fin": 452.842,
+  "texto": "Hay una cuerda que tienes que seguir por todo el recorrido, para no perderte."
+ },
+ {
+  "quien": "narrador",
+  "ini": 453.292,
+  "fin": 457.687,
+  "texto": "Y con un detector de metales puedes encontrar tesoros y armas escondidas."
+ },
+ {
+  "quien": "narrador",
+  "ini": 458.137,
+  "fin": 461.508,
+  "texto": "Incluso objetos legendarios, como un cuchillo de explorador."
+ },
+ {
+  "quien": "narrador",
+  "ini": 461.958,
+  "fin": 465.006,
+  "texto": "Además, la cueva tiene varias entradas y salidas:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 465.276,
+  "fin": 469.408,
+  "texto": "puedes entrar por un sitio y salir a la superficie por otro distinto."
+ },
+ {
+  "quien": "narrador",
+  "ini": 469.858,
+  "fin": 476.235,
+  "texto": "Es tan detallada que parece una cueva de verdad, y aun así, la mayoría de los jugadores nunca la van a visitar."
+ },
+ {
+  "quien": "narrador",
+  "ini": 476.685,
+  "fin": 482.036,
+  "texto": "Y estos fueron diecinueve detalles de la ciudad, los transportes y los secretos de GTA 6."
+ },
+ {
+  "quien": "narrador",
+  "ini": 482.486,
+  "fin": 484.071,
+  "texto": "¿Cuál te sorprendió más?"
+ },
+ {
+  "quien": "narrador",
+  "ini": 484.581,
+  "fin": 486.341,
+  "texto": "Escríbelo en los comentarios."
+ },
+ {
+  "quien": "narrador",
+  "ini": 486.791,
+  "fin": 492.679,
+  "texto": "Y si te perdiste las partes anteriores, sobre las físicas y sobre los personajes, las tienes en el canal."
+ },
+ {
+  "quien": "narrador",
+  "ini": 493.129,
+  "fin": 495.262,
+  "texto": "Síguenos para más datos curiosos."
+ }
+]

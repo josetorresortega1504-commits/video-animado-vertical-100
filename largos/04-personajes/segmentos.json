@@ -1,0 +1,776 @@
+[
+ {
+  "quien": "narrador",
+  "ini": 0.0,
+  "fin": 3.84,
+  "texto": "GTA 6 por fin está aquí, y no solo tiene una ciudad enorme."
+ },
+ {
+  "quien": "narrador",
+  "ini": 4.29,
+  "fin": 12.653,
+  "texto": "Tiene una pareja de protagonistas, un montón de personajes con historia, seis regiones distintas, y unos récords que nadie había visto nunca."
+ },
+ {
+  "quien": "narrador",
+  "ini": 13.103,
+  "fin": 18.649,
+  "texto": "Hoy te traigo diecinueve secretos de los personajes, los lugares y los récords de GTA 6."
+ },
+ {
+  "quien": "narrador",
+  "ini": 19.099,
+  "fin": 23.345,
+  "texto": "Y quédate hasta el final, porque el último es una cifra que parece mentira."
+ },
+ {
+  "quien": "narrador",
+  "ini": 23.795,
+  "fin": 24.73,
+  "texto": "Empezamos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 25.18,
+  "fin": 26.642,
+  "texto": "Detalle número uno:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 26.912,
+  "fin": 28.362,
+  "texto": "el pasado de Jason."
+ },
+ {
+  "quien": "narrador",
+  "ini": 28.812,
+  "fin": 32.006,
+  "texto": "Jason Duval es uno de los dos protagonistas del juego."
+ },
+ {
+  "quien": "narrador",
+  "ini": 32.456,
+  "fin": 36.595,
+  "texto": "Según su ficha oficial, creció rodeado de estafadores y delincuentes."
+ },
+ {
+  "quien": "narrador",
+  "ini": 37.045,
+  "fin": 39.946,
+  "texto": "Para escapar de esa vida, se alistó en el ejército."
+ },
+ {
+  "quien": "narrador",
+  "ini": 40.396,
+  "fin": 45.805,
+  "texto": "Pero no le salió bien, y acabó en los Cayos de Leonida, haciendo trabajos para contrabandistas."
+ },
+ {
+  "quien": "narrador",
+  "ini": 46.255,
+  "fin": 52.374,
+  "texto": "Lo único que quiere es una vida tranquila, pero cuanto más tiempo pasa en los Cayos, más se le complica todo."
+ },
+ {
+  "quien": "narrador",
+  "ini": 52.824,
+  "fin": 54.306,
+  "texto": "Detalle número dos:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 54.576,
+  "fin": 56.201,
+  "texto": "Lucia sale de la cárcel."
+ },
+ {
+  "quien": "narrador",
+  "ini": 56.651,
+  "fin": 59.083,
+  "texto": "La otra protagonista es Lucia Caminos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 59.533,
+  "fin": 63.134,
+  "texto": "Su ficha cuenta que luchar por su familia la llevó a la cárcel."
+ },
+ {
+  "quien": "narrador",
+  "ini": 63.584,
+  "fin": 67.978,
+  "texto": "Cuando empieza la historia, acaba de salir, y quiere construir una vida mejor."
+ },
+ {
+  "quien": "narrador",
+  "ini": 68.428,
+  "fin": 74.648,
+  "texto": "Y es la primera mujer protagonista de la saga desde el primer GTA, el de 1997."
+ },
+ {
+  "quien": "narrador",
+  "ini": 75.098,
+  "fin": 76.607,
+  "texto": "Detalle número tres:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 76.877,
+  "fin": 77.879,
+  "texto": "la tobillera."
+ },
+ {
+  "quien": "narrador",
+  "ini": 78.329,
+  "fin": 83.977,
+  "texto": "En las imágenes oficiales, Lucia lleva una tobillera electrónica, de las que controlan a los presos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 84.427,
+  "fin": 86.133,
+  "texto": "Y no es un simple adorno."
+ },
+ {
+  "quien": "narrador",
+  "ini": 86.583,
+  "fin": 90.658,
+  "texto": "Uno de los jefes de Rockstar contó que esa tobillera es parte de la historia."
+ },
+ {
+  "quien": "narrador",
+  "ini": 91.108,
+  "fin": 94.948,
+  "texto": "De hecho, es una de las claves de cómo se conocen Jason y Lucia."
+ },
+ {
+  "quien": "narrador",
+  "ini": 95.398,
+  "fin": 96.998,
+  "texto": "Detalle número cuatro:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 97.268,
+  "fin": 98.91,
+  "texto": "una pareja de atracadores."
+ },
+ {
+  "quien": "narrador",
+  "ini": 99.36,
+  "fin": 102.858,
+  "texto": "Por primera vez en la saga, los dos protagonistas son pareja."
+ },
+ {
+  "quien": "narrador",
+  "ini": 103.308,
+  "fin": 107.805,
+  "texto": "En el primer tráiler se les ve atracando juntos una tienda, con la cara tapada."
+ },
+ {
+  "quien": "narrador",
+  "ini": 108.255,
+  "fin": 112.193,
+  "texto": "Entran juntos, se cubren el uno al otro, y salen de allí con el botín."
+ },
+ {
+  "quien": "narrador",
+  "ini": 112.643,
+  "fin": 115.586,
+  "texto": "Un dúo que funciona mejor junto que por separado."
+ },
+ {
+  "quien": "narrador",
+  "ini": 116.036,
+  "fin": 122.372,
+  "texto": "Y el tráiler termina con Lucia diciendo que la única forma de salir adelante es seguir juntos, como un equipo."
+ },
+ {
+  "quien": "narrador",
+  "ini": 122.822,
+  "fin": 124.365,
+  "texto": "Detalle número cinco:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 124.635,
+  "fin": 126.235,
+  "texto": "el amigo conspiranoico."
+ },
+ {
+  "quien": "narrador",
+  "ini": 126.685,
+  "fin": 128.904,
+  "texto": "Cal Hampton es el amigo de Jason."
+ },
+ {
+  "quien": "narrador",
+  "ini": 129.354,
+  "fin": 132.186,
+  "texto": "Es un tipo que cree en todas las conspiraciones."
+ },
+ {
+  "quien": "narrador",
+  "ini": 132.636,
+  "fin": 139.439,
+  "texto": "Y su plan favorito es quedarse en casa, con unas cervezas, escuchando a escondidas la radio de la Guardia Costera."
+ },
+ {
+  "quien": "narrador",
+  "ini": 139.889,
+  "fin": 141.382,
+  "texto": "Detalle número seis:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 141.652,
+  "fin": 142.975,
+  "texto": "el rey de la noche."
+ },
+ {
+  "quien": "narrador",
+  "ini": 143.425,
+  "fin": 146.07,
+  "texto": "Boobie Ike es toda una leyenda en Vice City."
+ },
+ {
+  "quien": "narrador",
+  "ini": 146.52,
+  "fin": 150.908,
+  "texto": "Tiene un club nocturno, negocios inmobiliarios y hasta un estudio de grabación."
+ },
+ {
+  "quien": "narrador",
+  "ini": 151.358,
+  "fin": 155.409,
+  "texto": "Y junto a un socio fundó un sello de música, llamado Only Raw Records."
+ },
+ {
+  "quien": "narrador",
+  "ini": 155.859,
+  "fin": 157.413,
+  "texto": "Detalle número siete:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 157.683,
+  "fin": 158.719,
+  "texto": "el productor."
+ },
+ {
+  "quien": "narrador",
+  "ini": 159.169,
+  "fin": 161.576,
+  "texto": "Su socio en el sello es Dre'Quan Priest."
+ },
+ {
+  "quien": "narrador",
+  "ini": 162.026,
+  "fin": 166.098,
+  "texto": "Él se encarga de buscar artistas nuevos y de organizar los conciertos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 166.548,
+  "fin": 170.367,
+  "texto": "Antes contrataba a los artistas que actuaban en el club de Boobie."
+ },
+ {
+  "quien": "narrador",
+  "ini": 170.817,
+  "fin": 174.869,
+  "texto": "Y su ficha oficial dice que siempre fue más buscavidas que gánster."
+ },
+ {
+  "quien": "narrador",
+  "ini": 175.319,
+  "fin": 176.924,
+  "texto": "Detalle número ocho:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 177.194,
+  "fin": 178.384,
+  "texto": "las Real Dimez."
+ },
+ {
+  "quien": "narrador",
+  "ini": 178.834,
+  "fin": 182.482,
+  "texto": "Las Real Dimez son un dúo de rap formado por Bae-Luxe y Roxy."
+ },
+ {
+  "quien": "narrador",
+  "ini": 182.932,
+  "fin": 184.81,
+  "texto": "Son amigas desde el instituto."
+ },
+ {
+  "quien": "narrador",
+  "ini": 185.26,
+  "fin": 188.374,
+  "texto": "Se hicieron famosas gracias a sus vídeos virales."
+ },
+ {
+  "quien": "narrador",
+  "ini": 188.824,
+  "fin": 191.619,
+  "texto": "Y ahora tienen contrato con el sello de Dre'Quan."
+ },
+ {
+  "quien": "narrador",
+  "ini": 192.069,
+  "fin": 193.634,
+  "texto": "Detalle número nueve:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 193.904,
+  "fin": 195.461,
+  "texto": "el atracador de bancos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 195.911,
+  "fin": 199.858,
+  "texto": "Raul Bautista es un atracador de bancos con muchísima experiencia."
+ },
+ {
+  "quien": "narrador",
+  "ini": 200.308,
+  "fin": 203.529,
+  "texto": "Siempre está buscando gente con talento para sus golpes."
+ },
+ {
+  "quien": "narrador",
+  "ini": 203.979,
+  "fin": 207.968,
+  "texto": "Y es tan temerario que en cada trabajo sube un poco más la apuesta."
+ },
+ {
+  "quien": "narrador",
+  "ini": 208.418,
+  "fin": 209.897,
+  "texto": "Detalle número diez:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 210.167,
+  "fin": 211.425,
+  "texto": "la gorra de Jason."
+ },
+ {
+  "quien": "narrador",
+  "ini": 211.875,
+  "fin": 217.394,
+  "texto": "Brian Heder es otro de los personajes del juego, y tiene un taller de barcos con su propio puerto."
+ },
+ {
+  "quien": "narrador",
+  "ini": 217.844,
+  "fin": 222.985,
+  "texto": "En una de las imágenes oficiales, Jason lleva puesta una gorra con el nombre de ese negocio."
+ },
+ {
+  "quien": "narrador",
+  "ini": 223.435,
+  "fin": 226.635,
+  "texto": "Un detalle pequeño, que ya conecta a los dos personajes."
+ },
+ {
+  "quien": "narrador",
+  "ini": 227.085,
+  "fin": 228.646,
+  "texto": "Detalle número once:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 228.916,
+  "fin": 229.897,
+  "texto": "Vice City."
+ },
+ {
+  "quien": "narrador",
+  "ini": 230.347,
+  "fin": 235.062,
+  "texto": "Todo el juego ocurre en Leonida, un estado inventado que está inspirado en Florida."
+ },
+ {
+  "quien": "narrador",
+  "ini": 235.512,
+  "fin": 238.88,
+  "texto": "Y su ciudad más grande es Vice City, inspirada en Miami."
+ },
+ {
+  "quien": "narrador",
+  "ini": 239.33,
+  "fin": 243.227,
+  "texto": "Rockstar la presenta como la capital del sol y la diversión de América."
+ },
+ {
+  "quien": "narrador",
+  "ini": 243.677,
+  "fin": 246.002,
+  "texto": "No es la primera vez que la visitamos:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 246.272,
+  "fin": 250.917,
+  "texto": "ya salía en GTA Vice City, en 2002, ambientado en los años ochenta."
+ },
+ {
+  "quien": "narrador",
+  "ini": 251.367,
+  "fin": 254.973,
+  "texto": "Tiene playas, rascacielos, puerto y barrios como Little Cuba."
+ },
+ {
+  "quien": "narrador",
+  "ini": 255.423,
+  "fin": 256.983,
+  "texto": "Detalle número doce:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 257.253,
+  "fin": 258.704,
+  "texto": "los Cayos de Leonida."
+ },
+ {
+  "quien": "narrador",
+  "ini": 259.154,
+  "fin": 263.741,
+  "texto": "Al sur del mapa están los Cayos de Leonida, inspirados en los Cayos de Florida."
+ },
+ {
+  "quien": "narrador",
+  "ini": 264.191,
+  "fin": 268.367,
+  "texto": "Son un montón de islas pequeñas unidas por puentes larguísimos sobre el mar."
+ },
+ {
+  "quien": "narrador",
+  "ini": 268.817,
+  "fin": 272.763,
+  "texto": "Y es justo ahí donde vive y trabaja Jason al principio de la historia."
+ },
+ {
+  "quien": "narrador",
+  "ini": 273.213,
+  "fin": 274.817,
+  "texto": "Detalle número trece:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 275.087,
+  "fin": 276.065,
+  "texto": "Grassrivers."
+ },
+ {
+  "quien": "narrador",
+  "ini": 276.515,
+  "fin": 280.287,
+  "texto": "Grassrivers es la zona de pantanos, inspirada en los Everglades."
+ },
+ {
+  "quien": "narrador",
+  "ini": 280.737,
+  "fin": 284.063,
+  "texto": "Está llena de manglares, agua turbia y lugares aislados."
+ },
+ {
+  "quien": "narrador",
+  "ini": 284.513,
+  "fin": 285.161,
+  "texto": "Y sí:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 285.431,
+  "fin": 288.119,
+  "texto": "en el primer tráiler ya salía un caimán."
+ },
+ {
+  "quien": "narrador",
+  "ini": 288.569,
+  "fin": 291.662,
+  "texto": "Así que mejor mirar bien antes de meterse en el agua."
+ },
+ {
+  "quien": "narrador",
+  "ini": 292.112,
+  "fin": 293.823,
+  "texto": "Detalle número catorce:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 294.093,
+  "fin": 295.024,
+  "texto": "Port Gellhorn."
+ },
+ {
+  "quien": "narrador",
+  "ini": 295.474,
+  "fin": 299.485,
+  "texto": "En la costa oeste está Port Gellhorn, inspirada en el norte de Florida."
+ },
+ {
+  "quien": "narrador",
+  "ini": 299.935,
+  "fin": 301.834,
+  "texto": "Es una ciudad venida a menos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 302.284,
+  "fin": 305.878,
+  "texto": "Sus mejores días quedaron muy atrás, y se nota en cada calle."
+ },
+ {
+  "quien": "narrador",
+  "ini": 306.328,
+  "fin": 307.932,
+  "texto": "Detalle número quince:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 308.202,
+  "fin": 309.631,
+  "texto": "el interior salvaje."
+ },
+ {
+  "quien": "narrador",
+  "ini": 310.081,
+  "fin": 315.475,
+  "texto": "En el centro del estado está Ambrosia, una zona industrial cerca del gran lago de Leonida."
+ },
+ {
+  "quien": "narrador",
+  "ini": 315.925,
+  "fin": 320.511,
+  "texto": "Y también está el Parque Nacional del Monte Kalaga, la zona más salvaje del mapa."
+ },
+ {
+  "quien": "narrador",
+  "ini": 320.961,
+  "fin": 325.121,
+  "texto": "En total, Leonida tiene seis regiones, cada una con su propio estilo."
+ },
+ {
+  "quien": "narrador",
+  "ini": 325.571,
+  "fin": 327.427,
+  "texto": "Detalle número dieciséis:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 327.697,
+  "fin": 328.971,
+  "texto": "la gran filtración."
+ },
+ {
+  "quien": "narrador",
+  "ini": 329.421,
+  "fin": 333.282,
+  "texto": "En septiembre de 2022, pasó algo que nadie esperaba."
+ },
+ {
+  "quien": "narrador",
+  "ini": 333.732,
+  "fin": 339.876,
+  "texto": "Un hacker de solo dieciocho años publicó en internet unos noventa vídeos del juego, todavía a medio hacer."
+ },
+ {
+  "quien": "narrador",
+  "ini": 340.326,
+  "fin": 344.763,
+  "texto": "Rockstar confirmó que eran reales, pero dijo que el desarrollo seguiría adelante."
+ },
+ {
+  "quien": "narrador",
+  "ini": 345.213,
+  "fin": 348.839,
+  "texto": "Fue una de las mayores filtraciones de la historia de los videojuegos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 349.289,
+  "fin": 353.833,
+  "texto": "Y al joven, la justicia británica lo acabó enviando a un hospital de seguridad."
+ },
+ {
+  "quien": "narrador",
+  "ini": 354.283,
+  "fin": 356.118,
+  "texto": "Detalle número diecisiete:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 356.388,
+  "fin": 357.641,
+  "texto": "el tráiler récord."
+ },
+ {
+  "quien": "narrador",
+  "ini": 358.091,
+  "fin": 362.401,
+  "texto": "El primer tráiler iba a salir un martes, pero se filtró unas horas antes."
+ },
+ {
+  "quien": "narrador",
+  "ini": 362.851,
+  "fin": 365.475,
+  "texto": "Así que Rockstar lo publicó antes de tiempo."
+ },
+ {
+  "quien": "narrador",
+  "ini": 365.925,
+  "fin": 371.087,
+  "texto": "Empezaba con la canción Love Is a Long Road, de Tom Petty, que volvió a sonar en todo el mundo."
+ },
+ {
+  "quien": "narrador",
+  "ini": 371.537,
+  "fin": 376.359,
+  "texto": "Y en solo veinticuatro horas, tuvo más de noventa millones de visitas en YouTube."
+ },
+ {
+  "quien": "narrador",
+  "ini": 376.809,
+  "fin": 382.953,
+  "texto": "Rompió tres récords Guinness, y le quitó a MrBeast el récord del vídeo no musical más visto en un día."
+ },
+ {
+  "quien": "narrador",
+  "ini": 383.403,
+  "fin": 385.195,
+  "texto": "Detalle número dieciocho:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 385.465,
+  "fin": 386.681,
+  "texto": "la larga espera."
+ },
+ {
+  "quien": "narrador",
+  "ini": 387.131,
+  "fin": 391.568,
+  "texto": "Al principio, Rockstar dijo que GTA 6 saldría en 2025."
+ },
+ {
+  "quien": "narrador",
+  "ini": 392.018,
+  "fin": 395.986,
+  "texto": "Después lo retrasó al veintiséis de mayo de 2026."
+ },
+ {
+  "quien": "narrador",
+  "ini": 396.436,
+  "fin": 406.308,
+  "texto": "En mayo de 2025 llegó el segundo tráiler, y según Rockstar sumó cuatrocientos setenta y cinco millones de visitas en un día, entre todas las plataformas."
+ },
+ {
+  "quien": "narrador",
+  "ini": 406.758,
+  "fin": 410.809,
+  "texto": "Y luego otra vez, hasta el diecinueve de noviembre de 2026."
+ },
+ {
+  "quien": "narrador",
+  "ini": 411.259,
+  "fin": 415.014,
+  "texto": "Fueron más de trece años desde GTA 5, el juego anterior."
+ },
+ {
+  "quien": "narrador",
+  "ini": 415.464,
+  "fin": 417.256,
+  "texto": "Detalle número diecinueve:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 417.526,
+  "fin": 418.955,
+  "texto": "la cifra imposible."
+ },
+ {
+  "quien": "narrador",
+  "ini": 419.405,
+  "fin": 422.05,
+  "texto": "Y llegamos al último, el más loco de todos."
+ },
+ {
+  "quien": "narrador",
+  "ini": 422.5,
+  "fin": 427.598,
+  "texto": "Antes de salir, GTA 6 ya había vendido treinta y dos millones y medio de copias."
+ },
+ {
+  "quien": "narrador",
+  "ini": 428.048,
+  "fin": 433.147,
+  "texto": "Y en su primer día, vendió por valor de tres mil setecientos noventa millones de dólares."
+ },
+ {
+  "quien": "narrador",
+  "ini": 433.597,
+  "fin": 439.549,
+  "texto": "Según Take-Two, la dueña de Rockstar, es el mayor lanzamiento de entretenimiento de la historia."
+ },
+ {
+  "quien": "narrador",
+  "ini": 439.999,
+  "fin": 444.009,
+  "texto": "Más que cualquier película, cualquier disco y cualquier otro videojuego."
+ },
+ {
+  "quien": "narrador",
+  "ini": 444.459,
+  "fin": 446.23,
+  "texto": "Para que te hagas una idea:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 446.5,
+  "fin": 450.959,
+  "texto": "GTA 5 hizo unos ochocientos millones de dólares en su primer día."
+ },
+ {
+  "quien": "narrador",
+  "ini": 451.409,
+  "fin": 454.63,
+  "texto": "GTA 6 multiplicó esa cifra por más de cuatro."
+ },
+ {
+  "quien": "narrador",
+  "ini": 455.08,
+  "fin": 460.499,
+  "texto": "Y estos fueron diecinueve secretos de los personajes, los lugares y los récords de GTA 6."
+ },
+ {
+  "quien": "narrador",
+  "ini": 460.949,
+  "fin": 462.534,
+  "texto": "¿Cuál te sorprendió más?"
+ },
+ {
+  "quien": "narrador",
+  "ini": 463.044,
+  "fin": 464.804,
+  "texto": "Escríbelo en los comentarios."
+ },
+ {
+  "quien": "narrador",
+  "ini": 465.254,
+  "fin": 472.166,
+  "texto": "Y si te perdiste las partes anteriores, sobre las físicas, los personajes de la calle y la ciudad, las tienes en el canal."
+ },
+ {
+  "quien": "narrador",
+  "ini": 472.616,
+  "fin": 474.749,
+  "texto": "Síguenos para más datos curiosos."
+ }
+]

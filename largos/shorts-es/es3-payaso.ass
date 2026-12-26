@@ -1,0 +1,74 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Anton,108,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,9,5,8,60,60,1330,1
+Style: Tit,Anton,124,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,11,7,8,50,50,250,1
+Style: Tag,Anton,62,&H000A0A0A,&H000A0A0A,&H0015CCFA,&H0015CCFA,0,0,0,0,100,100,2,0,3,16,0,8,50,50,120,1
+Style: Cta,Anton,64,&H000A0A0A,&H000A0A0A,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,2,0,3,18,0,2,50,50,140,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:18.62,Tag,,0,0,0,,GTA 6 · EASTER EGG #7
+Dialogue: 1,0:00:00.00,0:00:18.62,Tit,,0,0,0,,{\c&HFFFFFF&}NO SUBAS A\N{\c&H15CCFA&}ESTE ASCENSOR
+Dialogue: 1,0:00:00.00,0:00:18.62,Cta,,0,0,0,,VÍDEO COMPLETO EN EL CANAL
+Dialogue: 0,0:00:00.17,0:00:00.72,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DETALLE{\c&HFFFFFF&\fscx100\fscy100} NÚMERO SIETE:
+Dialogue: 0,0:00:00.72,0:00:01.20,Sub,,0,0,0,,DETALLE {\c&H15CCFA&\fscx108\fscy108}NÚMERO{\c&HFFFFFF&\fscx100\fscy100} SIETE:
+Dialogue: 0,0:00:01.20,0:00:01.81,Sub,,0,0,0,,DETALLE NÚMERO {\c&H15CCFA&\fscx108\fscy108}SIETE:{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.81,0:00:01.96,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}EL{\c&HFFFFFF&\fscx100\fscy100} PAYASO DEL
+Dialogue: 0,0:00:01.96,0:00:02.57,Sub,,0,0,0,,EL {\c&H15CCFA&\fscx108\fscy108}PAYASO{\c&HFFFFFF&\fscx100\fscy100} DEL
+Dialogue: 0,0:00:02.57,0:00:02.76,Sub,,0,0,0,,EL PAYASO {\c&H15CCFA&\fscx108\fscy108}DEL{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.76,0:00:03.96,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}ASCENSOR.{\c&HFFFFFF&\fscx100\fscy100} EN UN
+Dialogue: 0,0:00:03.96,0:00:03.97,Sub,,0,0,0,,ASCENSOR. {\c&H15CCFA&\fscx108\fscy108}EN{\c&HFFFFFF&\fscx100\fscy100} UN
+Dialogue: 0,0:00:03.97,0:00:04.07,Sub,,0,0,0,,ASCENSOR. EN {\c&H15CCFA&\fscx108\fscy108}UN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.07,0:00:04.43,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}EDIFICIO{\c&HFFFFFF&\fscx100\fscy100} HAY UN
+Dialogue: 0,0:00:04.43,0:00:04.61,Sub,,0,0,0,,EDIFICIO {\c&H15CCFA&\fscx108\fscy108}HAY{\c&HFFFFFF&\fscx100\fscy100} UN
+Dialogue: 0,0:00:04.61,0:00:04.71,Sub,,0,0,0,,EDIFICIO HAY {\c&H15CCFA&\fscx108\fscy108}UN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.71,0:00:05.10,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}ASCENSOR{\c&HFFFFFF&\fscx100\fscy100} LLENO DE
+Dialogue: 0,0:00:05.10,0:00:05.36,Sub,,0,0,0,,ASCENSOR {\c&H15CCFA&\fscx108\fscy108}LLENO{\c&HFFFFFF&\fscx100\fscy100} DE
+Dialogue: 0,0:00:05.36,0:00:05.50,Sub,,0,0,0,,ASCENSOR LLENO {\c&H15CCFA&\fscx108\fscy108}DE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.50,0:00:06.07,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}GLOBOS{\c&HFFFFFF&\fscx100\fscy100} ATADOS A
+Dialogue: 0,0:00:06.07,0:00:06.54,Sub,,0,0,0,,GLOBOS {\c&H15CCFA&\fscx108\fscy108}ATADOS{\c&HFFFFFF&\fscx100\fscy100} A
+Dialogue: 0,0:00:06.54,0:00:06.62,Sub,,0,0,0,,GLOBOS ATADOS {\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.62,0:00:06.78,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}LA{\c&HFFFFFF&\fscx100\fscy100} BARANDILLA Y
+Dialogue: 0,0:00:06.78,0:00:07.66,Sub,,0,0,0,,LA {\c&H15CCFA&\fscx108\fscy108}BARANDILLA{\c&HFFFFFF&\fscx100\fscy100} Y
+Dialogue: 0,0:00:07.66,0:00:07.72,Sub,,0,0,0,,LA BARANDILLA {\c&H15CCFA&\fscx108\fscy108}Y{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.72,0:00:08.39,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}FLOTANDO{\c&HFFFFFF&\fscx100\fscy100} EN EL
+Dialogue: 0,0:00:08.39,0:00:08.56,Sub,,0,0,0,,FLOTANDO {\c&H15CCFA&\fscx108\fscy108}EN{\c&HFFFFFF&\fscx100\fscy100} EL
+Dialogue: 0,0:00:08.56,0:00:08.72,Sub,,0,0,0,,FLOTANDO EN {\c&H15CCFA&\fscx108\fscy108}EL{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.72,0:00:09.72,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}TECHO.{\c&HFFFFFF&\fscx100\fscy100} SI PULSAS
+Dialogue: 0,0:00:09.72,0:00:09.80,Sub,,0,0,0,,TECHO. {\c&H15CCFA&\fscx108\fscy108}SI{\c&HFFFFFF&\fscx100\fscy100} PULSAS
+Dialogue: 0,0:00:09.80,0:00:10.08,Sub,,0,0,0,,TECHO. SI {\c&H15CCFA&\fscx108\fscy108}PULSAS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.08,0:00:10.19,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}EL{\c&HFFFFFF&\fscx100\fscy100} BOTÓN PARA
+Dialogue: 0,0:00:10.19,0:00:10.47,Sub,,0,0,0,,EL {\c&H15CCFA&\fscx108\fscy108}BOTÓN{\c&HFFFFFF&\fscx100\fscy100} PARA
+Dialogue: 0,0:00:10.47,0:00:10.69,Sub,,0,0,0,,EL BOTÓN {\c&H15CCFA&\fscx108\fscy108}PARA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.69,0:00:10.97,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}SUBIR{\c&HFFFFFF&\fscx100\fscy100} A LA
+Dialogue: 0,0:00:10.97,0:00:11.02,Sub,,0,0,0,,SUBIR {\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} LA
+Dialogue: 0,0:00:11.02,0:00:11.16,Sub,,0,0,0,,SUBIR A {\c&H15CCFA&\fscx108\fscy108}LA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.16,0:00:11.75,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}AZOTEA,{\c&HFFFFFF&\fscx100\fscy100} TE ESPERA
+Dialogue: 0,0:00:11.75,0:00:11.96,Sub,,0,0,0,,AZOTEA, {\c&H15CCFA&\fscx108\fscy108}TE{\c&HFFFFFF&\fscx100\fscy100} ESPERA
+Dialogue: 0,0:00:11.96,0:00:12.57,Sub,,0,0,0,,AZOTEA, TE {\c&H15CCFA&\fscx108\fscy108}ESPERA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.57,0:00:12.89,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}UN{\c&HFFFFFF&\fscx100\fscy100} PAYASO. ES
+Dialogue: 0,0:00:12.89,0:00:13.85,Sub,,0,0,0,,UN {\c&H15CCFA&\fscx108\fscy108}PAYASO.{\c&HFFFFFF&\fscx100\fscy100} ES
+Dialogue: 0,0:00:13.85,0:00:13.98,Sub,,0,0,0,,UN PAYASO. {\c&H15CCFA&\fscx108\fscy108}ES{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.98,0:00:14.11,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}UN{\c&HFFFFFF&\fscx100\fscy100} HOMENAJE A
+Dialogue: 0,0:00:14.11,0:00:14.64,Sub,,0,0,0,,UN {\c&H15CCFA&\fscx108\fscy108}HOMENAJE{\c&HFFFFFF&\fscx100\fscy100} A
+Dialogue: 0,0:00:14.64,0:00:14.71,Sub,,0,0,0,,UN HOMENAJE {\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.71,0:00:14.84,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}LA{\c&HFFFFFF&\fscx100\fscy100} PELÍCULA IT,
+Dialogue: 0,0:00:14.84,0:00:15.41,Sub,,0,0,0,,LA {\c&H15CCFA&\fscx108\fscy108}PELÍCULA{\c&HFFFFFF&\fscx100\fscy100} IT,
+Dialogue: 0,0:00:15.41,0:00:15.75,Sub,,0,0,0,,LA PELÍCULA {\c&H15CCFA&\fscx108\fscy108}IT,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.75,0:00:15.77,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}Y{\c&HFFFFFF&\fscx100\fscy100} A MÁS
+Dialogue: 0,0:00:15.77,0:00:15.83,Sub,,0,0,0,,Y {\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} MÁS
+Dialogue: 0,0:00:15.83,0:00:16.03,Sub,,0,0,0,,Y A {\c&H15CCFA&\fscx108\fscy108}MÁS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.03,0:00:16.15,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DE{\c&HFFFFFF&\fscx100\fscy100} UN JUGADOR
+Dialogue: 0,0:00:16.15,0:00:16.30,Sub,,0,0,0,,DE {\c&H15CCFA&\fscx108\fscy108}UN{\c&HFFFFFF&\fscx100\fscy100} JUGADOR
+Dialogue: 0,0:00:16.30,0:00:16.77,Sub,,0,0,0,,DE UN {\c&H15CCFA&\fscx108\fscy108}JUGADOR{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.77,0:00:16.91,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}LE{\c&HFFFFFF&\fscx100\fscy100} DIO UN
+Dialogue: 0,0:00:16.91,0:00:17.11,Sub,,0,0,0,,LE {\c&H15CCFA&\fscx108\fscy108}DIO{\c&HFFFFFF&\fscx100\fscy100} UN
+Dialogue: 0,0:00:17.11,0:00:17.23,Sub,,0,0,0,,LE DIO {\c&H15CCFA&\fscx108\fscy108}UN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.23,0:00:17.51,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}BUEN{\c&HFFFFFF&\fscx100\fscy100} SUSTO.
+Dialogue: 0,0:00:17.51,0:00:18.04,Sub,,0,0,0,,BUEN {\c&H15CCFA&\fscx108\fscy108}SUSTO.{\c&HFFFFFF&\fscx100\fscy100}

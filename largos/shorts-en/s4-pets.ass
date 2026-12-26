@@ -1,0 +1,73 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Anton,108,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,9,5,8,60,60,1330,1
+Style: Tit,Anton,124,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,11,7,8,50,50,250,1
+Style: Tag,Anton,62,&H000A0A0A,&H000A0A0A,&H0015CCFA,&H0015CCFA,0,0,0,0,100,100,2,0,3,16,0,8,50,50,120,1
+Style: Cta,Anton,64,&H000A0A0A,&H000A0A0A,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,2,0,3,18,0,2,50,50,140,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:21.32,Tag,,0,0,0,,GTA 6 · DETAIL #18
+Dialogue: 1,0:00:00.00,0:00:21.32,Tit,,0,0,0,,{\c&HFFFFFF&}THE WEIRDEST\N{\c&H15CCFA&}PETS IN GTA 6
+Dialogue: 1,0:00:00.00,0:00:21.32,Cta,,0,0,0,,FULL VIDEO ON THE CHANNEL
+Dialogue: 0,0:00:00.07,0:00:00.25,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}REALLY{\c&HFFFFFF&\fscx100\fscy100} WEIRD PETS.
+Dialogue: 0,0:00:00.25,0:00:00.60,Sub,,0,0,0,,REALLY {\c&H15CCFA&\fscx108\fscy108}WEIRD{\c&HFFFFFF&\fscx100\fscy100} PETS.
+Dialogue: 0,0:00:00.60,0:00:01.91,Sub,,0,0,0,,REALLY WEIRD {\c&H15CCFA&\fscx108\fscy108}PETS.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.91,0:00:01.96,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}ON{\c&HFFFFFF&\fscx100\fscy100} THE STREET
+Dialogue: 0,0:00:01.96,0:00:02.06,Sub,,0,0,0,,ON {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} STREET
+Dialogue: 0,0:00:02.06,0:00:02.41,Sub,,0,0,0,,ON THE {\c&H15CCFA&\fscx108\fscy108}STREET{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.41,0:00:02.68,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}YOU'LL{\c&HFFFFFF&\fscx100\fscy100} SEE PEOPLE
+Dialogue: 0,0:00:02.68,0:00:02.83,Sub,,0,0,0,,YOU'LL {\c&H15CCFA&\fscx108\fscy108}SEE{\c&HFFFFFF&\fscx100\fscy100} PEOPLE
+Dialogue: 0,0:00:02.83,0:00:03.04,Sub,,0,0,0,,YOU'LL SEE {\c&H15CCFA&\fscx108\fscy108}PEOPLE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.04,0:00:03.40,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}WALKING{\c&HFFFFFF&\fscx100\fscy100} DOGS AND
+Dialogue: 0,0:00:03.40,0:00:03.73,Sub,,0,0,0,,WALKING {\c&H15CCFA&\fscx108\fscy108}DOGS{\c&HFFFFFF&\fscx100\fscy100} AND
+Dialogue: 0,0:00:03.73,0:00:03.98,Sub,,0,0,0,,WALKING DOGS {\c&H15CCFA&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.98,0:00:04.27,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}CATS,{\c&HFFFFFF&\fscx100\fscy100} LIKE NORMAL.
+Dialogue: 0,0:00:04.27,0:00:04.78,Sub,,0,0,0,,CATS, {\c&H15CCFA&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} NORMAL.
+Dialogue: 0,0:00:04.78,0:00:06.15,Sub,,0,0,0,,CATS, LIKE {\c&H15CCFA&\fscx108\fscy108}NORMAL.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.15,0:00:06.39,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}BUT{\c&HFFFFFF&\fscx100\fscy100} YOU CAN
+Dialogue: 0,0:00:06.39,0:00:06.55,Sub,,0,0,0,,BUT {\c&H15CCFA&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100} CAN
+Dialogue: 0,0:00:06.55,0:00:06.71,Sub,,0,0,0,,BUT YOU {\c&H15CCFA&\fscx108\fscy108}CAN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.71,0:00:07.03,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}ALSO{\c&HFFFFFF&\fscx100\fscy100} FIND MUCH
+Dialogue: 0,0:00:07.03,0:00:07.35,Sub,,0,0,0,,ALSO {\c&H15CCFA&\fscx108\fscy108}FIND{\c&HFFFFFF&\fscx100\fscy100} MUCH
+Dialogue: 0,0:00:07.35,0:00:07.67,Sub,,0,0,0,,ALSO FIND {\c&H15CCFA&\fscx108\fscy108}MUCH{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.67,0:00:08.31,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}STRANGER{\c&HFFFFFF&\fscx100\fscy100} ANIMALS. FOR
+Dialogue: 0,0:00:08.31,0:00:09.26,Sub,,0,0,0,,STRANGER {\c&H15CCFA&\fscx108\fscy108}ANIMALS.{\c&HFFFFFF&\fscx100\fscy100} FOR
+Dialogue: 0,0:00:09.26,0:00:09.44,Sub,,0,0,0,,STRANGER ANIMALS. {\c&H15CCFA&\fscx108\fscy108}FOR{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.44,0:00:09.92,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}EXAMPLE,{\c&HFFFFFF&\fscx100\fscy100} A MAN
+Dialogue: 0,0:00:09.92,0:00:09.99,Sub,,0,0,0,,EXAMPLE, {\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} MAN
+Dialogue: 0,0:00:09.99,0:00:10.24,Sub,,0,0,0,,EXAMPLE, A {\c&H15CCFA&\fscx108\fscy108}MAN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.24,0:00:10.78,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}WALKING{\c&HFFFFFF&\fscx100\fscy100} A CHICKEN.
+Dialogue: 0,0:00:10.78,0:00:10.84,Sub,,0,0,0,,WALKING {\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} CHICKEN.
+Dialogue: 0,0:00:10.84,0:00:12.30,Sub,,0,0,0,,WALKING A {\c&H15CCFA&\fscx108\fscy108}CHICKEN.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.30,0:00:12.61,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}ON{\c&HFFFFFF&\fscx100\fscy100} A LEASH.
+Dialogue: 0,0:00:12.61,0:00:12.72,Sub,,0,0,0,,ON {\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} LEASH.
+Dialogue: 0,0:00:12.72,0:00:13.56,Sub,,0,0,0,,ON A {\c&H15CCFA&\fscx108\fscy108}LEASH.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.56,0:00:13.81,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} WEARING CLOTHES.
+Dialogue: 0,0:00:13.81,0:00:14.26,Sub,,0,0,0,,AND {\c&H15CCFA&\fscx108\fscy108}WEARING{\c&HFFFFFF&\fscx100\fscy100} CLOTHES.
+Dialogue: 0,0:00:14.26,0:00:15.10,Sub,,0,0,0,,AND WEARING {\c&H15CCFA&\fscx108\fscy108}CLOTHES.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.10,0:00:15.63,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}BECAUSE,{\c&HFFFFFF&\fscx100\fscy100} LET'S BE
+Dialogue: 0,0:00:15.63,0:00:16.00,Sub,,0,0,0,,BECAUSE, {\c&H15CCFA&\fscx108\fscy108}LET'S{\c&HFFFFFF&\fscx100\fscy100} BE
+Dialogue: 0,0:00:16.00,0:00:16.21,Sub,,0,0,0,,BECAUSE, LET'S {\c&H15CCFA&\fscx108\fscy108}BE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.21,0:00:16.83,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}HONEST,{\c&HFFFFFF&\fscx100\fscy100} WHO IN
+Dialogue: 0,0:00:16.83,0:00:17.04,Sub,,0,0,0,,HONEST, {\c&H15CCFA&\fscx108\fscy108}WHO{\c&HFFFFFF&\fscx100\fscy100} IN
+Dialogue: 0,0:00:17.04,0:00:17.31,Sub,,0,0,0,,HONEST, WHO {\c&H15CCFA&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.31,0:00:17.58,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THEIR{\c&HFFFFFF&\fscx100\fscy100} RIGHT MIND
+Dialogue: 0,0:00:17.58,0:00:17.86,Sub,,0,0,0,,THEIR {\c&H15CCFA&\fscx108\fscy108}RIGHT{\c&HFFFFFF&\fscx100\fscy100} MIND
+Dialogue: 0,0:00:17.86,0:00:18.06,Sub,,0,0,0,,THEIR RIGHT {\c&H15CCFA&\fscx108\fscy108}MIND{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.06,0:00:18.47,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}TAKES{\c&HFFFFFF&\fscx100\fscy100} A CHICKEN
+Dialogue: 0,0:00:18.47,0:00:18.53,Sub,,0,0,0,,TAKES {\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} CHICKEN
+Dialogue: 0,0:00:18.53,0:00:18.97,Sub,,0,0,0,,TAKES A {\c&H15CCFA&\fscx108\fscy108}CHICKEN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.97,0:00:19.06,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100} AN OUTFIT
+Dialogue: 0,0:00:19.06,0:00:19.18,Sub,,0,0,0,,IN {\c&H15CCFA&\fscx108\fscy108}AN{\c&HFFFFFF&\fscx100\fscy100} OUTFIT
+Dialogue: 0,0:00:19.18,0:00:19.63,Sub,,0,0,0,,IN AN {\c&H15CCFA&\fscx108\fscy108}OUTFIT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:19.63,0:00:19.86,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}OUT{\c&HFFFFFF&\fscx100\fscy100} FOR A
+Dialogue: 0,0:00:19.86,0:00:20.08,Sub,,0,0,0,,OUT {\c&H15CCFA&\fscx108\fscy108}FOR{\c&HFFFFFF&\fscx100\fscy100} A
+Dialogue: 0,0:00:20.08,0:00:20.15,Sub,,0,0,0,,OUT FOR {\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.15,0:00:20.76,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}WALK?{\c&HFFFFFF&\fscx100\fscy100}

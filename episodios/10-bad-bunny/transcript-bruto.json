@@ -1,0 +1,500 @@
+[
+  {
+    "text": "Bad",
+    "start": 0.05,
+    "end": 0.16,
+    "id": "w0"
+  },
+  {
+    "text": "Bunny",
+    "start": 0.28,
+    "end": 0.43,
+    "id": "w1"
+  },
+  {
+    "text": "lo",
+    "start": 0.43,
+    "end": 0.53,
+    "id": "w2"
+  },
+  {
+    "text": "ha",
+    "start": 0.53,
+    "end": 0.63,
+    "id": "w3"
+  },
+  {
+    "text": "vuelto",
+    "start": 0.63,
+    "end": 0.94,
+    "id": "w4"
+  },
+  {
+    "text": "a",
+    "start": 0.94,
+    "end": 1.03,
+    "id": "w5"
+  },
+  {
+    "text": "hacer.",
+    "start": 1.03,
+    "end": 1.42,
+    "id": "w6"
+  },
+  {
+    "text": "Es",
+    "start": 1.45,
+    "end": 1.48,
+    "id": "w7"
+  },
+  {
+    "text": "el",
+    "start": 1.48,
+    "end": 1.81,
+    "id": "w8"
+  },
+  {
+    "text": "artista",
+    "start": 1.81,
+    "end": 2.25,
+    "id": "w9"
+  },
+  {
+    "text": "más",
+    "start": 2.25,
+    "end": 2.47,
+    "id": "w10"
+  },
+  {
+    "text": "escuchado",
+    "start": 2.47,
+    "end": 3.13,
+    "id": "w11"
+  },
+  {
+    "text": "del",
+    "start": 3.13,
+    "end": 3.35,
+    "id": "w12"
+  },
+  {
+    "text": "mundo",
+    "start": 3.35,
+    "end": 3.7,
+    "id": "w13"
+  },
+  {
+    "text": "en",
+    "start": 3.7,
+    "end": 3.8,
+    "id": "w14"
+  },
+  {
+    "text": "Spotify",
+    "start": 3.89,
+    "end": 4.36,
+    "id": "w15"
+  },
+  {
+    "text": "en",
+    "start": 4.36,
+    "end": 4.49,
+    "id": "w16"
+  },
+  {
+    "text": "2026.",
+    "start": 4.5,
+    "end": 5.48,
+    "id": "w17"
+  },
+  {
+    "text": "Yya",
+    "start": 5.48,
+    "end": 5.745,
+    "id": "w18"
+  },
+  {
+    "text": "van",
+    "start": 5.745,
+    "end": 6.01,
+    "id": "w19"
+  },
+  {
+    "text": "5",
+    "start": 6.01,
+    "end": 6.25,
+    "id": "w20"
+  },
+  {
+    "text": "veces,",
+    "start": 6.25,
+    "end": 6.85,
+    "id": "w21"
+  },
+  {
+    "text": "2020,",
+    "start": 6.85,
+    "end": 8.04,
+    "id": "w22"
+  },
+  {
+    "text": "21,",
+    "start": 8.18,
+    "end": 8.74,
+    "id": "w23"
+  },
+  {
+    "text": "22,",
+    "start": 8.82,
+    "end": 9.45,
+    "id": "w24"
+  },
+  {
+    "text": "25",
+    "start": 9.45,
+    "end": 9.9,
+    "id": "w25"
+  },
+  {
+    "text": "y",
+    "start": 9.96,
+    "end": 10.02,
+    "id": "w26"
+  },
+  {
+    "text": "26.",
+    "start": 10.12,
+    "end": 10.89,
+    "id": "w27"
+  },
+  {
+    "text": "Nadie",
+    "start": 10.92,
+    "end": 11.25,
+    "id": "w28"
+  },
+  {
+    "text": "lo",
+    "start": 11.25,
+    "end": 11.38,
+    "id": "w29"
+  },
+  {
+    "text": "ha",
+    "start": 11.38,
+    "end": 11.48,
+    "id": "w30"
+  },
+  {
+    "text": "conseguido",
+    "start": 11.51,
+    "end": 12.18,
+    "id": "w31"
+  },
+  {
+    "text": "tantas",
+    "start": 12.21,
+    "end": 12.55,
+    "id": "w32"
+  },
+  {
+    "text": "veces.",
+    "start": 12.59,
+    "end": 13.11,
+    "id": "w33"
+  },
+  {
+    "text": "Este",
+    "start": 13.35,
+    "end": 13.84,
+    "id": "w34"
+  },
+  {
+    "text": "año",
+    "start": 13.84,
+    "end": 14.08,
+    "id": "w35"
+  },
+  {
+    "text": "sumó",
+    "start": 14.08,
+    "end": 14.41,
+    "id": "w36"
+  },
+  {
+    "text": "más",
+    "start": 14.47,
+    "end": 14.59,
+    "id": "w37"
+  },
+  {
+    "text": "de",
+    "start": 14.59,
+    "end": 14.7,
+    "id": "w38"
+  },
+  {
+    "text": "19.500",
+    "start": 14.7,
+    "end": 15.73,
+    "id": "w39"
+  },
+  {
+    "text": "millones",
+    "start": 15.73,
+    "end": 15.84,
+    "id": "w40"
+  },
+  {
+    "text": "de",
+    "start": 16.22,
+    "end": 16.3,
+    "id": "w41"
+  },
+  {
+    "text": "reproducciones.",
+    "start": 16.3,
+    "end": 17.31,
+    "id": "w42"
+  },
+  {
+    "text": "Ysu",
+    "start": 17.32,
+    "end": 17.54,
+    "id": "w43"
+  },
+  {
+    "text": "disco,",
+    "start": 17.54,
+    "end": 18.08,
+    "id": "w44"
+  },
+  {
+    "text": "Debí",
+    "start": 18.08,
+    "end": 18.37,
+    "id": "w45"
+  },
+  {
+    "text": "tirar",
+    "start": 18.43,
+    "end": 18.77,
+    "id": "w46"
+  },
+  {
+    "text": "más",
+    "start": 18.77,
+    "end": 19,
+    "id": "w47"
+  },
+  {
+    "text": "fotos,",
+    "start": 19,
+    "end": 19.54,
+    "id": "w48"
+  },
+  {
+    "text": "fue",
+    "start": 19.54,
+    "end": 19.76,
+    "id": "w49"
+  },
+  {
+    "text": "el",
+    "start": 19.77,
+    "end": 20,
+    "id": "w50"
+  },
+  {
+    "text": "más",
+    "start": 20.05,
+    "end": 20.17,
+    "id": "w51"
+  },
+  {
+    "text": "escuchado",
+    "start": 20.28,
+    "end": 20.72,
+    "id": "w52"
+  },
+  {
+    "text": "del",
+    "start": 20.72,
+    "end": 20.9,
+    "id": "w53"
+  },
+  {
+    "text": "mundo.",
+    "start": 20.9,
+    "end": 21.38,
+    "id": "w54"
+  },
+  {
+    "text": "Detrás",
+    "start": 21.38,
+    "end": 21.74,
+    "id": "w55"
+  },
+  {
+    "text": "quedaron",
+    "start": 21.81,
+    "end": 22.08,
+    "id": "w56"
+  },
+  {
+    "text": "Drake,",
+    "start": 22.22,
+    "end": 22.64,
+    "id": "w57"
+  },
+  {
+    "text": "Taylor",
+    "start": 22.64,
+    "end": 23,
+    "id": "w58"
+  },
+  {
+    "text": "Swift",
+    "start": 23,
+    "end": 23.3,
+    "id": "w59"
+  },
+  {
+    "text": "y",
+    "start": 23.3,
+    "end": 23.36,
+    "id": "w60"
+  },
+  {
+    "text": "The",
+    "start": 23.36,
+    "end": 23.54,
+    "id": "w61"
+  },
+  {
+    "text": "Weeknd.¿Cuál",
+    "start": 23.54,
+    "end": 24.72,
+    "id": "w62"
+  },
+  {
+    "text": "es",
+    "start": 24.77,
+    "end": 24.82,
+    "id": "w63"
+  },
+  {
+    "text": "tu",
+    "start": 24.82,
+    "end": 24.91,
+    "id": "w64"
+  },
+  {
+    "text": "canción",
+    "start": 25,
+    "end": 25.29,
+    "id": "w65"
+  },
+  {
+    "text": "favorita",
+    "start": 25.29,
+    "end": 25.66,
+    "id": "w66"
+  },
+  {
+    "text": "de",
+    "start": 25.75,
+    "end": 25.81,
+    "id": "w67"
+  },
+  {
+    "text": "Bad",
+    "start": 25.81,
+    "end": 25.97,
+    "id": "w68"
+  },
+  {
+    "text": "Bunny?",
+    "start": 25.97,
+    "end": 26.39,
+    "id": "w69"
+  },
+  {
+    "text": "Escríbela",
+    "start": 26.49,
+    "end": 26.8,
+    "id": "w70"
+  },
+  {
+    "text": "en",
+    "start": 26.94,
+    "end": 26.95,
+    "id": "w71"
+  },
+  {
+    "text": "los",
+    "start": 26.95,
+    "end": 27.05,
+    "id": "w72"
+  },
+  {
+    "text": "comentarios.",
+    "start": 27.12,
+    "end": 27.94,
+    "id": "w73"
+  },
+  {
+    "text": "Yno",
+    "start": 27.94,
+    "end": 28.2,
+    "id": "w74"
+  },
+  {
+    "text": "se",
+    "start": 28.2,
+    "end": 28.37,
+    "id": "w75"
+  },
+  {
+    "text": "te",
+    "start": 28.37,
+    "end": 28.52,
+    "id": "w76"
+  },
+  {
+    "text": "olvide",
+    "start": 28.61,
+    "end": 29.06,
+    "id": "w77"
+  },
+  {
+    "text": "seguirme",
+    "start": 29.06,
+    "end": 29.81,
+    "id": "w78"
+  },
+  {
+    "text": "para",
+    "start": 29.87,
+    "end": 29.95,
+    "id": "w79"
+  },
+  {
+    "text": "más",
+    "start": 30.09,
+    "end": 30.28,
+    "id": "w80"
+  },
+  {
+    "text": "datos",
+    "start": 30.28,
+    "end": 30.56,
+    "id": "w81"
+  },
+  {
+    "text": "curiosos.",
+    "start": 30.61,
+    "end": 31.16,
+    "id": "w82"
+  }
+]

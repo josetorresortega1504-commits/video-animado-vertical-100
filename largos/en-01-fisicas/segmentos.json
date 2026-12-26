@@ -1,0 +1,824 @@
+[
+ {
+  "quien": "narrador",
+  "ini": 0.0,
+  "fin": 7.742,
+  "texto": "GTA 6 has been in stores for less than a month, and players are already finding details that seem impossible."
+ },
+ {
+  "quien": "narrador",
+  "ini": 8.192,
+  "fin": 16.933,
+  "texto": "Today I'm bringing you nineteen physics and realism details in GTA 6 that show just how far Rockstar went with this game."
+ },
+ {
+  "quien": "narrador",
+  "ini": 17.383,
+  "fin": 22.171,
+  "texto": "And stay until the end, because the last one is the most ridiculous of all."
+ },
+ {
+  "quien": "narrador",
+  "ini": 22.621,
+  "fin": 23.477,
+  "texto": "Let's go."
+ },
+ {
+  "quien": "narrador",
+  "ini": 23.927,
+  "fin": 25.18,
+  "texto": "Detail number one:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 25.45,
+  "fin": 26.406,
+  "texto": "the clouds."
+ },
+ {
+  "quien": "narrador",
+  "ini": 26.856,
+  "fin": 31.098,
+  "texto": "When you fly a plane under a clear sky, the flight is smooth and calm."
+ },
+ {
+  "quien": "narrador",
+  "ini": 31.548,
+  "fin": 34.715,
+  "texto": "But if you fly into a cloud, everything changes."
+ },
+ {
+  "quien": "narrador",
+  "ini": 35.165,
+  "fin": 42.245,
+  "texto": "The turbulence kicks in, the plane starts shaking, and for a few seconds you can't see anything at all out the window."
+ },
+ {
+  "quien": "narrador",
+  "ini": 42.695,
+  "fin": 48.549,
+  "texto": "And as soon as you leave the cloud, the plane steadies itself again, just like on a real flight."
+ },
+ {
+  "quien": "narrador",
+  "ini": 48.999,
+  "fin": 50.306,
+  "texto": "Detail number two:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 50.576,
+  "fin": 51.66,
+  "texto": "the basketball."
+ },
+ {
+  "quien": "narrador",
+  "ini": 52.11,
+  "fin": 57.121,
+  "texto": "In GTA 6 you can play basketball, and the ball has real physics."
+ },
+ {
+  "quien": "narrador",
+  "ini": 57.571,
+  "fin": 62.325,
+  "texto": "So real that if you throw it hard at a parked car, you can smash the window."
+ },
+ {
+  "quien": "narrador",
+  "ini": 62.775,
+  "fin": 66.063,
+  "texto": "The glass shatters, and the ball stays inside the car."
+ },
+ {
+  "quien": "narrador",
+  "ini": 66.513,
+  "fin": 67.497,
+  "texto": "But there's more."
+ },
+ {
+  "quien": "narrador",
+  "ini": 67.947,
+  "fin": 72.326,
+  "texto": "If you throw the ball into the bed of a pickup truck, it stays back there."
+ },
+ {
+  "quien": "narrador",
+  "ini": 72.776,
+  "fin": 79.429,
+  "texto": "And when you speed up, the ball rolls backwards from the inertia, and bounces off the walls of the truck bed."
+ },
+ {
+  "quien": "narrador",
+  "ini": 79.879,
+  "fin": 81.224,
+  "texto": "Detail number three:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 81.494,
+  "fin": 82.711,
+  "texto": "the cargo trucks."
+ },
+ {
+  "quien": "narrador",
+  "ini": 83.161,
+  "fin": 87.681,
+  "texto": "Trucks loaded with building materials drive along the roads of Leonida."
+ },
+ {
+  "quien": "narrador",
+  "ini": 88.131,
+  "fin": 91.698,
+  "texto": "And if you look closely, the cargo is held down with ropes."
+ },
+ {
+  "quien": "narrador",
+  "ini": 92.148,
+  "fin": 94.336,
+  "texto": "Those ropes can be broken one by one."
+ },
+ {
+  "quien": "narrador",
+  "ini": 94.786,
+  "fin": 101.594,
+  "texto": "And when you break the last one, one small bump to the truck is enough to send the whole load crashing onto the road."
+ },
+ {
+  "quien": "narrador",
+  "ini": 102.044,
+  "fin": 106.479,
+  "texto": "Every piece falls on its own, bounces and scatters with its own physics."
+ },
+ {
+  "quien": "narrador",
+  "ini": 106.929,
+  "fin": 108.274,
+  "texto": "Detail number four:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 108.544,
+  "fin": 109.484,
+  "texto": "the crashes."
+ },
+ {
+  "quien": "narrador",
+  "ini": 109.934,
+  "fin": 114.45,
+  "texto": "Cars in GTA 6 crumple way more than in any previous GTA."
+ },
+ {
+  "quien": "narrador",
+  "ini": 114.9,
+  "fin": 119.88,
+  "texto": "A hard crash wrinkles the hood, bends the bumper and wrecks the whole front end."
+ },
+ {
+  "quien": "narrador",
+  "ini": 120.33,
+  "fin": 124.456,
+  "texto": "But the most impressive part is that the character feels the impact too."
+ },
+ {
+  "quien": "narrador",
+  "ini": 124.906,
+  "fin": 129.865,
+  "texto": "After an accident, scrapes show up on their arms, and even marks on their face."
+ },
+ {
+  "quien": "narrador",
+  "ini": 130.315,
+  "fin": 138.986,
+  "texto": "And if the crash happens on a motorcycle, the injuries are even worse, because the character goes flying and slides across the asphalt."
+ },
+ {
+  "quien": "narrador",
+  "ini": 139.436,
+  "fin": 140.839,
+  "texto": "Detail number five:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 141.109,
+  "fin": 142.421,
+  "texto": "tires that wear out."
+ },
+ {
+  "quien": "narrador",
+  "ini": 142.871,
+  "fin": 148.886,
+  "texto": "If you do a burnout for too long, the tire slowly goes bald, just like in real life."
+ },
+ {
+  "quien": "narrador",
+  "ini": 149.336,
+  "fin": 152.381,
+  "texto": "And if you keep going, the tire ends up bursting."
+ },
+ {
+  "quien": "narrador",
+  "ini": 152.831,
+  "fin": 158.219,
+  "texto": "From then on you're driving on the rim, and the metal on the asphalt starts throwing sparks."
+ },
+ {
+  "quien": "narrador",
+  "ini": 158.669,
+  "fin": 160.035,
+  "texto": "Detail number six:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 160.305,
+  "fin": 161.355,
+  "texto": "flat tires."
+ },
+ {
+  "quien": "narrador",
+  "ini": 161.805,
+  "fin": 166.652,
+  "texto": "In GTA 6, if you puncture a tire, it doesn't blow out all at once."
+ },
+ {
+  "quien": "narrador",
+  "ini": 167.102,
+  "fin": 171.297,
+  "texto": "It deflates little by little, and you can even hear the air escaping."
+ },
+ {
+  "quien": "narrador",
+  "ini": 171.747,
+  "fin": 173.819,
+  "texto": "And when you get in the car, you feel it:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 174.089,
+  "fin": 178.207,
+  "texto": "the car sits lower on that side, and it's much harder to control."
+ },
+ {
+  "quien": "narrador",
+  "ini": 178.657,
+  "fin": 180.022,
+  "texto": "Detail number seven:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 180.292,
+  "fin": 181.979,
+  "texto": "denting a car with your feet."
+ },
+ {
+  "quien": "narrador",
+  "ini": 182.429,
+  "fin": 188.064,
+  "texto": "If you climb on top of a car and start walking and jumping on it, the metal starts to dent."
+ },
+ {
+  "quien": "narrador",
+  "ini": 188.514,
+  "fin": 191.344,
+  "texto": "The roof and the hood sink a little with every jump."
+ },
+ {
+  "quien": "narrador",
+  "ini": 191.794,
+  "fin": 193.418,
+  "texto": "The windshield holds up, though."
+ },
+ {
+  "quien": "narrador",
+  "ini": 193.868,
+  "fin": 198.781,
+  "texto": "But the rest of the car ends up covered in dents, as if it had been hit by hail."
+ },
+ {
+  "quien": "narrador",
+  "ini": 199.231,
+  "fin": 200.758,
+  "texto": "And before we continue:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 201.028,
+  "fin": 208.545,
+  "texto": "if you're enjoying the video, subscribe to the channel, because we have a lot more GTA 6 details ready for you."
+ },
+ {
+  "quien": "narrador",
+  "ini": 208.995,
+  "fin": 210.319,
+  "texto": "Detail number eight:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 210.589,
+  "fin": 212.079,
+  "texto": "the leaves on the trees."
+ },
+ {
+  "quien": "narrador",
+  "ini": 212.529,
+  "fin": 216.215,
+  "texto": "If you crash into a tree, even slowly, leaves fall off."
+ },
+ {
+  "quien": "narrador",
+  "ini": 216.665,
+  "fin": 219.38,
+  "texto": "The harder the hit, the more leaves come down."
+ },
+ {
+  "quien": "narrador",
+  "ini": 219.83,
+  "fin": 221.362,
+  "texto": "And it depends on the tree:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 221.632,
+  "fin": 225.373,
+  "texto": "some drop different kinds of leaves, and some even drop fruit."
+ },
+ {
+  "quien": "narrador",
+  "ini": 225.823,
+  "fin": 227.137,
+  "texto": "Detail number nine:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 227.407,
+  "fin": 228.415,
+  "texto": "sinking boats."
+ },
+ {
+  "quien": "narrador",
+  "ini": 228.865,
+  "fin": 231.783,
+  "texto": "If a boat gets shot, it gets a real hole in it."
+ },
+ {
+  "quien": "narrador",
+  "ini": 232.233,
+  "fin": 235.49,
+  "texto": "Water starts coming in through that hole, little by little."
+ },
+ {
+  "quien": "narrador",
+  "ini": 235.94,
+  "fin": 240.652,
+  "texto": "First the boat tilts, then it stops working, and in the end it sinks to the bottom."
+ },
+ {
+  "quien": "narrador",
+  "ini": 241.102,
+  "fin": 244.455,
+  "texto": "It doesn't just vanish all at once, like in other games."
+ },
+ {
+  "quien": "narrador",
+  "ini": 244.905,
+  "fin": 246.217,
+  "texto": "Detail number ten:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 246.487,
+  "fin": 247.796,
+  "texto": "the mountain rocks."
+ },
+ {
+  "quien": "narrador",
+  "ini": 248.246,
+  "fin": 251.575,
+  "texto": "In the mountain areas there are rocks that are half loose."
+ },
+ {
+  "quien": "narrador",
+  "ini": 252.025,
+  "fin": 257.477,
+  "texto": "If you set off an explosion nearby, the rock breaks free and starts rolling down the slope."
+ },
+ {
+  "quien": "narrador",
+  "ini": 257.927,
+  "fin": 261.32,
+  "texto": "And as it falls it hits other rocks, which break loose too."
+ },
+ {
+  "quien": "narrador",
+  "ini": 261.77,
+  "fin": 266.418,
+  "texto": "It's a chain reaction, and every rock has its own weight and its own bounce."
+ },
+ {
+  "quien": "narrador",
+  "ini": 266.868,
+  "fin": 268.328,
+  "texto": "Detail number eleven:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 268.598,
+  "fin": 269.748,
+  "texto": "the pool floats."
+ },
+ {
+  "quien": "narrador",
+  "ini": 270.198,
+  "fin": 274.043,
+  "texto": "In the pools and at the beach there are floats, and they really float."
+ },
+ {
+  "quien": "narrador",
+  "ini": 274.493,
+  "fin": 278.064,
+  "texto": "If the character climbs on, the float sinks under their weight."
+ },
+ {
+  "quien": "narrador",
+  "ini": 278.514,
+  "fin": 281.984,
+  "texto": "And as soon as they get off, it pops back up to the surface."
+ },
+ {
+  "quien": "narrador",
+  "ini": 282.434,
+  "fin": 284.89,
+  "texto": "The same thing happens with air mattresses."
+ },
+ {
+  "quien": "narrador",
+  "ini": 285.34,
+  "fin": 286.579,
+  "texto": "And another detail:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 286.849,
+  "fin": 291.486,
+  "texto": "if you shoot a yoga ball, it starts losing air, until it's completely flat."
+ },
+ {
+  "quien": "narrador",
+  "ini": 291.936,
+  "fin": 293.383,
+  "texto": "Detail number twelve:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 293.653,
+  "fin": 294.399,
+  "texto": "the mud."
+ },
+ {
+  "quien": "narrador",
+  "ini": 294.849,
+  "fin": 298.188,
+  "texto": "If you drive through muddy areas, the car gets dirty."
+ },
+ {
+  "quien": "narrador",
+  "ini": 298.638,
+  "fin": 303.737,
+  "texto": "And the more mud there is, the dirtier it gets, until the car is covered in dirt."
+ },
+ {
+  "quien": "narrador",
+  "ini": 304.187,
+  "fin": 306.69,
+  "texto": "To clean it you can go to a car wash."
+ },
+ {
+  "quien": "narrador",
+  "ini": 307.14,
+  "fin": 308.709,
+  "texto": "But players found another way:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 308.979,
+  "fin": 311.371,
+  "texto": "using the water cannon on a fire truck."
+ },
+ {
+  "quien": "narrador",
+  "ini": 311.821,
+  "fin": 317.357,
+  "texto": "The blast washes off almost all the mud, although a little always stays stuck to the body."
+ },
+ {
+  "quien": "narrador",
+  "ini": 317.807,
+  "fin": 319.281,
+  "texto": "Detail number thirteen:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 319.551,
+  "fin": 320.693,
+  "texto": "stuck in the sand."
+ },
+ {
+  "quien": "narrador",
+  "ini": 321.143,
+  "fin": 325.712,
+  "texto": "If your car gets stuck in the sand at the beach, you don't have to leave it behind."
+ },
+ {
+  "quien": "narrador",
+  "ini": 326.162,
+  "fin": 330.251,
+  "texto": "The character can get out and push it with their own hands until it's free."
+ },
+ {
+  "quien": "narrador",
+  "ini": 330.701,
+  "fin": 335.87,
+  "texto": "And it works with any vehicle that gets stuck in the sand, so it's a really useful trick."
+ },
+ {
+  "quien": "narrador",
+  "ini": 336.32,
+  "fin": 337.842,
+  "texto": "Detail number fourteen:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 338.112,
+  "fin": 338.969,
+  "texto": "the kayak."
+ },
+ {
+  "quien": "narrador",
+  "ini": 339.419,
+  "fin": 344.408,
+  "texto": "When you're kayaking through a spot with almost no water, the character doesn't paddle."
+ },
+ {
+  "quien": "narrador",
+  "ini": 344.858,
+  "fin": 348.992,
+  "texto": "They push off with their hand against the bottom, so they can keep moving."
+ },
+ {
+  "quien": "narrador",
+  "ini": 349.442,
+  "fin": 355.082,
+  "texto": "And as soon as the water gets deep enough again, they pull out the paddle and start paddling normally."
+ },
+ {
+  "quien": "narrador",
+  "ini": 355.532,
+  "fin": 356.988,
+  "texto": "Detail number fifteen:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 357.258,
+  "fin": 358.275,
+  "texto": "the dump truck."
+ },
+ {
+  "quien": "narrador",
+  "ini": 358.725,
+  "fin": 363.987,
+  "texto": "In GTA 6 there's a rock truck you can drive, and its bed can be raised."
+ },
+ {
+  "quien": "narrador",
+  "ini": 364.437,
+  "fin": 368.141,
+  "texto": "When you raise it, the rocks slide out and fall wherever you want."
+ },
+ {
+  "quien": "narrador",
+  "ini": 368.591,
+  "fin": 371.329,
+  "texto": "And every rock rolls and bounces on its own."
+ },
+ {
+  "quien": "narrador",
+  "ini": 371.779,
+  "fin": 374.161,
+  "texto": "Players even combine several machines:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 374.431,
+  "fin": 378.708,
+  "texto": "an excavator to load the rocks, and the truck to haul them somewhere else."
+ },
+ {
+  "quien": "narrador",
+  "ini": 379.158,
+  "fin": 382.993,
+  "texto": "It's basically a construction simulator inside GTA."
+ },
+ {
+  "quien": "narrador",
+  "ini": 383.443,
+  "fin": 384.97,
+  "texto": "Detail number sixteen:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 385.24,
+  "fin": 386.141,
+  "texto": "the stars."
+ },
+ {
+  "quien": "narrador",
+  "ini": 386.591,
+  "fin": 390.396,
+  "texto": "At night in the city, you can barely see any stars in the sky."
+ },
+ {
+  "quien": "narrador",
+  "ini": 390.846,
+  "fin": 395.596,
+  "texto": "But if you head out to the forests and the mountains, the sky fills up with stars."
+ },
+ {
+  "quien": "narrador",
+  "ini": 396.046,
+  "fin": 397.829,
+  "texto": "It's because of light pollution:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 398.099,
+  "fin": 401.88,
+  "texto": "just like in real life, the city lights hide the night sky."
+ },
+ {
+  "quien": "narrador",
+  "ini": 402.33,
+  "fin": 403.985,
+  "texto": "Detail number seventeen:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 404.255,
+  "fin": 405.365,
+  "texto": "the car doors."
+ },
+ {
+  "quien": "narrador",
+  "ini": 405.815,
+  "fin": 410.395,
+  "texto": "If you park too close to another car, the door can't open all the way."
+ },
+ {
+  "quien": "narrador",
+  "ini": 410.845,
+  "fin": 417.321,
+  "texto": "So the character opens it just a little, and squeezes out through the gap carefully so they don't hit the other car."
+ },
+ {
+  "quien": "narrador",
+  "ini": 417.771,
+  "fin": 419.577,
+  "texto": "And to get in they do the same thing:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 419.847,
+  "fin": 422.593,
+  "texto": "open it just enough and slide in sideways."
+ },
+ {
+  "quien": "narrador",
+  "ini": 423.043,
+  "fin": 425.88,
+  "texto": "But if the gap is even smaller, the game cheats:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 426.15,
+  "fin": 430.228,
+  "texto": "the character just appears outside the car, as if they teleported."
+ },
+ {
+  "quien": "narrador",
+  "ini": 430.678,
+  "fin": 432.175,
+  "texto": "Detail number eighteen:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 432.445,
+  "fin": 433.936,
+  "texto": "the phone behind the wheel."
+ },
+ {
+  "quien": "narrador",
+  "ini": 434.386,
+  "fin": 438.739,
+  "texto": "If you take out your phone while driving, the whole background goes blurry."
+ },
+ {
+  "quien": "narrador",
+  "ini": 439.189,
+  "fin": 440.844,
+  "texto": "It's just like real life:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 441.114,
+  "fin": 445.332,
+  "texto": "your eyes focus on the screen, and you stop seeing the road clearly."
+ },
+ {
+  "quien": "narrador",
+  "ini": 445.782,
+  "fin": 451.324,
+  "texto": "And according to players, the car is also harder to control while you're looking at your phone."
+ },
+ {
+  "quien": "narrador",
+  "ini": 451.774,
+  "fin": 456.367,
+  "texto": "A really clever way of reminding you that phones and driving don't mix."
+ },
+ {
+  "quien": "narrador",
+  "ini": 456.817,
+  "fin": 460.467,
+  "texto": "And detail number nineteen, the most ridiculous of all:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 460.737,
+  "fin": 461.587,
+  "texto": "the drinks."
+ },
+ {
+  "quien": "narrador",
+  "ini": 462.037,
+  "fin": 467.29,
+  "texto": "When you buy a drink and the character drinks it, the liquid really goes down inside the cup."
+ },
+ {
+  "quien": "narrador",
+  "ini": 467.74,
+  "fin": 469.632,
+  "texto": "With every sip there's a little less."
+ },
+ {
+  "quien": "narrador",
+  "ini": 470.082,
+  "fin": 476.799,
+  "texto": "And when it reaches the bottom, the character makes that slurping sound with the straw, like when there's nothing left."
+ },
+ {
+  "quien": "narrador",
+  "ini": 477.249,
+  "fin": 479.02,
+  "texto": "And this happens with everything:"
+ },
+ {
+  "quien": "narrador",
+  "ini": 479.29,
+  "fin": 481.069,
+  "texto": "bottles, glasses and mugs."
+ },
+ {
+  "quien": "narrador",
+  "ini": 481.519,
+  "fin": 484.916,
+  "texto": "Rockstar animated things all the way down to a soda."
+ },
+ {
+  "quien": "narrador",
+  "ini": 485.366,
+  "fin": 490.259,
+  "texto": "And those were nineteen physics and realism details in GTA 6."
+ },
+ {
+  "quien": "narrador",
+  "ini": 490.709,
+  "fin": 492.542,
+  "texto": "Which one surprised you the most?"
+ },
+ {
+  "quien": "narrador",
+  "ini": 493.052,
+  "fin": 494.448,
+  "texto": "Write it in the comments."
+ },
+ {
+  "quien": "narrador",
+  "ini": 494.898,
+  "fin": 500.775,
+  "texto": "And don't miss the next part, because we're going to see how the characters and animals in the game think."
+ },
+ {
+  "quien": "narrador",
+  "ini": 501.225,
+  "fin": 503.042,
+  "texto": "Follow us for more fun facts."
+ }
+]

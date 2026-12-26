@@ -1,0 +1,40 @@
+SUBIR VÍDEOS AL CANAL EN INGLÉS «FACT NOOK» (Windows)
+=====================================================
+Es la misma herramienta que la del canal en español, pero en una carpeta aparte,
+para que guarde su propio permiso (token.json) del canal Fact Nook y no se mezcle
+con El Rincón del Dato.
+
+- Puedes usar EL MISMO archivo client_secret…json que ya tienes: haz una COPIA
+  (clic derecho → Copiar, y Pegar dentro de esta carpeta "subir-youtube-EN").
+- La primera vez que abras SUBIR.bat, en el navegador elige la cuenta de Google y,
+  si te pregunta qué canal, elige «Fact Nook». Si eliges el canal equivocado,
+  borra "token.json" de esta carpeta y vuelve a abrir SUBIR.bat.
+
+
+1) Descomprime esta carpeta "subir-youtube-EN" en tu ESCRITORIO.
+
+2) Mueve tu archivo de Google (el que empieza por "client_secret" y termina en ".json"):
+   - Abre el Explorador de archivos (tecla Windows + E) → carpeta "Descargas".
+   - Haz clic derecho sobre el archivo client_secret…json → "Cortar".
+   - Abre la carpeta "subir-youtube-EN" del Escritorio → clic derecho en un hueco vacío → "Pegar".
+   ¡No lo mandes por chat ni se lo pases a nadie! Es como la llave de tu canal.
+
+3) Instala Python (solo una vez): https://www.python.org/downloads/
+   Al instalar, marca la casilla "Add python.exe to PATH".
+
+4) Copia en la carpeta los vídeos (.mp4) y sus miniaturas (.jpg) que te paso.
+   La lista "videos.csv" ya viene rellena con títulos y descripciones.
+
+5) Doble clic en "SUBIR.bat".
+   La primera vez se abre el navegador: elige la cuenta del canal → "Continuar"
+   (sale un aviso de "Google no ha verificado esta app": es tu propia app, pulsa
+   "Continuar"). Queda guardado en "token.json" (también es secreto).
+
+IMPORTANTE
+- Mientras Google no revise tu proyecto, lo que subas por aquí queda en PRIVADO.
+  Pide la revisión (gratis) en: https://support.google.com/youtube/contact/yt_api_form
+  Hasta entonces: súbelos y luego cámbialos a Público desde YouTube Studio (2 clics).
+- Para poner miniaturas, el canal tiene que estar verificado por teléfono:
+  https://www.youtube.com/verify
+- Límite gratis: unos 6 vídeos al día. Si se acaba, lo vuelves a ejecutar al día siguiente;
+  los ya subidos se apuntan en "subidos.txt" y no se repiten.
