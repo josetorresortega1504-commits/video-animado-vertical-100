@@ -1,0 +1,50 @@
+[
+ {
+  "quien": "narrador",
+  "ini": 0.0,
+  "fin": 3.141,
+  "texto": "The coolest dog in GTA 6 might be based on a real one."
+ },
+ {
+  "quien": "narrador",
+  "ini": 3.391,
+  "fin": 6.747,
+  "texto": "In the game, get stranded far out at sea, and listen for barking."
+ },
+ {
+  "quien": "narrador",
+  "ini": 6.997,
+  "fin": 10.835,
+  "texto": "A dog on a jet ski shows up, and takes you to an island full of dogs."
+ },
+ {
+  "quien": "narrador",
+  "ini": 11.085,
+  "fin": 12.449,
+  "texto": "Now here's the wild part."
+ },
+ {
+  "quien": "narrador",
+  "ini": 12.699,
+  "fin": 18.377,
+  "texto": "In Fort Lauderdale, Florida, a golden retriever named Loosy went viral for riding a jet ski."
+ },
+ {
+  "quien": "narrador",
+  "ini": 18.627,
+  "fin": 21.175,
+  "texto": "Goggles, life vest, and everything."
+ },
+ {
+  "quien": "narrador",
+  "ini": 21.425,
+  "fin": 25.487,
+  "texto": "Her owner says she inspired the character, but Rockstar hasn't confirmed it."
+ },
+ {
+  "quien": "narrador",
+  "ini": 25.737,
+  "fin": 27.812,
+  "texto": "So, coincidence, or tribute?"
+ }
+]

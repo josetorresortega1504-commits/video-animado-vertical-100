@@ -15,7 +15,7 @@ from huggingface_hub import snapshot_download
 guion, dst = sys.argv[1:3]
 modelo = sys.argv[3].upper() if len(sys.argv) > 3 else "A"
 PAUSA = float(os.environ.get("PAUSA", "0.25"))
-torch.manual_seed(7)
+torch.manual_seed(int(os.environ.get("SEMILLA", "7")))
 if modelo == "A":
     from chatterbox.tts_turbo import ChatterboxTurboTTS
     ruta = snapshot_download("ResembleAI/chatterbox-turbo", token=False,

@@ -1,10 +1,12 @@
 """Genera una música de fondo suave y original (pad de acordes + pulso), determinista.
 Uso: python3 scripts/musica.py DURACION salida.wav"""
-import sys, numpy as np, soundfile as sf
+import os, sys, numpy as np, soundfile as sf
 dur = float(sys.argv[1]); out = sys.argv[2]
-sr = 44100; bpm = 100; beat = 60 / bpm; t = np.arange(int(dur * sr)) / sr
+sr = 44100; bpm = int(os.environ.get("MUSICA_BPM", "100")); beat = 60 / bpm; t = np.arange(int(dur * sr)) / sr
 nota = lambda m: 440 * 2 ** ((m - 69) / 12)
 acordes = [[57, 60, 64], [53, 57, 60], [48, 52, 55], [55, 59, 62]]  # Am F C G
+# MUSICA_ACORDES=1 o 2 cambia la progresión para que no suenen todos los vídeos igual
+acordes = [acordes, [[60, 64, 67], [57, 60, 64], [53, 57, 60], [55, 59, 62]], [[50, 53, 57], [58, 62, 65], [53, 57, 60], [48, 52, 55]]][int(os.environ.get("MUSICA_ACORDES", "0"))]
 compas = 4 * beat
 y = np.zeros_like(t)
 for i in range(int(dur / compas) + 1):

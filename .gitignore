@@ -23,3 +23,7 @@ work-*/
 *.m4a
 
 .venv-voz/
+
+/shorts-fn/*/sonido/
+.mudo.hf-*/
+/shorts-fn/*/work-*/
