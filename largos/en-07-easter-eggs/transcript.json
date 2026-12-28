@@ -27,11 +27,11 @@
 {
 "text": "for",
 "start": 1.2,
-"end": 1.36
+"end": 1.38
 },
 {
 "text": "just",
-"start": 1.36,
+"start": 1.38,
 "end": 1.54
 },
 {
@@ -77,11 +77,11 @@
 {
 "text": "things",
 "start": 3.38,
-"end": 3.68
+"end": 3.66
 },
 {
 "text": "hidden",
-"start": 3.68,
+"start": 3.66,
 "end": 3.9
 },
 {
@@ -117,11 +117,11 @@
 {
 "text": "and",
 "start": 6.46,
-"end": 6.5
+"end": 6.52
 },
 {
 "text": "movie",
-"start": 6.5,
+"start": 6.52,
 "end": 6.72
 },
 {
@@ -316,7 +316,7 @@
 },
 {
 "text": "Easter",
-"start": 18.28,
+"start": 18.56,
 "end": 18.56
 },
 {
@@ -347,11 +347,11 @@
 {
 "text": "Easter",
 "start": 20.82,
-"end": 21.22
+"end": 21.2
 },
 {
 "text": "egg.",
-"start": 21.22,
+"start": 21.2,
 "end": 21.741
 },
 {
@@ -392,11 +392,11 @@
 {
 "text": "an",
 "start": 24.14,
-"end": 24.3
+"end": 24.28
 },
 {
 "text": "Easter",
-"start": 24.3,
+"start": 24.28,
 "end": 24.62
 },
 {
@@ -477,26 +477,26 @@
 {
 "text": "broadcast",
 "start": 29.46,
-"end": 29.92
+"end": 29.94
 },
 {
 "text": "tower,",
-"start": 29.92,
-"end": 30.58
+"start": 29.94,
+"end": 30.6
 },
 {
 "text": "there's",
-"start": 30.58,
+"start": 30.6,
 "end": 30.74
 },
 {
 "text": "a",
 "start": 30.74,
-"end": 30.86
+"end": 30.84
 },
 {
 "text": "nest",
-"start": 30.86,
+"start": 30.84,
 "end": 31.04
 },
 {
@@ -507,11 +507,11 @@
 {
 "text": "of",
 "start": 31.26,
-"end": 31.44
+"end": 31.46
 },
 {
 "text": "painted",
-"start": 31.44,
+"start": 31.46,
 "end": 31.66
 },
 {
@@ -521,4542 +521,4547 @@
 },
 {
 "text": "It's",
-"start": 32.54,
-"end": 32.7
+"start": 32.58,
+"end": 32.72
 },
 {
 "text": "a",
-"start": 32.7,
-"end": 32.78
+"start": 32.72,
+"end": 32.82
 },
 {
 "text": "very",
-"start": 32.78,
-"end": 33.0
+"start": 32.82,
+"end": 33.02
 },
 {
 "text": "long",
-"start": 33.0,
-"end": 33.22
+"start": 33.02,
+"end": 33.34
 },
 {
 "text": "climb,",
-"start": 33.22,
-"end": 33.8
+"start": 33.34,
+"end": 34.08
 },
 {
 "text": "so",
-"start": 33.8,
-"end": 34.0
+"start": 34.08,
+"end": 34.28
 },
 {
 "text": "don't",
-"start": 34.0,
-"end": 34.2
+"start": 34.28,
+"end": 34.5
 },
 {
 "text": "look",
-"start": 34.2,
-"end": 34.36
+"start": 34.5,
+"end": 34.66
 },
 {
 "text": "down.",
-"start": 34.36,
-"end": 34.82
+"start": 34.66,
+"end": 35.125
 },
 {
 "text": "But",
-"start": 35.16,
-"end": 35.22
+"start": 35.42,
+"end": 35.54
 },
 {
 "text": "if",
-"start": 35.22,
-"end": 35.34
+"start": 35.54,
+"end": 35.64
 },
 {
 "text": "you",
-"start": 35.34,
-"end": 35.5
+"start": 35.64,
+"end": 35.8
 },
 {
 "text": "grab",
-"start": 35.5,
-"end": 35.66
+"start": 35.8,
+"end": 35.96
 },
 {
 "text": "an",
-"start": 35.66,
-"end": 35.86
+"start": 35.96,
+"end": 36.16
 },
 {
 "text": "egg",
-"start": 35.86,
-"end": 36.06
+"start": 36.16,
+"end": 36.36
 },
 {
 "text": "and",
-"start": 36.06,
-"end": 36.3
-},
-{
-"text": "throw",
-"start": 36.3,
-"end": 36.5
-},
-{
-"text": "it",
-"start": 36.5,
+"start": 36.36,
 "end": 36.6
 },
 {
-"text": "off",
+"text": "throw",
 "start": 36.6,
-"end": 36.74
-},
-{
-"text": "the",
-"start": 36.74,
-"end": 36.94
-},
-{
-"text": "tower,",
-"start": 36.94,
-"end": 37.78
+"end": 36.8
 },
 {
 "text": "it",
-"start": 37.78,
-"end": 37.88
+"start": 36.8,
+"end": 36.92
+},
+{
+"text": "off",
+"start": 36.92,
+"end": 37.04
+},
+{
+"text": "the",
+"start": 37.04,
+"end": 37.24
+},
+{
+"text": "tower,",
+"start": 37.24,
+"end": 38.06
+},
+{
+"text": "it",
+"start": 38.06,
+"end": 38.18
 },
 {
 "text": "triggers",
-"start": 37.88,
-"end": 38.16
+"start": 38.18,
+"end": 38.48
 },
 {
 "text": "a",
-"start": 38.16,
-"end": 38.44
-},
-{
-"text": "secret",
-"start": 38.44,
+"start": 38.48,
 "end": 38.74
 },
 {
-"text": "cutscene.",
+"text": "secret",
 "start": 38.74,
-"end": 39.545
+"end": 39.06
+},
+{
+"text": "cutscene.",
+"start": 39.06,
+"end": 39.85
 },
 {
 "text": "It",
-"start": 39.82,
-"end": 39.92
-},
-{
-"text": "feels",
-"start": 39.92,
-"end": 40.1
-},
-{
-"text": "like",
-"start": 40.1,
+"start": 40.16,
 "end": 40.3
 },
 {
-"text": "a",
+"text": "feels",
 "start": 40.3,
-"end": 40.44
+"end": 40.56
+},
+{
+"text": "like",
+"start": 40.56,
+"end": 40.82
+},
+{
+"text": "a",
+"start": 40.82,
+"end": 40.96
 },
 {
 "text": "wink",
-"start": 40.44,
-"end": 40.6
+"start": 40.96,
+"end": 41.14
 },
 {
 "text": "to",
-"start": 40.6,
-"end": 40.84
+"start": 41.14,
+"end": 41.4
 },
 {
 "text": "the",
-"start": 40.84,
-"end": 40.98
-},
-{
-"text": "famous",
-"start": 40.98,
-"end": 41.2
-},
-{
-"text": "Easter",
-"start": 41.2,
+"start": 41.4,
 "end": 41.56
 },
 {
-"text": "egg",
+"text": "famous",
 "start": 41.56,
-"end": 41.78
-},
-{
-"text": "in",
-"start": 41.78,
-"end": 41.96
-},
-{
-"text": "GTA",
-"start": 41.96,
-"end": 42.29
-},
-{
-"text": "Vice",
-"start": 42.29,
-"end": 42.62
-},
-{
-"text": "City,",
-"start": 42.62,
-"end": 43.22
-},
-{
-"text": "one",
-"start": 43.22,
-"end": 43.3
-},
-{
-"text": "of",
-"start": 43.3,
-"end": 43.42
-},
-{
-"text": "the",
-"start": 43.42,
-"end": 43.52
-},
-{
-"text": "oldest",
-"start": 43.52,
-"end": 43.78
-},
-{
-"text": "secrets",
-"start": 43.78,
-"end": 44.1
-},
-{
-"text": "in",
-"start": 44.1,
-"end": 44.32
-},
-{
-"text": "the",
-"start": 44.32,
-"end": 44.42
-},
-{
-"text": "series.",
-"start": 44.42,
-"end": 45.039
+"end": 41.8
 },
 {
 "text": "Easter",
-"start": 45.62,
-"end": 45.62
+"start": 41.8,
+"end": 42.24
 },
 {
 "text": "egg",
-"start": 45.62,
-"end": 45.78
-},
-{
-"text": "number",
-"start": 45.78,
-"end": 45.98
-},
-{
-"text": "two:",
-"start": 45.98,
-"end": 46.627
-},
-{
-"text": "the",
-"start": 46.9,
-"end": 47.0
-},
-{
-"text": "jet",
-"start": 47.0,
-"end": 47.22
-},
-{
-"text": "ski",
-"start": 47.22,
-"end": 47.4
-},
-{
-"text": "dog.",
-"start": 47.4,
-"end": 48.039
-},
-{
-"text": "If",
-"start": 48.3,
-"end": 48.42
-},
-{
-"text": "you",
-"start": 48.42,
-"end": 48.56
-},
-{
-"text": "float",
-"start": 48.56,
-"end": 48.78
-},
-{
-"text": "out",
-"start": 48.78,
-"end": 49.0
+"start": 42.24,
+"end": 42.44
 },
 {
 "text": "in",
-"start": 49.0,
-"end": 49.16
+"start": 42.44,
+"end": 42.66
+},
+{
+"text": "GTA",
+"start": 42.66,
+"end": 42.99
+},
+{
+"text": "Vice",
+"start": 42.99,
+"end": 43.32
+},
+{
+"text": "City,",
+"start": 43.32,
+"end": 44.14
+},
+{
+"text": "one",
+"start": 44.14,
+"end": 44.22
+},
+{
+"text": "of",
+"start": 44.22,
+"end": 44.34
 },
 {
 "text": "the",
-"start": 49.16,
-"end": 49.26
+"start": 44.34,
+"end": 44.48
 },
 {
-"text": "open",
-"start": 49.26,
-"end": 49.52
+"text": "oldest",
+"start": 44.48,
+"end": 44.78
 },
 {
-"text": "ocean,",
-"start": 49.52,
-"end": 50.28
+"text": "secrets",
+"start": 44.78,
+"end": 45.24
 },
 {
-"text": "far",
-"start": 50.28,
-"end": 50.54
+"text": "in",
+"start": 45.24,
+"end": 45.56
 },
 {
-"text": "away",
-"start": 50.54,
-"end": 50.76
+"text": "the",
+"start": 45.56,
+"end": 45.7
 },
 {
-"text": "from",
-"start": 50.76,
-"end": 50.94
+"text": "series.",
+"start": 45.7,
+"end": 46.294
 },
 {
-"text": "any",
-"start": 50.94,
-"end": 51.18
+"text": "Easter",
+"start": 46.62,
+"end": 46.88
 },
 {
-"text": "boat",
-"start": 51.18,
-"end": 51.42
+"text": "egg",
+"start": 46.88,
+"end": 47.04
 },
 {
-"text": "or",
-"start": 51.42,
-"end": 51.6
+"text": "number",
+"start": 47.04,
+"end": 47.24
 },
 {
-"text": "island,",
-"start": 51.6,
-"end": 52.4
+"text": "two:",
+"start": 47.24,
+"end": 47.882
 },
 {
-"text": "and",
-"start": 52.4,
-"end": 52.54
-},
-{
-"text": "wait",
-"start": 52.54,
-"end": 52.7
-},
-{
-"text": "a",
-"start": 52.7,
-"end": 52.82
-},
-{
-"text": "few",
-"start": 52.82,
-"end": 52.96
-},
-{
-"text": "minutes,",
-"start": 52.96,
-"end": 53.68
-},
-{
-"text": "you'll",
-"start": 53.68,
-"end": 53.86
-},
-{
-"text": "start",
-"start": 53.86,
-"end": 54.04
-},
-{
-"text": "to",
-"start": 54.04,
-"end": 54.2
-},
-{
-"text": "hear",
-"start": 54.2,
-"end": 54.38
-},
-{
-"text": "barking.",
-"start": 54.38,
-"end": 54.958
-},
-{
-"text": "It's",
-"start": 55.208,
-"end": 55.42
-},
-{
-"text": "a",
-"start": 55.42,
-"end": 55.54
-},
-{
-"text": "dog,",
-"start": 55.54,
-"end": 55.9
-},
-{
-"text": "riding",
-"start": 55.9,
-"end": 56.38
-},
-{
-"text": "a",
-"start": 56.38,
-"end": 56.62
+"text": "the",
+"start": 48.14,
+"end": 48.26
 },
 {
 "text": "jet",
-"start": 56.62,
-"end": 56.8
+"start": 48.26,
+"end": 48.48
 },
 {
-"text": "ski.",
-"start": 56.8,
-"end": 57.301
+"text": "ski",
+"start": 48.48,
+"end": 48.66
 },
 {
-"text": "He",
-"start": 57.551,
-"end": 57.66
+"text": "dog.",
+"start": 48.66,
+"end": 49.294
 },
 {
-"text": "rescues",
-"start": 57.66,
-"end": 58.18
+"text": "If",
+"start": 49.56,
+"end": 49.68
 },
 {
-"text": "you,",
-"start": 58.18,
-"end": 58.76
+"text": "you",
+"start": 49.68,
+"end": 49.82
+},
+{
+"text": "float",
+"start": 49.82,
+"end": 50.04
+},
+{
+"text": "out",
+"start": 50.04,
+"end": 50.26
+},
+{
+"text": "in",
+"start": 50.26,
+"end": 50.42
+},
+{
+"text": "the",
+"start": 50.42,
+"end": 50.52
+},
+{
+"text": "open",
+"start": 50.52,
+"end": 50.76
+},
+{
+"text": "ocean,",
+"start": 50.76,
+"end": 51.52
+},
+{
+"text": "far",
+"start": 51.52,
+"end": 51.8
+},
+{
+"text": "away",
+"start": 51.8,
+"end": 52.02
+},
+{
+"text": "from",
+"start": 52.02,
+"end": 52.2
+},
+{
+"text": "any",
+"start": 52.2,
+"end": 52.44
+},
+{
+"text": "boat",
+"start": 52.44,
+"end": 52.68
+},
+{
+"text": "or",
+"start": 52.68,
+"end": 52.86
+},
+{
+"text": "island,",
+"start": 52.86,
+"end": 53.64
 },
 {
 "text": "and",
-"start": 58.76,
-"end": 58.92
+"start": 53.64,
+"end": 53.8
+},
+{
+"text": "wait",
+"start": 53.8,
+"end": 53.96
+},
+{
+"text": "a",
+"start": 53.96,
+"end": 54.08
+},
+{
+"text": "few",
+"start": 54.08,
+"end": 54.22
+},
+{
+"text": "minutes,",
+"start": 54.22,
+"end": 54.94
+},
+{
+"text": "you'll",
+"start": 54.94,
+"end": 55.14
+},
+{
+"text": "start",
+"start": 55.14,
+"end": 55.3
+},
+{
+"text": "to",
+"start": 55.3,
+"end": 55.46
+},
+{
+"text": "hear",
+"start": 55.46,
+"end": 55.64
+},
+{
+"text": "barking.",
+"start": 55.64,
+"end": 56.213
+},
+{
+"text": "It's",
+"start": 56.463,
+"end": 56.66
+},
+{
+"text": "a",
+"start": 56.66,
+"end": 56.8
+},
+{
+"text": "dog,",
+"start": 56.8,
+"end": 57.16
+},
+{
+"text": "riding",
+"start": 57.16,
+"end": 57.66
+},
+{
+"text": "a",
+"start": 57.66,
+"end": 57.88
+},
+{
+"text": "jet",
+"start": 57.88,
+"end": 58.06
+},
+{
+"text": "ski.",
+"start": 58.06,
+"end": 58.556
+},
+{
+"text": "He",
+"start": 58.82,
+"end": 58.94
+},
+{
+"text": "rescues",
+"start": 58.94,
+"end": 59.42
+},
+{
+"text": "you,",
+"start": 59.42,
+"end": 60.0
+},
+{
+"text": "and",
+"start": 60.0,
+"end": 60.18
 },
 {
 "text": "if",
-"start": 58.92,
-"end": 59.04
+"start": 60.18,
+"end": 60.3
 },
 {
 "text": "you",
-"start": 59.04,
-"end": 59.18
-},
-{
-"text": "stay",
-"start": 59.18,
-"end": 59.36
-},
-{
-"text": "on",
-"start": 59.36,
-"end": 59.56
-},
-{
-"text": "board,",
-"start": 59.56,
-"end": 60.14
-},
-{
-"text": "he",
-"start": 60.14,
-"end": 60.22
-},
-{
-"text": "takes",
-"start": 60.22,
+"start": 60.3,
 "end": 60.44
 },
 {
-"text": "you",
+"text": "stay",
 "start": 60.44,
 "end": 60.62
 },
 {
-"text": "to",
+"text": "on",
 "start": 60.62,
-"end": 60.74
+"end": 60.8
 },
 {
-"text": "a",
-"start": 60.74,
-"end": 60.86
-},
-{
-"text": "secret",
-"start": 60.86,
-"end": 61.12
-},
-{
-"text": "island",
-"start": 61.12,
-"end": 61.52
-},
-{
-"text": "full",
-"start": 61.52,
-"end": 61.88
-},
-{
-"text": "of",
-"start": 61.88,
-"end": 62.1
-},
-{
-"text": "dogs.",
-"start": 62.1,
-"end": 62.642
-},
-{
-"text": "You",
-"start": 62.892,
-"end": 63.02
-},
-{
-"text": "can",
-"start": 63.02,
-"end": 63.18
-},
-{
-"text": "play",
-"start": 63.18,
-"end": 63.38
-},
-{
-"text": "with",
-"start": 63.38,
-"end": 63.56
-},
-{
-"text": "them",
-"start": 63.56,
-"end": 63.76
-},
-{
-"text": "and",
-"start": 63.76,
-"end": 63.94
-},
-{
-"text": "pet",
-"start": 63.94,
-"end": 64.12
-},
-{
-"text": "them,",
-"start": 64.12,
-"end": 64.56
-},
-{
-"text": "and",
-"start": 64.56,
-"end": 64.64
-},
-{
-"text": "one",
-"start": 64.64,
-"end": 64.78
-},
-{
-"text": "of",
-"start": 64.78,
-"end": 64.92
-},
-{
-"text": "them",
-"start": 64.92,
-"end": 65.08
-},
-{
-"text": "can",
-"start": 65.08,
-"end": 65.24
-},
-{
-"text": "even",
-"start": 65.24,
-"end": 65.48
-},
-{
-"text": "dig",
-"start": 65.48,
-"end": 65.7
-},
-{
-"text": "up",
-"start": 65.7,
-"end": 65.88
-},
-{
-"text": "a",
-"start": 65.88,
-"end": 66.06
-},
-{
-"text": "wallet",
-"start": 66.06,
-"end": 66.24
-},
-{
-"text": "full",
-"start": 66.24,
-"end": 66.46
-},
-{
-"text": "of",
-"start": 66.46,
-"end": 66.64
-},
-{
-"text": "cash.",
-"start": 66.64,
-"end": 67.161
-},
-{
-"text": "The",
-"start": 67.411,
-"end": 67.54
-},
-{
-"text": "strange",
-"start": 67.54,
-"end": 67.86
-},
-{
-"text": "part",
-"start": 67.86,
-"end": 68.16
-},
-{
-"text": "is",
-"start": 68.16,
-"end": 68.34
-},
-{
-"text": "that",
-"start": 68.34,
-"end": 68.48
-},
-{
-"text": "the",
-"start": 68.48,
-"end": 68.6
-},
-{
-"text": "island",
-"start": 68.6,
-"end": 68.84
-},
-{
-"text": "shows",
-"start": 68.84,
-"end": 69.1
-},
-{
-"text": "up",
-"start": 69.1,
-"end": 69.3
-},
-{
-"text": "near",
-"start": 69.3,
-"end": 69.46
-},
-{
-"text": "the",
-"start": 69.46,
-"end": 69.64
-},
-{
-"text": "spot",
-"start": 69.64,
-"end": 69.88
-},
-{
-"text": "where",
-"start": 69.88,
-"end": 70.06
+"text": "board,",
+"start": 60.8,
+"end": 61.34
 },
 {
 "text": "he",
-"start": 70.06,
-"end": 70.2
+"start": 61.34,
+"end": 61.48
 },
 {
-"text": "finds",
-"start": 70.2,
-"end": 70.46
-},
-{
-"text": "you,",
-"start": 70.46,
-"end": 70.88
-},
-{
-"text": "so",
-"start": 70.88,
-"end": 71.18
-},
-{
-"text": "don't",
-"start": 71.18,
-"end": 71.38
-},
-{
-"text": "expect",
-"start": 71.38,
-"end": 71.7
-},
-{
-"text": "it",
-"start": 71.7,
-"end": 71.88
-},
-{
-"text": "to",
-"start": 71.88,
-"end": 71.98
-},
-{
-"text": "be",
-"start": 71.98,
-"end": 72.1
-},
-{
-"text": "in",
-"start": 72.1,
-"end": 72.2
-},
-{
-"text": "the",
-"start": 72.2,
-"end": 72.32
-},
-{
-"text": "same",
-"start": 72.32,
-"end": 72.5
-},
-{
-"text": "place",
-"start": 72.5,
-"end": 72.8
-},
-{
-"text": "twice.",
-"start": 72.8,
-"end": 73.449
-},
-{
-"text": "Easter",
-"start": 74.0,
-"end": 74.0
-},
-{
-"text": "egg",
-"start": 74.0,
-"end": 74.22
-},
-{
-"text": "number",
-"start": 74.22,
-"end": 74.42
-},
-{
-"text": "three:",
-"start": 74.42,
-"end": 75.056
-},
-{
-"text": "the",
-"start": 75.4,
-"end": 75.42
-},
-{
-"text": "talking",
-"start": 75.42,
-"end": 75.74
-},
-{
-"text": "parrot.",
-"start": 75.74,
-"end": 76.322
-},
-{
-"text": "Behind",
-"start": 76.62,
-"end": 76.8
-},
-{
-"text": "a",
-"start": 76.8,
-"end": 76.98
-},
-{
-"text": "liquor",
-"start": 76.98,
-"end": 77.16
-},
-{
-"text": "store",
-"start": 77.16,
-"end": 77.48
-},
-{
-"text": "in",
-"start": 77.48,
-"end": 77.807
-},
-{
-"text": "Key",
-"start": 77.807,
-"end": 78.133
-},
-{
-"text": "Lento,",
-"start": 78.133,
-"end": 78.46
-},
-{
-"text": "there's",
-"start": 78.46,
-"end": 78.68
-},
-{
-"text": "an",
-"start": 78.68,
-"end": 78.78
-},
-{
-"text": "illegal",
-"start": 78.78,
-"end": 79.1
-},
-{
-"text": "exotic",
-"start": 79.1,
-"end": 79.52
-},
-{
-"text": "animal",
-"start": 79.52,
-"end": 79.9
-},
-{
-"text": "business.",
-"start": 79.9,
-"end": 80.538
-},
-{
-"text": "Inside,",
-"start": 80.9,
-"end": 81.52
-},
-{
-"text": "in",
-"start": 81.52,
-"end": 81.74
-},
-{
-"text": "a",
-"start": 81.74,
-"end": 81.86
-},
-{
-"text": "cage,",
-"start": 81.86,
-"end": 82.48
-},
-{
-"text": "there's",
-"start": 82.48,
-"end": 82.7
-},
-{
-"text": "a",
-"start": 82.7,
-"end": 82.82
-},
-{
-"text": "red",
-"start": 82.82,
-"end": 83.0
-},
-{
-"text": "parrot.",
-"start": 83.0,
-"end": 83.612
-},
-{
-"text": "Talk",
-"start": 84.0,
-"end": 84.08
-},
-{
-"text": "to",
-"start": 84.08,
-"end": 84.28
-},
-{
-"text": "him,",
-"start": 84.28,
-"end": 84.66
-},
-{
-"text": "and",
-"start": 84.66,
-"end": 84.9
-},
-{
-"text": "he'll",
-"start": 84.9,
-"end": 85.06
-},
-{
-"text": "give",
-"start": 85.06,
-"end": 85.18
+"text": "takes",
+"start": 61.48,
+"end": 61.68
 },
 {
 "text": "you",
-"start": 85.18,
-"end": 85.32
-},
-{
-"text": "a",
-"start": 85.32,
-"end": 85.46
-},
-{
-"text": "clue.",
-"start": 85.46,
-"end": 85.908
-},
-{
-"text": "And",
-"start": 86.158,
-"end": 86.3
-},
-{
-"text": "that",
-"start": 86.3,
-"end": 86.5
-},
-{
-"text": "clue",
-"start": 86.5,
-"end": 86.74
-},
-{
-"text": "leads",
-"start": 86.74,
-"end": 87.04
-},
-{
-"text": "you",
-"start": 87.04,
-"end": 87.26
+"start": 61.68,
+"end": 61.88
 },
 {
 "text": "to",
-"start": 87.26,
-"end": 87.44
+"start": 61.88,
+"end": 61.98
 },
 {
 "text": "a",
-"start": 87.44,
-"end": 87.56
+"start": 61.98,
+"end": 62.1
 },
 {
-"text": "stash",
-"start": 87.56,
-"end": 87.82
+"text": "secret",
+"start": 62.1,
+"end": 62.38
 },
 {
-"text": "of",
-"start": 87.82,
-"end": 88.06
-},
-{
-"text": "money,",
-"start": 88.06,
-"end": 88.36
-},
-{
-"text": "hidden",
-"start": 88.36,
-"end": 88.64
-},
-{
-"text": "inside",
-"start": 88.64,
-"end": 89.14
-},
-{
-"text": "a",
-"start": 89.14,
-"end": 89.3
-},
-{
-"text": "vent.",
-"start": 89.3,
-"end": 89.751
-},
-{
-"text": "Easter",
-"start": 90.3,
-"end": 90.3
-},
-{
-"text": "egg",
-"start": 90.3,
-"end": 90.52
-},
-{
-"text": "number",
-"start": 90.52,
-"end": 90.74
-},
-{
-"text": "four:",
-"start": 90.74,
-"end": 91.42
-},
-{
-"text": "the",
-"start": 91.7,
-"end": 91.9
-},
-{
-"text": "Skunk",
-"start": 91.9,
-"end": 92.24
-},
-{
-"text": "Ape.",
-"start": 92.24,
-"end": 92.797
-},
-{
-"text": "Florida",
-"start": 93.08,
-"end": 93.36
-},
-{
-"text": "has",
-"start": 93.36,
-"end": 93.58
-},
-{
-"text": "a",
-"start": 93.58,
-"end": 93.72
-},
-{
-"text": "real",
-"start": 93.72,
-"end": 93.94
-},
-{
-"text": "legend",
-"start": 93.94,
-"end": 94.26
-},
-{
-"text": "about",
-"start": 94.26,
-"end": 94.5
-},
-{
-"text": "a",
-"start": 94.5,
-"end": 94.64
-},
-{
-"text": "giant",
-"start": 94.64,
-"end": 94.98
-},
-{
-"text": "ape",
-"start": 94.98,
-"end": 95.34
-},
-{
-"text": "living",
-"start": 95.34,
-"end": 95.7
-},
-{
-"text": "in",
-"start": 95.7,
-"end": 95.9
-},
-{
-"text": "the",
-"start": 95.9,
-"end": 96.06
-},
-{
-"text": "swamps,",
-"start": 96.06,
-"end": 96.98
-},
-{
-"text": "kind",
-"start": 96.98,
-"end": 97.08
-},
-{
-"text": "of",
-"start": 97.08,
-"end": 97.2
-},
-{
-"text": "like",
-"start": 97.2,
-"end": 97.38
-},
-{
-"text": "Bigfoot.",
-"start": 97.38,
-"end": 98.069
-},
-{
-"text": "They",
-"start": 98.319,
-"end": 98.46
-},
-{
-"text": "call",
-"start": 98.46,
-"end": 98.64
-},
-{
-"text": "him",
-"start": 98.64,
-"end": 98.82
-},
-{
-"text": "the",
-"start": 98.82,
-"end": 98.96
-},
-{
-"text": "Skunk",
-"start": 98.96,
-"end": 99.2
-},
-{
-"text": "Ape,",
-"start": 99.2,
-"end": 99.8
-},
-{
-"text": "and",
-"start": 99.8,
-"end": 99.88
-},
-{
-"text": "GTA",
-"start": 99.88,
-"end": 100.16
-},
-{
-"text": "6",
-"start": 100.16,
-"end": 100.44
-},
-{
-"text": "has",
-"start": 100.44,
-"end": 100.78
-},
-{
-"text": "him.",
-"start": 100.78,
-"end": 101.252
-},
-{
-"text": "He",
-"start": 101.502,
-"end": 101.68
-},
-{
-"text": "lives",
-"start": 101.68,
-"end": 101.86
-},
-{
-"text": "in",
-"start": 101.86,
-"end": 102.08
-},
-{
-"text": "the",
-"start": 102.08,
-"end": 102.24
-},
-{
-"text": "swamps",
-"start": 102.24,
-"end": 102.64
-},
-{
-"text": "south",
-"start": 102.64,
-"end": 102.9
-},
-{
-"text": "of",
-"start": 102.9,
-"end": 103.16
-},
-{
-"text": "Hamlet,",
-"start": 103.16,
-"end": 103.66
-},
-{
-"text": "and",
-"start": 103.66,
-"end": 103.82
-},
-{
-"text": "a",
-"start": 103.82,
-"end": 103.94
-},
-{
-"text": "hunter",
-"start": 103.94,
-"end": 104.14
-},
-{
-"text": "named",
-"start": 104.14,
-"end": 104.56
-},
-{
-"text": "Kirk",
-"start": 104.56,
-"end": 104.8
-},
-{
-"text": "has",
-"start": 104.8,
-"end": 105.1
-},
-{
-"text": "put",
-"start": 105.1,
-"end": 105.3
-},
-{
-"text": "up",
-"start": 105.3,
-"end": 105.44
-},
-{
-"text": "flyers",
-"start": 105.44,
-"end": 105.78
-},
-{
-"text": "all",
-"start": 105.78,
-"end": 106.26
-},
-{
-"text": "over",
-"start": 106.26,
-"end": 106.5
-},
-{
-"text": "the",
-"start": 106.5,
-"end": 106.7
-},
-{
-"text": "area.",
-"start": 106.7,
-"end": 107.275
-},
-{
-"text": "Kirk",
-"start": 107.7,
-"end": 107.72
-},
-{
-"text": "asks",
-"start": 107.72,
-"end": 107.98
-},
-{
-"text": "you",
-"start": 107.98,
-"end": 108.26
-},
-{
-"text": "to",
-"start": 108.26,
-"end": 108.36
-},
-{
-"text": "help",
-"start": 108.36,
-"end": 108.54
-},
-{
-"text": "him",
-"start": 108.54,
-"end": 108.74
-},
-{
-"text": "track",
-"start": 108.74,
-"end": 108.98
-},
-{
-"text": "the",
-"start": 108.98,
-"end": 109.22
-},
-{
-"text": "creature",
-"start": 109.22,
-"end": 109.5
-},
-{
-"text": "over",
-"start": 109.5,
-"end": 109.86
-},
-{
-"text": "several",
-"start": 109.86,
-"end": 110.28
-},
-{
-"text": "missions,",
-"start": 110.28,
-"end": 110.7
-},
-{
-"text": "and",
-"start": 110.7,
-"end": 111.32
-},
-{
-"text": "you",
-"start": 111.32,
-"end": 111.44
-},
-{
-"text": "even",
-"start": 111.44,
-"end": 111.66
-},
-{
-"text": "get",
-"start": 111.66,
-"end": 111.86
-},
-{
-"text": "to",
-"start": 111.86,
-"end": 112.04
-},
-{
-"text": "use",
-"start": 112.04,
-"end": 112.18
-},
-{
-"text": "a",
-"start": 112.18,
-"end": 112.32
-},
-{
-"text": "drone.",
-"start": 112.32,
-"end": 112.812
-},
-{
-"text": "Easter",
-"start": 113.18,
-"end": 113.4
-},
-{
-"text": "egg",
-"start": 113.4,
-"end": 113.7
-},
-{
-"text": "number",
-"start": 113.7,
-"end": 113.98
-},
-{
-"text": "five:",
-"start": 113.98,
-"end": 114.672
-},
-{
-"text": "the",
-"start": 114.922,
-"end": 115.04
-},
-{
-"text": "UFO.",
-"start": 115.04,
-"end": 115.849
-},
-{
-"text": "Late",
-"start": 116.22,
-"end": 116.28
-},
-{
-"text": "at",
-"start": 116.28,
-"end": 116.44
-},
-{
-"text": "night,",
-"start": 116.44,
-"end": 117.52
-},
-{
-"text": "after",
-"start": 117.52,
-"end": 117.58
-},
-{
-"text": "two",
-"start": 117.58,
-"end": 117.9
-},
-{
-"text": "in",
-"start": 117.9,
-"end": 118.04
-},
-{
-"text": "the",
-"start": 118.04,
-"end": 118.14
-},
-{
-"text": "morning,",
-"start": 118.14,
-"end": 118.76
-},
-{
-"text": "on",
-"start": 118.76,
-"end": 118.86
-},
-{
-"text": "a",
-"start": 118.86,
-"end": 119.0
-},
-{
-"text": "country",
-"start": 119.0,
-"end": 119.26
-},
-{
-"text": "road",
-"start": 119.26,
-"end": 119.6
-},
-{
-"text": "in",
-"start": 119.6,
-"end": 119.9
-},
-{
-"text": "Kelly",
-"start": 119.9,
-"end": 120.12
-},
-{
-"text": "County,",
-"start": 120.12,
-"end": 120.9
-},
-{
-"text": "you",
-"start": 120.9,
-"end": 121.08
-},
-{
-"text": "might",
-"start": 121.08,
-"end": 121.26
-},
-{
-"text": "see",
-"start": 121.26,
-"end": 121.46
-},
-{
-"text": "a",
-"start": 121.46,
-"end": 121.6
-},
-{
-"text": "strange",
-"start": 121.6,
-"end": 121.88
-},
-{
-"text": "light",
-"start": 121.88,
-"end": 122.18
-},
-{
-"text": "in",
-"start": 122.18,
-"end": 122.38
-},
-{
-"text": "the",
-"start": 122.38,
-"end": 122.5
-},
-{
-"text": "woods.",
-"start": 122.5,
-"end": 123.017
-},
-{
-"text": "Go",
-"start": 123.3,
-"end": 123.4
-},
-{
-"text": "check",
-"start": 123.4,
-"end": 123.58
-},
-{
-"text": "it",
-"start": 123.58,
-"end": 123.7
-},
-{
-"text": "out,",
-"start": 123.7,
-"end": 124.02
-},
-{
-"text": "and",
-"start": 124.02,
-"end": 124.12
-},
-{
-"text": "you'll",
-"start": 124.12,
-"end": 124.3
-},
-{
-"text": "witness",
-"start": 124.3,
-"end": 124.54
-},
-{
-"text": "an",
-"start": 124.54,
-"end": 124.78
-},
-{
-"text": "alien",
-"start": 124.78,
-"end": 125.02
-},
-{
-"text": "abduction.",
-"start": 125.02,
-"end": 125.785
-},
-{
-"text": "Finish",
-"start": 126.06,
-"end": 126.3
-},
-{
-"text": "the",
-"start": 126.3,
-"end": 126.52
-},
-{
-"text": "encounter,",
-"start": 126.52,
-"end": 127.34
-},
-{
-"text": "and",
-"start": 127.34,
-"end": 127.44
-},
-{
-"text": "you",
-"start": 127.44,
-"end": 127.56
-},
-{
-"text": "unlock",
-"start": 127.56,
-"end": 127.84
-},
-{
-"text": "a",
-"start": 127.84,
-"end": 128.02
-},
-{
-"text": "trophy",
-"start": 128.02,
-"end": 128.28
-},
-{
-"text": "called",
-"start": 128.28,
-"end": 128.52
-},
-{
-"text": "The",
-"start": 128.52,
-"end": 128.72
-},
-{
-"text": "Truth",
-"start": 128.72,
-"end": 128.96
-},
-{
-"text": "Is",
-"start": 128.96,
-"end": 129.2
-},
-{
-"text": "Out",
-"start": 129.2,
-"end": 129.38
-},
-{
-"text": "There.",
-"start": 129.38,
-"end": 129.804
-},
-{
-"text": "That's",
-"start": 130.054,
-"end": 130.34
-},
-{
-"text": "the",
-"start": 130.34,
-"end": 130.42
-},
-{
-"text": "most",
-"start": 130.42,
-"end": 130.64
-},
-{
-"text": "famous",
-"start": 130.64,
-"end": 131.04
-},
-{
-"text": "line",
-"start": 131.04,
-"end": 131.34
-},
-{
-"text": "from",
-"start": 131.34,
-"end": 131.68
-},
-{
-"text": "the",
-"start": 131.68,
-"end": 131.84
-},
-{
-"text": "TV",
-"start": 131.84,
-"end": 132.06
-},
-{
-"text": "show",
-"start": 132.06,
-"end": 132.32
-},
-{
-"text": "The",
-"start": 132.32,
-"end": 132.851
-},
-{
-"text": "X-Files.",
-"start": 132.851,
-"end": 133.381
-},
-{
-"text": "Easter",
-"start": 133.94,
-"end": 133.94
-},
-{
-"text": "egg",
-"start": 133.94,
-"end": 134.12
-},
-{
-"text": "number",
-"start": 134.12,
-"end": 134.32
-},
-{
-"text": "six:",
-"start": 134.32,
-"end": 135.0
-},
-{
-"text": "the",
-"start": 135.28,
-"end": 135.4
-},
-{
-"text": "turtles",
-"start": 135.4,
-"end": 135.72
-},
-{
-"text": "in",
-"start": 135.72,
-"end": 136.08
-},
-{
-"text": "the",
-"start": 136.08,
-"end": 136.24
-},
-{
-"text": "sewer.",
-"start": 136.24,
-"end": 136.847
-},
-{
-"text": "In",
-"start": 137.12,
-"end": 137.22
-},
-{
-"text": "a",
-"start": 137.22,
-"end": 137.32
-},
-{
-"text": "storm",
-"start": 137.32,
-"end": 137.5
-},
-{
-"text": "drain",
-"start": 137.5,
-"end": 137.7
-},
-{
-"text": "up",
-"start": 137.7,
-"end": 137.9
-},
-{
-"text": "north,",
-"start": 137.9,
-"end": 138.44
-},
-{
-"text": "there",
-"start": 138.44,
-"end": 138.62
-},
-{
-"text": "are",
-"start": 138.62,
-"end": 138.74
-},
-{
-"text": "four",
-"start": 138.74,
-"end": 138.94
-},
-{
-"text": "turtles",
-"start": 138.94,
-"end": 139.24
-},
-{
-"text": "and",
-"start": 139.24,
-"end": 139.44
-},
-{
-"text": "one",
-"start": 139.44,
-"end": 139.6
-},
-{
-"text": "rat.",
-"start": 139.6,
-"end": 140.076
-},
-{
-"text": "They're",
-"start": 140.326,
-"end": 140.6
-},
-{
-"text": "sitting",
-"start": 140.6,
-"end": 140.76
-},
-{
-"text": "next",
-"start": 140.76,
-"end": 141.06
-},
-{
-"text": "to",
-"start": 141.06,
-"end": 141.24
-},
-{
-"text": "some",
-"start": 141.24,
-"end": 141.4
-},
-{
-"text": "pizza",
-"start": 141.4,
-"end": 141.66
-},
-{
-"text": "boxes,",
-"start": 141.66,
-"end": 142.4
-},
-{
-"text": "right",
-"start": 142.4,
-"end": 142.5
-},
-{
-"text": "beside",
-"start": 142.5,
-"end": 142.76
-},
-{
-"text": "a",
-"start": 142.76,
-"end": 142.94
-},
-{
-"text": "puddle",
-"start": 142.94,
-"end": 143.16
-},
-{
-"text": "of",
-"start": 143.16,
-"end": 143.38
-},
-{
-"text": "glowing",
-"start": 143.38,
-"end": 143.62
-},
-{
-"text": "green",
-"start": 143.62,
-"end": 143.9
-},
-{
-"text": "slime.",
-"start": 143.9,
-"end": 144.661
-},
-{
-"text": "Yes,",
-"start": 145.08,
-"end": 145.58
-},
-{
-"text": "that's",
-"start": 145.58,
-"end": 145.9
-},
-{
-"text": "a",
-"start": 145.9,
-"end": 145.94
-},
-{
-"text": "tribute",
-"start": 145.94,
-"end": 146.16
-},
-{
-"text": "to",
-"start": 146.16,
-"end": 146.42
-},
-{
-"text": "the",
-"start": 146.42,
-"end": 146.56
-},
-{
-"text": "Ninja",
-"start": 146.56,
-"end": 146.78
-},
-{
-"text": "Turtles.",
-"start": 146.78,
-"end": 147.547
-},
-{
-"text": "Players",
-"start": 147.8,
-"end": 148.06
-},
-{
-"text": "say",
-"start": 148.06,
-"end": 148.3
-},
-{
-"text": "you",
-"start": 148.3,
-"end": 148.44
-},
-{
-"text": "should",
-"start": 148.44,
-"end": 148.58
-},
-{
-"text": "go",
-"start": 148.58,
-"end": 148.7
-},
-{
-"text": "after",
-"start": 148.7,
-"end": 148.94
-},
-{
-"text": "ten",
-"start": 148.94,
-"end": 149.18
-},
-{
-"text": "at",
-"start": 149.18,
-"end": 149.32
-},
-{
-"text": "night,",
-"start": 149.32,
-"end": 149.82
-},
-{
-"text": "because",
-"start": 149.82,
-"end": 150.04
-},
-{
-"text": "during",
-"start": 150.04,
-"end": 150.26
-},
-{
-"text": "the",
-"start": 150.26,
-"end": 150.48
-},
-{
-"text": "day,",
-"start": 150.48,
-"end": 151.08
-},
-{
-"text": "you'll",
-"start": 151.08,
-"end": 151.24
-},
-{
-"text": "mostly",
-"start": 151.24,
-"end": 151.46
-},
-{
-"text": "just",
-"start": 151.46,
-"end": 151.76
-},
-{
-"text": "find",
-"start": 151.76,
-"end": 151.96
-},
-{
-"text": "the",
-"start": 151.96,
-"end": 152.12
-},
-{
-"text": "empty",
-"start": 152.12,
-"end": 152.36
-},
-{
-"text": "pizza",
-"start": 152.36,
-"end": 152.68
-},
-{
-"text": "boxes.",
-"start": 152.68,
-"end": 153.363
-},
-{
-"text": "Easter",
-"start": 153.94,
-"end": 153.94
-},
-{
-"text": "egg",
-"start": 153.94,
-"end": 154.2
-},
-{
-"text": "number",
-"start": 154.2,
-"end": 154.44
-},
-{
-"text": "seven:",
-"start": 154.44,
-"end": 155.129
-},
-{
-"text": "the",
-"start": 155.42,
-"end": 155.56
-},
-{
-"text": "clown",
-"start": 155.56,
-"end": 155.8
-},
-{
-"text": "in",
-"start": 155.8,
-"end": 156.0
-},
-{
-"text": "the",
-"start": 156.0,
-"end": 156.1
-},
-{
-"text": "elevator.",
-"start": 156.1,
-"end": 156.73
-},
-{
-"text": "In",
-"start": 157.02,
-"end": 157.14
-},
-{
-"text": "one",
-"start": 157.14,
-"end": 157.38
-},
-{
-"text": "building,",
-"start": 157.38,
-"end": 158.04
-},
-{
-"text": "there's",
-"start": 158.04,
-"end": 158.28
-},
-{
-"text": "an",
-"start": 158.28,
-"end": 158.42
-},
-{
-"text": "elevator",
-"start": 158.42,
-"end": 158.78
+"text": "island",
+"start": 62.38,
+"end": 62.78
 },
 {
 "text": "full",
-"start": 158.78,
-"end": 159.06
+"start": 62.78,
+"end": 63.12
 },
 {
 "text": "of",
-"start": 159.06,
-"end": 159.24
+"start": 63.12,
+"end": 63.36
 },
 {
-"text": "balloons,",
-"start": 159.24,
-"end": 160.14
+"text": "dogs.",
+"start": 63.36,
+"end": 63.897
 },
 {
-"text": "floating",
-"start": 160.14,
-"end": 160.42
-},
-{
-"text": "all",
-"start": 160.42,
-"end": 160.7
-},
-{
-"text": "the",
-"start": 160.7,
-"end": 160.8
-},
-{
-"text": "way",
-"start": 160.8,
-"end": 160.94
-},
-{
-"text": "up",
-"start": 160.94,
-"end": 161.12
-},
-{
-"text": "to",
-"start": 161.12,
-"end": 161.32
-},
-{
-"text": "the",
-"start": 161.32,
-"end": 161.46
-},
-{
-"text": "ceiling.",
-"start": 161.46,
-"end": 162.045
-},
-{
-"text": "Press",
-"start": 162.32,
-"end": 162.52
-},
-{
-"text": "the",
-"start": 162.52,
-"end": 162.7
-},
-{
-"text": "button",
-"start": 162.7,
-"end": 162.88
-},
-{
-"text": "for",
-"start": 162.88,
-"end": 163.08
-},
-{
-"text": "the",
-"start": 163.08,
-"end": 163.22
-},
-{
-"text": "roof,",
-"start": 163.22,
-"end": 163.88
-},
-{
-"text": "and",
-"start": 163.88,
-"end": 164.04
-},
-{
-"text": "there's",
-"start": 164.04,
-"end": 164.26
-},
-{
-"text": "a",
-"start": 164.26,
-"end": 164.34
-},
-{
-"text": "clown",
-"start": 164.34,
-"end": 164.54
-},
-{
-"text": "waiting",
-"start": 164.54,
-"end": 164.78
-},
-{
-"text": "for",
-"start": 164.78,
-"end": 165.06
-},
-{
-"text": "you.",
-"start": 165.06,
-"end": 165.56
-},
-{
-"text": "Fans",
-"start": 165.81,
-"end": 166.04
-},
-{
-"text": "see",
-"start": 166.04,
-"end": 166.36
-},
-{
-"text": "it",
-"start": 166.36,
-"end": 166.44
-},
-{
-"text": "as",
-"start": 166.44,
-"end": 166.64
-},
-{
-"text": "a",
-"start": 166.64,
-"end": 166.8
-},
-{
-"text": "tribute",
-"start": 166.8,
-"end": 166.96
-},
-{
-"text": "to",
-"start": 166.96,
-"end": 167.24
-},
-{
-"text": "the",
-"start": 167.24,
-"end": 167.32
-},
-{
-"text": "movie",
-"start": 167.32,
-"end": 167.62
-},
-{
-"text": "It,",
-"start": 167.62,
-"end": 168.36
-},
-{
-"text": "and",
-"start": 168.36,
-"end": 168.46
-},
-{
-"text": "it",
-"start": 168.46,
-"end": 168.6
-},
-{
-"text": "has",
-"start": 168.6,
-"end": 168.74
-},
-{
-"text": "scared",
-"start": 168.74,
-"end": 169.06
-},
-{
-"text": "plenty",
-"start": 169.06,
-"end": 169.38
-},
-{
-"text": "of",
-"start": 169.38,
-"end": 169.6
-},
-{
-"text": "players.",
-"start": 169.6,
-"end": 170.212
-},
-{
-"text": "Easter",
-"start": 170.82,
-"end": 170.82
-},
-{
-"text": "egg",
-"start": 170.82,
-"end": 171.1
-},
-{
-"text": "number",
-"start": 171.1,
-"end": 171.44
-},
-{
-"text": "eight:",
-"start": 171.44,
-"end": 172.08
-},
-{
-"text": "the",
-"start": 172.42,
-"end": 172.46
-},
-{
-"text": "Mario",
-"start": 172.46,
-"end": 172.76
-},
-{
-"text": "and",
-"start": 172.76,
-"end": 172.92
-},
-{
-"text": "Luigi",
-"start": 172.92,
-"end": 173.18
-},
-{
-"text": "caps.",
-"start": 173.18,
-"end": 174.154
-},
-{
-"text": "In",
-"start": 174.44,
-"end": 174.56
-},
-{
-"text": "the",
-"start": 174.56,
-"end": 174.7
-},
-{
-"text": "ruins",
-"start": 174.7,
-"end": 174.94
-},
-{
-"text": "of",
-"start": 174.94,
-"end": 175.24
-},
-{
-"text": "an",
-"start": 175.24,
-"end": 175.34
-},
-{
-"text": "old",
-"start": 175.34,
-"end": 175.58
-},
-{
-"text": "paper",
-"start": 175.58,
-"end": 175.9
-},
-{
-"text": "mill,",
-"start": 175.9,
-"end": 176.16
-},
-{
-"text": "just",
-"start": 176.16,
-"end": 176.42
-},
-{
-"text": "north",
-"start": 176.42,
-"end": 176.66
-},
-{
-"text": "of",
-"start": 176.66,
-"end": 176.88
-},
-{
-"text": "Mount",
-"start": 176.88,
-"end": 177.17
-},
-{
-"text": "Kalaga",
-"start": 177.17,
-"end": 177.46
-},
-{
-"text": "National",
-"start": 177.46,
-"end": 177.68
-},
-{
-"text": "Park,",
-"start": 177.68,
-"end": 178.84
-},
-{
-"text": "there's",
-"start": 178.84,
-"end": 179.24
-},
-{
-"text": "a",
-"start": 179.24,
-"end": 179.38
-},
-{
-"text": "hidden",
-"start": 179.38,
-"end": 179.64
-},
-{
-"text": "floating",
-"start": 179.64,
-"end": 180.0
-},
-{
-"text": "block.",
-"start": 180.0,
-"end": 180.645
-},
-{
-"text": "Hit",
-"start": 180.895,
-"end": 181.06
-},
-{
-"text": "it",
-"start": 181.06,
-"end": 181.16
-},
-{
-"text": "from",
-"start": 181.16,
-"end": 181.3
-},
-{
-"text": "below,",
-"start": 181.3,
-"end": 181.88
-},
-{
-"text": "and",
-"start": 181.88,
-"end": 182.06
-},
-{
-"text": "you",
-"start": 182.06,
-"end": 182.18
-},
-{
-"text": "get",
-"start": 182.18,
-"end": 182.32
-},
-{
-"text": "two",
-"start": 182.32,
-"end": 182.58
-},
-{
-"text": "free",
-"start": 182.58,
-"end": 182.86
-},
-{
-"text": "caps.",
-"start": 182.86,
-"end": 183.514
-},
-{
-"text": "Each",
-"start": 183.8,
-"end": 183.94
-},
-{
-"text": "one",
-"start": 183.94,
-"end": 184.22
-},
-{
-"text": "has",
-"start": 184.22,
-"end": 184.48
-},
-{
-"text": "the",
-"start": 184.48,
-"end": 184.66
-},
-{
-"text": "initial",
-"start": 184.66,
-"end": 185.0
-},
-{
-"text": "of",
-"start": 185.0,
-"end": 185.26
-},
-{
-"text": "a",
-"start": 185.26,
-"end": 185.36
-},
-{
-"text": "main",
-"start": 185.36,
-"end": 185.56
-},
-{
-"text": "character:",
-"start": 185.56,
-"end": 186.266
-},
-{
-"text": "J",
-"start": 186.68,
-"end": 186.72
-},
-{
-"text": "for",
-"start": 186.72,
-"end": 186.94
-},
-{
-"text": "Jason,",
-"start": 186.94,
-"end": 187.22
-},
-{
-"text": "and",
-"start": 187.22,
-"end": 187.66
-},
-{
-"text": "L",
-"start": 187.66,
-"end": 187.82
-},
-{
-"text": "for",
-"start": 187.82,
-"end": 188.06
-},
-{
-"text": "Lucia.",
-"start": 188.06,
-"end": 188.655
-},
-{
-"text": "It's",
-"start": 188.905,
-"end": 189.14
-},
-{
-"text": "a",
-"start": 189.14,
-"end": 189.24
-},
-{
-"text": "clear",
-"start": 189.24,
-"end": 189.48
-},
-{
-"text": "nod",
-"start": 189.48,
-"end": 189.76
-},
-{
-"text": "to",
-"start": 189.76,
-"end": 190.06
-},
-{
-"text": "Mario",
-"start": 190.06,
-"end": 190.32
-},
-{
-"text": "and",
-"start": 190.32,
-"end": 190.52
-},
-{
-"text": "Luigi.",
-"start": 190.52,
-"end": 191.146
-},
-{
-"text": "Easter",
-"start": 191.46,
-"end": 191.68
-},
-{
-"text": "egg",
-"start": 191.68,
-"end": 191.9
-},
-{
-"text": "number",
-"start": 191.9,
-"end": 192.14
-},
-{
-"text": "nine:",
-"start": 192.14,
-"end": 192.767
-},
-{
-"text": "the",
-"start": 193.02,
-"end": 193.16
-},
-{
-"text": "Fast",
-"start": 193.16,
-"end": 193.38
-},
-{
-"text": "and",
-"start": 193.38,
-"end": 193.6
-},
-{
-"text": "Furious",
-"start": 193.6,
-"end": 193.9
-},
-{
-"text": "car.",
-"start": 193.9,
-"end": 194.44
-},
-{
-"text": "In",
-"start": 194.69,
-"end": 194.82
-},
-{
-"text": "a",
-"start": 194.82,
-"end": 194.92
-},
-{
-"text": "garage",
-"start": 194.92,
-"end": 195.24
-},
-{
-"text": "on",
-"start": 195.24,
-"end": 195.58
-},
-{
-"text": "Vespucci",
-"start": 195.58,
-"end": 196.06
-},
-{
-"text": "Island,",
-"start": 196.06,
-"end": 196.74
-},
-{
-"text": "there's",
-"start": 196.74,
-"end": 196.98
-},
-{
-"text": "a",
-"start": 196.98,
-"end": 197.1
-},
-{
-"text": "green",
-"start": 197.1,
-"end": 197.3
-},
-{
-"text": "sports",
-"start": 197.3,
-"end": 197.66
-},
-{
-"text": "car.",
-"start": 197.66,
-"end": 198.186
-},
-{
-"text": "It's",
-"start": 198.54,
-"end": 198.64
-},
-{
-"text": "a",
-"start": 198.64,
-"end": 198.72
-},
-{
-"text": "tribute",
-"start": 198.72,
-"end": 198.9
-},
-{
-"text": "to",
-"start": 198.9,
-"end": 199.16
-},
-{
-"text": "the",
-"start": 199.16,
-"end": 199.28
-},
-{
-"text": "car",
-"start": 199.28,
-"end": 199.48
-},
-{
-"text": "Paul",
-"start": 199.48,
-"end": 199.8
-},
-{
-"text": "Walker",
-"start": 199.8,
-"end": 200.1
-},
-{
-"text": "drove",
-"start": 200.1,
-"end": 200.4
-},
-{
-"text": "in",
-"start": 200.4,
-"end": 200.68
-},
-{
-"text": "the",
-"start": 200.68,
-"end": 200.76
-},
-{
-"text": "first",
-"start": 200.76,
-"end": 201.0
-},
-{
-"text": "Fast",
-"start": 201.0,
-"end": 201.22
-},
-{
-"text": "and",
-"start": 201.22,
-"end": 201.42
-},
-{
-"text": "Furious",
-"start": 201.42,
-"end": 201.72
-},
-{
-"text": "movie.",
-"start": 201.72,
-"end": 202.281
-},
-{
-"text": "And",
-"start": 202.62,
-"end": 202.7
-},
-{
-"text": "it's",
-"start": 202.7,
-"end": 202.92
-},
-{
-"text": "not",
-"start": 202.92,
-"end": 203.12
-},
-{
-"text": "just",
-"start": 203.12,
-"end": 203.36
-},
-{
-"text": "for",
-"start": 203.36,
-"end": 203.64
-},
-{
-"text": "show:",
-"start": 203.64,
-"end": 204.158
-},
-{
-"text": "you",
-"start": 204.408,
-"end": 204.56
+"text": "You",
+"start": 64.147,
+"end": 64.26
 },
 {
 "text": "can",
-"start": 204.56,
-"end": 204.72
+"start": 64.26,
+"end": 64.42
 },
 {
-"text": "drive",
-"start": 204.72,
-"end": 204.94
+"text": "play",
+"start": 64.42,
+"end": 64.62
 },
 {
-"text": "it,",
-"start": 204.94,
-"end": 205.68
-},
-{
-"text": "and",
-"start": 205.68,
-"end": 205.8
-},
-{
-"text": "you",
-"start": 205.8,
-"end": 205.9
-},
-{
-"text": "can",
-"start": 205.9,
-"end": 206.1
-},
-{
-"text": "keep",
-"start": 206.1,
-"end": 206.3
-},
-{
-"text": "it.",
-"start": 206.3,
-"end": 206.652
-},
-{
-"text": "And",
-"start": 206.96,
-"end": 207.14
-},
-{
-"text": "if",
-"start": 207.14,
-"end": 207.28
-},
-{
-"text": "you",
-"start": 207.28,
-"end": 207.42
-},
-{
-"text": "open",
-"start": 207.42,
-"end": 207.7
-},
-{
-"text": "the",
-"start": 207.7,
-"end": 207.88
-},
-{
-"text": "trunk,",
-"start": 207.88,
-"end": 208.42
-},
-{
-"text": "there's",
-"start": 208.42,
-"end": 208.62
-},
-{
-"text": "one",
-"start": 208.62,
-"end": 208.86
-},
-{
-"text": "more",
-"start": 208.86,
-"end": 209.12
-},
-{
-"text": "tribute,",
-"start": 209.12,
-"end": 209.82
-},
-{
-"text": "this",
-"start": 209.82,
-"end": 209.96
-},
-{
-"text": "time",
-"start": 209.96,
-"end": 210.28
-},
-{
-"text": "to",
-"start": 210.28,
-"end": 210.6
-},
-{
-"text": "Toy",
-"start": 210.6,
-"end": 210.8
-},
-{
-"text": "Story.",
-"start": 210.8,
-"end": 211.391
-},
-{
-"text": "Easter",
-"start": 211.72,
-"end": 212.02
-},
-{
-"text": "egg",
-"start": 212.02,
-"end": 212.36
-},
-{
-"text": "number",
-"start": 212.36,
-"end": 212.835
-},
-{
-"text": "ten:",
-"start": 212.835,
-"end": 213.31
-},
-{
-"text": "Scarface.",
-"start": 213.86,
-"end": 214.469
-},
-{
-"text": "GTA",
-"start": 215.18,
-"end": 215.18
-},
-{
-"text": "Vice",
-"start": 215.18,
-"end": 215.48
-},
-{
-"text": "City",
-"start": 215.48,
-"end": 215.78
-},
-{
-"text": "was",
-"start": 215.78,
-"end": 216.02
-},
-{
-"text": "always",
-"start": 216.02,
-"end": 216.34
-},
-{
-"text": "inspired",
-"start": 216.34,
-"end": 216.72
-},
-{
-"text": "by",
-"start": 216.72,
-"end": 217.0
-},
-{
-"text": "the",
-"start": 217.0,
-"end": 217.1
-},
-{
-"text": "movie",
-"start": 217.1,
-"end": 217.36
-},
-{
-"text": "Scarface.",
-"start": 217.36,
-"end": 218.161
-},
-{
-"text": "And",
-"start": 218.46,
-"end": 218.58
-},
-{
-"text": "GTA",
-"start": 218.58,
-"end": 218.86
-},
-{
-"text": "6",
-"start": 218.86,
-"end": 219.18
-},
-{
-"text": "pays",
-"start": 219.18,
-"end": 219.48
-},
-{
-"text": "tribute",
-"start": 219.48,
-"end": 219.82
-},
-{
-"text": "to",
-"start": 219.82,
-"end": 220.04
-},
-{
-"text": "it",
-"start": 220.04,
-"end": 220.18
-},
-{
-"text": "at",
-"start": 220.18,
-"end": 220.36
-},
-{
-"text": "a",
-"start": 220.36,
-"end": 220.46
-},
-{
-"text": "motel",
-"start": 220.46,
-"end": 220.76
-},
-{
-"text": "in",
-"start": 220.76,
-"end": 221.08
-},
-{
-"text": "Ocean",
-"start": 221.08,
-"end": 221.36
-},
-{
-"text": "Beach.",
-"start": 221.36,
-"end": 221.921
-},
-{
-"text": "Go",
-"start": 222.171,
-"end": 222.38
-},
-{
-"text": "alone,",
-"start": 222.38,
-"end": 222.66
-},
-{
-"text": "around",
-"start": 222.66,
-"end": 223.08
-},
-{
-"text": "noon,",
-"start": 223.08,
-"end": 223.66
-},
-{
-"text": "and",
-"start": 223.66,
-"end": 223.74
-},
-{
-"text": "you'll",
-"start": 223.74,
-"end": 223.92
-},
-{
-"text": "walk",
-"start": 223.92,
-"end": 224.06
-},
-{
-"text": "right",
-"start": 224.06,
-"end": 224.34
-},
-{
-"text": "into",
-"start": 224.34,
-"end": 224.62
-},
-{
-"text": "an",
-"start": 224.62,
-"end": 224.76
-},
-{
-"text": "ambush",
-"start": 224.76,
-"end": 225.04
-},
-{
-"text": "that",
-"start": 225.04,
-"end": 225.32
-},
-{
-"text": "brings",
-"start": 225.32,
-"end": 225.52
-},
-{
-"text": "back",
-"start": 225.52,
-"end": 225.86
-},
-{
-"text": "the",
-"start": 225.86,
-"end": 226.04
-},
-{
-"text": "movie's",
-"start": 226.04,
-"end": 226.4
-},
-{
-"text": "famous",
-"start": 226.4,
-"end": 226.68
-},
-{
-"text": "motel",
-"start": 226.68,
-"end": 227.08
-},
-{
-"text": "scene.",
-"start": 227.08,
-"end": 227.615
-},
-{
-"text": "And",
-"start": 227.94,
-"end": 228.02
-},
-{
-"text": "inside",
-"start": 228.02,
-"end": 228.28
-},
-{
-"text": "the",
-"start": 228.28,
-"end": 228.48
-},
-{
-"text": "room,",
-"start": 228.48,
-"end": 228.82
-},
-{
-"text": "there's",
-"start": 228.82,
-"end": 229.02
-},
-{
-"text": "a",
-"start": 229.02,
-"end": 229.22
-},
-{
-"text": "small",
-"start": 229.22,
-"end": 229.42
-},
-{
-"text": "submachine",
-"start": 229.42,
-"end": 229.9
-},
-{
-"text": "gun",
-"start": 229.9,
-"end": 230.18
-},
-{
-"text": "waiting",
-"start": 230.18,
-"end": 230.4
-},
-{
-"text": "for",
-"start": 230.4,
-"end": 230.74
-},
-{
-"text": "you.",
-"start": 230.74,
-"end": 231.148
-},
-{
-"text": "Easter",
-"start": 231.72,
-"end": 231.72
-},
-{
-"text": "egg",
-"start": 231.72,
-"end": 231.9
-},
-{
-"text": "number",
-"start": 231.9,
-"end": 232.448
-},
-{
-"text": "eleven:",
-"start": 232.448,
-"end": 232.996
-},
-{
-"text": "the",
-"start": 233.34,
-"end": 233.44
-},
-{
-"text": "Dexter",
-"start": 233.44,
-"end": 233.7
-},
-{
-"text": "references.",
-"start": 233.7,
-"end": 234.643
-},
-{
-"text": "In",
-"start": 234.98,
-"end": 235.08
-},
-{
-"text": "Vice",
-"start": 235.08,
-"end": 235.34
-},
-{
-"text": "Beach,",
-"start": 235.34,
-"end": 235.96
-},
-{
-"text": "there's",
-"start": 235.96,
-"end": 236.18
-},
-{
-"text": "a",
-"start": 236.18,
-"end": 236.3
-},
-{
-"text": "building",
-"start": 236.3,
-"end": 236.5
-},
-{
-"text": "called",
-"start": 236.5,
-"end": 236.78
-},
-{
-"text": "Trinity",
-"start": 236.78,
-"end": 237.16
-},
-{
-"text": "Apartments.",
-"start": 237.16,
-"end": 237.982
-},
-{
-"text": "The",
-"start": 238.28,
-"end": 238.36
-},
-{
-"text": "name",
-"start": 238.36,
-"end": 238.56
-},
-{
-"text": "sounds",
-"start": 238.56,
-"end": 238.88
-},
-{
-"text": "like",
-"start": 238.88,
-"end": 239.18
-},
-{
-"text": "a",
-"start": 239.18,
-"end": 239.3
-},
-{
-"text": "nod",
-"start": 239.3,
-"end": 239.5
-},
-{
-"text": "to",
-"start": 239.5,
-"end": 239.74
-},
-{
-"text": "the",
-"start": 239.74,
-"end": 239.86
-},
-{
-"text": "Trinity",
-"start": 239.86,
-"end": 240.2
-},
-{
-"text": "Killer,",
-"start": 240.2,
-"end": 241.08
-},
-{
-"text": "one",
-"start": 241.08,
-"end": 241.22
-},
-{
-"text": "of",
-"start": 241.22,
-"end": 241.34
-},
-{
-"text": "the",
-"start": 241.34,
-"end": 241.46
-},
-{
-"text": "most",
-"start": 241.46,
-"end": 241.7
-},
-{
-"text": "famous",
-"start": 241.7,
-"end": 242.08
-},
-{
-"text": "villains",
-"start": 242.08,
-"end": 242.46
-},
-{
-"text": "in",
-"start": 242.46,
-"end": 242.7
-},
-{
-"text": "the",
-"start": 242.7,
-"end": 242.8
-},
-{
-"text": "TV",
-"start": 242.8,
-"end": 243.0
-},
-{
-"text": "show",
-"start": 243.0,
-"end": 243.56
-},
-{
-"text": "Dexter.",
-"start": 243.56,
-"end": 244.181
-},
-{
-"text": "And",
-"start": 244.46,
-"end": 244.58
-},
-{
-"text": "players",
-"start": 244.58,
-"end": 244.86
-},
-{
-"text": "have",
-"start": 244.86,
-"end": 245.0
-},
-{
-"text": "found",
-"start": 245.0,
-"end": 245.2
-},
-{
-"text": "even",
-"start": 245.2,
-"end": 245.44
-},
-{
-"text": "more:",
-"start": 245.44,
-"end": 246.32
-},
-{
-"text": "a",
-"start": 246.32,
-"end": 246.46
-},
-{
-"text": "boat",
-"start": 246.46,
-"end": 246.72
-},
-{
-"text": "docked",
-"start": 246.72,
-"end": 246.98
-},
-{
-"text": "nearby,",
-"start": 246.98,
-"end": 247.68
-},
-{
-"text": "and",
-"start": 247.68,
-"end": 247.76
-},
-{
-"text": "a",
-"start": 247.76,
-"end": 247.86
-},
-{
-"text": "very",
-"start": 247.86,
-"end": 248.1
-},
-{
-"text": "suspicious",
-"start": 248.1,
-"end": 248.433
-},
-{
-"text": "tool",
-"start": 248.433,
-"end": 248.767
-},
-{
-"text": "kit",
-"start": 248.767,
-"end": 249.1
-},
-{
-"text": "up",
-"start": 249.1,
-"end": 249.34
-},
-{
-"text": "on",
-"start": 249.34,
-"end": 249.48
-},
-{
-"text": "the",
-"start": 249.48,
-"end": 249.58
-},
-{
-"text": "roof.",
-"start": 249.58,
-"end": 250.03
-},
-{
-"text": "Easter",
-"start": 250.28,
-"end": 250.64
-},
-{
-"text": "egg",
-"start": 250.64,
-"end": 250.86
-},
-{
-"text": "number",
-"start": 250.86,
-"end": 251.305
-},
-{
-"text": "twelve:",
-"start": 251.305,
-"end": 251.749
-},
-{
-"text": "the",
-"start": 252.16,
-"end": 252.2
-},
-{
-"text": "water",
-"start": 252.2,
-"end": 252.44
-},
-{
-"text": "cooler.",
-"start": 252.44,
-"end": 253.052
-},
-{
-"text": "This",
-"start": 253.34,
-"end": 253.46
-},
-{
-"text": "one",
-"start": 253.46,
-"end": 253.64
-},
-{
-"text": "isn't",
-"start": 253.64,
-"end": 254.0
-},
-{
-"text": "a",
-"start": 254.0,
-"end": 254.18
-},
-{
-"text": "tribute,",
-"start": 254.18,
-"end": 254.86
-},
-{
-"text": "but",
-"start": 254.86,
-"end": 255.06
-},
-{
-"text": "it's",
-"start": 255.06,
-"end": 255.26
-},
-{
-"text": "the",
-"start": 255.26,
-"end": 255.4
-},
-{
-"text": "kind",
-"start": 255.4,
-"end": 255.6
-},
-{
-"text": "of",
-"start": 255.6,
-"end": 255.78
-},
-{
-"text": "detail",
-"start": 255.78,
-"end": 256.16
-},
-{
-"text": "that",
-"start": 256.16,
-"end": 256.5
-},
-{
-"text": "blows",
-"start": 256.5,
-"end": 256.7
-},
-{
-"text": "your",
-"start": 256.7,
-"end": 256.92
-},
-{
-"text": "mind.",
-"start": 256.92,
-"end": 257.411
-},
-{
-"text": "Shoot",
-"start": 257.74,
-"end": 257.92
-},
-{
-"text": "a",
-"start": 257.92,
-"end": 258.04
-},
-{
-"text": "water",
-"start": 258.04,
-"end": 258.28
-},
-{
-"text": "cooler,",
-"start": 258.28,
-"end": 258.8
-},
-{
-"text": "and",
-"start": 258.8,
-"end": 258.84
-},
-{
-"text": "the",
-"start": 258.84,
-"end": 258.96
-},
-{
-"text": "water",
-"start": 258.96,
-"end": 259.16
-},
-{
-"text": "only",
-"start": 259.16,
-"end": 259.48
-},
-{
-"text": "drains",
-"start": 259.48,
-"end": 259.72
-},
-{
-"text": "down",
-"start": 259.72,
-"end": 260.02
-},
-{
-"text": "to",
-"start": 260.02,
-"end": 260.18
-},
-{
-"text": "the",
-"start": 260.18,
-"end": 260.3
-},
-{
-"text": "level",
-"start": 260.3,
-"end": 260.5
-},
-{
-"text": "of",
-"start": 260.5,
-"end": 260.74
-},
-{
-"text": "the",
-"start": 260.74,
-"end": 260.84
-},
-{
-"text": "bullet",
-"start": 260.84,
-"end": 261.04
-},
-{
-"text": "hole.",
-"start": 261.04,
-"end": 261.404
-},
-{
-"text": "The",
-"start": 261.68,
-"end": 261.82
-},
-{
-"text": "floor",
-"start": 261.82,
-"end": 262.1
-},
-{
-"text": "around",
-"start": 262.1,
-"end": 262.42
-},
-{
-"text": "it",
-"start": 262.42,
-"end": 262.68
-},
-{
-"text": "gets",
-"start": 262.68,
-"end": 262.86
-},
-{
-"text": "wet.",
-"start": 262.86,
-"end": 263.444
-},
-{
-"text": "And",
-"start": 263.74,
-"end": 263.82
-},
-{
-"text": "if",
-"start": 263.82,
-"end": 263.96
-},
-{
-"text": "you",
-"start": 263.96,
-"end": 264.16
-},
-{
-"text": "shoot",
-"start": 264.16,
-"end": 264.38
-},
-{
-"text": "it",
-"start": 264.38,
-"end": 264.5
-},
-{
-"text": "again,",
-"start": 264.5,
-"end": 265.34
-},
-{
-"text": "lower",
-"start": 265.34,
-"end": 265.52
-},
-{
-"text": "down,",
-"start": 265.52,
-"end": 266.26
-},
-{
-"text": "even",
-"start": 266.26,
-"end": 266.46
-},
-{
-"text": "more",
-"start": 266.46,
-"end": 266.7
-},
-{
-"text": "water",
-"start": 266.7,
-"end": 267.0
-},
-{
-"text": "pours",
-"start": 267.0,
-"end": 267.22
-},
-{
-"text": "out.",
-"start": 267.22,
-"end": 267.73
-},
-{
-"text": "Easter",
-"start": 268.04,
-"end": 268.26
-},
-{
-"text": "egg",
-"start": 268.26,
-"end": 268.48
-},
-{
-"text": "number",
-"start": 268.48,
-"end": 268.985
-},
-{
-"text": "thirteen:",
-"start": 268.985,
-"end": 269.49
-},
-{
-"text": "the",
-"start": 269.76,
-"end": 269.88
-},
-{
-"text": "portal",
-"start": 269.88,
-"end": 270.12
-},
-{
-"text": "to",
-"start": 270.12,
-"end": 270.42
-},
-{
-"text": "Vice",
-"start": 270.42,
-"end": 270.62
-},
-{
-"text": "City.",
-"start": 270.62,
-"end": 271.145
-},
-{
-"text": "This",
-"start": 271.4,
-"end": 271.62
-},
-{
-"text": "is",
-"start": 271.62,
-"end": 271.76
-},
-{
-"text": "the",
-"start": 271.76,
-"end": 271.9
-},
-{
-"text": "hardest",
-"start": 271.9,
-"end": 272.16
-},
-{
-"text": "one",
-"start": 272.16,
-"end": 272.46
-},
-{
-"text": "of",
-"start": 272.46,
-"end": 272.62
+"text": "with",
+"start": 64.62,
+"end": 64.82
 },
 {
 "text": "them",
-"start": 272.62,
-"end": 272.74
+"start": 64.82,
+"end": 65.02
 },
 {
-"text": "all.",
+"text": "and",
+"start": 65.02,
+"end": 65.2
+},
+{
+"text": "pet",
+"start": 65.2,
+"end": 65.38
+},
+{
+"text": "them,",
+"start": 65.38,
+"end": 65.8
+},
+{
+"text": "and",
+"start": 65.8,
+"end": 65.9
+},
+{
+"text": "one",
+"start": 65.9,
+"end": 66.04
+},
+{
+"text": "of",
+"start": 66.04,
+"end": 66.18
+},
+{
+"text": "them",
+"start": 66.18,
+"end": 66.32
+},
+{
+"text": "can",
+"start": 66.32,
+"end": 66.5
+},
+{
+"text": "even",
+"start": 66.5,
+"end": 66.74
+},
+{
+"text": "dig",
+"start": 66.74,
+"end": 66.96
+},
+{
+"text": "up",
+"start": 66.96,
+"end": 67.14
+},
+{
+"text": "a",
+"start": 67.14,
+"end": 67.32
+},
+{
+"text": "wallet",
+"start": 67.32,
+"end": 67.5
+},
+{
+"text": "full",
+"start": 67.5,
+"end": 67.72
+},
+{
+"text": "of",
+"start": 67.72,
+"end": 67.88
+},
+{
+"text": "cash.",
+"start": 67.88,
+"end": 68.416
+},
+{
+"text": "The",
+"start": 68.666,
+"end": 68.8
+},
+{
+"text": "strange",
+"start": 68.8,
+"end": 69.1
+},
+{
+"text": "part",
+"start": 69.1,
+"end": 69.4
+},
+{
+"text": "is",
+"start": 69.4,
+"end": 69.6
+},
+{
+"text": "that",
+"start": 69.6,
+"end": 69.74
+},
+{
+"text": "the",
+"start": 69.74,
+"end": 69.86
+},
+{
+"text": "island",
+"start": 69.86,
+"end": 70.1
+},
+{
+"text": "shows",
+"start": 70.1,
+"end": 70.36
+},
+{
+"text": "up",
+"start": 70.36,
+"end": 70.56
+},
+{
+"text": "near",
+"start": 70.56,
+"end": 70.72
+},
+{
+"text": "the",
+"start": 70.72,
+"end": 70.88
+},
+{
+"text": "spot",
+"start": 70.88,
+"end": 71.12
+},
+{
+"text": "where",
+"start": 71.12,
+"end": 71.32
+},
+{
+"text": "he",
+"start": 71.32,
+"end": 71.46
+},
+{
+"text": "finds",
+"start": 71.46,
+"end": 71.74
+},
+{
+"text": "you,",
+"start": 71.74,
+"end": 72.12
+},
+{
+"text": "so",
+"start": 72.12,
+"end": 72.44
+},
+{
+"text": "don't",
+"start": 72.44,
+"end": 72.62
+},
+{
+"text": "expect",
+"start": 72.62,
+"end": 72.94
+},
+{
+"text": "it",
+"start": 72.94,
+"end": 73.12
+},
+{
+"text": "to",
+"start": 73.12,
+"end": 73.24
+},
+{
+"text": "be",
+"start": 73.24,
+"end": 73.36
+},
+{
+"text": "in",
+"start": 73.36,
+"end": 73.46
+},
+{
+"text": "the",
+"start": 73.46,
+"end": 73.58
+},
+{
+"text": "same",
+"start": 73.58,
+"end": 73.76
+},
+{
+"text": "place",
+"start": 73.76,
+"end": 74.02
+},
+{
+"text": "twice.",
+"start": 74.02,
+"end": 74.704
+},
+{
+"text": "Easter",
+"start": 75.26,
+"end": 75.26
+},
+{
+"text": "egg",
+"start": 75.26,
+"end": 75.46
+},
+{
+"text": "number",
+"start": 75.46,
+"end": 75.68
+},
+{
+"text": "three:",
+"start": 75.68,
+"end": 76.311
+},
+{
+"text": "the",
+"start": 76.62,
+"end": 76.68
+},
+{
+"text": "talking",
+"start": 76.68,
+"end": 77.0
+},
+{
+"text": "parrot.",
+"start": 77.0,
+"end": 77.577
+},
+{
+"text": "Behind",
+"start": 77.86,
+"end": 78.05
+},
+{
+"text": "a",
+"start": 78.05,
+"end": 78.24
+},
+{
+"text": "liquor",
+"start": 78.24,
+"end": 78.4
+},
+{
+"text": "store",
+"start": 78.4,
+"end": 78.74
+},
+{
+"text": "in",
+"start": 78.74,
+"end": 79.06
+},
+{
+"text": "Key",
+"start": 79.06,
+"end": 79.38
+},
+{
+"text": "Lento,",
+"start": 79.38,
+"end": 79.7
+},
+{
+"text": "there's",
+"start": 79.7,
+"end": 79.94
+},
+{
+"text": "an",
+"start": 79.94,
+"end": 80.04
+},
+{
+"text": "illegal",
+"start": 80.04,
+"end": 80.36
+},
+{
+"text": "exotic",
+"start": 80.36,
+"end": 80.78
+},
+{
+"text": "animal",
+"start": 80.78,
+"end": 81.14
+},
+{
+"text": "business.",
+"start": 81.14,
+"end": 81.793
+},
+{
+"text": "Inside,",
+"start": 82.043,
+"end": 82.78
+},
+{
+"text": "in",
+"start": 82.78,
+"end": 82.98
+},
+{
+"text": "a",
+"start": 82.98,
+"end": 83.12
+},
+{
+"text": "cage,",
+"start": 83.12,
+"end": 83.7
+},
+{
+"text": "there's",
+"start": 83.7,
+"end": 83.96
+},
+{
+"text": "a",
+"start": 83.96,
+"end": 84.08
+},
+{
+"text": "red",
+"start": 84.08,
+"end": 84.26
+},
+{
+"text": "parrot.",
+"start": 84.26,
+"end": 84.867
+},
+{
+"text": "Talk",
+"start": 85.117,
+"end": 85.3
+},
+{
+"text": "to",
+"start": 85.3,
+"end": 85.54
+},
+{
+"text": "him,",
+"start": 85.54,
+"end": 86.06
+},
+{
+"text": "and",
+"start": 86.06,
+"end": 86.14
+},
+{
+"text": "he'll",
+"start": 86.14,
+"end": 86.3
+},
+{
+"text": "give",
+"start": 86.3,
+"end": 86.44
+},
+{
+"text": "you",
+"start": 86.44,
+"end": 86.6
+},
+{
+"text": "a",
+"start": 86.6,
+"end": 86.72
+},
+{
+"text": "clue.",
+"start": 86.72,
+"end": 87.163
+},
+{
+"text": "And",
+"start": 87.56,
+"end": 87.56
+},
+{
+"text": "that",
+"start": 87.56,
+"end": 87.78
+},
+{
+"text": "clue",
+"start": 87.78,
+"end": 88.0
+},
+{
+"text": "leads",
+"start": 88.0,
+"end": 88.28
+},
+{
+"text": "you",
+"start": 88.28,
+"end": 88.54
+},
+{
+"text": "to",
+"start": 88.54,
+"end": 88.68
+},
+{
+"text": "a",
+"start": 88.68,
+"end": 88.84
+},
+{
+"text": "stash",
+"start": 88.84,
+"end": 89.08
+},
+{
+"text": "of",
+"start": 89.08,
+"end": 89.34
+},
+{
+"text": "money,",
+"start": 89.34,
+"end": 89.62
+},
+{
+"text": "hidden",
+"start": 89.62,
+"end": 89.92
+},
+{
+"text": "inside",
+"start": 89.92,
+"end": 90.4
+},
+{
+"text": "a",
+"start": 90.4,
+"end": 90.56
+},
+{
+"text": "vent.",
+"start": 90.56,
+"end": 91.006
+},
+{
+"text": "Easter",
+"start": 91.54,
+"end": 91.54
+},
+{
+"text": "egg",
+"start": 91.54,
+"end": 91.78
+},
+{
+"text": "number",
+"start": 91.78,
+"end": 91.98
+},
+{
+"text": "four:",
+"start": 91.98,
+"end": 92.675
+},
+{
+"text": "the",
+"start": 93.12,
+"end": 93.16
+},
+{
+"text": "Skunk",
+"start": 93.16,
+"end": 93.5
+},
+{
+"text": "Ape.",
+"start": 93.5,
+"end": 94.052
+},
+{
+"text": "Florida",
+"start": 94.5,
+"end": 94.6
+},
+{
+"text": "has",
+"start": 94.6,
+"end": 94.84
+},
+{
+"text": "a",
+"start": 94.84,
+"end": 94.98
+},
+{
+"text": "real",
+"start": 94.98,
+"end": 95.2
+},
+{
+"text": "legend",
+"start": 95.2,
+"end": 95.54
+},
+{
+"text": "about",
+"start": 95.54,
+"end": 95.76
+},
+{
+"text": "a",
+"start": 95.76,
+"end": 95.9
+},
+{
+"text": "giant",
+"start": 95.9,
+"end": 96.24
+},
+{
+"text": "ape",
+"start": 96.24,
+"end": 96.6
+},
+{
+"text": "living",
+"start": 96.6,
+"end": 96.96
+},
+{
+"text": "in",
+"start": 96.96,
+"end": 97.16
+},
+{
+"text": "the",
+"start": 97.16,
+"end": 97.32
+},
+{
+"text": "swamps,",
+"start": 97.32,
+"end": 98.22
+},
+{
+"text": "kind",
+"start": 98.22,
+"end": 98.34
+},
+{
+"text": "of",
+"start": 98.34,
+"end": 98.48
+},
+{
+"text": "like",
+"start": 98.48,
+"end": 98.64
+},
+{
+"text": "Bigfoot.",
+"start": 98.64,
+"end": 99.324
+},
+{
+"text": "They",
+"start": 99.58,
+"end": 99.72
+},
+{
+"text": "call",
+"start": 99.72,
+"end": 99.9
+},
+{
+"text": "him",
+"start": 99.9,
+"end": 100.08
+},
+{
+"text": "the",
+"start": 100.08,
+"end": 100.2
+},
+{
+"text": "Skunk",
+"start": 100.2,
+"end": 100.46
+},
+{
+"text": "Ape,",
+"start": 100.46,
+"end": 101.06
+},
+{
+"text": "and",
+"start": 101.06,
+"end": 101.14
+},
+{
+"text": "GTA",
+"start": 101.14,
+"end": 101.42
+},
+{
+"text": "6",
+"start": 101.42,
+"end": 101.7
+},
+{
+"text": "has",
+"start": 101.7,
+"end": 102.04
+},
+{
+"text": "him.",
+"start": 102.04,
+"end": 102.507
+},
+{
+"text": "He",
+"start": 102.76,
+"end": 102.92
+},
+{
+"text": "lives",
+"start": 102.92,
+"end": 103.12
+},
+{
+"text": "in",
+"start": 103.12,
+"end": 103.34
+},
+{
+"text": "the",
+"start": 103.34,
+"end": 103.5
+},
+{
+"text": "swamps",
+"start": 103.5,
+"end": 103.9
+},
+{
+"text": "south",
+"start": 103.9,
+"end": 104.16
+},
+{
+"text": "of",
+"start": 104.16,
+"end": 104.42
+},
+{
+"text": "Hamlet,",
+"start": 104.42,
+"end": 104.94
+},
+{
+"text": "and",
+"start": 104.94,
+"end": 105.06
+},
+{
+"text": "a",
+"start": 105.06,
+"end": 105.18
+},
+{
+"text": "hunter",
+"start": 105.18,
+"end": 105.42
+},
+{
+"text": "named",
+"start": 105.42,
+"end": 105.8
+},
+{
+"text": "Kirk",
+"start": 105.8,
+"end": 106.06
+},
+{
+"text": "has",
+"start": 106.06,
+"end": 106.34
+},
+{
+"text": "put",
+"start": 106.34,
+"end": 106.56
+},
+{
+"text": "up",
+"start": 106.56,
+"end": 106.7
+},
+{
+"text": "flyers",
+"start": 106.7,
+"end": 107.04
+},
+{
+"text": "all",
+"start": 107.04,
+"end": 107.5
+},
+{
+"text": "over",
+"start": 107.5,
+"end": 107.78
+},
+{
+"text": "the",
+"start": 107.78,
+"end": 107.96
+},
+{
+"text": "area.",
+"start": 107.96,
+"end": 108.53
+},
+{
+"text": "Kirk",
+"start": 108.94,
+"end": 108.96
+},
+{
+"text": "asks",
+"start": 108.96,
+"end": 109.24
+},
+{
+"text": "you",
+"start": 109.24,
+"end": 109.5
+},
+{
+"text": "to",
+"start": 109.5,
+"end": 109.64
+},
+{
+"text": "help",
+"start": 109.64,
+"end": 109.78
+},
+{
+"text": "him",
+"start": 109.78,
+"end": 110.0
+},
+{
+"text": "track",
+"start": 110.0,
+"end": 110.24
+},
+{
+"text": "the",
+"start": 110.24,
+"end": 110.48
+},
+{
+"text": "creature",
+"start": 110.48,
+"end": 110.78
+},
+{
+"text": "over",
+"start": 110.78,
+"end": 111.12
+},
+{
+"text": "several",
+"start": 111.12,
+"end": 111.54
+},
+{
+"text": "missions,",
+"start": 111.54,
+"end": 112.26
+},
+{
+"text": "and",
+"start": 112.26,
+"end": 112.58
+},
+{
+"text": "you",
+"start": 112.58,
+"end": 112.7
+},
+{
+"text": "even",
+"start": 112.7,
+"end": 112.92
+},
+{
+"text": "get",
+"start": 112.92,
+"end": 113.1
+},
+{
+"text": "to",
+"start": 113.1,
+"end": 113.28
+},
+{
+"text": "use",
+"start": 113.28,
+"end": 113.44
+},
+{
+"text": "a",
+"start": 113.44,
+"end": 113.58
+},
+{
+"text": "drone.",
+"start": 113.58,
+"end": 114.067
+},
+{
+"text": "Easter",
+"start": 114.317,
+"end": 114.66
+},
+{
+"text": "egg",
+"start": 114.66,
+"end": 114.94
+},
+{
+"text": "number",
+"start": 114.94,
+"end": 115.2
+},
+{
+"text": "five:",
+"start": 115.2,
+"end": 115.927
+},
+{
+"text": "the",
+"start": 116.28,
+"end": 116.3
+},
+{
+"text": "UFO.",
+"start": 116.3,
+"end": 117.104
+},
+{
+"text": "Late",
+"start": 117.52,
+"end": 117.54
+},
+{
+"text": "at",
+"start": 117.54,
+"end": 117.68
+},
+{
+"text": "night,",
+"start": 117.68,
+"end": 118.84
+},
+{
+"text": "after",
+"start": 118.84,
+"end": 118.84
+},
+{
+"text": "two",
+"start": 118.84,
+"end": 119.16
+},
+{
+"text": "in",
+"start": 119.16,
+"end": 119.3
+},
+{
+"text": "the",
+"start": 119.3,
+"end": 119.4
+},
+{
+"text": "morning,",
+"start": 119.4,
+"end": 120.02
+},
+{
+"text": "on",
+"start": 120.02,
+"end": 120.12
+},
+{
+"text": "a",
+"start": 120.12,
+"end": 120.26
+},
+{
+"text": "country",
+"start": 120.26,
+"end": 120.5
+},
+{
+"text": "road",
+"start": 120.5,
+"end": 120.86
+},
+{
+"text": "in",
+"start": 120.86,
+"end": 121.16
+},
+{
+"text": "Kelly",
+"start": 121.16,
+"end": 121.34
+},
+{
+"text": "County,",
+"start": 121.34,
+"end": 122.18
+},
+{
+"text": "you",
+"start": 122.18,
+"end": 122.34
+},
+{
+"text": "might",
+"start": 122.34,
+"end": 122.5
+},
+{
+"text": "see",
+"start": 122.5,
+"end": 122.72
+},
+{
+"text": "a",
+"start": 122.72,
+"end": 122.86
+},
+{
+"text": "strange",
+"start": 122.86,
+"end": 123.12
+},
+{
+"text": "light",
+"start": 123.12,
+"end": 123.44
+},
+{
+"text": "in",
+"start": 123.44,
+"end": 123.64
+},
+{
+"text": "the",
+"start": 123.64,
+"end": 123.76
+},
+{
+"text": "woods.",
+"start": 123.76,
+"end": 124.272
+},
+{
+"text": "Go",
+"start": 124.56,
+"end": 124.66
+},
+{
+"text": "check",
+"start": 124.66,
+"end": 124.82
+},
+{
+"text": "it",
+"start": 124.82,
+"end": 124.96
+},
+{
+"text": "out,",
+"start": 124.96,
+"end": 125.28
+},
+{
+"text": "and",
+"start": 125.28,
+"end": 125.38
+},
+{
+"text": "you'll",
+"start": 125.38,
+"end": 125.56
+},
+{
+"text": "witness",
+"start": 125.56,
+"end": 125.82
+},
+{
+"text": "an",
+"start": 125.82,
+"end": 126.02
+},
+{
+"text": "alien",
+"start": 126.02,
+"end": 126.28
+},
+{
+"text": "abduction.",
+"start": 126.28,
+"end": 127.04
+},
+{
+"text": "Finish",
+"start": 127.32,
+"end": 127.54
+},
+{
+"text": "the",
+"start": 127.54,
+"end": 127.78
+},
+{
+"text": "encounter,",
+"start": 127.78,
+"end": 128.56
+},
+{
+"text": "and",
+"start": 128.56,
+"end": 128.7
+},
+{
+"text": "you",
+"start": 128.7,
+"end": 128.82
+},
+{
+"text": "unlock",
+"start": 128.82,
+"end": 129.1
+},
+{
+"text": "a",
+"start": 129.1,
+"end": 129.26
+},
+{
+"text": "trophy",
+"start": 129.26,
+"end": 129.54
+},
+{
+"text": "called",
+"start": 129.54,
+"end": 129.78
+},
+{
+"text": "The",
+"start": 129.78,
+"end": 129.98
+},
+{
+"text": "Truth",
+"start": 129.98,
+"end": 130.2
+},
+{
+"text": "Is",
+"start": 130.2,
+"end": 130.44
+},
+{
+"text": "Out",
+"start": 130.44,
+"end": 130.64
+},
+{
+"text": "There.",
+"start": 130.64,
+"end": 131.059
+},
+{
+"text": "That's",
+"start": 131.32,
+"end": 131.6
+},
+{
+"text": "the",
+"start": 131.6,
+"end": 131.68
+},
+{
+"text": "most",
+"start": 131.68,
+"end": 131.86
+},
+{
+"text": "famous",
+"start": 131.86,
+"end": 132.24
+},
+{
+"text": "line",
+"start": 132.24,
+"end": 132.62
+},
+{
+"text": "from",
+"start": 132.62,
+"end": 132.94
+},
+{
+"text": "the",
+"start": 132.94,
+"end": 133.1
+},
+{
+"text": "TV",
+"start": 133.1,
+"end": 133.32
+},
+{
+"text": "show",
+"start": 133.32,
+"end": 133.58
+},
+{
+"text": "The",
+"start": 133.58,
+"end": 134.108
+},
+{
+"text": "X-Files.",
+"start": 134.108,
+"end": 134.636
+},
+{
+"text": "Easter",
+"start": 134.96,
+"end": 135.18
+},
+{
+"text": "egg",
+"start": 135.18,
+"end": 135.38
+},
+{
+"text": "number",
+"start": 135.38,
+"end": 135.62
+},
+{
+"text": "six:",
+"start": 135.62,
+"end": 136.255
+},
+{
+"text": "the",
+"start": 136.52,
+"end": 136.68
+},
+{
+"text": "turtles",
+"start": 136.68,
+"end": 136.98
+},
+{
+"text": "in",
+"start": 136.98,
+"end": 137.34
+},
+{
+"text": "the",
+"start": 137.34,
+"end": 137.5
+},
+{
+"text": "sewer.",
+"start": 137.5,
+"end": 138.102
+},
+{
+"text": "In",
+"start": 138.36,
+"end": 138.48
+},
+{
+"text": "a",
+"start": 138.48,
+"end": 138.58
+},
+{
+"text": "storm",
+"start": 138.58,
+"end": 138.74
+},
+{
+"text": "drain",
+"start": 138.74,
+"end": 138.96
+},
+{
+"text": "up",
+"start": 138.96,
+"end": 139.16
+},
+{
+"text": "north,",
+"start": 139.16,
+"end": 139.7
+},
+{
+"text": "there",
+"start": 139.7,
+"end": 139.88
+},
+{
+"text": "are",
+"start": 139.88,
+"end": 140.0
+},
+{
+"text": "four",
+"start": 140.0,
+"end": 140.18
+},
+{
+"text": "turtles",
+"start": 140.18,
+"end": 140.5
+},
+{
+"text": "and",
+"start": 140.5,
+"end": 140.7
+},
+{
+"text": "one",
+"start": 140.7,
+"end": 140.86
+},
+{
+"text": "rat.",
+"start": 140.86,
+"end": 141.331
+},
+{
+"text": "They're",
+"start": 141.581,
+"end": 141.86
+},
+{
+"text": "sitting",
+"start": 141.86,
+"end": 142.02
+},
+{
+"text": "next",
+"start": 142.02,
+"end": 142.3
+},
+{
+"text": "to",
+"start": 142.3,
+"end": 142.5
+},
+{
+"text": "some",
+"start": 142.5,
+"end": 142.66
+},
+{
+"text": "pizza",
+"start": 142.66,
+"end": 142.92
+},
+{
+"text": "boxes,",
+"start": 142.92,
+"end": 143.64
+},
+{
+"text": "right",
+"start": 143.64,
+"end": 143.76
+},
+{
+"text": "beside",
+"start": 143.76,
+"end": 144.02
+},
+{
+"text": "a",
+"start": 144.02,
+"end": 144.18
+},
+{
+"text": "puddle",
+"start": 144.18,
+"end": 144.42
+},
+{
+"text": "of",
+"start": 144.42,
+"end": 144.64
+},
+{
+"text": "glowing",
+"start": 144.64,
+"end": 144.86
+},
+{
+"text": "green",
+"start": 144.86,
+"end": 145.14
+},
+{
+"text": "slime.",
+"start": 145.14,
+"end": 145.916
+},
+{
+"text": "Yes,",
+"start": 146.3,
+"end": 146.84
+},
+{
+"text": "that's",
+"start": 146.84,
+"end": 147.16
+},
+{
+"text": "a",
+"start": 147.16,
+"end": 147.2
+},
+{
+"text": "tribute",
+"start": 147.2,
+"end": 147.42
+},
+{
+"text": "to",
+"start": 147.42,
+"end": 147.68
+},
+{
+"text": "the",
+"start": 147.68,
+"end": 147.82
+},
+{
+"text": "Ninja",
+"start": 147.82,
+"end": 148.02
+},
+{
+"text": "Turtles.",
+"start": 148.02,
+"end": 148.802
+},
+{
+"text": "Players",
+"start": 149.052,
+"end": 149.3
+},
+{
+"text": "say",
+"start": 149.3,
+"end": 149.56
+},
+{
+"text": "you",
+"start": 149.56,
+"end": 149.7
+},
+{
+"text": "should",
+"start": 149.7,
+"end": 149.82
+},
+{
+"text": "go",
+"start": 149.82,
+"end": 149.96
+},
+{
+"text": "after",
+"start": 149.96,
+"end": 150.2
+},
+{
+"text": "ten",
+"start": 150.2,
+"end": 150.44
+},
+{
+"text": "at",
+"start": 150.44,
+"end": 150.56
+},
+{
+"text": "night,",
+"start": 150.56,
+"end": 151.08
+},
+{
+"text": "because",
+"start": 151.08,
+"end": 151.3
+},
+{
+"text": "during",
+"start": 151.3,
+"end": 151.52
+},
+{
+"text": "the",
+"start": 151.52,
+"end": 151.74
+},
+{
+"text": "day,",
+"start": 151.74,
+"end": 152.34
+},
+{
+"text": "you'll",
+"start": 152.34,
+"end": 152.48
+},
+{
+"text": "mostly",
+"start": 152.48,
+"end": 152.72
+},
+{
+"text": "just",
+"start": 152.72,
+"end": 153.02
+},
+{
+"text": "find",
+"start": 153.02,
+"end": 153.22
+},
+{
+"text": "the",
+"start": 153.22,
+"end": 153.38
+},
+{
+"text": "empty",
+"start": 153.38,
+"end": 153.62
+},
+{
+"text": "pizza",
+"start": 153.62,
+"end": 153.94
+},
+{
+"text": "boxes.",
+"start": 153.94,
+"end": 154.618
+},
+{
+"text": "Easter",
+"start": 155.18,
+"end": 155.18
+},
+{
+"text": "egg",
+"start": 155.18,
+"end": 155.44
+},
+{
+"text": "number",
+"start": 155.44,
+"end": 155.7
+},
+{
+"text": "seven:",
+"start": 155.7,
+"end": 156.384
+},
+{
+"text": "the",
+"start": 156.66,
+"end": 156.82
+},
+{
+"text": "clown",
+"start": 156.82,
+"end": 157.06
+},
+{
+"text": "in",
+"start": 157.06,
+"end": 157.24
+},
+{
+"text": "the",
+"start": 157.24,
+"end": 157.36
+},
+{
+"text": "elevator.",
+"start": 157.36,
+"end": 157.985
+},
+{
+"text": "In",
+"start": 158.28,
+"end": 158.4
+},
+{
+"text": "one",
+"start": 158.4,
+"end": 158.64
+},
+{
+"text": "building,",
+"start": 158.64,
+"end": 159.3
+},
+{
+"text": "there's",
+"start": 159.3,
+"end": 159.54
+},
+{
+"text": "an",
+"start": 159.54,
+"end": 159.66
+},
+{
+"text": "elevator",
+"start": 159.66,
+"end": 160.02
+},
+{
+"text": "full",
+"start": 160.02,
+"end": 160.32
+},
+{
+"text": "of",
+"start": 160.32,
+"end": 160.94
+},
+{
+"text": "balloons,",
+"start": 160.94,
+"end": 161.4
+},
+{
+"text": "floating",
+"start": 161.4,
+"end": 161.68
+},
+{
+"text": "all",
+"start": 161.68,
+"end": 161.96
+},
+{
+"text": "the",
+"start": 161.96,
+"end": 162.06
+},
+{
+"text": "way",
+"start": 162.06,
+"end": 162.2
+},
+{
+"text": "up",
+"start": 162.2,
+"end": 162.38
+},
+{
+"text": "to",
+"start": 162.38,
+"end": 162.58
+},
+{
+"text": "the",
+"start": 162.58,
+"end": 162.7
+},
+{
+"text": "ceiling.",
+"start": 162.7,
+"end": 163.3
+},
+{
+"text": "Press",
+"start": 163.58,
+"end": 163.78
+},
+{
+"text": "the",
+"start": 163.78,
+"end": 163.96
+},
+{
+"text": "button",
+"start": 163.96,
+"end": 164.12
+},
+{
+"text": "for",
+"start": 164.12,
+"end": 164.34
+},
+{
+"text": "the",
+"start": 164.34,
+"end": 164.48
+},
+{
+"text": "roof,",
+"start": 164.48,
+"end": 165.14
+},
+{
+"text": "and",
+"start": 165.14,
+"end": 165.3
+},
+{
+"text": "there's",
+"start": 165.3,
+"end": 165.52
+},
+{
+"text": "a",
+"start": 165.52,
+"end": 165.58
+},
+{
+"text": "clown",
+"start": 165.58,
+"end": 165.8
+},
+{
+"text": "waiting",
+"start": 165.8,
+"end": 166.04
+},
+{
+"text": "for",
+"start": 166.04,
+"end": 166.32
+},
+{
+"text": "you.",
+"start": 166.32,
+"end": 166.815
+},
+{
+"text": "Fans",
+"start": 167.28,
+"end": 167.32
+},
+{
+"text": "see",
+"start": 167.32,
+"end": 167.6
+},
+{
+"text": "it",
+"start": 167.6,
+"end": 167.72
+},
+{
+"text": "as",
+"start": 167.72,
+"end": 167.88
+},
+{
+"text": "a",
+"start": 167.88,
+"end": 168.02
+},
+{
+"text": "tribute",
+"start": 168.02,
+"end": 168.22
+},
+{
+"text": "to",
+"start": 168.22,
+"end": 168.48
+},
+{
+"text": "the",
+"start": 168.48,
+"end": 168.58
+},
+{
+"text": "movie",
+"start": 168.58,
+"end": 168.86
+},
+{
+"text": "It,",
+"start": 168.86,
+"end": 169.14
+},
+{
+"text": "and",
+"start": 169.14,
+"end": 169.7
+},
+{
+"text": "it",
+"start": 169.7,
+"end": 169.82
+},
+{
+"text": "has",
+"start": 169.82,
+"end": 170.0
+},
+{
+"text": "scared",
+"start": 170.0,
+"end": 170.32
+},
+{
+"text": "plenty",
+"start": 170.32,
+"end": 170.64
+},
+{
+"text": "of",
+"start": 170.64,
+"end": 170.84
+},
+{
+"text": "players.",
+"start": 170.84,
+"end": 171.467
+},
+{
+"text": "Easter",
+"start": 172.08,
+"end": 172.08
+},
+{
+"text": "egg",
+"start": 172.08,
+"end": 172.34
+},
+{
+"text": "number",
+"start": 172.34,
+"end": 172.72
+},
+{
+"text": "eight:",
+"start": 172.72,
+"end": 173.335
+},
+{
+"text": "the",
+"start": 173.68,
+"end": 173.72
+},
+{
+"text": "Mario",
+"start": 173.72,
+"end": 174.02
+},
+{
+"text": "and",
+"start": 174.02,
+"end": 174.18
+},
+{
+"text": "Luigi",
+"start": 174.18,
+"end": 174.46
+},
+{
+"text": "caps.",
+"start": 174.46,
+"end": 175.409
+},
+{
+"text": "In",
+"start": 175.7,
+"end": 175.8
+},
+{
+"text": "the",
+"start": 175.8,
+"end": 175.96
+},
+{
+"text": "ruins",
+"start": 175.96,
+"end": 176.18
+},
+{
+"text": "of",
+"start": 176.18,
+"end": 176.5
+},
+{
+"text": "an",
+"start": 176.5,
+"end": 176.6
+},
+{
+"text": "old",
+"start": 176.6,
+"end": 176.84
+},
+{
+"text": "paper",
+"start": 176.84,
+"end": 177.1
+},
+{
+"text": "mill,",
+"start": 177.1,
+"end": 177.4
+},
+{
+"text": "just",
+"start": 177.4,
+"end": 177.68
+},
+{
+"text": "north",
+"start": 177.68,
+"end": 177.9
+},
+{
+"text": "of",
+"start": 177.9,
+"end": 178.12
+},
+{
+"text": "Mount",
+"start": 178.12,
+"end": 178.41
+},
+{
+"text": "Kalaga",
+"start": 178.41,
+"end": 178.7
+},
+{
+"text": "National",
+"start": 178.7,
+"end": 178.94
+},
+{
+"text": "Park,",
+"start": 178.94,
+"end": 180.04
+},
+{
+"text": "there's",
+"start": 180.04,
+"end": 180.5
+},
+{
+"text": "a",
+"start": 180.5,
+"end": 180.62
+},
+{
+"text": "hidden",
+"start": 180.62,
+"end": 180.88
+},
+{
+"text": "floating",
+"start": 180.88,
+"end": 181.28
+},
+{
+"text": "block.",
+"start": 181.28,
+"end": 181.9
+},
+{
+"text": "Hit",
+"start": 182.15,
+"end": 182.32
+},
+{
+"text": "it",
+"start": 182.32,
+"end": 182.42
+},
+{
+"text": "from",
+"start": 182.42,
+"end": 182.56
+},
+{
+"text": "below,",
+"start": 182.56,
+"end": 183.12
+},
+{
+"text": "and",
+"start": 183.12,
+"end": 183.3
+},
+{
+"text": "you",
+"start": 183.3,
+"end": 183.42
+},
+{
+"text": "get",
+"start": 183.42,
+"end": 183.58
+},
+{
+"text": "two",
+"start": 183.58,
+"end": 183.84
+},
+{
+"text": "free",
+"start": 183.84,
+"end": 184.12
+},
+{
+"text": "caps.",
+"start": 184.12,
+"end": 184.769
+},
+{
+"text": "Each",
+"start": 185.06,
+"end": 185.2
+},
+{
+"text": "one",
+"start": 185.2,
+"end": 185.46
+},
+{
+"text": "has",
+"start": 185.46,
+"end": 185.74
+},
+{
+"text": "the",
+"start": 185.74,
+"end": 185.92
+},
+{
+"text": "initial",
+"start": 185.92,
+"end": 186.24
+},
+{
+"text": "of",
+"start": 186.24,
+"end": 186.52
+},
+{
+"text": "a",
+"start": 186.52,
+"end": 186.62
+},
+{
+"text": "main",
+"start": 186.62,
+"end": 186.82
+},
+{
+"text": "character:",
+"start": 186.82,
+"end": 187.521
+},
+{
+"text": "J",
+"start": 187.94,
+"end": 187.98
+},
+{
+"text": "for",
+"start": 187.98,
+"end": 188.2
+},
+{
+"text": "Jason,",
+"start": 188.2,
+"end": 188.46
+},
+{
+"text": "and",
+"start": 188.46,
+"end": 188.92
+},
+{
+"text": "L",
+"start": 188.92,
+"end": 189.08
+},
+{
+"text": "for",
+"start": 189.08,
+"end": 189.32
+},
+{
+"text": "Lucia.",
+"start": 189.32,
+"end": 189.91
+},
+{
+"text": "It's",
+"start": 190.16,
+"end": 190.38
+},
+{
+"text": "a",
+"start": 190.38,
+"end": 190.5
+},
+{
+"text": "clear",
+"start": 190.5,
+"end": 190.72
+},
+{
+"text": "nod",
+"start": 190.72,
+"end": 191.0
+},
+{
+"text": "to",
+"start": 191.0,
+"end": 191.32
+},
+{
+"text": "Mario",
+"start": 191.32,
+"end": 191.56
+},
+{
+"text": "and",
+"start": 191.56,
+"end": 191.76
+},
+{
+"text": "Luigi.",
+"start": 191.76,
+"end": 192.401
+},
+{
+"text": "Easter",
+"start": 192.7,
+"end": 192.94
+},
+{
+"text": "egg",
+"start": 192.94,
+"end": 193.14
+},
+{
+"text": "number",
+"start": 193.14,
+"end": 193.4
+},
+{
+"text": "nine:",
+"start": 193.4,
+"end": 194.022
+},
+{
+"text": "the",
+"start": 194.3,
+"end": 194.4
+},
+{
+"text": "Fast",
+"start": 194.4,
+"end": 194.66
+},
+{
+"text": "and",
+"start": 194.66,
+"end": 194.84
+},
+{
+"text": "Furious",
+"start": 194.84,
+"end": 195.16
+},
+{
+"text": "car.",
+"start": 195.16,
+"end": 195.695
+},
+{
+"text": "In",
+"start": 195.945,
+"end": 196.08
+},
+{
+"text": "a",
+"start": 196.08,
+"end": 196.18
+},
+{
+"text": "garage",
+"start": 196.18,
+"end": 196.48
+},
+{
+"text": "on",
+"start": 196.48,
+"end": 196.84
+},
+{
+"text": "Vespucci",
+"start": 196.84,
+"end": 197.3
+},
+{
+"text": "Island,",
+"start": 197.3,
+"end": 197.98
+},
+{
+"text": "there's",
+"start": 197.98,
+"end": 198.24
+},
+{
+"text": "a",
+"start": 198.24,
+"end": 198.34
+},
+{
+"text": "green",
+"start": 198.34,
+"end": 198.56
+},
+{
+"text": "sports",
+"start": 198.56,
+"end": 198.92
+},
+{
+"text": "car.",
+"start": 198.92,
+"end": 199.441
+},
+{
+"text": "It's",
+"start": 199.8,
+"end": 199.9
+},
+{
+"text": "a",
+"start": 199.9,
+"end": 199.98
+},
+{
+"text": "tribute",
+"start": 199.98,
+"end": 200.16
+},
+{
+"text": "to",
+"start": 200.16,
+"end": 200.42
+},
+{
+"text": "the",
+"start": 200.42,
+"end": 200.52
+},
+{
+"text": "car",
+"start": 200.52,
+"end": 200.72
+},
+{
+"text": "Paul",
+"start": 200.72,
+"end": 201.06
+},
+{
+"text": "Walker",
+"start": 201.06,
+"end": 201.34
+},
+{
+"text": "drove",
+"start": 201.34,
+"end": 201.66
+},
+{
+"text": "in",
+"start": 201.66,
+"end": 201.94
+},
+{
+"text": "the",
+"start": 201.94,
+"end": 202.02
+},
+{
+"text": "first",
+"start": 202.02,
+"end": 202.24
+},
+{
+"text": "Fast",
+"start": 202.24,
+"end": 202.48
+},
+{
+"text": "and",
+"start": 202.48,
+"end": 202.68
+},
+{
+"text": "Furious",
+"start": 202.68,
+"end": 202.94
+},
+{
+"text": "movie.",
+"start": 202.94,
+"end": 203.536
+},
+{
+"text": "And",
+"start": 203.88,
+"end": 203.96
+},
+{
+"text": "it's",
+"start": 203.96,
+"end": 204.18
+},
+{
+"text": "not",
+"start": 204.18,
+"end": 204.38
+},
+{
+"text": "just",
+"start": 204.38,
+"end": 204.62
+},
+{
+"text": "for",
+"start": 204.62,
+"end": 204.9
+},
+{
+"text": "show:",
+"start": 204.9,
+"end": 205.413
+},
+{
+"text": "you",
+"start": 205.663,
+"end": 205.8
+},
+{
+"text": "can",
+"start": 205.8,
+"end": 205.98
+},
+{
+"text": "drive",
+"start": 205.98,
+"end": 206.2
+},
+{
+"text": "it,",
+"start": 206.2,
+"end": 206.92
+},
+{
+"text": "and",
+"start": 206.92,
+"end": 207.06
+},
+{
+"text": "you",
+"start": 207.06,
+"end": 207.16
+},
+{
+"text": "can",
+"start": 207.16,
+"end": 207.36
+},
+{
+"text": "keep",
+"start": 207.36,
+"end": 207.56
+},
+{
+"text": "it.",
+"start": 207.56,
+"end": 207.907
+},
+{
+"text": "And",
+"start": 208.2,
+"end": 208.4
+},
+{
+"text": "if",
+"start": 208.4,
+"end": 208.54
+},
+{
+"text": "you",
+"start": 208.54,
+"end": 208.66
+},
+{
+"text": "open",
+"start": 208.66,
+"end": 208.96
+},
+{
+"text": "the",
+"start": 208.96,
+"end": 209.12
+},
+{
+"text": "trunk,",
+"start": 209.12,
+"end": 209.64
+},
+{
+"text": "there's",
+"start": 209.64,
+"end": 209.86
+},
+{
+"text": "one",
+"start": 209.86,
+"end": 210.12
+},
+{
+"text": "more",
+"start": 210.12,
+"end": 210.36
+},
+{
+"text": "tribute,",
+"start": 210.36,
+"end": 211.08
+},
+{
+"text": "this",
+"start": 211.08,
+"end": 211.22
+},
+{
+"text": "time",
+"start": 211.22,
+"end": 211.52
+},
+{
+"text": "to",
+"start": 211.52,
+"end": 211.86
+},
+{
+"text": "Toy",
+"start": 211.86,
+"end": 212.06
+},
+{
+"text": "Story.",
+"start": 212.06,
+"end": 212.646
+},
+{
+"text": "Easter",
+"start": 212.98,
+"end": 213.28
+},
+{
+"text": "egg",
+"start": 213.28,
+"end": 213.62
+},
+{
+"text": "number",
+"start": 213.62,
+"end": 214.093
+},
+{
+"text": "ten:",
+"start": 214.093,
+"end": 214.565
+},
+{
+"text": "Scarface.",
+"start": 215.12,
+"end": 215.724
+},
+{
+"text": "GTA",
+"start": 216.46,
+"end": 216.46
+},
+{
+"text": "Vice",
+"start": 216.46,
+"end": 216.72
+},
+{
+"text": "City",
+"start": 216.72,
+"end": 217.04
+},
+{
+"text": "was",
+"start": 217.04,
+"end": 217.28
+},
+{
+"text": "always",
+"start": 217.28,
+"end": 217.6
+},
+{
+"text": "inspired",
+"start": 217.6,
+"end": 217.98
+},
+{
+"text": "by",
+"start": 217.98,
+"end": 218.26
+},
+{
+"text": "the",
+"start": 218.26,
+"end": 218.36
+},
+{
+"text": "movie",
+"start": 218.36,
+"end": 218.62
+},
+{
+"text": "Scarface.",
+"start": 218.62,
+"end": 219.416
+},
+{
+"text": "And",
+"start": 219.72,
+"end": 219.84
+},
+{
+"text": "GTA",
+"start": 219.84,
+"end": 220.12
+},
+{
+"text": "6",
+"start": 220.12,
+"end": 220.44
+},
+{
+"text": "pays",
+"start": 220.44,
+"end": 220.74
+},
+{
+"text": "tribute",
+"start": 220.74,
+"end": 221.1
+},
+{
+"text": "to",
+"start": 221.1,
+"end": 221.3
+},
+{
+"text": "it",
+"start": 221.3,
+"end": 221.44
+},
+{
+"text": "at",
+"start": 221.44,
+"end": 221.62
+},
+{
+"text": "a",
+"start": 221.62,
+"end": 221.72
+},
+{
+"text": "motel",
+"start": 221.72,
+"end": 222.02
+},
+{
+"text": "in",
+"start": 222.02,
+"end": 222.34
+},
+{
+"text": "Ocean",
+"start": 222.34,
+"end": 222.6
+},
+{
+"text": "Beach.",
+"start": 222.6,
+"end": 223.176
+},
+{
+"text": "Go",
+"start": 223.426,
+"end": 223.64
+},
+{
+"text": "alone,",
+"start": 223.64,
+"end": 223.92
+},
+{
+"text": "around",
+"start": 223.92,
+"end": 224.34
+},
+{
+"text": "noon,",
+"start": 224.34,
+"end": 224.92
+},
+{
+"text": "and",
+"start": 224.92,
+"end": 224.98
+},
+{
+"text": "you'll",
+"start": 224.98,
+"end": 225.16
+},
+{
+"text": "walk",
+"start": 225.16,
+"end": 225.32
+},
+{
+"text": "right",
+"start": 225.32,
+"end": 225.6
+},
+{
+"text": "into",
+"start": 225.6,
+"end": 225.88
+},
+{
+"text": "an",
+"start": 225.88,
+"end": 226.02
+},
+{
+"text": "ambush",
+"start": 226.02,
+"end": 226.3
+},
+{
+"text": "that",
+"start": 226.3,
+"end": 226.58
+},
+{
+"text": "brings",
+"start": 226.58,
+"end": 226.76
+},
+{
+"text": "back",
+"start": 226.76,
+"end": 227.14
+},
+{
+"text": "the",
+"start": 227.14,
+"end": 227.28
+},
+{
+"text": "movie's",
+"start": 227.28,
+"end": 227.66
+},
+{
+"text": "famous",
+"start": 227.66,
+"end": 227.94
+},
+{
+"text": "motel",
+"start": 227.94,
+"end": 228.32
+},
+{
+"text": "scene.",
+"start": 228.32,
+"end": 228.87
+},
+{
+"text": "And",
+"start": 229.16,
+"end": 229.28
+},
+{
+"text": "inside",
+"start": 229.28,
+"end": 229.54
+},
+{
+"text": "the",
+"start": 229.54,
+"end": 229.74
+},
+{
+"text": "room,",
+"start": 229.74,
+"end": 230.06
+},
+{
+"text": "there's",
+"start": 230.06,
+"end": 230.28
+},
+{
+"text": "a",
+"start": 230.28,
+"end": 230.48
+},
+{
+"text": "small",
+"start": 230.48,
+"end": 230.66
+},
+{
+"text": "submachine",
+"start": 230.66,
+"end": 231.16
+},
+{
+"text": "gun",
+"start": 231.16,
+"end": 231.42
+},
+{
+"text": "waiting",
+"start": 231.42,
+"end": 231.66
+},
+{
+"text": "for",
+"start": 231.66,
+"end": 232.0
+},
+{
+"text": "you.",
+"start": 232.0,
+"end": 232.403
+},
+{
+"text": "Easter",
+"start": 232.98,
+"end": 232.98
+},
+{
+"text": "egg",
+"start": 232.98,
+"end": 233.16
+},
+{
+"text": "number",
+"start": 233.16,
+"end": 233.706
+},
+{
+"text": "eleven:",
+"start": 233.706,
+"end": 234.251
+},
+{
+"text": "the",
+"start": 234.6,
+"end": 234.7
+},
+{
+"text": "Dexter",
+"start": 234.7,
+"end": 234.94
+},
+{
+"text": "references.",
+"start": 234.94,
+"end": 235.898
+},
+{
+"text": "In",
+"start": 236.22,
+"end": 236.34
+},
+{
+"text": "Vice",
+"start": 236.34,
+"end": 236.58
+},
+{
+"text": "Beach,",
+"start": 236.58,
+"end": 237.26
+},
+{
+"text": "there's",
+"start": 237.26,
+"end": 237.44
+},
+{
+"text": "a",
+"start": 237.44,
+"end": 237.56
+},
+{
+"text": "building",
+"start": 237.56,
+"end": 237.74
+},
+{
+"text": "called",
+"start": 237.74,
+"end": 238.04
+},
+{
+"text": "Trinity",
+"start": 238.04,
+"end": 238.42
+},
+{
+"text": "Apartments.",
+"start": 238.42,
+"end": 239.237
+},
+{
+"text": "The",
+"start": 239.52,
+"end": 239.6
+},
+{
+"text": "name",
+"start": 239.6,
+"end": 239.82
+},
+{
+"text": "sounds",
+"start": 239.82,
+"end": 240.14
+},
+{
+"text": "like",
+"start": 240.14,
+"end": 240.42
+},
+{
+"text": "a",
+"start": 240.42,
+"end": 240.56
+},
+{
+"text": "nod",
+"start": 240.56,
+"end": 240.76
+},
+{
+"text": "to",
+"start": 240.76,
+"end": 241.0
+},
+{
+"text": "the",
+"start": 241.0,
+"end": 241.12
+},
+{
+"text": "Trinity",
+"start": 241.12,
+"end": 241.44
+},
+{
+"text": "Killer,",
+"start": 241.44,
+"end": 242.36
+},
+{
+"text": "one",
+"start": 242.36,
+"end": 242.48
+},
+{
+"text": "of",
+"start": 242.48,
+"end": 242.6
+},
+{
+"text": "the",
+"start": 242.6,
+"end": 242.72
+},
+{
+"text": "most",
+"start": 242.72,
+"end": 242.96
+},
+{
+"text": "famous",
+"start": 242.96,
+"end": 243.34
+},
+{
+"text": "villains",
+"start": 243.34,
+"end": 243.72
+},
+{
+"text": "in",
+"start": 243.72,
+"end": 243.96
+},
+{
+"text": "the",
+"start": 243.96,
+"end": 244.06
+},
+{
+"text": "TV",
+"start": 244.06,
+"end": 244.26
+},
+{
+"text": "show",
+"start": 244.26,
+"end": 244.82
+},
+{
+"text": "Dexter.",
+"start": 244.82,
+"end": 245.436
+},
+{
+"text": "And",
+"start": 245.74,
+"end": 246.04
+},
+{
+"text": "players",
+"start": 246.04,
+"end": 246.3
+},
+{
+"text": "have",
+"start": 246.3,
+"end": 246.5
+},
+{
+"text": "found",
+"start": 246.5,
+"end": 246.68
+},
+{
+"text": "even",
+"start": 246.68,
+"end": 246.98
+},
+{
+"text": "more:",
+"start": 246.98,
+"end": 248.12
+},
+{
+"text": "there's",
+"start": 248.12,
+"end": 248.48
+},
+{
+"text": "a",
+"start": 248.48,
+"end": 248.62
+},
+{
+"text": "boat",
+"start": 248.62,
+"end": 248.86
+},
+{
+"text": "docked",
+"start": 248.86,
+"end": 249.16
+},
+{
+"text": "nearby,",
+"start": 249.16,
+"end": 249.92
+},
+{
+"text": "and",
+"start": 249.92,
+"end": 250.26
+},
+{
+"text": "a",
+"start": 250.26,
+"end": 250.5
+},
+{
+"text": "very",
+"start": 250.5,
+"end": 250.76
+},
+{
+"text": "suspicious",
+"start": 250.76,
+"end": 251.127
+},
+{
+"text": "tool",
+"start": 251.127,
+"end": 251.493
+},
+{
+"text": "kit",
+"start": 251.493,
+"end": 251.86
+},
+{
+"text": "up",
+"start": 251.86,
+"end": 252.16
+},
+{
+"text": "on",
+"start": 252.16,
+"end": 252.3
+},
+{
+"text": "the",
+"start": 252.3,
+"end": 252.46
+},
+{
+"text": "roof.",
+"start": 252.46,
+"end": 253.023
+},
+{
+"text": "Easter",
+"start": 253.273,
+"end": 253.64
+},
+{
+"text": "egg",
+"start": 253.64,
+"end": 253.86
+},
+{
+"text": "number",
+"start": 253.86,
+"end": 254.301
+},
+{
+"text": "twelve:",
+"start": 254.301,
+"end": 254.742
+},
+{
+"text": "the",
+"start": 255.06,
+"end": 255.18
+},
+{
+"text": "water",
+"start": 255.18,
+"end": 255.44
+},
+{
+"text": "cooler.",
+"start": 255.44,
+"end": 256.045
+},
+{
+"text": "This",
+"start": 256.3,
+"end": 256.46
+},
+{
+"text": "one",
+"start": 256.46,
+"end": 256.64
+},
+{
+"text": "isn't",
+"start": 256.64,
+"end": 257.0
+},
+{
+"text": "a",
+"start": 257.0,
+"end": 257.16
+},
+{
+"text": "tribute,",
+"start": 257.16,
+"end": 257.84
+},
+{
+"text": "but",
+"start": 257.84,
+"end": 258.06
+},
+{
+"text": "it's",
+"start": 258.06,
+"end": 258.24
+},
+{
+"text": "the",
+"start": 258.24,
+"end": 258.38
+},
+{
+"text": "kind",
+"start": 258.38,
+"end": 258.58
+},
+{
+"text": "of",
+"start": 258.58,
+"end": 258.78
+},
+{
+"text": "detail",
+"start": 258.78,
+"end": 259.14
+},
+{
+"text": "that",
+"start": 259.14,
+"end": 259.48
+},
+{
+"text": "blows",
+"start": 259.48,
+"end": 259.7
+},
+{
+"text": "your",
+"start": 259.7,
+"end": 259.92
+},
+{
+"text": "mind.",
+"start": 259.92,
+"end": 260.404
+},
+{
+"text": "Shoot",
+"start": 260.72,
+"end": 260.92
+},
+{
+"text": "a",
+"start": 260.92,
+"end": 261.04
+},
+{
+"text": "water",
+"start": 261.04,
+"end": 261.26
+},
+{
+"text": "cooler,",
+"start": 261.26,
+"end": 261.78
+},
+{
+"text": "and",
+"start": 261.78,
+"end": 261.84
+},
+{
+"text": "the",
+"start": 261.84,
+"end": 261.94
+},
+{
+"text": "water",
+"start": 261.94,
+"end": 262.16
+},
+{
+"text": "only",
+"start": 262.16,
+"end": 262.46
+},
+{
+"text": "drains",
+"start": 262.46,
+"end": 262.72
+},
+{
+"text": "down",
+"start": 262.72,
+"end": 263.0
+},
+{
+"text": "to",
+"start": 263.0,
+"end": 263.18
+},
+{
+"text": "the",
+"start": 263.18,
+"end": 263.3
+},
+{
+"text": "level",
+"start": 263.3,
+"end": 263.48
+},
+{
+"text": "of",
+"start": 263.48,
+"end": 263.72
+},
+{
+"text": "the",
+"start": 263.72,
+"end": 263.84
+},
+{
+"text": "bullet",
+"start": 263.84,
+"end": 264.04
+},
+{
+"text": "hole.",
+"start": 264.04,
+"end": 264.397
+},
+{
+"text": "The",
+"start": 264.66,
+"end": 264.82
+},
+{
+"text": "floor",
+"start": 264.82,
+"end": 265.08
+},
+{
+"text": "around",
+"start": 265.08,
+"end": 265.4
+},
+{
+"text": "it",
+"start": 265.4,
+"end": 265.66
+},
+{
+"text": "gets",
+"start": 265.66,
+"end": 265.84
+},
+{
+"text": "wet.",
+"start": 265.84,
+"end": 266.437
+},
+{
+"text": "And",
+"start": 266.72,
+"end": 266.82
+},
+{
+"text": "if",
+"start": 266.82,
+"end": 266.96
+},
+{
+"text": "you",
+"start": 266.96,
+"end": 267.16
+},
+{
+"text": "shoot",
+"start": 267.16,
+"end": 267.38
+},
+{
+"text": "it",
+"start": 267.38,
+"end": 267.48
+},
+{
+"text": "again,",
+"start": 267.48,
+"end": 268.32
+},
+{
+"text": "lower",
+"start": 268.32,
+"end": 268.52
+},
+{
+"text": "down,",
+"start": 268.52,
+"end": 269.26
+},
+{
+"text": "even",
+"start": 269.26,
+"end": 269.46
+},
+{
+"text": "more",
+"start": 269.46,
+"end": 269.7
+},
+{
+"text": "water",
+"start": 269.7,
+"end": 269.98
+},
+{
+"text": "pours",
+"start": 269.98,
+"end": 270.22
+},
+{
+"text": "out.",
+"start": 270.22,
+"end": 270.723
+},
+{
+"text": "Easter",
+"start": 271.04,
+"end": 271.24
+},
+{
+"text": "egg",
+"start": 271.24,
+"end": 271.46
+},
+{
+"text": "number",
+"start": 271.46,
+"end": 271.971
+},
+{
+"text": "thirteen:",
+"start": 271.971,
+"end": 272.483
+},
+{
+"text": "the",
 "start": 272.74,
-"end": 273.254
+"end": 272.88
 },
 {
-"text": "A",
-"start": 273.504,
-"end": 273.64
+"text": "portal",
+"start": 272.88,
+"end": 273.12
 },
 {
-"text": "YouTuber",
-"start": 273.64,
-"end": 274.1
+"text": "to",
+"start": 273.12,
+"end": 273.4
 },
 {
-"text": "spent",
-"start": 274.1,
-"end": 274.4
+"text": "Vice",
+"start": 273.4,
+"end": 273.6
 },
 {
-"text": "three",
+"text": "City.",
+"start": 273.6,
+"end": 274.138
+},
+{
+"text": "This",
 "start": 274.4,
-"end": 274.66
+"end": 274.6
 },
 {
-"text": "days",
-"start": 274.66,
+"text": "is",
+"start": 274.6,
+"end": 274.78
+},
+{
+"text": "the",
+"start": 274.78,
 "end": 274.9
 },
 {
-"text": "solving",
+"text": "hardest",
 "start": 274.9,
 "end": 275.16
 },
 {
-"text": "it,",
+"text": "one",
 "start": 275.16,
 "end": 275.46
 },
 {
-"text": "because",
+"text": "of",
 "start": 275.46,
-"end": 275.68
+"end": 275.6
+},
+{
+"text": "them",
+"start": 275.6,
+"end": 275.74
+},
+{
+"text": "all.",
+"start": 275.74,
+"end": 276.247
+},
+{
+"text": "A",
+"start": 276.5,
+"end": 276.64
+},
+{
+"text": "YouTuber",
+"start": 276.64,
+"end": 277.08
+},
+{
+"text": "spent",
+"start": 277.08,
+"end": 277.4
+},
+{
+"text": "three",
+"start": 277.4,
+"end": 277.66
+},
+{
+"text": "days",
+"start": 277.66,
+"end": 277.86
+},
+{
+"text": "solving",
+"start": 277.86,
+"end": 278.16
+},
+{
+"text": "it,",
+"start": 278.16,
+"end": 278.46
+},
+{
+"text": "because",
+"start": 278.46,
+"end": 278.68
 },
 {
 "text": "you",
-"start": 275.68,
-"end": 275.86
+"start": 278.68,
+"end": 278.84
 },
 {
 "text": "have",
-"start": 275.86,
-"end": 275.98
+"start": 278.84,
+"end": 278.96
 },
 {
 "text": "to",
-"start": 275.98,
-"end": 276.14
+"start": 278.96,
+"end": 279.12
 },
 {
 "text": "activate",
-"start": 276.14,
-"end": 276.44
+"start": 279.12,
+"end": 279.44
 },
 {
 "text": "a",
-"start": 276.44,
-"end": 276.68
+"start": 279.44,
+"end": 279.66
 },
 {
 "text": "dozen",
-"start": 276.68,
-"end": 276.88
+"start": 279.66,
+"end": 279.86
 },
 {
 "text": "power",
-"start": 276.88,
-"end": 277.24
-},
-{
-"text": "stations",
-"start": 277.24,
-"end": 277.58
-},
-{
-"text": "in",
-"start": 277.58,
-"end": 277.84
-},
-{
-"text": "the",
-"start": 277.84,
-"end": 277.94
-},
-{
-"text": "right",
-"start": 277.94,
-"end": 278.1
-},
-{
-"text": "order.",
-"start": 278.1,
-"end": 278.598
-},
-{
-"text": "If",
-"start": 278.848,
-"end": 278.98
-},
-{
-"text": "you",
-"start": 278.98,
-"end": 279.1
-},
-{
-"text": "get",
-"start": 279.1,
-"end": 279.24
-},
-{
-"text": "it",
-"start": 279.24,
-"end": 279.36
-},
-{
-"text": "right,",
-"start": 279.36,
-"end": 280.16
-},
-{
-"text": "a",
-"start": 280.16,
+"start": 279.86,
 "end": 280.22
 },
 {
-"text": "portal",
+"text": "stations",
 "start": 280.22,
-"end": 280.46
-},
-{
-"text": "opens",
-"start": 280.46,
-"end": 280.92
-},
-{
-"text": "inside",
-"start": 280.92,
-"end": 281.3
-},
-{
-"text": "a",
-"start": 281.3,
-"end": 281.48
-},
-{
-"text": "nuclear",
-"start": 281.48,
-"end": 281.74
-},
-{
-"text": "plant",
-"start": 281.74,
-"end": 282.12
-},
-{
-"text": "at",
-"start": 282.12,
-"end": 282.36
-},
-{
-"text": "night.",
-"start": 282.36,
-"end": 282.907
-},
-{
-"text": "And",
-"start": 283.18,
-"end": 283.32
-},
-{
-"text": "that",
-"start": 283.32,
-"end": 283.46
-},
-{
-"text": "portal",
-"start": 283.46,
-"end": 283.8
-},
-{
-"text": "takes",
-"start": 283.8,
-"end": 284.04
-},
-{
-"text": "you",
-"start": 284.04,
-"end": 284.26
-},
-{
-"text": "back",
-"start": 284.26,
-"end": 284.42
+"end": 280.56
 },
 {
 "text": "in",
-"start": 284.42,
-"end": 284.64
-},
-{
-"text": "time,",
-"start": 284.64,
-"end": 284.94
-},
-{
-"text": "to",
-"start": 284.94,
-"end": 285.44
+"start": 280.56,
+"end": 280.84
 },
 {
 "text": "the",
-"start": 285.44,
-"end": 285.62
+"start": 280.84,
+"end": 280.92
 },
 {
-"text": "Vice",
-"start": 285.62,
-"end": 285.74
+"text": "right",
+"start": 280.92,
+"end": 281.08
 },
 {
-"text": "City",
-"start": 285.74,
-"end": 286.0
+"text": "order.",
+"start": 281.08,
+"end": 281.591
 },
 {
-"text": "from",
-"start": 286.0,
-"end": 286.38
-},
-{
-"text": "the",
-"start": 286.38,
-"end": 286.56
-},
-{
-"text": "classic",
-"start": 286.56,
-"end": 286.92
-},
-{
-"text": "game.",
-"start": 286.92,
-"end": 287.605
-},
-{
-"text": "According",
-"start": 287.9,
-"end": 288.1
-},
-{
-"text": "to",
-"start": 288.1,
-"end": 288.36
-},
-{
-"text": "the",
-"start": 288.36,
-"end": 288.48
-},
-{
-"text": "guides,",
-"start": 288.48,
-"end": 289.18
+"text": "If",
+"start": 281.841,
+"end": 281.96
 },
 {
 "text": "you",
-"start": 289.18,
-"end": 289.2
+"start": 281.96,
+"end": 282.1
 },
 {
-"text": "come",
-"start": 289.2,
-"end": 289.36
+"text": "get",
+"start": 282.1,
+"end": 282.24
+},
+{
+"text": "it",
+"start": 282.24,
+"end": 282.36
+},
+{
+"text": "right,",
+"start": 282.36,
+"end": 283.16
+},
+{
+"text": "a",
+"start": 283.16,
+"end": 283.22
+},
+{
+"text": "portal",
+"start": 283.22,
+"end": 283.44
+},
+{
+"text": "opens",
+"start": 283.44,
+"end": 283.9
+},
+{
+"text": "inside",
+"start": 283.9,
+"end": 284.3
+},
+{
+"text": "a",
+"start": 284.3,
+"end": 284.48
+},
+{
+"text": "nuclear",
+"start": 284.48,
+"end": 284.74
+},
+{
+"text": "plant",
+"start": 284.74,
+"end": 285.12
+},
+{
+"text": "at",
+"start": 285.12,
+"end": 285.34
+},
+{
+"text": "night.",
+"start": 285.34,
+"end": 285.9
+},
+{
+"text": "And",
+"start": 286.16,
+"end": 286.3
+},
+{
+"text": "that",
+"start": 286.3,
+"end": 286.46
+},
+{
+"text": "portal",
+"start": 286.46,
+"end": 286.78
+},
+{
+"text": "takes",
+"start": 286.78,
+"end": 287.04
+},
+{
+"text": "you",
+"start": 287.04,
+"end": 287.26
 },
 {
 "text": "back",
+"start": 287.26,
+"end": 287.42
+},
+{
+"text": "in",
+"start": 287.42,
+"end": 287.64
+},
+{
+"text": "time,",
+"start": 287.64,
+"end": 287.92
+},
+{
+"text": "to",
+"start": 287.92,
+"end": 288.42
+},
+{
+"text": "the",
+"start": 288.42,
+"end": 288.6
+},
+{
+"text": "Vice",
+"start": 288.6,
+"end": 288.74
+},
+{
+"text": "City",
+"start": 288.74,
+"end": 288.98
+},
+{
+"text": "from",
+"start": 288.98,
+"end": 289.36
+},
+{
+"text": "the",
 "start": 289.36,
 "end": 289.56
 },
 {
-"text": "with",
+"text": "classic",
 "start": 289.56,
-"end": 289.7
+"end": 289.92
+},
+{
+"text": "game.",
+"start": 289.92,
+"end": 290.598
+},
+{
+"text": "According",
+"start": 290.9,
+"end": 291.1
+},
+{
+"text": "to",
+"start": 291.1,
+"end": 291.36
+},
+{
+"text": "the",
+"start": 291.36,
+"end": 291.46
+},
+{
+"text": "guides,",
+"start": 291.46,
+"end": 292.18
+},
+{
+"text": "you",
+"start": 292.18,
+"end": 292.18
+},
+{
+"text": "come",
+"start": 292.18,
+"end": 292.36
+},
+{
+"text": "back",
+"start": 292.36,
+"end": 292.56
+},
+{
+"text": "with",
+"start": 292.56,
+"end": 292.68
 },
 {
 "text": "a",
-"start": 289.7,
-"end": 289.82
+"start": 292.68,
+"end": 292.8
 },
 {
 "text": "blue",
-"start": 289.82,
-"end": 290.02
-},
-{
-"text": "Hawaiian",
-"start": 290.02,
-"end": 290.38
-},
-{
-"text": "shirt",
-"start": 290.38,
-"end": 290.7
-},
-{
-"text": "and",
-"start": 290.7,
-"end": 290.96
-},
-{
-"text": "a",
-"start": 290.96,
-"end": 291.08
-},
-{
-"text": "motorcycle",
-"start": 291.08,
-"end": 291.44
-},
-{
-"text": "inspired",
-"start": 291.44,
-"end": 292.02
-},
-{
-"text": "by",
-"start": 292.02,
-"end": 292.34
-},
-{
-"text": "Tommy",
-"start": 292.34,
+"start": 292.8,
 "end": 293.02
 },
 {
-"text": "Vercetti,",
+"text": "Hawaiian",
 "start": 293.02,
+"end": 293.38
+},
+{
+"text": "shirt",
+"start": 293.38,
 "end": 293.7
 },
 {
-"text": "the",
+"text": "and",
 "start": 293.7,
-"end": 293.72
-},
-{
-"text": "hero",
-"start": 293.72,
 "end": 293.96
 },
 {
-"text": "of",
+"text": "a",
 "start": 293.96,
-"end": 294.26
+"end": 294.08
+},
+{
+"text": "motorcycle",
+"start": 294.08,
+"end": 294.44
+},
+{
+"text": "inspired",
+"start": 294.44,
+"end": 295.02
+},
+{
+"text": "by",
+"start": 295.02,
+"end": 295.32
+},
+{
+"text": "Tommy",
+"start": 295.32,
+"end": 296.01
+},
+{
+"text": "Vercetti,",
+"start": 296.01,
+"end": 296.7
+},
+{
+"text": "the",
+"start": 296.7,
+"end": 296.72
+},
+{
+"text": "hero",
+"start": 296.72,
+"end": 296.96
+},
+{
+"text": "of",
+"start": 296.96,
+"end": 297.24
 },
 {
 "text": "GTA",
-"start": 294.26,
-"end": 294.56
+"start": 297.24,
+"end": 297.56
 },
 {
 "text": "Vice",
-"start": 294.56,
-"end": 294.92
+"start": 297.56,
+"end": 297.9
 },
 {
 "text": "City.",
-"start": 294.92,
-"end": 295.473
+"start": 297.9,
+"end": 298.466
 },
 {
 "text": "And",
-"start": 295.76,
-"end": 295.9
+"start": 298.76,
+"end": 298.88
 },
 {
 "text": "those",
-"start": 295.9,
-"end": 296.06
+"start": 298.88,
+"end": 299.06
 },
 {
 "text": "were",
-"start": 296.06,
-"end": 296.42
+"start": 299.06,
+"end": 299.42
 },
 {
 "text": "thirteen",
-"start": 296.42,
-"end": 296.78
+"start": 299.42,
+"end": 299.78
 },
 {
 "text": "Easter",
-"start": 296.78,
-"end": 297.2
+"start": 299.78,
+"end": 300.18
 },
 {
 "text": "eggs",
-"start": 297.2,
-"end": 297.4
+"start": 300.18,
+"end": 300.4
 },
 {
 "text": "in",
-"start": 297.4,
-"end": 297.64
+"start": 300.4,
+"end": 300.62
 },
 {
 "text": "GTA",
-"start": 297.64,
-"end": 297.92
+"start": 300.62,
+"end": 300.92
 },
 {
 "text": "6.",
-"start": 297.92,
-"end": 298.543
+"start": 300.92,
+"end": 301.536
 },
 {
 "text": "Which",
-"start": 298.793,
-"end": 298.98
+"start": 301.786,
+"end": 301.96
 },
 {
 "text": "one",
-"start": 298.98,
-"end": 299.24
+"start": 301.96,
+"end": 302.24
 },
 {
 "text": "will",
-"start": 299.24,
-"end": 299.44
+"start": 302.24,
+"end": 302.44
 },
 {
 "text": "you",
-"start": 299.44,
-"end": 299.6
+"start": 302.44,
+"end": 302.58
 },
 {
 "text": "look",
-"start": 299.6,
-"end": 299.76
+"start": 302.58,
+"end": 302.76
 },
 {
 "text": "for",
-"start": 299.76,
-"end": 300.02
+"start": 302.76,
+"end": 303.02
 },
 {
 "text": "first?",
-"start": 300.02,
-"end": 300.74
+"start": 303.02,
+"end": 303.733
 },
 {
 "text": "Tell",
-"start": 301.02,
-"end": 301.22
+"start": 304.0,
+"end": 304.22
 },
 {
 "text": "me",
-"start": 301.22,
-"end": 301.38
+"start": 304.22,
+"end": 304.36
 },
 {
 "text": "in",
-"start": 301.38,
-"end": 301.48
+"start": 304.36,
+"end": 304.46
 },
 {
 "text": "the",
-"start": 301.48,
-"end": 301.6
+"start": 304.46,
+"end": 304.6
 },
 {
 "text": "comments.",
-"start": 301.6,
-"end": 302.291
+"start": 304.6,
+"end": 305.284
 },
 {
 "text": "And",
-"start": 302.541,
-"end": 302.66
+"start": 305.54,
+"end": 305.66
 },
 {
 "text": "if",
-"start": 302.66,
-"end": 302.78
+"start": 305.66,
+"end": 305.76
 },
 {
 "text": "you",
-"start": 302.78,
-"end": 302.88
+"start": 305.76,
+"end": 305.88
 },
 {
 "text": "like",
-"start": 302.88,
-"end": 303.04
+"start": 305.88,
+"end": 306.02
 },
 {
 "text": "these",
-"start": 303.04,
-"end": 303.22
+"start": 306.02,
+"end": 306.22
 },
 {
 "text": "videos,",
-"start": 303.22,
-"end": 303.66
+"start": 306.22,
+"end": 306.68
 },
 {
 "text": "there",
-"start": 303.66,
-"end": 303.88
+"start": 306.68,
+"end": 306.84
 },
 {
 "text": "are",
-"start": 303.88,
-"end": 304.02
+"start": 306.84,
+"end": 307.02
 },
 {
 "text": "plenty",
-"start": 304.02,
-"end": 304.16
+"start": 307.02,
+"end": 307.14
 },
 {
 "text": "more",
-"start": 304.16,
-"end": 304.48
+"start": 307.14,
+"end": 307.48
 },
 {
 "text": "about",
-"start": 304.48,
-"end": 304.74
+"start": 307.48,
+"end": 307.74
 },
 {
 "text": "GTA",
-"start": 304.74,
-"end": 305.16
+"start": 307.74,
+"end": 308.16
 },
 {
 "text": "6",
-"start": 305.16,
-"end": 305.5
+"start": 308.16,
+"end": 308.5
 },
 {
 "text": "on",
-"start": 305.5,
-"end": 305.82
+"start": 308.5,
+"end": 308.82
 },
 {
 "text": "the",
-"start": 305.82,
-"end": 305.98
+"start": 308.82,
+"end": 308.96
 },
 {
 "text": "channel.",
-"start": 305.98,
-"end": 306.44
+"start": 308.96,
+"end": 309.433
 },
 {
 "text": "Follow",
-"start": 306.69,
-"end": 306.96
+"start": 309.683,
+"end": 309.96
 },
 {
 "text": "Fact",
-"start": 306.96,
-"end": 307.24
+"start": 309.96,
+"end": 310.24
 },
 {
 "text": "Nook",
-"start": 307.24,
-"end": 307.58
+"start": 310.24,
+"end": 310.56
 },
 {
 "text": "for",
-"start": 307.58,
-"end": 307.78
+"start": 310.56,
+"end": 310.78
 },
 {
 "text": "more",
-"start": 307.78,
-"end": 307.94
+"start": 310.78,
+"end": 310.94
 },
 {
 "text": "fun",
-"start": 307.94,
-"end": 308.2
+"start": 310.94,
+"end": 311.18
 },
 {
 "text": "facts.",
-"start": 308.2,
-"end": 308.916
+"start": 311.18,
+"end": 311.909
 }
 ]

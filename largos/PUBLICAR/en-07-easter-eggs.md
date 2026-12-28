@@ -8,7 +8,20 @@ A dog on a jet ski that saves your life. A UFO in the woods. A clown waiting in 
 
 Here are 13 easter eggs hidden in GTA 6, explained and animated.
 
-(capítulos: se añaden con los tiempos finales)
+0:00 Intro
+0:18 A literal Easter egg
+0:46 The jet ski dog
+1:14 The talking parrot
+1:31 The Skunk Ape
+1:54 The UFO
+2:14 The turtles in the sewer
+2:34 The clown in the elevator
+2:51 The Mario and Luigi caps
+3:12 The Fast and Furious car
+3:32 Scarface
+3:52 The Dexter references
+4:13 The water cooler
+4:30 The portal to Vice City
 
 Which one will you look for first? Tell us in the comments.
 
