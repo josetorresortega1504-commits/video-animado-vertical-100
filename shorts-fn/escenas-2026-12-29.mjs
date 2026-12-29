@@ -9,7 +9,7 @@ const T = {
     a.plano(mot, 0, S(1), [.45, .5, 1], [.62, .4, 1.25]);
     a.titulo(.05, S(1), "Stop dying", "with cash!", { efecto: "lado" });
     a.tarjeta(P(0, "pocket") - .1, S(1), `<div class="fila" style="gap:10px">${[-9, 5, -4].map((g, i) => billete(280, `transform:rotate(${g}deg)`)).join("")}</div>`, { clase: "", top: 740, sonido: "monedas" });
-    a.plano(car, S(1), S(2), [.35, .55, 1.05], [.6, .55, 1.15]);
+    a.plano(car, S(1), S(2), [.86, .5, 1.05], [.66, .55, 1.15]);
     a.tarjeta(S(1) + .1, S(2), `<div class="p">EARLY GAME</div><div class="fila">${svg(230, 200, `<path d="M20 80L115 22l95 58z" fill="#e2e8f0" stroke="${N}" stroke-width="9"/><path d="M48 92v64M92 92v64M138 92v64M182 92v64" stroke="#e2e8f0" stroke-width="20"/><rect x="20" y="160" width="190" height="24" fill="#e2e8f0" stroke="${N}" stroke-width="7"/><path id="nob" d="M30 28l170 150M200 28L30 178" stroke="${R}" stroke-width="22" stroke-linecap="round"/>`)}<div class="g">NO BANK<br>ACCOUNT</div></div>`, { efecto: "arriba" });
     a.sale("#nob", P(1, "bank"), "golpe");
     a.plano(mot, S(2), S(3), [.28, .6, 1.1], [.3, .62, 1.5]);
@@ -26,8 +26,8 @@ const T = {
     a.tarjeta(S(4), S(5), `${svg(360, 620, `<rect x="10" y="10" width="340" height="600" rx="52" fill="${N}"/><rect x="28" y="28" width="304" height="564" rx="38" fill="#0f766e"/><rect x="130" y="40" width="100" height="22" rx="11" fill="${N}"/><circle cx="180" cy="210" r="78" fill="${Y}" stroke="${N}" stroke-width="9"/><text x="180" y="252" text-anchor="middle" font-family="Anton" font-size="112" fill="${N}">$</text><text x="180" y="368" text-anchor="middle" font-family="Anton" font-size="56" fill="#fff">BANK APP</text><g id="unl"><rect x="62" y="420" width="236" height="96" rx="26" fill="${G}" stroke="${N}" stroke-width="7"/><text x="180" y="488" text-anchor="middle" font-family="Anton" font-size="54" fill="${N}">UNLOCKED</text></g>`)}`, { clase: "", top: 330, efecto: "pop" });
     a.sale("#unl", P(4, "app"), "notificacion");
     a.plano(dx, S(5), S(6), [.15, .5, 1.1], [.4, .5, 1.05]);
-    a.tarjeta(S(5) + .1, S(6), svg(760, 640, `<rect x="150" y="10" width="460" height="600" rx="34" fill="#1d4ed8" stroke="${N}" stroke-width="12"/><rect x="190" y="50" width="380" height="110" rx="14" fill="${N}"/><text x="380" y="134" text-anchor="middle" font-family="Anton" font-size="84" fill="${Y}">ATM</text><rect x="200" y="190" width="360" height="170" rx="14" fill="#67e8f9" stroke="${N}" stroke-width="9"/><text id="dep" x="380" y="300" text-anchor="middle" font-family="Anton" font-size="72" fill="${N}">DEPOSIT</text><rect x="220" y="420" width="320" height="34" rx="14" fill="${N}"/>`) + `<div id="bil" style="position:absolute;left:300px;top:500px">${billete(300)}</div>`, { clase: "", top: 300, efecto: "arriba" });
-    a.tl(`tl.fromTo("#bil",{y:190,opacity:1},{y:-60,opacity:0,duration:.4,repeat:3,ease:"power1.in"},${P(5, "deposit")});`); [0, .4, .8, 1.2].forEach((x) => a.k(P(5, "deposit") + x + .2, "clic"));
+    a.tarjeta(S(5) + .1, S(6), svg(760, 640, `<rect x="150" y="10" width="460" height="600" rx="34" fill="#1d4ed8" stroke="${N}" stroke-width="12"/><rect x="190" y="50" width="380" height="110" rx="14" fill="${N}"/><text x="380" y="134" text-anchor="middle" font-family="Anton" font-size="84" fill="${Y}">ATM</text><rect x="200" y="190" width="360" height="170" rx="14" fill="#67e8f9" stroke="${N}" stroke-width="9"/><text id="dep" x="380" y="300" text-anchor="middle" font-family="Anton" font-size="72" fill="${N}">DEPOSIT</text><rect x="220" y="420" width="320" height="34" rx="14" fill="${N}"/>`) + `<div id="bil" style="position:absolute;left:300px;top:500px;opacity:0">${billete(300)}</div>`, { clase: "", top: 300, efecto: "arriba" });
+    a.tl(`tl.fromTo("#bil",{y:190,opacity:1},{y:-60,opacity:0,duration:.4,repeat:3,ease:"power1.in",immediateRender:false},${P(5, "deposit")});`); [0, .4, .8, 1.2].forEach((x) => a.k(P(5, "deposit") + x + .2, "clic"));
     a.plano(mot, S(6), S(7), [.8, .4, 1.1], [.6, .4, 1.1]);
     a.tarjeta(S(6), S(7), `<div class="fila"><div class="col" id="cb"><div class="p">BANK</div><div class="g" style="color:${G}">SAFE</div></div><div style="width:8px;height:230px;background:${GR}"></div><div class="col" id="cp"><div class="p">POCKET</div><div class="g" style="color:${R}">GONE</div></div></div>`, { efecto: "lado" });
     a.sale("#cb", P(6, "safe") - .2, "pop"); a.sale("#cp", P(6, "pocket"), "golpe");
@@ -52,7 +52,7 @@ const T = {
     a.tarjeta(P(3, "sees"), S(4), `<div class="g">IT SEES</div><div class="t1" style="font-size:210px;color:#67e8f9">YOU</div>`, { clase: "", top: 560, efecto: "pop", sonido: "golpe-suave" });
     a.plano(ov, S(4), S(5), [.47, .8, 1.3], [.47, .4, 1.5]);
     a.destello(S(4), "#67e8f9"); a.temblor(S(4), 14, 18); a.k(S(4), "impacto");
-    a.tarjeta(P(4, "abducted") - .1, S(5), `<div class="t1" style="font-size:150px;color:#67e8f9">ABDUCTED</div>`, { clase: "", top: 760, efecto: "giro" });
+    a.tarjeta(P(4, "abducted") - .1, S(5), `<div class="t1" style="font-size:150px;color:#67e8f9">ABDUCTED</div>`, { clase: "", top: 300, efecto: "giro" });
     a.plano(ov, S(5), S(6), [.1, .5, 1.05], [.4, .5, 1.05]);
     const ic = [`<path d="M78 20a46 46 0 1 0 24 70A52 52 0 0 1 78 20z" fill="${Y}"/>`, [0, 1, 2, 3, 4, 5, 6, 7, 8].map((i) => `<rect x="${16 + (i % 3) * 32}" y="${12 + (i / 3 | 0) * 34}" width="24" height="26" rx="6" fill="${Y}"/>`).join(""), `<path d="M12 104V62a48 48 0 0 1 96 0v42z" fill="none" stroke="${Y}" stroke-width="10"/><path d="M60 14v90M34 64v40M86 64v40" stroke="${Y}" stroke-width="7"/>`];
     a.tarjeta(P(5, "guides") - .1, S(6), `<div class="p">WHAT COMES NEXT</div>` + ["STRANGE DREAM", "SECRET CODE", "HIDDEN BASE"].map((x, i) => `<div id="q${i}" class="fila" style="justify-content:flex-start;background:#26304d;border-radius:28px;padding:14px 34px;margin-top:20px">${svg(120, 120, ic[i])}<div class="m" style="font-size:70px">${x}</div></div>`).join(""), { efecto: "lado", top: 290 });
@@ -80,7 +80,7 @@ const T = {
     [.25, .6, .95].forEach((t, i) => a.sale(`#l${i}`, P(3, "and") + t, "clic"));
     a.plano(po, S(4), S(5), [.15, .5, 1.2], [.35, .5, 1.2]);
     const letra = (p, i) => `<span class="le" id="k${i}">${p}</span>`;
-    a.tarjeta(S(4), S(5), `<div class="p">THE HIDDEN MESSAGE</div><div style="font-size:128px;line-height:1.2;color:${G}">${["LIFE IS", "PASSING", "ME BY"].map((l, i) => `<div>${l.split(" ").map((p, j) => letra(p, `${i}${j}`)).join(" ")}</div>`).join("")}</div>`, { top: 290 });
+    a.tarjeta(P(4, "spell"), S(5), `<div class="p">THE HIDDEN MESSAGE</div><div style="font-size:128px;line-height:1.2;color:${G}">${["LIFE IS", "PASSING", "ME BY"].map((l, i) => `<div>${l.split(" ").map((p, j) => letra(p, `${i}${j}`)).join(" ")}</div>`).join("")}</div>`, { top: 290 });
     a.tl(`tl.set(".le",{display:"inline-block"},0);`);
     [["00", "life"], ["01", "is"], ["10", "passing"], ["20", "me"], ["21", "by"]].forEach(([i, p]) => a.sale(`#k${i}`, P(4, p), "clic"));
     a.plano(po, S(5), S(6), [.85, .5, 1.2], [.7, .5, 1.1]);
@@ -89,7 +89,7 @@ const T = {
     const op = P(6, "portal") - .1;
     a.plano(dx, S(6), op, [.85, .25, 1.2], [.7, .4, 1.1]);
     a.tarjeta(P(6, "nuclear") - .1, op, `<div class="fila">${svg(210, 210, `<circle cx="105" cy="105" r="96" fill="${Y}" stroke="${N}" stroke-width="10"/><circle cx="105" cy="105" r="17" fill="${N}"/>${[0, 120, 240].map((g) => `<path d="M105 105m-15-26L62 30a86 86 0 0 1 86 0L120 79a30 30 0 0 0-30 0z" transform="rotate(${g} 105 105)" fill="${N}"/>`).join("")}`)}<div class="g">REACTOR</div></div>`, { efecto: "lado" });
-    a.plano(po, op, S(7), [.5, .5, 1.9], [.5, .5, 1.1]);
+    a.plano(po, op, S(7), [.5, .5, 1.6], [.3, .5, 1]);
     a.destello(op, "#e879f9"); a.temblor(op, 12, 20); a.k(op, "impacto");
     a.plano(po, S(7), S(8), [.5, .5, 1], [.5, .55, 1.5]);
     a.tarjeta(P(7, "malibu") - .15, S(8), `<div style="border:9px solid #f472b6;border-radius:28px;box-shadow:0 0 44px #f472b6;padding:16px;font-size:112px;line-height:1.2;color:#fbcfe8">MALIBU CLUB</div><div class="m" id="gr" style="margin-top:16px">WITH <span class="am">2002 GRAPHICS</span></div>`, { efecto: "arriba", sonido: "notificacion", top: 280 });
