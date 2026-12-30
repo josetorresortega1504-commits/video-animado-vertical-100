@@ -85,7 +85,7 @@ const golpeSello = (id, t, fuera) => { ver(`#${id}`, t, { fuera, desde: "opacity
   });
   ver("#e3-g", Sw("In the game's version", "whale") - 0.2, { fuera: tB - 0.1 });
   ilu("e3b", "langosta", tB, t1, {
-    corte: "seco", cam: [[tB, 1.25, 0, 60], [tB + 2, 1.02, 0, 0], [tS, 1.03, 0, 0], [tP, 1.08, 0, 0], [tP + 1, 1.25, 0, -100], [t1, 1.3, 0, -110]],
+    corte: "seco", cam: [[tB, 1.25, 0, 60], [tB + 2, 1.02, 0, 0], [tS, 1.03, 0, 0], [tP, 1.08, 0, 0], [tP + 1, 1.18, 140, -80], [t1, 1.22, 160, -90]],
     dentro: `<div class="cota v" id="e3-v"><b>30 FT</b></div><div class="cota h" id="e3-h"><b>40 FT</b></div>`,
     fuera: A.rotulo("e3-n", "BETSY THE LOBSTER", { y: 170, size: 100, color: "#fb923c" }) + sello("e3-s", "REAL", 1330, 190, "#4ade80") + eti("e3-k", "map-pin", "ISLAMORADA · FLORIDA KEYS", 80, 190, { color: "#f87171" }),
   });
@@ -107,7 +107,7 @@ const golpeSello = (id, t, fuera) => { ver(`#${id}`, t, { fuera, desde: "opacity
 { // ======================= 5 · puente
   const t0 = ini[4], t1 = fin(4), tL = S("It looks a lot"), tF = S("And here's a funny"), tO = S("Right next to it");
   ilu("e5", "puente", t0, t1, {
-    cam: [[t0, 1.25, 0, 60], [t0 + 2.4, 1.03, 0, 0], [tF, 1.1, 0, 0], [tO, 1.1, 0, 0], [tO + 1.2, 1.25, 0, -40], [t1, 1.3, 0, -50]],
+    cam: [[t0, 1.3, -240, -60], [t0 + 2.4, 1.08, -70, 0], [tF, 1.14, -120, 0], [tO, 1.14, -120, 0], [tO + 1.2, 1.32, -290, 150], [t1, 1.36, -300, 160]],
     luces: [[500, 700, 700, 160, "rgba(255,255,255,.45)", "neon"], [1500, 760, 600, 160, "rgba(255,255,255,.4)", "neon"]], polvo: "rgba(255,255,255,.7)",
     fuera: titular("e5-r", "THE ENDLESS BRIDGE", 4, "#67e8f9") + sello("e5-s", "REAL", 1330, 190, "#4ade80") + eti("e5-a", "map-pin", "SEVEN MILE BRIDGE · FLORIDA KEYS", 80, 190, { color: "#f87171" })
       + eti("e5-b", "ruler", "7 MILES? ABOUT 6.8!", 80, 290, { size: 56 }) + eti("e5-c", "train-front", "OLD RAILROAD BRIDGE · 1912", 80, 190, { size: 56 }),
@@ -153,7 +153,7 @@ const golpeSello = (id, t, fuera) => { ver(`#${id}`, t, { fuera, desde: "opacity
   golpeSello("e8-s", Sw("And number eight", "fake"), tK - 0.1); ver("#e8-k", Sw("If you guessed", "Mount"), { fuera: S("In GTA 6, it's a national") - 0.1, desde: "opacity:0, scale:1.4", sonido: "subida" }); ver("#e8-p", S("In GTA 6, it's a national") + 0.4, { fuera: tR - 0.1 });
   ilu("e8b", "colina", tR, t1, {
     corte: "seco", cam: [[tR, 1.3, 0, 0], [tR + 2, 1.03, 0, 0], [tL, 1.08, 0, 0], [tM, 1.03, 0, 0], [t1, 1.06, 0, 0]],
-    fuera: A.rotulo("e8-n", "NO MOUNTAINS IN FLORIDA", { y: 170, size: 96, color: "#fde68a" }) + eti("e8-b", "mountain", "BRITTON HILL: 345 FEET", 80, 190, { size: 56 }) + eti("e8-l", "arrow-down", "LOWEST HIGH POINT OF ALL 50 STATES", 80, 310)
+    fuera: A.rotulo("e8-n", "NO MOUNTAINS<br>IN FLORIDA", { x: 30, w: 850, y: 170, size: 130, color: "#fde68a" }) + eti("e8-b", "mountain", "BRITTON HILL: 345 FEET", 80, 190, { size: 56 }) + eti("e8-l", "arrow-down", "LOWEST HIGH POINT OF ALL 50 STATES", 80, 310)
       + `<div class="graf" id="e8-g"><div class="ba" style="height:185px"><b>345 ft</b><i id="e8-g1" style="background:#4ade80"></i><span>BRITTON HILL</span></div><div class="ba" style="height:465px"><b>868 ft</b><i id="e8-g2" style="background:#38bdf8"></i><span>PANORAMA TOWER, MIAMI</span></div></div>`,
   });
   ver("#e8-n", tR + 0.4, { fuera: tB - 0.1, desde: "opacity:0, scale:1.4", sonido: "golpe" }); ver("#e8-b", Sw("Its highest point", "Britton"), { fuera: tM - 0.1 }); ver("#e8-l", tL + 0.4, { fuera: tM - 0.1 });
@@ -168,11 +168,11 @@ T.escribirTerror({ css: CSS + `
 .intro-tit.t8 { left:210px; width:1500px; top:210px; font-size:210px; } .intro-tit.t8 em { font-size:170px; }
 .sello { position:absolute; opacity:0; padding:6px 40px 12px; border:14px solid; border-radius:24px; background:rgba(10,10,10,.82); font-family:"Anton", sans-serif; font-size:130px; line-height:1.1; rotate:-8deg; white-space:nowrap; z-index:9; box-shadow:0 12px 0 rgba(0,0,0,.35); }
 .cota { position:absolute; opacity:0; } .cota b { position:absolute; font-family:"Anton", sans-serif; font-weight:400; font-size:76px; color:#facc15; -webkit-text-stroke:12px #0a0a0a; paint-order:stroke fill; white-space:nowrap; }
-.cota.v { left:470px; top:150px; height:640px; width:0; border-left:12px solid #facc15; } .cota.v b { right:30px; top:270px; }
-.cota.h { left:520px; top:850px; width:900px; height:0; border-top:12px solid #facc15; } .cota.h b { left:360px; top:16px; }
+.cota.v { left:210px; top:110px; height:880px; width:0; border-left:12px solid #facc15; } .cota.v b { left:30px; top:120px; }
+.cota.h { left:560px; top:775px; width:1100px; height:0; border-top:12px solid #facc15; } .cota.h b { left:150px; top:-104px; }
 .cifra { position:absolute; left:80px; top:290px; opacity:0; font-family:"Anton", sans-serif; font-size:250px; line-height:1; color:#facc15; -webkit-text-stroke:18px #0a0a0a; paint-order:stroke fill; z-index:8; } .cifra small { display:block; font-size:90px; color:#fff; }
 .ceniza { position:absolute; top:0; background:#0c0a09; border-radius:45% 55% 40% 60%; opacity:.85; }
-.graf { position:absolute; left:120px; top:180px; width:900px; height:620px; opacity:0; display:flex; align-items:flex-end; justify-content:space-around; padding:30px 20px 100px; box-sizing:border-box; border-radius:34px; background:rgba(10,10,10,.82); z-index:9; }
+.graf { position:absolute; left:60px; top:180px; width:850px; height:620px; opacity:0; display:flex; align-items:flex-end; justify-content:space-around; padding:30px 20px 100px; box-sizing:border-box; border-radius:34px; background:rgba(10,10,10,.82); z-index:9; }
 .ba { position:relative; width:250px; } .ba i { position:absolute; inset:0; transform-origin:50% 100%; border-radius:14px 14px 0 0; }
 .ba b { position:absolute; z-index:2; left:0; right:0; bottom:16px; text-align:center; font-family:"Anton", sans-serif; font-weight:400; font-size:66px; color:#0a0a0a; } .ba span { position:absolute; left:-90px; right:-90px; bottom:-62px; text-align:center; font-family:"Anton", sans-serif; font-size:38px; color:#fff; white-space:nowrap; }
 `, clave: ["real", "Florida", "alligator", "alligators", "pool", "Betsy", "lobster", "whale", "pythons", "python", "bridge", "sugar", "black", "snow", "mountain", "mountains", "fake"] });
