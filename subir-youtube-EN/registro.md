@@ -11,10 +11,13 @@ Estado comprobado en YouTube el 27-dic-2026.
 | 26-dic | Short | Ignorar a Lucia | Publicado |
 | 28-dic 01:00 UTC | Short | Tatuaje de Jason (teoría) | Programado; debería haber salido |
 | 28-dic 21:20 PT | Short | Ascensor del payaso | Publicado: youtu.be/ZajEcjTW8IM |
-| 29-dic 11:00 PT | Short | Loro | Subido y programado: youtu.be/KYGBRg8X-dA |
-| 29-dic 14:00 PT | Short | Perro en moto acuática | Subido y programado: youtu.be/WtgcuMGUuN0 |
-| 29-dic 16:00 PT | Largo | 13 easter eggs (nido, perro, loro, Skunk Ape, ovni, tortugas, payaso, gorras, coche, Scarface, Dexter, dispensador, portal) | Subido y programado: youtu.be/6O0uh3goHho |
-| 29-dic 19:00 PT | Short | Skunk Ape | Subido y programado: youtu.be/fzQWYrrw2Zc |
+| 29-dic 11:00 PT | Short | Loro | Publicado: youtu.be/KYGBRg8X-dA |
+| 29-dic 14:00 PT | Short | Perro en moto acuática | Publicado: youtu.be/WtgcuMGUuN0 |
+| 29-dic 16:00 PT | Largo | 13 easter eggs (nido, perro, loro, Skunk Ape, ovni, tortugas, payaso, gorras, coche, Scarface, Dexter, dispensador, portal) | Publicado: youtu.be/6O0uh3goHho |
+| 29-dic 19:00 PT | Short | Skunk Ape | Publicado: youtu.be/fzQWYrrw2Zc |
 | 29-dic | Short | Dinero y banco (Buck Me), ovni, portal a Vice City | Hechos, pendientes de aprobación |
+| 30-dic | Largo | Florida real tras GTA 6 (caimán en tienda y piscina, Betsy, Ocean Drive, Seven Mile Bridge, pitones, Clewiston, Mount Kalaga falso) | Hecho, pendiente de aprobación |
 
 **Límite:** el plan gratis de vidIQ permite 3 subidas a YouTube al día (se reinicia a las 00:00 PT). Hacer las llamadas de publicación de una en una.
+
+**Largos:** en `escenas.mjs` no usar para etiquetas el id `<escena>-c`, `-cam`, `-fl`, `-sh`: son capas internas de `ilu()` y se ocultaría la ilustración (pasó en el 08). `blackdetect` no lo ve porque la mascota sigue en pantalla: mirar fotogramas.
