@@ -59,11 +59,11 @@ const golpeSello = (id, t, fuera) => { ver(`#${id}`, t, { fuera, desde: "opacity
     luces: [[760, 330, 760, 260, "rgba(150,220,255,.45)", "neon"], [700, 60, 700, 90, "rgba(255,255,240,.6)"]],
     dentro: circulo("e1-o", 1240, 690, 330, { ry: 200, texto: "JUST SHOPPING", lado: "arriba" }) + globo("e1-g", "UH... HELLO?", 640, 215),
     fuera: titular("e1-r", "ALLIGATOR IN THE STORE", 0, "#fde68a") + sello("e1-s", "REAL", 1330, 200, "#4ade80")
-      + eti("e1-a", "calendar", "JACKSONVILLE · 2018", 80, 190) + eti("e1-b", "beer", "A BEER RUN... WITH A GATOR", 80, 290) + eti("e1-c", "ruler", "ANOTHER STORE: A 3-FOOT GATOR", 80, 190),
+      + eti("e1-a", "calendar", "JACKSONVILLE · 2018", 80, 190) + eti("e1-b", "beer", "A BEER RUN... WITH A GATOR", 80, 290) + eti("e1-kk", "ruler", "ANOTHER STORE: A 3-FOOT GATOR", 80, 190),
   });
   dibujar("e1-o", Sw("In the first trailer, an alligator", "walks"), { fuera: tSo - 0.1 }); ver("#e1-g", tSo + 0.2, { fuera: tJ - 0.1 });
   ver("#e1-a", tJ + 0.2, { fuera: tM - 0.1 }); ver("#e1-b", Sw("In twenty eighteen", "beer"), { fuera: tM - 0.1 }); golpeSello("e1-s", Sw("In twenty eighteen", "live"), tM - 0.1);
-  ver("#e1-c", Sw("And one month", "three"), { fuera: tF - 0.1 });
+  ver("#e1-kk", Sw("And one month", "three"), { fuera: tF - 0.1 });
 }
 { // ======================= 2 · piscina
   const t0 = ini[1], t1 = fin(1), tT = S("That same trailer"), tR = S("In Florida, that's just"), tF = S("In twenty twenty two"), tW = S("It weighed"), tY = S("So yes, in Florida");
@@ -71,11 +71,11 @@ const golpeSello = (id, t, fuera) => { ver(`#${id}`, t, { fuera, desde: "opacity
     cam: [[t0, 1.22, 0, -80], [t0 + 2.2, 1.03, 0, 0], [tR, 1.08, 0, 0], [tF, 1.12, 0, -20], [tF + 1.2, 1.24, 0, -70], [tW, 1.26, 0, -80], [tY, 1.26, 0, -80], [tY + 1, 1.02, 0, 0], [t1, 1.06, 0, 0]],
     luces: [[600, 800, 700, 200, "rgba(255,255,255,.4)", "neon"], [1300, 860, 600, 180, "rgba(255,255,255,.35)", "neon"]], polvo: "rgba(255,255,255,.8)",
     fuera: titular("e2-r", "ALLIGATOR IN THE POOL", 1, "#7dd3fc") + sello("e2-s", "REAL", 1330, 190, "#4ade80") + eti("e2-t", "calendar", "JUST A REGULAR TUESDAY", 80, 190)
-      + eti("e2-a", "ruler", "ALMOST 11 FEET LONG", 80, 190, { size: 56 }) + eti("e2-b", "weight", "550 POUNDS", 80, 310, { size: 56 }) + eti("e2-c", "eye", "LOOK BEFORE YOU JUMP", 80, 190, { size: 56, color: "#f87171" }),
+      + eti("e2-a", "ruler", "ALMOST 11 FEET LONG", 80, 190, { size: 56 }) + eti("e2-b", "weight", "550 POUNDS", 80, 310, { size: 56 }) + eti("e2-kk", "eye", "LOOK BEFORE YOU JUMP", 80, 190, { size: 56, color: "#f87171" }),
   });
   ver("#e2-t", tR + 0.4, { fuera: tF - 0.1 }); golpeSello("e2-s", tF + 0.4, tY - 0.1);
   ver("#e2-a", Sw("In twenty twenty two", "eleven") - 0.3, { fuera: tY - 0.1 }); ver("#e2-b", Sw("It weighed", "five"), { fuera: tY - 0.1, sonido: "golpe" });
-  ver("#e2-c", Sw("So yes, in Florida", "look"), { fuera: t1 - 0.2 });
+  ver("#e2-kk", Sw("So yes, in Florida", "look"), { fuera: t1 - 0.2 });
 }
 { // ======================= 3 · animal gigante
   const t0 = ini[2], t1 = fin(2), tB = S("They think it's a nod"), tS = S("She stands"), tP = S("People drive");
@@ -86,7 +86,7 @@ const golpeSello = (id, t, fuera) => { ver(`#${id}`, t, { fuera, desde: "opacity
   ver("#e3-g", Sw("In the game's version", "whale") - 0.2, { fuera: tB - 0.1 });
   ilu("e3b", "langosta", tB, t1, {
     corte: "seco", cam: [[tB, 1.25, 0, 60], [tB + 2, 1.02, 0, 0], [tS, 1.03, 0, 0], [tP, 1.08, 0, 0], [tP + 1, 1.18, 140, -80], [t1, 1.22, 160, -90]],
-    dentro: `<div class="cota v" id="e3-v"><b>30 FT</b></div><div class="cota h" id="e3-h"><b>40 FT</b></div>`,
+    dentro: `<div class="cota v" id="e3-v"><b>30 FT</b></div><div class="cota h" id="e3-h"><b>40 FT</b></div>` + capaFlash("e3b"),
     fuera: A.rotulo("e3-n", "BETSY THE LOBSTER", { y: 170, size: 100, color: "#fb923c" }) + sello("e3-s", "REAL", 1330, 190, "#4ade80") + eti("e3-k", "map-pin", "ISLAMORADA · FLORIDA KEYS", 80, 190, { color: "#f87171" }),
   });
   ver("#e3-n", Sw("They think it's a nod", "Betsy"), { fuera: tS - 0.1, desde: "opacity:0, scale:1.4", sonido: "golpe" });
@@ -99,10 +99,10 @@ const golpeSello = (id, t, fuera) => { ver(`#${id}`, t, { fuera, desde: "opacity
     cam: [[t0, 1.2, 160, 0], [t0 + 2, 1.03, 0, 0], [tR, 1.06, 0, 0], [tA, 1.18, 170, 40], [tC, 1.18, 170, 40], [tC + 1.4, 1.22, -170, 40], [tY, 1.24, -180, 40], [tY + 1, 1.03, 0, 0], [t1, 1.07, 0, 0]],
     luces: [[500, 420, 700, 500, "rgba(255,110,200,.32)", "neon"], [1300, 420, 700, 500, "rgba(90,200,255,.32)", "neon"], [960, 960, 1400, 200, "rgba(255,150,220,.3)"]],
     fuera: titular("e4-r", "THE PASTEL HOTELS", 3, "#f0abfc") + sello("e4-s", "REAL", 1330, 190, "#4ade80") + eti("e4-g", "gamepad-2", "GAME: OCEAN BEACH", 80, 190) + eti("e4-b", "map-pin", "REAL LIFE: OCEAN DRIVE, MIAMI BEACH", 80, 290, { color: "#f87171" })
-      + eti("e4-a", "building-2", "ART DECO · 1930s", 80, 190, { size: 56, color: "#f0abfc" }) + eti("e4-c", "hotel", "COLONY HOTEL · 1935", 80, 190, { size: 56, color: "#7dd3fc" }),
+      + eti("e4-a", "building-2", "ART DECO · 1930s", 80, 190, { size: 56, color: "#f0abfc" }) + eti("e4-kk", "hotel", "COLONY HOTEL · 1935", 80, 190, { size: 56, color: "#7dd3fc" }),
   });
   ver("#e4-g", ini[3] + 3.1, { fuera: tA - 0.1 }); ver("#e4-b", tR + 0.4, { fuera: tA - 0.1 }); ver("#e4-a", Sw("The style is called", "Art"), { fuera: tC - 0.1 });
-  ver("#e4-c", Sw("One of the most famous", "Colony"), { fuera: t1 - 0.2 }); golpeSello("e4-s", tY + 0.3, t1 - 0.2);
+  ver("#e4-kk", Sw("One of the most famous", "Colony"), { fuera: t1 - 0.2 }); golpeSello("e4-s", tY + 0.3, t1 - 0.2);
 }
 { // ======================= 5 · puente
   const t0 = ini[4], t1 = fin(4), tL = S("It looks a lot"), tF = S("And here's a funny"), tO = S("Right next to it");
@@ -110,9 +110,9 @@ const golpeSello = (id, t, fuera) => { ver(`#${id}`, t, { fuera, desde: "opacity
     cam: [[t0, 1.3, -240, -60], [t0 + 2.4, 1.08, -70, 0], [tF, 1.14, -120, 0], [tO, 1.14, -120, 0], [tO + 1.2, 1.32, -290, 150], [t1, 1.36, -300, 160]],
     luces: [[500, 700, 700, 160, "rgba(255,255,255,.45)", "neon"], [1500, 760, 600, 160, "rgba(255,255,255,.4)", "neon"]], polvo: "rgba(255,255,255,.7)",
     fuera: titular("e5-r", "THE ENDLESS BRIDGE", 4, "#67e8f9") + sello("e5-s", "REAL", 1330, 190, "#4ade80") + eti("e5-a", "map-pin", "SEVEN MILE BRIDGE · FLORIDA KEYS", 80, 190, { color: "#f87171" })
-      + eti("e5-b", "ruler", "7 MILES? ABOUT 6.8!", 80, 290, { size: 56 }) + eti("e5-c", "train-front", "OLD RAILROAD BRIDGE · 1912", 80, 190, { size: 56 }),
+      + eti("e5-b", "ruler", "7 MILES? ABOUT 6.8!", 80, 290, { size: 56 }) + eti("e5-kk", "train-front", "OLD RAILROAD BRIDGE · 1912", 80, 190, { size: 56 }),
   });
-  ver("#e5-a", Sw("It looks a lot", "Seven"), { fuera: tO - 0.1 }); golpeSello("e5-s", tL + 0.5, tO - 0.1); ver("#e5-b", Sw("And here's a funny", "little") - 0.3, { fuera: tO - 0.1 }); ver("#e5-c", tO + 0.8, { fuera: t1 - 0.2 });
+  ver("#e5-a", Sw("It looks a lot", "Seven"), { fuera: tO - 0.1 }); golpeSello("e5-s", tL + 0.5, tO - 0.1); ver("#e5-b", Sw("And here's a funny", "little") - 0.3, { fuera: tO - 0.1 }); ver("#e5-kk", tO + 0.8, { fuera: t1 - 0.2 });
 }
 { // ======================= 6 · pitones
   const t0 = ini[5], t1 = fin(5), tR = S("In real life, Burmese"), tC = S("So every year"), tN = S("In twenty twenty six"), tW = S("The winner caught"), tG = S("That sounds exactly");
