@@ -24,9 +24,9 @@ export function short(dir, construir) {
     },
     /** Plano: a/b = [foco x, foco y, zoom] al empezar y al acabar. extra = html sobre la imagen (en % de la imagen). */
     plano(img, t0, t1, a, b, extra = "") {
-      const f = path.basename(img), n = `p${id++}`; cp(`largos/07-easter-eggs/img/${img}`, f);
-      const pos = ([fx, fy, z]) => { const w = 3413 * z, h = 1920 * z; return { x: r(Math.min(0, Math.max(1080 - w, 540 - fx * w))), y: r(Math.min(0, Math.max(1920 - h, 960 - fy * h))), scale: z }; };
-      html.push(`<div id="${n}" class="plano"><img src="assets/${f}" alt="">${extra}</div>`);
+      const f = path.basename(img), n = `p${id++}`, prop = path.join(D, "img", f), v = fs.existsSync(prop), A0 = v ? 1080 : 3413; cp(v ? `shorts-fn/${dir}/img/${f}` : `largos/07-easter-eggs/img/${img}`, f); // v: ilustración vertical propia del Short
+      const pos = ([fx, fy, z]) => { const w = A0 * z, h = 1920 * z; return { x: r(Math.min(0, Math.max(1080 - w, 540 - fx * w))), y: r(Math.min(0, Math.max(1920 - h, 960 - fy * h))), scale: z }; };
+      html.push(`<div id="${n}" class="plano"${v ? ' style="width:1080px"' : ""}><img src="assets/${f}" alt="">${extra}</div>`);
       js.push(`tl.set("#${n}",{autoAlpha:1},${r(t0)});`, `tl.fromTo("#${n}",${JSON.stringify(pos(a))},{...${JSON.stringify(pos(b))},duration:${r(t1 - t0)},ease:"sine.inOut"},${r(t0)});`);
       if (t1 < dur - .05) js.push(`tl.set("#${n}",{autoAlpha:0},${r(t1)});`);
       if (t0 > .1) k(t0 - .08, "whoosh");

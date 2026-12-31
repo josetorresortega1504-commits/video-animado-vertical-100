@@ -17,6 +17,7 @@ Estado comprobado en YouTube el 27-dic-2026.
 | 29-dic 19:00 PT | Short | Skunk Ape | Publicado: youtu.be/fzQWYrrw2Zc |
 | 29-dic | Short | Dinero y banco (Buck Me), ovni, portal a Vice City | Hechos, pendientes de aprobación |
 | 30-dic | Largo | Florida real tras GTA 6 (caimán en tienda y piscina, Betsy, Ocean Drive, Seven Mile Bridge, pitones, Clewiston, Mount Kalaga falso) | Hecho, pendiente de aprobación |
+| 31-dic | Short | Ballena que explota (caso real de Oregón, 1970) | En preparación |
 
 **Límite:** el plan gratis de vidIQ permite 3 subidas a YouTube al día (se reinicia a las 00:00 PT). Hacer las llamadas de publicación de una en una.
 
