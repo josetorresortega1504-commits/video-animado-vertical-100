@@ -32,8 +32,8 @@ const T = {
     a.plano(I(4), h, S(7), [.5, .6, 1.35], [.5, .5, 1.02]);
     a.temblor(P(6, "crushed"), 10, 20); a.k(P(6, "crushed"), "impacto");
     a.tarjeta(P(6, "crushed"), S(7), `<div class="g" style="color:${R}">CAR: DESTROYED</div>`, { efecto: "pop", sonido: null });
-    a.plano(I(5), S(7), S(8), [.5, .4, 1.3], [.5, .5, 1.02]);
-    a.tarjeta(P(7, "exploding") - .1, S(8), `<div style="background:#7c4a1e;border:11px solid ${N};border-radius:26px;padding:26px 20px;font-size:100px;line-height:1.3;color:#fef3c7">EXPLODING WHALE<br>MEMORIAL PARK</div><div class="p" style="margin-top:14px;-webkit-text-stroke:12px ${N};paint-order:stroke fill">A REAL PLACE</div>`, { clase: "", efecto: "arriba", sonido: "notificacion" });
+    a.plano(I(5), S(7), S(8), [.5, .5, 1], [.5, .42, 1.05]);
+    a.tarjeta(P(7, "exploding") - .1, S(8), `<div style="font-size:112px;line-height:1.3;color:#fef3c7;-webkit-text-stroke:16px #3b1d0a;paint-order:stroke fill">EXPLODING<br>WHALE<br><span style="font-size:76px">MEMORIAL PARK</span></div>`, { clase: "", top: 310, efecto: "pop", sonido: "notificacion" });
     a.plano(I(1), S(8), S(9), [.6, .5, 1.2], [.45, .5, 1.1]);
     a.tarjeta(S(8) + .1, S(9), `<div class="fila" id="ro" style="justify-content:flex-start"><div class="m" style="width:560px;text-align:left">ROCKSTAR CONFIRMED</div><div class="g" style="color:${R}">NO</div></div><div class="fila" id="ju" style="justify-content:flex-start;margin-top:20px"><div class="m" style="width:560px;text-align:left">PLAYERS NOTICED</div><div class="g" style="color:${G}">YES</div></div>`, { efecto: "lado" });
     a.sale("#ju", P(8, "players"), "pop");
