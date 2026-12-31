@@ -15,9 +15,11 @@ Estado comprobado en YouTube el 27-dic-2026.
 | 29-dic 14:00 PT | Short | Perro en moto acuática | Publicado: youtu.be/WtgcuMGUuN0 |
 | 29-dic 16:00 PT | Largo | 13 easter eggs (nido, perro, loro, Skunk Ape, ovni, tortugas, payaso, gorras, coche, Scarface, Dexter, dispensador, portal) | Publicado: youtu.be/6O0uh3goHho |
 | 29-dic 19:00 PT | Short | Skunk Ape | Publicado: youtu.be/fzQWYrrw2Zc |
-| 29-dic | Short | Dinero y banco (Buck Me), ovni, portal a Vice City | Hechos, pendientes de aprobación |
-| 30-dic | Largo | Florida real tras GTA 6 (caimán en tienda y piscina, Betsy, Ocean Drive, Seven Mile Bridge, pitones, Clewiston, Mount Kalaga falso) | Hecho, pendiente de aprobación |
-| 31-dic | Short | Ballena que explota (caso real de Oregón, 1970) | Hecho, pendiente de aprobación |
+| 31-dic 19:00 PT | Short | Ovni | Aprobado y programado: youtu.be/cC9z9NnFe_8 |
+| 1-ene 12:00 PT | Short | Dinero y banco (Buck Me) | Aprobado; borrador vidIQ 534d08db, se envía el 1-ene 00:10 PT |
+| 1-ene 17:00 PT | Short | Portal a Vice City | Aprobado; borrador vidIQ 15d5de7f, se envía el 1-ene 00:10 PT |
+| 31-dic 16:00 PT | Largo | Florida real tras GTA 6 (caimán en tienda y piscina, Betsy, Ocean Drive, Seven Mile Bridge, pitones, Clewiston, Mount Kalaga falso) | Aprobado y programado: youtu.be/hV8wyNmNNMQ |
+| 31-dic 12:00 PT | Short | Ballena que explota (caso real de Oregón, 1970) | Aprobado y programado: youtu.be/i9rShrTj5nY |
 
 **Límite:** el plan gratis de vidIQ permite 3 subidas a YouTube al día (se reinicia a las 00:00 PT). Hacer las llamadas de publicación de una en una.
 
