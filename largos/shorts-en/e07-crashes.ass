@@ -1,0 +1,103 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Anton,108,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,9,5,8,60,60,1330,1
+Style: Tit,Anton,124,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,11,7,8,50,50,250,1
+Style: Tag,Anton,62,&H000A0A0A,&H000A0A0A,&H0015CCFA,&H0015CCFA,0,0,0,0,100,100,2,0,3,16,0,8,50,50,120,1
+Style: Cta,Anton,64,&H000A0A0A,&H000A0A0A,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,2,0,3,18,0,2,50,50,140,1
+Style: Sus,Anton,150,&H00FFFFFF,&H00FFFFFF,&H002626DC,&H002626DC,0,0,0,0,100,100,3,0,3,34,0,5,60,60,0,1
+Style: Fol,Anton,96,&H0015CCFA,&H0015CCFA,&H000A0A0A,&H80000000,0,0,0,0,100,100,2,0,1,9,5,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:32.55,Tag,,0,0,0,,GTA 6 · DETAIL #4
+Dialogue: 1,0:00:00.00,0:00:32.55,Tit,,0,0,0,,{\c&HFFFFFF&}CARS CRUMPLE\N{\c&H15CCFA&}LIKE NEVER BEFORE
+Dialogue: 1,0:00:00.00,0:00:32.55,Cta,,0,0,0,,FULL VIDEO ON THE CHANNEL
+Dialogue: 0,0:00:00.04,0:00:00.40,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DETAIL{\c&HFFFFFF&\fscx100\fscy100} NUMBER FOUR:
+Dialogue: 0,0:00:00.40,0:00:00.84,Sub,,0,0,0,,DETAIL {\c&H15CCFA&\fscx108\fscy108}NUMBER{\c&HFFFFFF&\fscx100\fscy100} FOUR:
+Dialogue: 0,0:00:00.84,0:00:01.78,Sub,,0,0,0,,DETAIL NUMBER {\c&H15CCFA&\fscx108\fscy108}FOUR:{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.78,0:00:02.08,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} CRASHES. CARS
+Dialogue: 0,0:00:02.08,0:00:03.00,Sub,,0,0,0,,THE {\c&H15CCFA&\fscx108\fscy108}CRASHES.{\c&HFFFFFF&\fscx100\fscy100} CARS
+Dialogue: 0,0:00:03.00,0:00:03.40,Sub,,0,0,0,,THE CRASHES. {\c&H15CCFA&\fscx108\fscy108}CARS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.40,0:00:03.46,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100} GTA 6
+Dialogue: 0,0:00:03.46,0:00:04.11,Sub,,0,0,0,,IN {\c&H15CCFA&\fscx108\fscy108}GTA{\c&HFFFFFF&\fscx100\fscy100} 6
+Dialogue: 0,0:00:04.11,0:00:04.45,Sub,,0,0,0,,IN GTA {\c&H15CCFA&\fscx108\fscy108}6{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.45,0:00:05.20,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}CRUMPLE{\c&HFFFFFF&\fscx100\fscy100} WAY MORE
+Dialogue: 0,0:00:05.20,0:00:05.44,Sub,,0,0,0,,CRUMPLE {\c&H15CCFA&\fscx108\fscy108}WAY{\c&HFFFFFF&\fscx100\fscy100} MORE
+Dialogue: 0,0:00:05.44,0:00:05.62,Sub,,0,0,0,,CRUMPLE WAY {\c&H15CCFA&\fscx108\fscy108}MORE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.62,0:00:05.86,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THAN{\c&HFFFFFF&\fscx100\fscy100} IN ANY
+Dialogue: 0,0:00:05.86,0:00:06.02,Sub,,0,0,0,,THAN {\c&H15CCFA&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100} ANY
+Dialogue: 0,0:00:06.02,0:00:06.33,Sub,,0,0,0,,THAN IN {\c&H15CCFA&\fscx108\fscy108}ANY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.33,0:00:06.76,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}PREVIOUS{\c&HFFFFFF&\fscx100\fscy100} GTA. A
+Dialogue: 0,0:00:06.76,0:00:08.09,Sub,,0,0,0,,PREVIOUS {\c&H15CCFA&\fscx108\fscy108}GTA.{\c&HFFFFFF&\fscx100\fscy100} A
+Dialogue: 0,0:00:08.09,0:00:08.19,Sub,,0,0,0,,PREVIOUS GTA. {\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.19,0:00:08.56,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}HARD{\c&HFFFFFF&\fscx100\fscy100} CRASH WRINKLES
+Dialogue: 0,0:00:08.56,0:00:09.00,Sub,,0,0,0,,HARD {\c&H15CCFA&\fscx108\fscy108}CRASH{\c&HFFFFFF&\fscx100\fscy100} WRINKLES
+Dialogue: 0,0:00:09.00,0:00:09.60,Sub,,0,0,0,,HARD CRASH {\c&H15CCFA&\fscx108\fscy108}WRINKLES{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.60,0:00:09.68,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} HOOD, BENDS
+Dialogue: 0,0:00:09.68,0:00:10.03,Sub,,0,0,0,,THE {\c&H15CCFA&\fscx108\fscy108}HOOD,{\c&HFFFFFF&\fscx100\fscy100} BENDS
+Dialogue: 0,0:00:10.03,0:00:10.58,Sub,,0,0,0,,THE HOOD, {\c&H15CCFA&\fscx108\fscy108}BENDS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.58,0:00:10.75,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} BUMPER AND
+Dialogue: 0,0:00:10.75,0:00:11.18,Sub,,0,0,0,,THE {\c&H15CCFA&\fscx108\fscy108}BUMPER{\c&HFFFFFF&\fscx100\fscy100} AND
+Dialogue: 0,0:00:11.18,0:00:11.36,Sub,,0,0,0,,THE BUMPER {\c&H15CCFA&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.36,0:00:11.82,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}WRECKS{\c&HFFFFFF&\fscx100\fscy100} THE WHOLE
+Dialogue: 0,0:00:11.82,0:00:12.03,Sub,,0,0,0,,WRECKS {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} WHOLE
+Dialogue: 0,0:00:12.03,0:00:12.21,Sub,,0,0,0,,WRECKS THE {\c&H15CCFA&\fscx108\fscy108}WHOLE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.21,0:00:12.51,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}FRONT{\c&HFFFFFF&\fscx100\fscy100} END. BUT
+Dialogue: 0,0:00:12.51,0:00:13.37,Sub,,0,0,0,,FRONT {\c&H15CCFA&\fscx108\fscy108}END.{\c&HFFFFFF&\fscx100\fscy100} BUT
+Dialogue: 0,0:00:13.37,0:00:13.60,Sub,,0,0,0,,FRONT END. {\c&H15CCFA&\fscx108\fscy108}BUT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.60,0:00:13.75,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} MOST IMPRESSIVE
+Dialogue: 0,0:00:13.75,0:00:13.98,Sub,,0,0,0,,THE {\c&H15CCFA&\fscx108\fscy108}MOST{\c&HFFFFFF&\fscx100\fscy100} IMPRESSIVE
+Dialogue: 0,0:00:13.98,0:00:14.59,Sub,,0,0,0,,THE MOST {\c&H15CCFA&\fscx108\fscy108}IMPRESSIVE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.59,0:00:14.87,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}PART{\c&HFFFFFF&\fscx100\fscy100} IS THAT
+Dialogue: 0,0:00:14.87,0:00:15.13,Sub,,0,0,0,,PART {\c&H15CCFA&\fscx108\fscy108}IS{\c&HFFFFFF&\fscx100\fscy100} THAT
+Dialogue: 0,0:00:15.13,0:00:15.39,Sub,,0,0,0,,PART IS {\c&H15CCFA&\fscx108\fscy108}THAT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.39,0:00:15.52,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} CHARACTER FEELS
+Dialogue: 0,0:00:15.52,0:00:16.04,Sub,,0,0,0,,THE {\c&H15CCFA&\fscx108\fscy108}CHARACTER{\c&HFFFFFF&\fscx100\fscy100} FEELS
+Dialogue: 0,0:00:16.04,0:00:16.38,Sub,,0,0,0,,THE CHARACTER {\c&H15CCFA&\fscx108\fscy108}FEELS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.38,0:00:16.59,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} IMPACT TOO.
+Dialogue: 0,0:00:16.59,0:00:16.98,Sub,,0,0,0,,THE {\c&H15CCFA&\fscx108\fscy108}IMPACT{\c&HFFFFFF&\fscx100\fscy100} TOO.
+Dialogue: 0,0:00:16.98,0:00:18.01,Sub,,0,0,0,,THE IMPACT {\c&H15CCFA&\fscx108\fscy108}TOO.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.01,0:00:18.41,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}AFTER{\c&HFFFFFF&\fscx100\fscy100} AN ACCIDENT,
+Dialogue: 0,0:00:18.41,0:00:18.57,Sub,,0,0,0,,AFTER {\c&H15CCFA&\fscx108\fscy108}AN{\c&HFFFFFF&\fscx100\fscy100} ACCIDENT,
+Dialogue: 0,0:00:18.57,0:00:19.29,Sub,,0,0,0,,AFTER AN {\c&H15CCFA&\fscx108\fscy108}ACCIDENT,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:19.29,0:00:20.01,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}SCRAPES{\c&HFFFFFF&\fscx100\fscy100} SHOW UP
+Dialogue: 0,0:00:20.01,0:00:20.17,Sub,,0,0,0,,SCRAPES {\c&H15CCFA&\fscx108\fscy108}SHOW{\c&HFFFFFF&\fscx100\fscy100} UP
+Dialogue: 0,0:00:20.17,0:00:20.33,Sub,,0,0,0,,SCRAPES SHOW {\c&H15CCFA&\fscx108\fscy108}UP{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.33,0:00:20.49,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}ON{\c&HFFFFFF&\fscx100\fscy100} THEIR ARMS,
+Dialogue: 0,0:00:20.49,0:00:20.73,Sub,,0,0,0,,ON {\c&H15CCFA&\fscx108\fscy108}THEIR{\c&HFFFFFF&\fscx100\fscy100} ARMS,
+Dialogue: 0,0:00:20.73,0:00:21.21,Sub,,0,0,0,,ON THEIR {\c&H15CCFA&\fscx108\fscy108}ARMS,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:21.21,0:00:21.45,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} EVEN MARKS
+Dialogue: 0,0:00:21.45,0:00:21.77,Sub,,0,0,0,,AND {\c&H15CCFA&\fscx108\fscy108}EVEN{\c&HFFFFFF&\fscx100\fscy100} MARKS
+Dialogue: 0,0:00:21.77,0:00:22.25,Sub,,0,0,0,,AND EVEN {\c&H15CCFA&\fscx108\fscy108}MARKS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:22.25,0:00:22.41,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}ON{\c&HFFFFFF&\fscx100\fscy100} THEIR FACE.
+Dialogue: 0,0:00:22.41,0:00:22.73,Sub,,0,0,0,,ON {\c&H15CCFA&\fscx108\fscy108}THEIR{\c&HFFFFFF&\fscx100\fscy100} FACE.
+Dialogue: 0,0:00:22.73,0:00:23.53,Sub,,0,0,0,,ON THEIR {\c&H15CCFA&\fscx108\fscy108}FACE.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:23.53,0:00:23.73,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} IF THE
+Dialogue: 0,0:00:23.73,0:00:23.83,Sub,,0,0,0,,AND {\c&H15CCFA&\fscx108\fscy108}IF{\c&HFFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:23.83,0:00:24.07,Sub,,0,0,0,,AND IF {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:24.07,0:00:24.44,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}CRASH{\c&HFFFFFF&\fscx100\fscy100} HAPPENS ON
+Dialogue: 0,0:00:24.44,0:00:24.83,Sub,,0,0,0,,CRASH {\c&H15CCFA&\fscx108\fscy108}HAPPENS{\c&HFFFFFF&\fscx100\fscy100} ON
+Dialogue: 0,0:00:24.83,0:00:25.05,Sub,,0,0,0,,CRASH HAPPENS {\c&H15CCFA&\fscx108\fscy108}ON{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:25.05,0:00:25.15,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} MOTORCYCLE, THE
+Dialogue: 0,0:00:25.15,0:00:26.17,Sub,,0,0,0,,A {\c&H15CCFA&\fscx108\fscy108}MOTORCYCLE,{\c&HFFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:26.17,0:00:26.32,Sub,,0,0,0,,A MOTORCYCLE, {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:26.32,0:00:26.89,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}INJURIES{\c&HFFFFFF&\fscx100\fscy100} ARE EVEN
+Dialogue: 0,0:00:26.89,0:00:27.11,Sub,,0,0,0,,INJURIES {\c&H15CCFA&\fscx108\fscy108}ARE{\c&HFFFFFF&\fscx100\fscy100} EVEN
+Dialogue: 0,0:00:27.11,0:00:27.40,Sub,,0,0,0,,INJURIES ARE {\c&H15CCFA&\fscx108\fscy108}EVEN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:27.40,0:00:27.95,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}WORSE,{\c&HFFFFFF&\fscx100\fscy100} BECAUSE THE
+Dialogue: 0,0:00:27.95,0:00:28.45,Sub,,0,0,0,,WORSE, {\c&H15CCFA&\fscx108\fscy108}BECAUSE{\c&HFFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:28.45,0:00:28.57,Sub,,0,0,0,,WORSE, BECAUSE {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:28.57,0:00:29.10,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}CHARACTER{\c&HFFFFFF&\fscx100\fscy100} GOES FLYING
+Dialogue: 0,0:00:29.10,0:00:29.36,Sub,,0,0,0,,CHARACTER {\c&H15CCFA&\fscx108\fscy108}GOES{\c&HFFFFFF&\fscx100\fscy100} FLYING
+Dialogue: 0,0:00:29.36,0:00:29.73,Sub,,0,0,0,,CHARACTER GOES {\c&H15CCFA&\fscx108\fscy108}FLYING{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:29.73,0:00:29.98,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} SLIDES ACROSS
+Dialogue: 0,0:00:29.98,0:00:30.37,Sub,,0,0,0,,AND {\c&H15CCFA&\fscx108\fscy108}SLIDES{\c&HFFFFFF&\fscx100\fscy100} ACROSS
+Dialogue: 0,0:00:30.37,0:00:30.88,Sub,,0,0,0,,AND SLIDES {\c&H15CCFA&\fscx108\fscy108}ACROSS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:30.88,0:00:31.07,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} ASPHALT.
+Dialogue: 0,0:00:31.07,0:00:31.75,Sub,,0,0,0,,THE {\c&H15CCFA&\fscx108\fscy108}ASPHALT.{\c&HFFFFFF&\fscx100\fscy100}

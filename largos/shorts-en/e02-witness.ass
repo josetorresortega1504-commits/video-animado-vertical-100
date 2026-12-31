@@ -1,0 +1,100 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Anton,108,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,9,5,8,60,60,1330,1
+Style: Tit,Anton,124,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,11,7,8,50,50,250,1
+Style: Tag,Anton,62,&H000A0A0A,&H000A0A0A,&H0015CCFA,&H0015CCFA,0,0,0,0,100,100,2,0,3,16,0,8,50,50,120,1
+Style: Cta,Anton,64,&H000A0A0A,&H000A0A0A,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,2,0,3,18,0,2,50,50,140,1
+Style: Sus,Anton,150,&H00FFFFFF,&H00FFFFFF,&H002626DC,&H002626DC,0,0,0,0,100,100,3,0,3,34,0,5,60,60,0,1
+Style: Fol,Anton,96,&H0015CCFA,&H0015CCFA,&H000A0A0A,&H80000000,0,0,0,0,100,100,2,0,1,9,5,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:28.81,Tag,,0,0,0,,GTA 6 · DETAIL #3
+Dialogue: 1,0:00:00.00,0:00:28.81,Tit,,0,0,0,,{\c&HFFFFFF&}CARRY A BODY\N{\c&H15CCFA&}AND THEY SEE IT
+Dialogue: 1,0:00:00.00,0:00:28.81,Cta,,0,0,0,,FULL VIDEO ON THE CHANNEL
+Dialogue: 0,0:00:00.05,0:00:00.69,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DETAIL{\c&HFFFFFF&\fscx100\fscy100} NUMBER THREE:
+Dialogue: 0,0:00:00.69,0:00:01.01,Sub,,0,0,0,,DETAIL {\c&H15CCFA&\fscx108\fscy108}NUMBER{\c&HFFFFFF&\fscx100\fscy100} THREE:
+Dialogue: 0,0:00:01.01,0:00:01.78,Sub,,0,0,0,,DETAIL NUMBER {\c&H15CCFA&\fscx108\fscy108}THREE:{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.78,0:00:02.05,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} WITNESSES. IF
+Dialogue: 0,0:00:02.05,0:00:03.25,Sub,,0,0,0,,THE {\c&H15CCFA&\fscx108\fscy108}WITNESSES.{\c&HFFFFFF&\fscx100\fscy100} IF
+Dialogue: 0,0:00:03.25,0:00:03.34,Sub,,0,0,0,,THE WITNESSES. {\c&H15CCFA&\fscx108\fscy108}IF{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.34,0:00:03.58,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100} WALK PAST
+Dialogue: 0,0:00:03.58,0:00:03.97,Sub,,0,0,0,,YOU {\c&H15CCFA&\fscx108\fscy108}WALK{\c&HFFFFFF&\fscx100\fscy100} PAST
+Dialogue: 0,0:00:03.97,0:00:04.24,Sub,,0,0,0,,YOU WALK {\c&H15CCFA&\fscx108\fscy108}PAST{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.24,0:00:04.52,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}PEOPLE{\c&HFFFFFF&\fscx100\fscy100} CARRYING A
+Dialogue: 0,0:00:04.52,0:00:05.01,Sub,,0,0,0,,PEOPLE {\c&H15CCFA&\fscx108\fscy108}CARRYING{\c&HFFFFFF&\fscx100\fscy100} A
+Dialogue: 0,0:00:05.01,0:00:05.07,Sub,,0,0,0,,PEOPLE CARRYING {\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.07,0:00:05.48,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}BODY{\c&HFFFFFF&\fscx100\fscy100} OVER YOUR
+Dialogue: 0,0:00:05.48,0:00:05.72,Sub,,0,0,0,,BODY {\c&H15CCFA&\fscx108\fscy108}OVER{\c&HFFFFFF&\fscx100\fscy100} YOUR
+Dialogue: 0,0:00:05.72,0:00:05.89,Sub,,0,0,0,,BODY OVER {\c&H15CCFA&\fscx108\fscy108}YOUR{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.89,0:00:06.36,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}SHOULDER,{\c&HFFFFFF&\fscx100\fscy100} THEY DON'T
+Dialogue: 0,0:00:06.36,0:00:06.61,Sub,,0,0,0,,SHOULDER, {\c&H15CCFA&\fscx108\fscy108}THEY{\c&HFFFFFF&\fscx100\fscy100} DON'T
+Dialogue: 0,0:00:06.61,0:00:06.91,Sub,,0,0,0,,SHOULDER, THEY {\c&H15CCFA&\fscx108\fscy108}DON'T{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.91,0:00:07.11,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}JUST{\c&HFFFFFF&\fscx100\fscy100} STAND THERE
+Dialogue: 0,0:00:07.11,0:00:07.37,Sub,,0,0,0,,JUST {\c&H15CCFA&\fscx108\fscy108}STAND{\c&HFFFFFF&\fscx100\fscy100} THERE
+Dialogue: 0,0:00:07.37,0:00:07.59,Sub,,0,0,0,,JUST STAND {\c&H15CCFA&\fscx108\fscy108}THERE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.59,0:00:08.77,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}STARING.{\c&HFFFFFF&\fscx100\fscy100} THEY NOTICE
+Dialogue: 0,0:00:08.77,0:00:08.99,Sub,,0,0,0,,STARING. {\c&H15CCFA&\fscx108\fscy108}THEY{\c&HFFFFFF&\fscx100\fscy100} NOTICE
+Dialogue: 0,0:00:08.99,0:00:09.41,Sub,,0,0,0,,STARING. THEY {\c&H15CCFA&\fscx108\fscy108}NOTICE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.41,0:00:09.74,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}SOMETHING{\c&HFFFFFF&\fscx100\fscy100} IS WRONG,
+Dialogue: 0,0:00:09.74,0:00:09.81,Sub,,0,0,0,,SOMETHING {\c&H15CCFA&\fscx108\fscy108}IS{\c&HFFFFFF&\fscx100\fscy100} WRONG,
+Dialogue: 0,0:00:09.81,0:00:10.35,Sub,,0,0,0,,SOMETHING IS {\c&H15CCFA&\fscx108\fscy108}WRONG,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.35,0:00:10.77,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}PULL{\c&HFFFFFF&\fscx100\fscy100} OUT THEIR
+Dialogue: 0,0:00:10.77,0:00:10.98,Sub,,0,0,0,,PULL {\c&H15CCFA&\fscx108\fscy108}OUT{\c&HFFFFFF&\fscx100\fscy100} THEIR
+Dialogue: 0,0:00:10.98,0:00:11.29,Sub,,0,0,0,,PULL OUT {\c&H15CCFA&\fscx108\fscy108}THEIR{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.29,0:00:11.45,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}PHONE{\c&HFFFFFF&\fscx100\fscy100} AND CALL
+Dialogue: 0,0:00:11.45,0:00:11.62,Sub,,0,0,0,,PHONE {\c&H15CCFA&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} CALL
+Dialogue: 0,0:00:11.62,0:00:11.88,Sub,,0,0,0,,PHONE AND {\c&H15CCFA&\fscx108\fscy108}CALL{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.88,0:00:12.10,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} POLICE. RIGHT
+Dialogue: 0,0:00:12.10,0:00:13.46,Sub,,0,0,0,,THE {\c&H15CCFA&\fscx108\fscy108}POLICE.{\c&HFFFFFF&\fscx100\fscy100} RIGHT
+Dialogue: 0,0:00:13.46,0:00:13.81,Sub,,0,0,0,,THE POLICE. {\c&H15CCFA&\fscx108\fscy108}RIGHT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.81,0:00:14.10,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THEN{\c&HFFFFFF&\fscx100\fscy100} YOU GET
+Dialogue: 0,0:00:14.10,0:00:14.33,Sub,,0,0,0,,THEN {\c&H15CCFA&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100} GET
+Dialogue: 0,0:00:14.33,0:00:14.57,Sub,,0,0,0,,THEN YOU {\c&H15CCFA&\fscx108\fscy108}GET{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.57,0:00:14.71,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} WANTED STAR.
+Dialogue: 0,0:00:14.71,0:00:15.10,Sub,,0,0,0,,A {\c&H15CCFA&\fscx108\fscy108}WANTED{\c&HFFFFFF&\fscx100\fscy100} STAR.
+Dialogue: 0,0:00:15.10,0:00:15.97,Sub,,0,0,0,,A WANTED {\c&H15CCFA&\fscx108\fscy108}STAR.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.97,0:00:16.11,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}BUT{\c&HFFFFFF&\fscx100\fscy100} THE BEST
+Dialogue: 0,0:00:16.11,0:00:16.31,Sub,,0,0,0,,BUT {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} BEST
+Dialogue: 0,0:00:16.31,0:00:16.58,Sub,,0,0,0,,BUT THE {\c&H15CCFA&\fscx108\fscy108}BEST{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.58,0:00:16.90,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}PART{\c&HFFFFFF&\fscx100\fscy100} IS THAT
+Dialogue: 0,0:00:16.90,0:00:17.06,Sub,,0,0,0,,PART {\c&H15CCFA&\fscx108\fscy108}IS{\c&HFFFFFF&\fscx100\fscy100} THAT
+Dialogue: 0,0:00:17.06,0:00:17.27,Sub,,0,0,0,,PART IS {\c&H15CCFA&\fscx108\fscy108}THAT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.27,0:00:17.40,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} POLICE ALREADY
+Dialogue: 0,0:00:17.40,0:00:17.88,Sub,,0,0,0,,THE {\c&H15CCFA&\fscx108\fscy108}POLICE{\c&HFFFFFF&\fscx100\fscy100} ALREADY
+Dialogue: 0,0:00:17.88,0:00:18.32,Sub,,0,0,0,,THE POLICE {\c&H15CCFA&\fscx108\fscy108}ALREADY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.32,0:00:18.54,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}KNOW{\c&HFFFFFF&\fscx100\fscy100} WHAT CLOTHES
+Dialogue: 0,0:00:18.54,0:00:18.75,Sub,,0,0,0,,KNOW {\c&H15CCFA&\fscx108\fscy108}WHAT{\c&HFFFFFF&\fscx100\fscy100} CLOTHES
+Dialogue: 0,0:00:18.75,0:00:19.14,Sub,,0,0,0,,KNOW WHAT {\c&H15CCFA&\fscx108\fscy108}CLOTHES{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:19.14,0:00:19.44,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}YOU'RE{\c&HFFFFFF&\fscx100\fscy100} WEARING, BECAUSE
+Dialogue: 0,0:00:19.44,0:00:19.88,Sub,,0,0,0,,YOU'RE {\c&H15CCFA&\fscx108\fscy108}WEARING,{\c&HFFFFFF&\fscx100\fscy100} BECAUSE
+Dialogue: 0,0:00:19.88,0:00:20.47,Sub,,0,0,0,,YOU'RE WEARING, {\c&H15CCFA&\fscx108\fscy108}BECAUSE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.47,0:00:20.59,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} WITNESS GAVE
+Dialogue: 0,0:00:20.59,0:00:20.88,Sub,,0,0,0,,THE {\c&H15CCFA&\fscx108\fscy108}WITNESS{\c&HFFFFFF&\fscx100\fscy100} GAVE
+Dialogue: 0,0:00:20.88,0:00:21.17,Sub,,0,0,0,,THE WITNESS {\c&H15CCFA&\fscx108\fscy108}GAVE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:21.17,0:00:21.48,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THEM{\c&HFFFFFF&\fscx100\fscy100} YOUR DESCRIPTION.
+Dialogue: 0,0:00:21.48,0:00:21.72,Sub,,0,0,0,,THEM {\c&H15CCFA&\fscx108\fscy108}YOUR{\c&HFFFFFF&\fscx100\fscy100} DESCRIPTION.
+Dialogue: 0,0:00:21.72,0:00:23.25,Sub,,0,0,0,,THEM YOUR {\c&H15CCFA&\fscx108\fscy108}DESCRIPTION.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:23.25,0:00:23.49,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}SO{\c&HFFFFFF&\fscx100\fscy100} IF YOU
+Dialogue: 0,0:00:23.49,0:00:23.65,Sub,,0,0,0,,SO {\c&H15CCFA&\fscx108\fscy108}IF{\c&HFFFFFF&\fscx100\fscy100} YOU
+Dialogue: 0,0:00:23.65,0:00:23.81,Sub,,0,0,0,,SO IF {\c&H15CCFA&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:23.81,0:00:23.97,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}WANT{\c&HFFFFFF&\fscx100\fscy100} TO STAY
+Dialogue: 0,0:00:23.97,0:00:24.05,Sub,,0,0,0,,WANT {\c&H15CCFA&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100} STAY
+Dialogue: 0,0:00:24.05,0:00:24.29,Sub,,0,0,0,,WANT TO {\c&H15CCFA&\fscx108\fscy108}STAY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:24.29,0:00:24.53,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}UNDER{\c&HFFFFFF&\fscx100\fscy100} THE RADAR,
+Dialogue: 0,0:00:24.53,0:00:24.77,Sub,,0,0,0,,UNDER {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} RADAR,
+Dialogue: 0,0:00:24.77,0:00:25.57,Sub,,0,0,0,,UNDER THE {\c&H15CCFA&\fscx108\fscy108}RADAR,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:25.57,0:00:26.13,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}CHANGING{\c&HFFFFFF&\fscx100\fscy100} YOUR CLOTHES
+Dialogue: 0,0:00:26.13,0:00:26.37,Sub,,0,0,0,,CHANGING {\c&H15CCFA&\fscx108\fscy108}YOUR{\c&HFFFFFF&\fscx100\fscy100} CLOTHES
+Dialogue: 0,0:00:26.37,0:00:26.93,Sub,,0,0,0,,CHANGING YOUR {\c&H15CCFA&\fscx108\fscy108}CLOTHES{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:26.93,0:00:27.17,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}IS{\c&HFFFFFF&\fscx100\fscy100} NOT A
+Dialogue: 0,0:00:27.17,0:00:27.33,Sub,,0,0,0,,IS {\c&H15CCFA&\fscx108\fscy108}NOT{\c&HFFFFFF&\fscx100\fscy100} A
+Dialogue: 0,0:00:27.33,0:00:27.49,Sub,,0,0,0,,IS NOT {\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:27.49,0:00:27.81,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}BAD{\c&HFFFFFF&\fscx100\fscy100} IDEA.
+Dialogue: 0,0:00:27.81,0:00:28.81,Sub,,0,0,0,,BAD {\c&H15CCFA&\fscx108\fscy108}IDEA.{\c&HFFFFFF&\fscx100\fscy100}

@@ -1,0 +1,103 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Anton,108,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,9,5,8,60,60,1330,1
+Style: Tit,Anton,124,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,11,7,8,50,50,250,1
+Style: Tag,Anton,62,&H000A0A0A,&H000A0A0A,&H0015CCFA,&H0015CCFA,0,0,0,0,100,100,2,0,3,16,0,8,50,50,120,1
+Style: Cta,Anton,64,&H000A0A0A,&H000A0A0A,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,2,0,3,18,0,2,50,50,140,1
+Style: Sus,Anton,150,&H00FFFFFF,&H00FFFFFF,&H002626DC,&H002626DC,0,0,0,0,100,100,3,0,3,34,0,5,60,60,0,1
+Style: Fol,Anton,96,&H0015CCFA,&H0015CCFA,&H000A0A0A,&H80000000,0,0,0,0,100,100,2,0,1,9,5,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:29.50,Tag,,0,0,0,,GTA 6 · DETAIL #4
+Dialogue: 1,0:00:00.00,0:00:29.50,Tit,,0,0,0,,{\c&HFFFFFF&}YOU CAN ENTER\N{\c&H15CCFA&}PEOPLE'S HOUSES
+Dialogue: 1,0:00:00.00,0:00:29.50,Cta,,0,0,0,,FULL VIDEO ON THE CHANNEL
+Dialogue: 0,0:00:00.01,0:00:00.65,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DETAIL{\c&HFFFFFF&\fscx100\fscy100} NUMBER FOUR:
+Dialogue: 0,0:00:00.65,0:00:01.05,Sub,,0,0,0,,DETAIL {\c&H15CCFA&\fscx108\fscy108}NUMBER{\c&HFFFFFF&\fscx100\fscy100} FOUR:
+Dialogue: 0,0:00:01.05,0:00:01.69,Sub,,0,0,0,,DETAIL NUMBER {\c&H15CCFA&\fscx108\fscy108}FOUR:{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.69,0:00:01.90,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}OTHER{\c&HFFFFFF&\fscx100\fscy100} PEOPLE'S HOUSES.
+Dialogue: 0,0:00:01.90,0:00:02.21,Sub,,0,0,0,,OTHER {\c&H15CCFA&\fscx108\fscy108}PEOPLE'S{\c&HFFFFFF&\fscx100\fscy100} HOUSES.
+Dialogue: 0,0:00:02.21,0:00:03.45,Sub,,0,0,0,,OTHER PEOPLE'S {\c&H15CCFA&\fscx108\fscy108}HOUSES.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.45,0:00:03.67,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100} GTA 6
+Dialogue: 0,0:00:03.67,0:00:04.50,Sub,,0,0,0,,IN {\c&H15CCFA&\fscx108\fscy108}GTA{\c&HFFFFFF&\fscx100\fscy100} 6
+Dialogue: 0,0:00:04.50,0:00:04.98,Sub,,0,0,0,,IN GTA {\c&H15CCFA&\fscx108\fscy108}6{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.98,0:00:05.33,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100} CAN WALK
+Dialogue: 0,0:00:05.33,0:00:05.50,Sub,,0,0,0,,YOU {\c&H15CCFA&\fscx108\fscy108}CAN{\c&HFFFFFF&\fscx100\fscy100} WALK
+Dialogue: 0,0:00:05.50,0:00:05.85,Sub,,0,0,0,,YOU CAN {\c&H15CCFA&\fscx108\fscy108}WALK{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.85,0:00:06.11,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}INTO{\c&HFFFFFF&\fscx100\fscy100} OTHER PEOPLE'S
+Dialogue: 0,0:00:06.11,0:00:06.35,Sub,,0,0,0,,INTO {\c&H15CCFA&\fscx108\fscy108}OTHER{\c&HFFFFFF&\fscx100\fscy100} PEOPLE'S
+Dialogue: 0,0:00:06.35,0:00:06.79,Sub,,0,0,0,,INTO OTHER {\c&H15CCFA&\fscx108\fscy108}PEOPLE'S{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.79,0:00:07.40,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}HOUSES,{\c&HFFFFFF&\fscx100\fscy100} AND THEY
+Dialogue: 0,0:00:07.40,0:00:07.70,Sub,,0,0,0,,HOUSES, {\c&H15CCFA&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} THEY
+Dialogue: 0,0:00:07.70,0:00:07.97,Sub,,0,0,0,,HOUSES, AND {\c&H15CCFA&\fscx108\fscy108}THEY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.97,0:00:08.19,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DON'T{\c&HFFFFFF&\fscx100\fscy100} ALL REACT
+Dialogue: 0,0:00:08.19,0:00:08.38,Sub,,0,0,0,,DON'T {\c&H15CCFA&\fscx108\fscy108}ALL{\c&HFFFFFF&\fscx100\fscy100} REACT
+Dialogue: 0,0:00:08.38,0:00:08.80,Sub,,0,0,0,,DON'T ALL {\c&H15CCFA&\fscx108\fscy108}REACT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.80,0:00:09.06,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} SAME WAY.
+Dialogue: 0,0:00:09.06,0:00:09.32,Sub,,0,0,0,,THE {\c&H15CCFA&\fscx108\fscy108}SAME{\c&HFFFFFF&\fscx100\fscy100} WAY.
+Dialogue: 0,0:00:09.32,0:00:10.17,Sub,,0,0,0,,THE SAME {\c&H15CCFA&\fscx108\fscy108}WAY.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.17,0:00:10.45,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}SOME{\c&HFFFFFF&\fscx100\fscy100} OWNERS ARE
+Dialogue: 0,0:00:10.45,0:00:10.94,Sub,,0,0,0,,SOME {\c&H15CCFA&\fscx108\fscy108}OWNERS{\c&HFFFFFF&\fscx100\fscy100} ARE
+Dialogue: 0,0:00:10.94,0:00:11.17,Sub,,0,0,0,,SOME OWNERS {\c&H15CCFA&\fscx108\fscy108}ARE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.17,0:00:11.72,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}CHILL,{\c&HFFFFFF&\fscx100\fscy100} LIKE A
+Dialogue: 0,0:00:11.72,0:00:12.10,Sub,,0,0,0,,CHILL, {\c&H15CCFA&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} A
+Dialogue: 0,0:00:12.10,0:00:12.15,Sub,,0,0,0,,CHILL, LIKE {\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.15,0:00:12.42,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}GUY{\c&HFFFFFF&\fscx100\fscy100} WHO WAS
+Dialogue: 0,0:00:12.42,0:00:12.70,Sub,,0,0,0,,GUY {\c&H15CCFA&\fscx108\fscy108}WHO{\c&HFFFFFF&\fscx100\fscy100} WAS
+Dialogue: 0,0:00:12.70,0:00:12.92,Sub,,0,0,0,,GUY WHO {\c&H15CCFA&\fscx108\fscy108}WAS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.92,0:00:13.24,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}HAVING{\c&HFFFFFF&\fscx100\fscy100} A DRINK
+Dialogue: 0,0:00:13.24,0:00:13.27,Sub,,0,0,0,,HAVING {\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} DRINK
+Dialogue: 0,0:00:13.27,0:00:13.61,Sub,,0,0,0,,HAVING A {\c&H15CCFA&\fscx108\fscy108}DRINK{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.61,0:00:13.76,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}BY{\c&HFFFFFF&\fscx100\fscy100} THE WATER.
+Dialogue: 0,0:00:13.76,0:00:13.99,Sub,,0,0,0,,BY {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} WATER.
+Dialogue: 0,0:00:13.99,0:00:15.29,Sub,,0,0,0,,BY THE {\c&H15CCFA&\fscx108\fscy108}WATER.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.29,0:00:15.49,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100} CAN SIT
+Dialogue: 0,0:00:15.49,0:00:15.76,Sub,,0,0,0,,YOU {\c&H15CCFA&\fscx108\fscy108}CAN{\c&HFFFFFF&\fscx100\fscy100} SIT
+Dialogue: 0,0:00:15.76,0:00:15.95,Sub,,0,0,0,,YOU CAN {\c&H15CCFA&\fscx108\fscy108}SIT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.95,0:00:16.18,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DOWN{\c&HFFFFFF&\fscx100\fscy100} NEXT TO
+Dialogue: 0,0:00:16.18,0:00:16.45,Sub,,0,0,0,,DOWN {\c&H15CCFA&\fscx108\fscy108}NEXT{\c&HFFFFFF&\fscx100\fscy100} TO
+Dialogue: 0,0:00:16.45,0:00:16.60,Sub,,0,0,0,,DOWN NEXT {\c&H15CCFA&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.60,0:00:16.95,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}HIM,{\c&HFFFFFF&\fscx100\fscy100} AND HE
+Dialogue: 0,0:00:16.95,0:00:17.10,Sub,,0,0,0,,HIM, {\c&H15CCFA&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} HE
+Dialogue: 0,0:00:17.10,0:00:17.26,Sub,,0,0,0,,HIM, AND {\c&H15CCFA&\fscx108\fscy108}HE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.26,0:00:17.65,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DOESN'T{\c&HFFFFFF&\fscx100\fscy100} MIND AT
+Dialogue: 0,0:00:17.65,0:00:17.90,Sub,,0,0,0,,DOESN'T {\c&H15CCFA&\fscx108\fscy108}MIND{\c&HFFFFFF&\fscx100\fscy100} AT
+Dialogue: 0,0:00:17.90,0:00:18.04,Sub,,0,0,0,,DOESN'T MIND {\c&H15CCFA&\fscx108\fscy108}AT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.04,0:00:19.17,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}ALL.{\c&HFFFFFF&\fscx100\fscy100} YOU JUST
+Dialogue: 0,0:00:19.17,0:00:19.38,Sub,,0,0,0,,ALL. {\c&H15CCFA&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100} JUST
+Dialogue: 0,0:00:19.38,0:00:19.63,Sub,,0,0,0,,ALL. YOU {\c&H15CCFA&\fscx108\fscy108}JUST{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:19.63,0:00:19.88,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}MADE{\c&HFFFFFF&\fscx100\fscy100} A NEW
+Dialogue: 0,0:00:19.88,0:00:20.00,Sub,,0,0,0,,MADE {\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} NEW
+Dialogue: 0,0:00:20.00,0:00:20.21,Sub,,0,0,0,,MADE A {\c&H15CCFA&\fscx108\fscy108}NEW{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.21,0:00:21.13,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}FRIEND.{\c&HFFFFFF&\fscx100\fscy100} BUT IN
+Dialogue: 0,0:00:21.13,0:00:21.30,Sub,,0,0,0,,FRIEND. {\c&H15CCFA&\fscx108\fscy108}BUT{\c&HFFFFFF&\fscx100\fscy100} IN
+Dialogue: 0,0:00:21.30,0:00:21.37,Sub,,0,0,0,,FRIEND. BUT {\c&H15CCFA&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:21.37,0:00:21.60,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}OTHER{\c&HFFFFFF&\fscx100\fscy100} HOUSES, THE
+Dialogue: 0,0:00:21.60,0:00:22.14,Sub,,0,0,0,,OTHER {\c&H15CCFA&\fscx108\fscy108}HOUSES,{\c&HFFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:22.14,0:00:22.32,Sub,,0,0,0,,OTHER HOUSES, {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:22.32,0:00:22.68,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}OWNERS{\c&HFFFFFF&\fscx100\fscy100} GET ANGRY.
+Dialogue: 0,0:00:22.68,0:00:22.89,Sub,,0,0,0,,OWNERS {\c&H15CCFA&\fscx108\fscy108}GET{\c&HFFFFFF&\fscx100\fscy100} ANGRY.
+Dialogue: 0,0:00:22.89,0:00:24.01,Sub,,0,0,0,,OWNERS GET {\c&H15CCFA&\fscx108\fscy108}ANGRY.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:24.01,0:00:24.23,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THEY{\c&HFFFFFF&\fscx100\fscy100} TELL YOU
+Dialogue: 0,0:00:24.23,0:00:24.46,Sub,,0,0,0,,THEY {\c&H15CCFA&\fscx108\fscy108}TELL{\c&HFFFFFF&\fscx100\fscy100} YOU
+Dialogue: 0,0:00:24.46,0:00:24.69,Sub,,0,0,0,,THEY TELL {\c&H15CCFA&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:24.69,0:00:24.98,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}IT'S{\c&HFFFFFF&\fscx100\fscy100} PRIVATE PROPERTY,
+Dialogue: 0,0:00:24.98,0:00:25.39,Sub,,0,0,0,,IT'S {\c&H15CCFA&\fscx108\fscy108}PRIVATE{\c&HFFFFFF&\fscx100\fscy100} PROPERTY,
+Dialogue: 0,0:00:25.39,0:00:26.05,Sub,,0,0,0,,IT'S PRIVATE {\c&H15CCFA&\fscx108\fscy108}PROPERTY,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:26.05,0:00:26.32,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THEY{\c&HFFFFFF&\fscx100\fscy100} KICK YOU
+Dialogue: 0,0:00:26.32,0:00:26.59,Sub,,0,0,0,,THEY {\c&H15CCFA&\fscx108\fscy108}KICK{\c&HFFFFFF&\fscx100\fscy100} YOU
+Dialogue: 0,0:00:26.59,0:00:26.82,Sub,,0,0,0,,THEY KICK {\c&H15CCFA&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:26.82,0:00:27.08,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}OUT,{\c&HFFFFFF&\fscx100\fscy100} AND SOME
+Dialogue: 0,0:00:27.08,0:00:27.36,Sub,,0,0,0,,OUT, {\c&H15CCFA&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} SOME
+Dialogue: 0,0:00:27.36,0:00:27.67,Sub,,0,0,0,,OUT, AND {\c&H15CCFA&\fscx108\fscy108}SOME{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:27.67,0:00:27.94,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}EVEN{\c&HFFFFFF&\fscx100\fscy100} TRY TO
+Dialogue: 0,0:00:27.94,0:00:28.13,Sub,,0,0,0,,EVEN {\c&H15CCFA&\fscx108\fscy108}TRY{\c&HFFFFFF&\fscx100\fscy100} TO
+Dialogue: 0,0:00:28.13,0:00:28.34,Sub,,0,0,0,,EVEN TRY {\c&H15CCFA&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:28.34,0:00:28.74,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}FIGHT{\c&HFFFFFF&\fscx100\fscy100} YOU.
+Dialogue: 0,0:00:28.74,0:00:29.27,Sub,,0,0,0,,FIGHT {\c&H15CCFA&\fscx108\fscy108}YOU.{\c&HFFFFFF&\fscx100\fscy100}

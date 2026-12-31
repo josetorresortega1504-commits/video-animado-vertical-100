@@ -1,0 +1,76 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Anton,108,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,9,5,8,60,60,1330,1
+Style: Tit,Anton,124,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,11,7,8,50,50,250,1
+Style: Tag,Anton,62,&H000A0A0A,&H000A0A0A,&H0015CCFA,&H0015CCFA,0,0,0,0,100,100,2,0,3,16,0,8,50,50,120,1
+Style: Cta,Anton,64,&H000A0A0A,&H000A0A0A,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,2,0,3,18,0,2,50,50,140,1
+Style: Sus,Anton,150,&H00FFFFFF,&H00FFFFFF,&H002626DC,&H002626DC,0,0,0,0,100,100,3,0,3,34,0,5,60,60,0,1
+Style: Fol,Anton,96,&H0015CCFA,&H0015CCFA,&H000A0A0A,&H80000000,0,0,0,0,100,100,2,0,1,9,5,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:20.52,Tag,,0,0,0,,GTA 6 · DETAIL #3
+Dialogue: 1,0:00:00.00,0:00:20.52,Tit,,0,0,0,,{\c&HFFFFFF&}THE BRIDGES\N{\c&H15CCFA&}ACTUALLY RISE
+Dialogue: 1,0:00:00.00,0:00:20.52,Cta,,0,0,0,,FULL VIDEO ON THE CHANNEL
+Dialogue: 0,0:00:00.03,0:00:00.67,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DETAIL{\c&HFFFFFF&\fscx100\fscy100} NUMBER THREE:
+Dialogue: 0,0:00:00.67,0:00:00.99,Sub,,0,0,0,,DETAIL {\c&H15CCFA&\fscx108\fscy108}NUMBER{\c&HFFFFFF&\fscx100\fscy100} THREE:
+Dialogue: 0,0:00:00.99,0:00:01.78,Sub,,0,0,0,,DETAIL NUMBER {\c&H15CCFA&\fscx108\fscy108}THREE:{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.78,0:00:02.05,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} DRAWBRIDGES. THE
+Dialogue: 0,0:00:02.05,0:00:03.31,Sub,,0,0,0,,THE {\c&H15CCFA&\fscx108\fscy108}DRAWBRIDGES.{\c&HFFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:03.31,0:00:03.53,Sub,,0,0,0,,THE DRAWBRIDGES. {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.53,0:00:04.03,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}BRIDGES{\c&HFFFFFF&\fscx100\fscy100} IN THE
+Dialogue: 0,0:00:04.03,0:00:04.14,Sub,,0,0,0,,BRIDGES {\c&H15CCFA&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:04.14,0:00:04.28,Sub,,0,0,0,,BRIDGES IN {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.28,0:00:04.66,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}GAME{\c&HFFFFFF&\fscx100\fscy100} ACTUALLY RISE
+Dialogue: 0,0:00:04.66,0:00:05.09,Sub,,0,0,0,,GAME {\c&H15CCFA&\fscx108\fscy108}ACTUALLY{\c&HFFFFFF&\fscx100\fscy100} RISE
+Dialogue: 0,0:00:05.09,0:00:05.34,Sub,,0,0,0,,GAME ACTUALLY {\c&H15CCFA&\fscx108\fscy108}RISE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.34,0:00:05.53,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100} LET THE
+Dialogue: 0,0:00:05.53,0:00:05.78,Sub,,0,0,0,,TO {\c&H15CCFA&\fscx108\fscy108}LET{\c&HFFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:05.78,0:00:05.94,Sub,,0,0,0,,TO LET {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.94,0:00:06.16,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}BOATS{\c&HFFFFFF&\fscx100\fscy100} THROUGH. YOU
+Dialogue: 0,0:00:06.16,0:00:07.23,Sub,,0,0,0,,BOATS {\c&H15CCFA&\fscx108\fscy108}THROUGH.{\c&HFFFFFF&\fscx100\fscy100} YOU
+Dialogue: 0,0:00:07.23,0:00:07.38,Sub,,0,0,0,,BOATS THROUGH. {\c&H15CCFA&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.38,0:00:07.53,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}CAN{\c&HFFFFFF&\fscx100\fscy100} WATCH A
+Dialogue: 0,0:00:07.53,0:00:07.83,Sub,,0,0,0,,CAN {\c&H15CCFA&\fscx108\fscy108}WATCH{\c&HFFFFFF&\fscx100\fscy100} A
+Dialogue: 0,0:00:07.83,0:00:07.93,Sub,,0,0,0,,CAN WATCH {\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.93,0:00:08.28,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}BOAT{\c&HFFFFFF&\fscx100\fscy100} WAITING IN
+Dialogue: 0,0:00:08.28,0:00:08.82,Sub,,0,0,0,,BOAT {\c&H15CCFA&\fscx108\fscy108}WAITING{\c&HFFFFFF&\fscx100\fscy100} IN
+Dialogue: 0,0:00:08.82,0:00:08.97,Sub,,0,0,0,,BOAT WAITING {\c&H15CCFA&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.97,0:00:09.13,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} WATER, WHILE
+Dialogue: 0,0:00:09.13,0:00:09.56,Sub,,0,0,0,,THE {\c&H15CCFA&\fscx108\fscy108}WATER,{\c&HFFFFFF&\fscx100\fscy100} WHILE
+Dialogue: 0,0:00:09.56,0:00:09.89,Sub,,0,0,0,,THE WATER, {\c&H15CCFA&\fscx108\fscy108}WHILE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.89,0:00:10.05,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} BRIDGE SLOWLY
+Dialogue: 0,0:00:10.05,0:00:10.42,Sub,,0,0,0,,THE {\c&H15CCFA&\fscx108\fscy108}BRIDGE{\c&HFFFFFF&\fscx100\fscy100} SLOWLY
+Dialogue: 0,0:00:10.42,0:00:10.91,Sub,,0,0,0,,THE BRIDGE {\c&H15CCFA&\fscx108\fscy108}SLOWLY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.91,0:00:11.28,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}GOES{\c&HFFFFFF&\fscx100\fscy100} UP. WHEN
+Dialogue: 0,0:00:11.28,0:00:12.15,Sub,,0,0,0,,GOES {\c&H15CCFA&\fscx108\fscy108}UP.{\c&HFFFFFF&\fscx100\fscy100} WHEN
+Dialogue: 0,0:00:12.15,0:00:12.44,Sub,,0,0,0,,GOES UP. {\c&H15CCFA&\fscx108\fscy108}WHEN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.44,0:00:12.67,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} BRIDGE IS
+Dialogue: 0,0:00:12.67,0:00:13.06,Sub,,0,0,0,,THE {\c&H15CCFA&\fscx108\fscy108}BRIDGE{\c&HFFFFFF&\fscx100\fscy100} IS
+Dialogue: 0,0:00:13.06,0:00:13.25,Sub,,0,0,0,,THE BRIDGE {\c&H15CCFA&\fscx108\fscy108}IS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.25,0:00:13.48,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}ALL{\c&HFFFFFF&\fscx100\fscy100} THE WAY
+Dialogue: 0,0:00:13.48,0:00:13.71,Sub,,0,0,0,,ALL {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} WAY
+Dialogue: 0,0:00:13.71,0:00:13.95,Sub,,0,0,0,,ALL THE {\c&H15CCFA&\fscx108\fscy108}WAY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.95,0:00:14.13,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}UP,{\c&HFFFFFF&\fscx100\fscy100} THE BOAT
+Dialogue: 0,0:00:14.13,0:00:14.36,Sub,,0,0,0,,UP, {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} BOAT
+Dialogue: 0,0:00:14.36,0:00:14.65,Sub,,0,0,0,,UP, THE {\c&H15CCFA&\fscx108\fscy108}BOAT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.65,0:00:15.04,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}PASSES{\c&HFFFFFF&\fscx100\fscy100} UNDERNEATH. AND
+Dialogue: 0,0:00:15.04,0:00:16.03,Sub,,0,0,0,,PASSES {\c&H15CCFA&\fscx108\fscy108}UNDERNEATH.{\c&HFFFFFF&\fscx100\fscy100} AND
+Dialogue: 0,0:00:16.03,0:00:16.25,Sub,,0,0,0,,PASSES UNDERNEATH. {\c&H15CCFA&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.25,0:00:16.97,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}AFTERWARDS,{\c&HFFFFFF&\fscx100\fscy100} THE BRIDGE
+Dialogue: 0,0:00:16.97,0:00:17.19,Sub,,0,0,0,,AFTERWARDS, {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} BRIDGE
+Dialogue: 0,0:00:17.19,0:00:17.62,Sub,,0,0,0,,AFTERWARDS, THE {\c&H15CCFA&\fscx108\fscy108}BRIDGE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.62,0:00:17.94,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}COMES{\c&HFFFFFF&\fscx100\fscy100} BACK DOWN
+Dialogue: 0,0:00:17.94,0:00:18.15,Sub,,0,0,0,,COMES {\c&H15CCFA&\fscx108\fscy108}BACK{\c&HFFFFFF&\fscx100\fscy100} DOWN
+Dialogue: 0,0:00:18.15,0:00:18.31,Sub,,0,0,0,,COMES BACK {\c&H15CCFA&\fscx108\fscy108}DOWN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.31,0:00:18.42,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}SO{\c&HFFFFFF&\fscx100\fscy100} THE CARS
+Dialogue: 0,0:00:18.42,0:00:18.73,Sub,,0,0,0,,SO {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} CARS
+Dialogue: 0,0:00:18.73,0:00:18.98,Sub,,0,0,0,,SO THE {\c&H15CCFA&\fscx108\fscy108}CARS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.98,0:00:19.24,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}CAN{\c&HFFFFFF&\fscx100\fscy100} CROSS.
+Dialogue: 0,0:00:19.24,0:00:19.93,Sub,,0,0,0,,CAN {\c&H15CCFA&\fscx108\fscy108}CROSS.{\c&HFFFFFF&\fscx100\fscy100}

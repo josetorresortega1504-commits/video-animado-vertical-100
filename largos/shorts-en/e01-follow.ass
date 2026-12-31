@@ -1,0 +1,100 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Anton,108,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,9,5,8,60,60,1330,1
+Style: Tit,Anton,124,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,11,7,8,50,50,250,1
+Style: Tag,Anton,62,&H000A0A0A,&H000A0A0A,&H0015CCFA,&H0015CCFA,0,0,0,0,100,100,2,0,3,16,0,8,50,50,120,1
+Style: Cta,Anton,64,&H000A0A0A,&H000A0A0A,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,2,0,3,18,0,2,50,50,140,1
+Style: Sus,Anton,150,&H00FFFFFF,&H00FFFFFF,&H002626DC,&H002626DC,0,0,0,0,100,100,3,0,3,34,0,5,60,60,0,1
+Style: Fol,Anton,96,&H0015CCFA,&H0015CCFA,&H000A0A0A,&H80000000,0,0,0,0,100,100,2,0,1,9,5,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:28.32,Tag,,0,0,0,,GTA 6 · DETAIL #2
+Dialogue: 1,0:00:00.00,0:00:28.32,Tit,,0,0,0,,{\c&HFFFFFF&}DON'T FOLLOW\N{\c&H15CCFA&}PEOPLE IN GTA 6
+Dialogue: 1,0:00:00.00,0:00:28.32,Cta,,0,0,0,,FULL VIDEO ON THE CHANNEL
+Dialogue: 0,0:00:00.01,0:00:00.40,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DETAIL{\c&HFFFFFF&\fscx100\fscy100} NUMBER TWO:
+Dialogue: 0,0:00:00.40,0:00:00.89,Sub,,0,0,0,,DETAIL {\c&H15CCFA&\fscx108\fscy108}NUMBER{\c&HFFFFFF&\fscx100\fscy100} TWO:
+Dialogue: 0,0:00:00.89,0:00:01.69,Sub,,0,0,0,,DETAIL NUMBER {\c&H15CCFA&\fscx108\fscy108}TWO:{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.69,0:00:01.94,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DON'T{\c&HFFFFFF&\fscx100\fscy100} FOLLOW PEOPLE.
+Dialogue: 0,0:00:01.94,0:00:02.33,Sub,,0,0,0,,DON'T {\c&H15CCFA&\fscx108\fscy108}FOLLOW{\c&HFFFFFF&\fscx100\fscy100} PEOPLE.
+Dialogue: 0,0:00:02.33,0:00:03.61,Sub,,0,0,0,,DON'T FOLLOW {\c&H15CCFA&\fscx108\fscy108}PEOPLE.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.61,0:00:03.70,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}IF{\c&HFFFFFF&\fscx100\fscy100} YOU WALK
+Dialogue: 0,0:00:03.70,0:00:03.89,Sub,,0,0,0,,IF {\c&H15CCFA&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100} WALK
+Dialogue: 0,0:00:03.89,0:00:04.21,Sub,,0,0,0,,IF YOU {\c&H15CCFA&\fscx108\fscy108}WALK{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.21,0:00:04.55,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}BEHIND{\c&HFFFFFF&\fscx100\fscy100} SOMEONE AND
+Dialogue: 0,0:00:04.55,0:00:04.88,Sub,,0,0,0,,BEHIND {\c&H15CCFA&\fscx108\fscy108}SOMEONE{\c&HFFFFFF&\fscx100\fscy100} AND
+Dialogue: 0,0:00:04.88,0:00:05.05,Sub,,0,0,0,,BEHIND SOMEONE {\c&H15CCFA&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.05,0:00:05.41,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}FOLLOW{\c&HFFFFFF&\fscx100\fscy100} THEM FOR
+Dialogue: 0,0:00:05.41,0:00:05.63,Sub,,0,0,0,,FOLLOW {\c&H15CCFA&\fscx108\fscy108}THEM{\c&HFFFFFF&\fscx100\fscy100} FOR
+Dialogue: 0,0:00:05.63,0:00:05.73,Sub,,0,0,0,,FOLLOW THEM {\c&H15CCFA&\fscx108\fscy108}FOR{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.73,0:00:06.02,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}ABOUT{\c&HFFFFFF&\fscx100\fscy100} A MINUTE,
+Dialogue: 0,0:00:06.02,0:00:06.06,Sub,,0,0,0,,ABOUT {\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} MINUTE,
+Dialogue: 0,0:00:06.06,0:00:06.33,Sub,,0,0,0,,ABOUT A {\c&H15CCFA&\fscx108\fscy108}MINUTE,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.33,0:00:06.64,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THEY{\c&HFFFFFF&\fscx100\fscy100} START TO
+Dialogue: 0,0:00:06.64,0:00:06.98,Sub,,0,0,0,,THEY {\c&H15CCFA&\fscx108\fscy108}START{\c&HFFFFFF&\fscx100\fscy100} TO
+Dialogue: 0,0:00:06.98,0:00:07.08,Sub,,0,0,0,,THEY START {\c&H15CCFA&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.08,0:00:07.21,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}GET{\c&HFFFFFF&\fscx100\fscy100} SUSPICIOUS. FIRST
+Dialogue: 0,0:00:07.21,0:00:09.21,Sub,,0,0,0,,GET {\c&H15CCFA&\fscx108\fscy108}SUSPICIOUS.{\c&HFFFFFF&\fscx100\fscy100} FIRST
+Dialogue: 0,0:00:09.21,0:00:09.51,Sub,,0,0,0,,GET SUSPICIOUS. {\c&H15CCFA&\fscx108\fscy108}FIRST{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.51,0:00:09.70,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THEY{\c&HFFFFFF&\fscx100\fscy100} TURN AROUND
+Dialogue: 0,0:00:09.70,0:00:09.87,Sub,,0,0,0,,THEY {\c&H15CCFA&\fscx108\fscy108}TURN{\c&HFFFFFF&\fscx100\fscy100} AROUND
+Dialogue: 0,0:00:09.87,0:00:10.11,Sub,,0,0,0,,THEY TURN {\c&H15CCFA&\fscx108\fscy108}AROUND{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.11,0:00:10.23,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} STARE AT
+Dialogue: 0,0:00:10.23,0:00:10.51,Sub,,0,0,0,,AND {\c&H15CCFA&\fscx108\fscy108}STARE{\c&HFFFFFF&\fscx100\fscy100} AT
+Dialogue: 0,0:00:10.51,0:00:10.63,Sub,,0,0,0,,AND STARE {\c&H15CCFA&\fscx108\fscy108}AT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.63,0:00:11.53,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}YOU.{\c&HFFFFFF&\fscx100\fscy100} THEN THEY
+Dialogue: 0,0:00:11.53,0:00:11.72,Sub,,0,0,0,,YOU. {\c&H15CCFA&\fscx108\fscy108}THEN{\c&HFFFFFF&\fscx100\fscy100} THEY
+Dialogue: 0,0:00:11.72,0:00:11.94,Sub,,0,0,0,,YOU. THEN {\c&H15CCFA&\fscx108\fscy108}THEY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.94,0:00:12.19,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}WARN{\c&HFFFFFF&\fscx100\fscy100} YOU TO
+Dialogue: 0,0:00:12.19,0:00:12.37,Sub,,0,0,0,,WARN {\c&H15CCFA&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100} TO
+Dialogue: 0,0:00:12.37,0:00:12.49,Sub,,0,0,0,,WARN YOU {\c&H15CCFA&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.49,0:00:12.68,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}STOP{\c&HFFFFFF&\fscx100\fscy100} FOLLOWING THEM.
+Dialogue: 0,0:00:12.68,0:00:13.24,Sub,,0,0,0,,STOP {\c&H15CCFA&\fscx108\fscy108}FOLLOWING{\c&HFFFFFF&\fscx100\fscy100} THEM.
+Dialogue: 0,0:00:13.24,0:00:14.17,Sub,,0,0,0,,STOP FOLLOWING {\c&H15CCFA&\fscx108\fscy108}THEM.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.17,0:00:14.37,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} IF YOU
+Dialogue: 0,0:00:14.37,0:00:14.47,Sub,,0,0,0,,AND {\c&H15CCFA&\fscx108\fscy108}IF{\c&HFFFFFF&\fscx100\fscy100} YOU
+Dialogue: 0,0:00:14.47,0:00:14.64,Sub,,0,0,0,,AND IF {\c&H15CCFA&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.64,0:00:14.90,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}KEEP{\c&HFFFFFF&\fscx100\fscy100} FOLLOWING, THEY
+Dialogue: 0,0:00:14.90,0:00:15.54,Sub,,0,0,0,,KEEP {\c&H15CCFA&\fscx108\fscy108}FOLLOWING,{\c&HFFFFFF&\fscx100\fscy100} THEY
+Dialogue: 0,0:00:15.54,0:00:15.78,Sub,,0,0,0,,KEEP FOLLOWING, {\c&H15CCFA&\fscx108\fscy108}THEY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.78,0:00:16.01,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}GET{\c&HFFFFFF&\fscx100\fscy100} ANGRIER AND
+Dialogue: 0,0:00:16.01,0:00:16.59,Sub,,0,0,0,,GET {\c&H15CCFA&\fscx108\fscy108}ANGRIER{\c&HFFFFFF&\fscx100\fscy100} AND
+Dialogue: 0,0:00:16.59,0:00:16.74,Sub,,0,0,0,,GET ANGRIER {\c&H15CCFA&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.74,0:00:17.33,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}ANGRIER,{\c&HFFFFFF&\fscx100\fscy100} UNTIL THEY
+Dialogue: 0,0:00:17.33,0:00:17.80,Sub,,0,0,0,,ANGRIER, {\c&H15CCFA&\fscx108\fscy108}UNTIL{\c&HFFFFFF&\fscx100\fscy100} THEY
+Dialogue: 0,0:00:17.80,0:00:18.02,Sub,,0,0,0,,ANGRIER, UNTIL {\c&H15CCFA&\fscx108\fscy108}THEY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.02,0:00:18.30,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}TURN{\c&HFFFFFF&\fscx100\fscy100} AROUND AND
+Dialogue: 0,0:00:18.30,0:00:18.69,Sub,,0,0,0,,TURN {\c&H15CCFA&\fscx108\fscy108}AROUND{\c&HFFFFFF&\fscx100\fscy100} AND
+Dialogue: 0,0:00:18.69,0:00:18.86,Sub,,0,0,0,,TURN AROUND {\c&H15CCFA&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.86,0:00:19.34,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}CONFRONT{\c&HFFFFFF&\fscx100\fscy100} YOU. SOME
+Dialogue: 0,0:00:19.34,0:00:20.01,Sub,,0,0,0,,CONFRONT {\c&H15CCFA&\fscx108\fscy108}YOU.{\c&HFFFFFF&\fscx100\fscy100} SOME
+Dialogue: 0,0:00:20.01,0:00:20.27,Sub,,0,0,0,,CONFRONT YOU. {\c&H15CCFA&\fscx108\fscy108}SOME{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.27,0:00:20.40,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}OF{\c&HFFFFFF&\fscx100\fscy100} THEM EVEN
+Dialogue: 0,0:00:20.40,0:00:20.67,Sub,,0,0,0,,OF {\c&H15CCFA&\fscx108\fscy108}THEM{\c&HFFFFFF&\fscx100\fscy100} EVEN
+Dialogue: 0,0:00:20.67,0:00:20.90,Sub,,0,0,0,,OF THEM {\c&H15CCFA&\fscx108\fscy108}EVEN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.90,0:00:21.12,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}PULL{\c&HFFFFFF&\fscx100\fscy100} OUT A
+Dialogue: 0,0:00:21.12,0:00:21.37,Sub,,0,0,0,,PULL {\c&H15CCFA&\fscx108\fscy108}OUT{\c&HFFFFFF&\fscx100\fscy100} A
+Dialogue: 0,0:00:21.37,0:00:21.45,Sub,,0,0,0,,PULL OUT {\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:21.45,0:00:22.49,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}KNIFE.{\c&HFFFFFF&\fscx100\fscy100} IN OTHER
+Dialogue: 0,0:00:22.49,0:00:22.71,Sub,,0,0,0,,KNIFE. {\c&H15CCFA&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100} OTHER
+Dialogue: 0,0:00:22.71,0:00:22.95,Sub,,0,0,0,,KNIFE. IN {\c&H15CCFA&\fscx108\fscy108}OTHER{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:22.95,0:00:23.55,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}WORDS,{\c&HFFFFFF&\fscx100\fscy100} EXACTLY WHAT
+Dialogue: 0,0:00:23.55,0:00:24.13,Sub,,0,0,0,,WORDS, {\c&H15CCFA&\fscx108\fscy108}EXACTLY{\c&HFFFFFF&\fscx100\fscy100} WHAT
+Dialogue: 0,0:00:24.13,0:00:24.42,Sub,,0,0,0,,WORDS, EXACTLY {\c&H15CCFA&\fscx108\fscy108}WHAT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:24.42,0:00:24.86,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}ANYONE{\c&HFFFFFF&\fscx100\fscy100} WOULD DO
+Dialogue: 0,0:00:24.86,0:00:25.16,Sub,,0,0,0,,ANYONE {\c&H15CCFA&\fscx108\fscy108}WOULD{\c&HFFFFFF&\fscx100\fscy100} DO
+Dialogue: 0,0:00:25.16,0:00:25.25,Sub,,0,0,0,,ANYONE WOULD {\c&H15CCFA&\fscx108\fscy108}DO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:25.25,0:00:25.39,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}IF{\c&HFFFFFF&\fscx100\fscy100} A STRANGER
+Dialogue: 0,0:00:25.39,0:00:25.50,Sub,,0,0,0,,IF {\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} STRANGER
+Dialogue: 0,0:00:25.50,0:00:26.22,Sub,,0,0,0,,IF A {\c&H15CCFA&\fscx108\fscy108}STRANGER{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:26.22,0:00:26.73,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}FOLLOWED{\c&HFFFFFF&\fscx100\fscy100} THEM DOWN
+Dialogue: 0,0:00:26.73,0:00:26.99,Sub,,0,0,0,,FOLLOWED {\c&H15CCFA&\fscx108\fscy108}THEM{\c&HFFFFFF&\fscx100\fscy100} DOWN
+Dialogue: 0,0:00:26.99,0:00:27.16,Sub,,0,0,0,,FOLLOWED THEM {\c&H15CCFA&\fscx108\fscy108}DOWN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:27.16,0:00:27.30,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} STREET.
+Dialogue: 0,0:00:27.30,0:00:27.91,Sub,,0,0,0,,THE {\c&H15CCFA&\fscx108\fscy108}STREET.{\c&HFFFFFF&\fscx100\fscy100}

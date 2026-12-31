@@ -1,0 +1,101 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Anton,108,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,9,5,8,60,60,1330,1
+Style: Tit,Anton,124,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,11,7,8,50,50,250,1
+Style: Tag,Anton,62,&H000A0A0A,&H000A0A0A,&H0015CCFA,&H0015CCFA,0,0,0,0,100,100,2,0,3,16,0,8,50,50,120,1
+Style: Cta,Anton,64,&H000A0A0A,&H000A0A0A,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,2,0,3,18,0,2,50,50,140,1
+Style: Sus,Anton,150,&H00FFFFFF,&H00FFFFFF,&H002626DC,&H002626DC,0,0,0,0,100,100,3,0,3,34,0,5,60,60,0,1
+Style: Fol,Anton,96,&H0015CCFA,&H0015CCFA,&H000A0A0A,&H80000000,0,0,0,0,100,100,2,0,1,9,5,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:28.39,Tag,,0,0,0,,GTA 6 · DETAIL #17
+Dialogue: 1,0:00:00.00,0:00:28.39,Tit,,0,0,0,,{\c&HFFFFFF&}PARK TOO CLOSE?\N{\c&H15CCFA&}DOOR WON'T OPEN
+Dialogue: 1,0:00:00.00,0:00:28.39,Cta,,0,0,0,,FULL VIDEO ON THE CHANNEL
+Dialogue: 0,0:00:00.17,0:00:00.63,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DETAIL{\c&HFFFFFF&\fscx100\fscy100} NUMBER SEVENTEEN:
+Dialogue: 0,0:00:00.63,0:00:01.09,Sub,,0,0,0,,DETAIL {\c&H15CCFA&\fscx108\fscy108}NUMBER{\c&HFFFFFF&\fscx100\fscy100} SEVENTEEN:
+Dialogue: 0,0:00:01.09,0:00:02.00,Sub,,0,0,0,,DETAIL NUMBER {\c&H15CCFA&\fscx108\fscy108}SEVENTEEN:{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.00,0:00:02.09,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} CAR DOORS.
+Dialogue: 0,0:00:02.09,0:00:02.18,Sub,,0,0,0,,THE {\c&H15CCFA&\fscx108\fscy108}CAR{\c&HFFFFFF&\fscx100\fscy100} DOORS.
+Dialogue: 0,0:00:02.18,0:00:03.68,Sub,,0,0,0,,THE CAR {\c&H15CCFA&\fscx108\fscy108}DOORS.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.68,0:00:03.78,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}IF{\c&HFFFFFF&\fscx100\fscy100} YOU PARK
+Dialogue: 0,0:00:03.78,0:00:03.99,Sub,,0,0,0,,IF {\c&H15CCFA&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100} PARK
+Dialogue: 0,0:00:03.99,0:00:04.33,Sub,,0,0,0,,IF YOU {\c&H15CCFA&\fscx108\fscy108}PARK{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.33,0:00:04.54,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}TOO{\c&HFFFFFF&\fscx100\fscy100} CLOSE TO
+Dialogue: 0,0:00:04.54,0:00:04.83,Sub,,0,0,0,,TOO {\c&H15CCFA&\fscx108\fscy108}CLOSE{\c&HFFFFFF&\fscx100\fscy100} TO
+Dialogue: 0,0:00:04.83,0:00:04.97,Sub,,0,0,0,,TOO CLOSE {\c&H15CCFA&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.97,0:00:05.41,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}ANOTHER{\c&HFFFFFF&\fscx100\fscy100} CAR, THE
+Dialogue: 0,0:00:05.41,0:00:05.86,Sub,,0,0,0,,ANOTHER {\c&H15CCFA&\fscx108\fscy108}CAR,{\c&HFFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:05.86,0:00:06.16,Sub,,0,0,0,,ANOTHER CAR, {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.16,0:00:06.45,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DOOR{\c&HFFFFFF&\fscx100\fscy100} CAN'T OPEN
+Dialogue: 0,0:00:06.45,0:00:06.78,Sub,,0,0,0,,DOOR {\c&H15CCFA&\fscx108\fscy108}CAN'T{\c&HFFFFFF&\fscx100\fscy100} OPEN
+Dialogue: 0,0:00:06.78,0:00:07.15,Sub,,0,0,0,,DOOR CAN'T {\c&H15CCFA&\fscx108\fscy108}OPEN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.15,0:00:07.42,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}ALL{\c&HFFFFFF&\fscx100\fscy100} THE WAY.
+Dialogue: 0,0:00:07.42,0:00:07.71,Sub,,0,0,0,,ALL {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} WAY.
+Dialogue: 0,0:00:07.71,0:00:08.72,Sub,,0,0,0,,ALL THE {\c&H15CCFA&\fscx108\fscy108}WAY.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.72,0:00:08.82,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}SO{\c&HFFFFFF&\fscx100\fscy100} THE CHARACTER
+Dialogue: 0,0:00:08.82,0:00:09.01,Sub,,0,0,0,,SO {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} CHARACTER
+Dialogue: 0,0:00:09.01,0:00:09.68,Sub,,0,0,0,,SO THE {\c&H15CCFA&\fscx108\fscy108}CHARACTER{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.68,0:00:10.13,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}OPENS{\c&HFFFFFF&\fscx100\fscy100} IT JUST
+Dialogue: 0,0:00:10.13,0:00:10.28,Sub,,0,0,0,,OPENS {\c&H15CCFA&\fscx108\fscy108}IT{\c&HFFFFFF&\fscx100\fscy100} JUST
+Dialogue: 0,0:00:10.28,0:00:10.66,Sub,,0,0,0,,OPENS IT {\c&H15CCFA&\fscx108\fscy108}JUST{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.66,0:00:10.70,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} LITTLE, AND
+Dialogue: 0,0:00:10.70,0:00:11.06,Sub,,0,0,0,,A {\c&H15CCFA&\fscx108\fscy108}LITTLE,{\c&HFFFFFF&\fscx100\fscy100} AND
+Dialogue: 0,0:00:11.06,0:00:11.31,Sub,,0,0,0,,A LITTLE, {\c&H15CCFA&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.31,0:00:12.00,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}SQUEEZES{\c&HFFFFFF&\fscx100\fscy100} OUT THROUGH
+Dialogue: 0,0:00:12.00,0:00:12.19,Sub,,0,0,0,,SQUEEZES {\c&H15CCFA&\fscx108\fscy108}OUT{\c&HFFFFFF&\fscx100\fscy100} THROUGH
+Dialogue: 0,0:00:12.19,0:00:12.42,Sub,,0,0,0,,SQUEEZES OUT {\c&H15CCFA&\fscx108\fscy108}THROUGH{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.42,0:00:12.58,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} GAP CAREFULLY
+Dialogue: 0,0:00:12.58,0:00:12.92,Sub,,0,0,0,,THE {\c&H15CCFA&\fscx108\fscy108}GAP{\c&HFFFFFF&\fscx100\fscy100} CAREFULLY
+Dialogue: 0,0:00:12.92,0:00:13.50,Sub,,0,0,0,,THE GAP {\c&H15CCFA&\fscx108\fscy108}CAREFULLY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.50,0:00:13.70,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}SO{\c&HFFFFFF&\fscx100\fscy100} THEY DON'T
+Dialogue: 0,0:00:13.70,0:00:13.86,Sub,,0,0,0,,SO {\c&H15CCFA&\fscx108\fscy108}THEY{\c&HFFFFFF&\fscx100\fscy100} DON'T
+Dialogue: 0,0:00:13.86,0:00:14.10,Sub,,0,0,0,,SO THEY {\c&H15CCFA&\fscx108\fscy108}DON'T{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.10,0:00:14.33,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}HIT{\c&HFFFFFF&\fscx100\fscy100} THE OTHER
+Dialogue: 0,0:00:14.33,0:00:14.49,Sub,,0,0,0,,HIT {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} OTHER
+Dialogue: 0,0:00:14.49,0:00:14.81,Sub,,0,0,0,,HIT THE {\c&H15CCFA&\fscx108\fscy108}OTHER{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.81,0:00:15.60,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}CAR.{\c&HFFFFFF&\fscx100\fscy100} AND TO
+Dialogue: 0,0:00:15.60,0:00:15.80,Sub,,0,0,0,,CAR. {\c&H15CCFA&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} TO
+Dialogue: 0,0:00:15.80,0:00:15.89,Sub,,0,0,0,,CAR. AND {\c&H15CCFA&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.89,0:00:16.17,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}GET{\c&HFFFFFF&\fscx100\fscy100} IN THEY
+Dialogue: 0,0:00:16.17,0:00:16.28,Sub,,0,0,0,,GET {\c&H15CCFA&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100} THEY
+Dialogue: 0,0:00:16.28,0:00:16.52,Sub,,0,0,0,,GET IN {\c&H15CCFA&\fscx108\fscy108}THEY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.52,0:00:16.63,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DO{\c&HFFFFFF&\fscx100\fscy100} THE SAME
+Dialogue: 0,0:00:16.63,0:00:16.78,Sub,,0,0,0,,DO {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} SAME
+Dialogue: 0,0:00:16.78,0:00:17.03,Sub,,0,0,0,,DO THE {\c&H15CCFA&\fscx108\fscy108}SAME{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.03,0:00:17.60,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THING:{\c&HFFFFFF&\fscx100\fscy100} OPEN IT
+Dialogue: 0,0:00:17.60,0:00:17.85,Sub,,0,0,0,,THING: {\c&H15CCFA&\fscx108\fscy108}OPEN{\c&HFFFFFF&\fscx100\fscy100} IT
+Dialogue: 0,0:00:17.85,0:00:17.97,Sub,,0,0,0,,THING: OPEN {\c&H15CCFA&\fscx108\fscy108}IT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.97,0:00:18.18,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}JUST{\c&HFFFFFF&\fscx100\fscy100} ENOUGH AND
+Dialogue: 0,0:00:18.18,0:00:18.44,Sub,,0,0,0,,JUST {\c&H15CCFA&\fscx108\fscy108}ENOUGH{\c&HFFFFFF&\fscx100\fscy100} AND
+Dialogue: 0,0:00:18.44,0:00:18.56,Sub,,0,0,0,,JUST ENOUGH {\c&H15CCFA&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.56,0:00:18.91,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}SLIDE{\c&HFFFFFF&\fscx100\fscy100} IN SIDEWAYS.
+Dialogue: 0,0:00:18.91,0:00:19.03,Sub,,0,0,0,,SLIDE {\c&H15CCFA&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100} SIDEWAYS.
+Dialogue: 0,0:00:19.03,0:00:20.80,Sub,,0,0,0,,SLIDE IN {\c&H15CCFA&\fscx108\fscy108}SIDEWAYS.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.80,0:00:21.00,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}BUT{\c&HFFFFFF&\fscx100\fscy100} IF THE
+Dialogue: 0,0:00:21.00,0:00:21.10,Sub,,0,0,0,,BUT {\c&H15CCFA&\fscx108\fscy108}IF{\c&HFFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:21.10,0:00:21.37,Sub,,0,0,0,,BUT IF {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:21.37,0:00:21.61,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}GAP{\c&HFFFFFF&\fscx100\fscy100} IS EVEN
+Dialogue: 0,0:00:21.61,0:00:21.72,Sub,,0,0,0,,GAP {\c&H15CCFA&\fscx108\fscy108}IS{\c&HFFFFFF&\fscx100\fscy100} EVEN
+Dialogue: 0,0:00:21.72,0:00:21.99,Sub,,0,0,0,,GAP IS {\c&H15CCFA&\fscx108\fscy108}EVEN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:21.99,0:00:22.54,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}SMALLER,{\c&HFFFFFF&\fscx100\fscy100} THE GAME
+Dialogue: 0,0:00:22.54,0:00:22.74,Sub,,0,0,0,,SMALLER, {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} GAME
+Dialogue: 0,0:00:22.74,0:00:23.18,Sub,,0,0,0,,SMALLER, THE {\c&H15CCFA&\fscx108\fscy108}GAME{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:23.18,0:00:23.84,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}CHEATS:{\c&HFFFFFF&\fscx100\fscy100} THE CHARACTER
+Dialogue: 0,0:00:23.84,0:00:23.97,Sub,,0,0,0,,CHEATS: {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} CHARACTER
+Dialogue: 0,0:00:23.97,0:00:24.48,Sub,,0,0,0,,CHEATS: THE {\c&H15CCFA&\fscx108\fscy108}CHARACTER{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:24.48,0:00:24.68,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}JUST{\c&HFFFFFF&\fscx100\fscy100} APPEARS OUTSIDE
+Dialogue: 0,0:00:24.68,0:00:25.02,Sub,,0,0,0,,JUST {\c&H15CCFA&\fscx108\fscy108}APPEARS{\c&HFFFFFF&\fscx100\fscy100} OUTSIDE
+Dialogue: 0,0:00:25.02,0:00:25.44,Sub,,0,0,0,,JUST APPEARS {\c&H15CCFA&\fscx108\fscy108}OUTSIDE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:25.44,0:00:25.58,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} CAR, AS
+Dialogue: 0,0:00:25.58,0:00:25.72,Sub,,0,0,0,,THE {\c&H15CCFA&\fscx108\fscy108}CAR,{\c&HFFFFFF&\fscx100\fscy100} AS
+Dialogue: 0,0:00:25.72,0:00:25.84,Sub,,0,0,0,,THE CAR, {\c&H15CCFA&\fscx108\fscy108}AS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:25.84,0:00:25.97,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}IF{\c&HFFFFFF&\fscx100\fscy100} THEY TELEPORTED.
+Dialogue: 0,0:00:25.97,0:00:26.46,Sub,,0,0,0,,IF {\c&H15CCFA&\fscx108\fscy108}THEY{\c&HFFFFFF&\fscx100\fscy100} TELEPORTED.
+Dialogue: 0,0:00:26.46,0:00:27.50,Sub,,0,0,0,,IF THEY {\c&H15CCFA&\fscx108\fscy108}TELEPORTED.{\c&HFFFFFF&\fscx100\fscy100}

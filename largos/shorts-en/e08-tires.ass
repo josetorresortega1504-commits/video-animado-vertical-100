@@ -1,0 +1,72 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Anton,108,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,9,5,8,60,60,1330,1
+Style: Tit,Anton,124,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,11,7,8,50,50,250,1
+Style: Tag,Anton,62,&H000A0A0A,&H000A0A0A,&H0015CCFA,&H0015CCFA,0,0,0,0,100,100,2,0,3,16,0,8,50,50,120,1
+Style: Cta,Anton,64,&H000A0A0A,&H000A0A0A,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,2,0,3,18,0,2,50,50,140,1
+Style: Sus,Anton,150,&H00FFFFFF,&H00FFFFFF,&H002626DC,&H002626DC,0,0,0,0,100,100,3,0,3,34,0,5,60,60,0,1
+Style: Fol,Anton,96,&H0015CCFA,&H0015CCFA,&H000A0A0A,&H80000000,0,0,0,0,100,100,2,0,1,9,5,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:19.27,Tag,,0,0,0,,GTA 6 · DETAIL #5
+Dialogue: 1,0:00:00.00,0:00:19.27,Tit,,0,0,0,,{\c&HFFFFFF&}TIRES WEAR OUT\N{\c&H15CCFA&}IN GTA 6
+Dialogue: 1,0:00:00.00,0:00:19.27,Cta,,0,0,0,,FULL VIDEO ON THE CHANNEL
+Dialogue: 0,0:00:00.06,0:00:00.70,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DETAIL{\c&HFFFFFF&\fscx100\fscy100} NUMBER FIVE:
+Dialogue: 0,0:00:00.70,0:00:01.02,Sub,,0,0,0,,DETAIL {\c&H15CCFA&\fscx108\fscy108}NUMBER{\c&HFFFFFF&\fscx100\fscy100} FIVE:
+Dialogue: 0,0:00:01.02,0:00:01.74,Sub,,0,0,0,,DETAIL NUMBER {\c&H15CCFA&\fscx108\fscy108}FIVE:{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.74,0:00:02.13,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}TIRES{\c&HFFFFFF&\fscx100\fscy100} THAT WEAR
+Dialogue: 0,0:00:02.13,0:00:02.36,Sub,,0,0,0,,TIRES {\c&H15CCFA&\fscx108\fscy108}THAT{\c&HFFFFFF&\fscx100\fscy100} WEAR
+Dialogue: 0,0:00:02.36,0:00:02.59,Sub,,0,0,0,,TIRES THAT {\c&H15CCFA&\fscx108\fscy108}WEAR{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.59,0:00:03.42,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}OUT.{\c&HFFFFFF&\fscx100\fscy100} IF YOU
+Dialogue: 0,0:00:03.42,0:00:03.57,Sub,,0,0,0,,OUT. {\c&H15CCFA&\fscx108\fscy108}IF{\c&HFFFFFF&\fscx100\fscy100} YOU
+Dialogue: 0,0:00:03.57,0:00:03.73,Sub,,0,0,0,,OUT. IF {\c&H15CCFA&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.73,0:00:03.87,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DO{\c&HFFFFFF&\fscx100\fscy100} A BURNOUT
+Dialogue: 0,0:00:03.87,0:00:03.94,Sub,,0,0,0,,DO {\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} BURNOUT
+Dialogue: 0,0:00:03.94,0:00:04.54,Sub,,0,0,0,,DO A {\c&H15CCFA&\fscx108\fscy108}BURNOUT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.54,0:00:04.72,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}FOR{\c&HFFFFFF&\fscx100\fscy100} TOO LONG,
+Dialogue: 0,0:00:04.72,0:00:04.92,Sub,,0,0,0,,FOR {\c&H15CCFA&\fscx108\fscy108}TOO{\c&HFFFFFF&\fscx100\fscy100} LONG,
+Dialogue: 0,0:00:04.92,0:00:05.27,Sub,,0,0,0,,FOR TOO {\c&H15CCFA&\fscx108\fscy108}LONG,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.27,0:00:05.52,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} TIRE SLOWLY
+Dialogue: 0,0:00:05.52,0:00:05.90,Sub,,0,0,0,,THE {\c&H15CCFA&\fscx108\fscy108}TIRE{\c&HFFFFFF&\fscx100\fscy100} SLOWLY
+Dialogue: 0,0:00:05.90,0:00:06.48,Sub,,0,0,0,,THE TIRE {\c&H15CCFA&\fscx108\fscy108}SLOWLY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.48,0:00:06.81,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}GOES{\c&HFFFFFF&\fscx100\fscy100} BALD, JUST
+Dialogue: 0,0:00:06.81,0:00:07.27,Sub,,0,0,0,,GOES {\c&H15CCFA&\fscx108\fscy108}BALD,{\c&HFFFFFF&\fscx100\fscy100} JUST
+Dialogue: 0,0:00:07.27,0:00:07.97,Sub,,0,0,0,,GOES BALD, {\c&H15CCFA&\fscx108\fscy108}JUST{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.97,0:00:08.26,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} IN REAL
+Dialogue: 0,0:00:08.26,0:00:08.37,Sub,,0,0,0,,LIKE {\c&H15CCFA&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100} REAL
+Dialogue: 0,0:00:08.37,0:00:08.72,Sub,,0,0,0,,LIKE IN {\c&H15CCFA&\fscx108\fscy108}REAL{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.72,0:00:10.07,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}LIFE.{\c&HFFFFFF&\fscx100\fscy100} AND IF
+Dialogue: 0,0:00:10.07,0:00:10.32,Sub,,0,0,0,,LIFE. {\c&H15CCFA&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} IF
+Dialogue: 0,0:00:10.32,0:00:10.51,Sub,,0,0,0,,LIFE. AND {\c&H15CCFA&\fscx108\fscy108}IF{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.51,0:00:10.76,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100} KEEP GOING,
+Dialogue: 0,0:00:10.76,0:00:11.07,Sub,,0,0,0,,YOU {\c&H15CCFA&\fscx108\fscy108}KEEP{\c&HFFFFFF&\fscx100\fscy100} GOING,
+Dialogue: 0,0:00:11.07,0:00:11.43,Sub,,0,0,0,,YOU KEEP {\c&H15CCFA&\fscx108\fscy108}GOING,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.43,0:00:11.68,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} TIRE ENDS
+Dialogue: 0,0:00:11.68,0:00:11.99,Sub,,0,0,0,,THE {\c&H15CCFA&\fscx108\fscy108}TIRE{\c&HFFFFFF&\fscx100\fscy100} ENDS
+Dialogue: 0,0:00:11.99,0:00:12.29,Sub,,0,0,0,,THE TIRE {\c&H15CCFA&\fscx108\fscy108}ENDS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.29,0:00:12.49,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}UP{\c&HFFFFFF&\fscx100\fscy100} BURSTING. FROM
+Dialogue: 0,0:00:12.49,0:00:13.66,Sub,,0,0,0,,UP {\c&H15CCFA&\fscx108\fscy108}BURSTING.{\c&HFFFFFF&\fscx100\fscy100} FROM
+Dialogue: 0,0:00:13.66,0:00:13.80,Sub,,0,0,0,,UP BURSTING. {\c&H15CCFA&\fscx108\fscy108}FROM{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.80,0:00:14.24,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THEN{\c&HFFFFFF&\fscx100\fscy100} ON YOU'RE
+Dialogue: 0,0:00:14.24,0:00:14.27,Sub,,0,0,0,,THEN {\c&H15CCFA&\fscx108\fscy108}ON{\c&HFFFFFF&\fscx100\fscy100} YOU'RE
+Dialogue: 0,0:00:14.27,0:00:14.62,Sub,,0,0,0,,THEN ON {\c&H15CCFA&\fscx108\fscy108}YOU'RE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.62,0:00:15.00,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DRIVING{\c&HFFFFFF&\fscx100\fscy100} ON THE
+Dialogue: 0,0:00:15.00,0:00:15.10,Sub,,0,0,0,,DRIVING {\c&H15CCFA&\fscx108\fscy108}ON{\c&HFFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:15.10,0:00:15.36,Sub,,0,0,0,,DRIVING ON {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.36,0:00:15.78,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}RIM,{\c&HFFFFFF&\fscx100\fscy100} AND THE
+Dialogue: 0,0:00:15.78,0:00:15.98,Sub,,0,0,0,,RIM, {\c&H15CCFA&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:15.98,0:00:16.12,Sub,,0,0,0,,RIM, AND {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.12,0:00:16.45,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}METAL{\c&HFFFFFF&\fscx100\fscy100} ON THE
+Dialogue: 0,0:00:16.45,0:00:16.59,Sub,,0,0,0,,METAL {\c&H15CCFA&\fscx108\fscy108}ON{\c&HFFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:16.59,0:00:16.73,Sub,,0,0,0,,METAL ON {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.73,0:00:17.20,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}ASPHALT{\c&HFFFFFF&\fscx100\fscy100} STARTS THROWING
+Dialogue: 0,0:00:17.20,0:00:17.62,Sub,,0,0,0,,ASPHALT {\c&H15CCFA&\fscx108\fscy108}STARTS{\c&HFFFFFF&\fscx100\fscy100} THROWING
+Dialogue: 0,0:00:17.62,0:00:18.00,Sub,,0,0,0,,ASPHALT STARTS {\c&H15CCFA&\fscx108\fscy108}THROWING{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.00,0:00:18.60,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}SPARKS.{\c&HFFFFFF&\fscx100\fscy100}

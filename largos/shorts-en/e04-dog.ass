@@ -1,0 +1,71 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Anton,108,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,9,5,8,60,60,1330,1
+Style: Tit,Anton,124,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,1,0,1,11,7,8,50,50,250,1
+Style: Tag,Anton,62,&H000A0A0A,&H000A0A0A,&H0015CCFA,&H0015CCFA,0,0,0,0,100,100,2,0,3,16,0,8,50,50,120,1
+Style: Cta,Anton,64,&H000A0A0A,&H000A0A0A,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,2,0,3,18,0,2,50,50,140,1
+Style: Sus,Anton,150,&H00FFFFFF,&H00FFFFFF,&H002626DC,&H002626DC,0,0,0,0,100,100,3,0,3,34,0,5,60,60,0,1
+Style: Fol,Anton,96,&H0015CCFA,&H0015CCFA,&H000A0A0A,&H80000000,0,0,0,0,100,100,2,0,1,9,5,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:17.16,Tag,,0,0,0,,GTA 6 · DETAIL #7
+Dialogue: 1,0:00:00.00,0:00:17.16,Tit,,0,0,0,,{\c&HFFFFFF&}DON'T YELL AT\N{\c&H15CCFA&}THEIR DOG
+Dialogue: 1,0:00:00.00,0:00:17.16,Cta,,0,0,0,,FULL VIDEO ON THE CHANNEL
+Dialogue: 0,0:00:00.00,0:00:00.65,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DETAIL{\c&HFFFFFF&\fscx100\fscy100} NUMBER SEVEN:
+Dialogue: 0,0:00:00.65,0:00:01.05,Sub,,0,0,0,,DETAIL {\c&H15CCFA&\fscx108\fscy108}NUMBER{\c&HFFFFFF&\fscx100\fscy100} SEVEN:
+Dialogue: 0,0:00:01.05,0:00:01.69,Sub,,0,0,0,,DETAIL NUMBER {\c&H15CCFA&\fscx108\fscy108}SEVEN:{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.69,0:00:01.94,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}DON'T{\c&HFFFFFF&\fscx100\fscy100} YELL AT
+Dialogue: 0,0:00:01.94,0:00:02.25,Sub,,0,0,0,,DON'T {\c&H15CCFA&\fscx108\fscy108}YELL{\c&HFFFFFF&\fscx100\fscy100} AT
+Dialogue: 0,0:00:02.25,0:00:02.41,Sub,,0,0,0,,DON'T YELL {\c&H15CCFA&\fscx108\fscy108}AT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.41,0:00:02.53,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} DOG. IF
+Dialogue: 0,0:00:02.53,0:00:03.44,Sub,,0,0,0,,THE {\c&H15CCFA&\fscx108\fscy108}DOG.{\c&HFFFFFF&\fscx100\fscy100} IF
+Dialogue: 0,0:00:03.44,0:00:03.60,Sub,,0,0,0,,THE DOG. {\c&H15CCFA&\fscx108\fscy108}IF{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.60,0:00:03.77,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100} YELL OR
+Dialogue: 0,0:00:03.77,0:00:04.25,Sub,,0,0,0,,YOU {\c&H15CCFA&\fscx108\fscy108}YELL{\c&HFFFFFF&\fscx100\fscy100} OR
+Dialogue: 0,0:00:04.25,0:00:04.49,Sub,,0,0,0,,YOU YELL {\c&H15CCFA&\fscx108\fscy108}OR{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.49,0:00:04.72,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}SAY{\c&HFFFFFF&\fscx100\fscy100} THINGS TO
+Dialogue: 0,0:00:04.72,0:00:05.05,Sub,,0,0,0,,SAY {\c&H15CCFA&\fscx108\fscy108}THINGS{\c&HFFFFFF&\fscx100\fscy100} TO
+Dialogue: 0,0:00:05.05,0:00:05.28,Sub,,0,0,0,,SAY THINGS {\c&H15CCFA&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.28,0:00:05.77,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}SOMEONE'S{\c&HFFFFFF&\fscx100\fscy100} DOG WHILE
+Dialogue: 0,0:00:05.77,0:00:06.09,Sub,,0,0,0,,SOMEONE'S {\c&H15CCFA&\fscx108\fscy108}DOG{\c&HFFFFFF&\fscx100\fscy100} WHILE
+Dialogue: 0,0:00:06.09,0:00:06.32,Sub,,0,0,0,,SOMEONE'S DOG {\c&H15CCFA&\fscx108\fscy108}WHILE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.32,0:00:06.65,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}THEY'RE{\c&HFFFFFF&\fscx100\fscy100} OUT FOR
+Dialogue: 0,0:00:06.65,0:00:06.81,Sub,,0,0,0,,THEY'RE {\c&H15CCFA&\fscx108\fscy108}OUT{\c&HFFFFFF&\fscx100\fscy100} FOR
+Dialogue: 0,0:00:06.81,0:00:06.97,Sub,,0,0,0,,THEY'RE OUT {\c&H15CCFA&\fscx108\fscy108}FOR{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.97,0:00:07.12,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} WALK, THE
+Dialogue: 0,0:00:07.12,0:00:07.77,Sub,,0,0,0,,A {\c&H15CCFA&\fscx108\fscy108}WALK,{\c&HFFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:07.77,0:00:08.00,Sub,,0,0,0,,A WALK, {\c&H15CCFA&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.00,0:00:08.41,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}OWNER{\c&HFFFFFF&\fscx100\fscy100} DOESN'T FIND
+Dialogue: 0,0:00:08.41,0:00:08.72,Sub,,0,0,0,,OWNER {\c&H15CCFA&\fscx108\fscy108}DOESN'T{\c&HFFFFFF&\fscx100\fscy100} FIND
+Dialogue: 0,0:00:08.72,0:00:08.97,Sub,,0,0,0,,OWNER DOESN'T {\c&H15CCFA&\fscx108\fscy108}FIND{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.97,0:00:09.12,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}IT{\c&HFFFFFF&\fscx100\fscy100} FUNNY AT
+Dialogue: 0,0:00:09.12,0:00:09.60,Sub,,0,0,0,,IT {\c&H15CCFA&\fscx108\fscy108}FUNNY{\c&HFFFFFF&\fscx100\fscy100} AT
+Dialogue: 0,0:00:09.60,0:00:09.93,Sub,,0,0,0,,IT FUNNY {\c&H15CCFA&\fscx108\fscy108}AT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.93,0:00:10.65,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}ALL.{\c&HFFFFFF&\fscx100\fscy100} THEY GET
+Dialogue: 0,0:00:10.65,0:00:10.82,Sub,,0,0,0,,ALL. {\c&H15CCFA&\fscx108\fscy108}THEY{\c&HFFFFFF&\fscx100\fscy100} GET
+Dialogue: 0,0:00:10.82,0:00:11.01,Sub,,0,0,0,,ALL. THEY {\c&H15CCFA&\fscx108\fscy108}GET{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.01,0:00:11.41,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}ANNOYED{\c&HFFFFFF&\fscx100\fscy100} WITH YOU,
+Dialogue: 0,0:00:11.41,0:00:11.54,Sub,,0,0,0,,ANNOYED {\c&H15CCFA&\fscx108\fscy108}WITH{\c&HFFFFFF&\fscx100\fscy100} YOU,
+Dialogue: 0,0:00:11.54,0:00:11.73,Sub,,0,0,0,,ANNOYED WITH {\c&H15CCFA&\fscx108\fscy108}YOU,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.73,0:00:12.00,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} END UP
+Dialogue: 0,0:00:12.00,0:00:12.19,Sub,,0,0,0,,AND {\c&H15CCFA&\fscx108\fscy108}END{\c&HFFFFFF&\fscx100\fscy100} UP
+Dialogue: 0,0:00:12.19,0:00:12.32,Sub,,0,0,0,,AND END {\c&H15CCFA&\fscx108\fscy108}UP{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.32,0:00:12.68,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}WANTING{\c&HFFFFFF&\fscx100\fscy100} TO FIGHT.
+Dialogue: 0,0:00:12.68,0:00:12.77,Sub,,0,0,0,,WANTING {\c&H15CCFA&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100} FIGHT.
+Dialogue: 0,0:00:12.77,0:00:14.09,Sub,,0,0,0,,WANTING TO {\c&H15CCFA&\fscx108\fscy108}FIGHT.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.09,0:00:14.24,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}WITH{\c&HFFFFFF&\fscx100\fscy100} OTHER PEOPLE'S
+Dialogue: 0,0:00:14.24,0:00:14.44,Sub,,0,0,0,,WITH {\c&H15CCFA&\fscx108\fscy108}OTHER{\c&HFFFFFF&\fscx100\fscy100} PEOPLE'S
+Dialogue: 0,0:00:14.44,0:00:14.81,Sub,,0,0,0,,WITH OTHER {\c&H15CCFA&\fscx108\fscy108}PEOPLE'S{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.81,0:00:15.31,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}PETS,{\c&HFFFFFF&\fscx100\fscy100} IT'S BETTER
+Dialogue: 0,0:00:15.31,0:00:15.58,Sub,,0,0,0,,PETS, {\c&H15CCFA&\fscx108\fscy108}IT'S{\c&HFFFFFF&\fscx100\fscy100} BETTER
+Dialogue: 0,0:00:15.58,0:00:15.88,Sub,,0,0,0,,PETS, IT'S {\c&H15CCFA&\fscx108\fscy108}BETTER{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.88,0:00:15.97,Sub,,0,0,0,,{\c&H15CCFA&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100} BE NICE.
+Dialogue: 0,0:00:15.97,0:00:16.07,Sub,,0,0,0,,TO {\c&H15CCFA&\fscx108\fscy108}BE{\c&HFFFFFF&\fscx100\fscy100} NICE.
+Dialogue: 0,0:00:16.07,0:00:16.71,Sub,,0,0,0,,TO BE {\c&H15CCFA&\fscx108\fscy108}NICE.{\c&HFFFFFF&\fscx100\fscy100}
