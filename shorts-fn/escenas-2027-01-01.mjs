@@ -34,7 +34,7 @@ const T = {
     const f = P(9, "photos");
     a.plano(I(6), S(9), S(10), [.5, .5, 1], [.5, .65, 1.4]);
     a.destello(f, "#fff"); a.destello(f + .45, "#fff"); a.k(f, "pop");
-    a.tarjeta(f - .1, S(10), `<div class="p">CASE Nº 1</div><div class="g">ONE EMPTY PEEL</div>`, { efecto: "arriba", sonido: "notificacion" });
+    a.tarjeta(f - .1, S(10), `<div class="p">CASE NO. 1</div><div class="g">ONE EMPTY PEEL</div>`, { efecto: "arriba", sonido: "notificacion" });
     a.plano(I(1), S(10), a.dur, [.5, .5, 1.35], [.5, .45, 1.05]);
     a.titulo(S(10), P(10, "bluff"), "What would", "you do?", { efecto: "pop", sonido: "golpe" });
     a.tarjeta(P(10, "bluff"), a.dur, `<div class="t1" id="v1">BLUFF</div><div class="t1 am" id="v2">CHEER</div><div class="t1" id="v3" style="color:${R}">PUNCH?</div>`, { clase: "", top: 290, efecto: "pop", sonido: null });
