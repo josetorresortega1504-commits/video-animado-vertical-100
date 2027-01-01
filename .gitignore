@@ -21,3 +21,4 @@ __pycache__/
 !/muestras/detalle-01/video/
 work-*/
 *.m4a
+datos-en/*/fotos/
