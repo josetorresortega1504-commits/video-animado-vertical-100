@@ -20,6 +20,9 @@ Estado comprobado en YouTube el 27-dic-2026.
 | 1-ene 17:00 PT | Short | Portal a Vice City | Aprobado; borrador vidIQ 15d5de7f, se envía el 1-ene 00:10 PT |
 | 31-dic 16:00 PT | Largo | Florida real tras GTA 6 (caimán en tienda y piscina, Betsy, Ocean Drive, Seven Mile Bridge, pitones, Clewiston, Mount Kalaga falso) | Aprobado y programado: youtu.be/hV8wyNmNNMQ |
 | 31-dic 12:00 PT | Short | Ballena que explota (caso real de Oregón, 1970) | Aprobado y programado: youtu.be/i9rShrTj5nY |
+| 1-ene | Short | Atracador con plátano (encuentro + caso real de 2009) | En preparación |
+
+**Ideas investigadas (sin usar):** largo del lunes 4-ene: momentos «Florida Man» de GTA 6 (cazador disfrazado de ciervo/Hunter's Laird 350, bañera de gasolina en Key Lento, queso en el drive-thru de Port Gellhorn, calzoncillos antibalas, Zeke y Pimple, señora del balcón en Hamlet, marinero Jimmy) según la wiki de Dexerto, MetaForge y GTABoom; falta contrastar cada uno y buscar casos reales. Short: fiesta «Hell Hole» de Port Gellhorn (Círculos del infierno; capítulo 2, de noche).
 
 **Límite:** el plan gratis de vidIQ permite 3 subidas a YouTube al día (se reinicia a las 00:00 PT). Hacer las llamadas de publicación de una en una.
 
