@@ -17,12 +17,14 @@ for linea in [l.strip() for l in open(f"{d}/guion.txt") if l.strip()]:
 partes.append(np.zeros(int(.5 * sr))); y = np.concatenate(partes); sf.write(f"{d}/voz.wav", y.astype(np.float32), sr)
 try:
     from faster_whisper import WhisperModel
-    seg, _ = WhisperModel("small.en", device="cpu", compute_type="int8").transcribe(np.interp(np.arange(0, len(y) / sr, 1 / 16000), np.arange(len(y)) / sr, y).astype(np.float32), word_timestamps=True, language="en", initial_prompt=open(f"{d}/guion.txt").read())
+    seg, _ = WhisperModel("small.en", device="cpu", compute_type="int8").transcribe(np.interp(np.arange(0, len(y) / sr, 1 / 16000), np.arange(len(y)) / sr, y).astype(np.float32), word_timestamps=True, language="en", condition_on_previous_text=False)
     oidas = [w for s in seg for w in s.words]; n = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
     import difflib
+    import copy; antes = copy.deepcopy(res)
     mias = [w for f in res for w in f["palabras"]]; ok = 0
     for b in difflib.SequenceMatcher(None, [n(w["w"]) for w in mias], [n(w.word) for w in oidas], autojunk=False).get_matching_blocks():
         for i in range(b.size): mias[b.a + i].update(ini=round(oidas[b.b + i].start, 3), fin=round(oidas[b.b + i].end, 3)); ok += 1
+    if ok < 0.85 * len(mias): res = antes; print("AVISO: whisper no cuadra con el guion; se usan tiempos aproximados. Revisar la voz.")
     print(f"whisper: {ok}/{len(mias)} palabras alineadas")
 except Exception as e: print("SIN whisper, tiempos aproximados:", str(e)[:200])
 json.dump(res, open(f"{d}/tiempos.json", "w"), indent=1, ensure_ascii=False)

@@ -1,0 +1,791 @@
+[
+ {
+  "texto": "Swallow your gum, and your stomach can't destroy it.",
+  "ini": 0.0,
+  "fin": 2.736,
+  "palabras": [
+   {
+    "w": "Swallow",
+    "ini": 0.0,
+    "fin": 0.32
+   },
+   {
+    "w": "your",
+    "ini": 0.32,
+    "fin": 0.54
+   },
+   {
+    "w": "gum,",
+    "ini": 0.54,
+    "fin": 0.8
+   },
+   {
+    "w": "and",
+    "ini": 0.8,
+    "fin": 1.22
+   },
+   {
+    "w": "your",
+    "ini": 1.22,
+    "fin": 1.36
+   },
+   {
+    "w": "stomach",
+    "ini": 1.36,
+    "fin": 1.7
+   },
+   {
+    "w": "can't",
+    "ini": 1.7,
+    "fin": 2.08
+   },
+   {
+    "w": "destroy",
+    "ini": 2.08,
+    "fin": 2.48
+   },
+   {
+    "w": "it.",
+    "ini": 2.48,
+    "fin": 2.76
+   }
+  ]
+ },
+ {
+  "texto": "Your teeth already squeezed out the sugar. What's left is basically rubber.",
+  "ini": 2.866,
+  "fin": 6.972,
+  "palabras": [
+   {
+    "w": "Your",
+    "ini": 2.92,
+    "fin": 3.0
+   },
+   {
+    "w": "teeth",
+    "ini": 3.0,
+    "fin": 3.28
+   },
+   {
+    "w": "already",
+    "ini": 3.28,
+    "fin": 3.62
+   },
+   {
+    "w": "squeezed",
+    "ini": 3.62,
+    "fin": 4.04
+   },
+   {
+    "w": "out",
+    "ini": 4.04,
+    "fin": 4.3
+   },
+   {
+    "w": "the",
+    "ini": 4.3,
+    "fin": 4.44
+   },
+   {
+    "w": "sugar.",
+    "ini": 4.44,
+    "fin": 4.7
+   },
+   {
+    "w": "What's",
+    "ini": 5.22,
+    "fin": 5.46
+   },
+   {
+    "w": "left",
+    "ini": 5.46,
+    "fin": 5.66
+   },
+   {
+    "w": "is",
+    "ini": 5.66,
+    "fin": 5.98
+   },
+   {
+    "w": "basically",
+    "ini": 5.98,
+    "fin": 6.52
+   },
+   {
+    "w": "rubber.",
+    "ini": 6.52,
+    "fin": 6.82
+   }
+  ]
+ },
+ {
+  "texto": "It slides down your throat, and drops into a pool of acid.",
+  "ini": 7.102,
+  "fin": 10.575,
+  "palabras": [
+   {
+    "w": "It",
+    "ini": 7.14,
+    "fin": 7.2
+   },
+   {
+    "w": "slides",
+    "ini": 7.2,
+    "fin": 7.54
+   },
+   {
+    "w": "down",
+    "ini": 7.54,
+    "fin": 7.88
+   },
+   {
+    "w": "your",
+    "ini": 7.88,
+    "fin": 8.06
+   },
+   {
+    "w": "throat,",
+    "ini": 8.06,
+    "fin": 8.42
+   },
+   {
+    "w": "and",
+    "ini": 8.42,
+    "fin": 8.92
+   },
+   {
+    "w": "drops",
+    "ini": 8.92,
+    "fin": 9.2
+   },
+   {
+    "w": "into",
+    "ini": 9.2,
+    "fin": 9.52
+   },
+   {
+    "w": "a",
+    "ini": 9.52,
+    "fin": 9.68
+   },
+   {
+    "w": "pool",
+    "ini": 9.68,
+    "fin": 9.9
+   },
+   {
+    "w": "of",
+    "ini": 9.9,
+    "fin": 10.08
+   },
+   {
+    "w": "acid.",
+    "ini": 10.08,
+    "fin": 10.52
+   }
+  ]
+ },
+ {
+  "texto": "The acid melts your burger. It melts your fries. But the gum just sits there.",
+  "ini": 10.705,
+  "fin": 15.112,
+  "palabras": [
+   {
+    "w": "The",
+    "ini": 10.72,
+    "fin": 10.82
+   },
+   {
+    "w": "acid",
+    "ini": 10.82,
+    "fin": 11.16
+   },
+   {
+    "w": "melts",
+    "ini": 11.16,
+    "fin": 11.48
+   },
+   {
+    "w": "your",
+    "ini": 11.48,
+    "fin": 11.7
+   },
+   {
+    "w": "burger.",
+    "ini": 11.7,
+    "fin": 12.04
+   },
+   {
+    "w": "It",
+    "ini": 12.38,
+    "fin": 12.52
+   },
+   {
+    "w": "melts",
+    "ini": 12.52,
+    "fin": 12.78
+   },
+   {
+    "w": "your",
+    "ini": 12.78,
+    "fin": 12.98
+   },
+   {
+    "w": "fries.",
+    "ini": 12.98,
+    "fin": 13.3
+   },
+   {
+    "w": "But",
+    "ini": 13.68,
+    "fin": 13.84
+   },
+   {
+    "w": "the",
+    "ini": 13.84,
+    "fin": 14.0
+   },
+   {
+    "w": "gum",
+    "ini": 14.0,
+    "fin": 14.24
+   },
+   {
+    "w": "just",
+    "ini": 14.24,
+    "fin": 14.44
+   },
+   {
+    "w": "sits",
+    "ini": 14.44,
+    "fin": 14.7
+   },
+   {
+    "w": "there.",
+    "ini": 14.7,
+    "fin": 15.08
+   }
+  ]
+ },
+ {
+  "texto": "So does it stay inside you for seven years? Nope.",
+  "ini": 15.242,
+  "fin": 18.14,
+  "palabras": [
+   {
+    "w": "So",
+    "ini": 15.28,
+    "fin": 15.36
+   },
+   {
+    "w": "does",
+    "ini": 15.36,
+    "fin": 15.48
+   },
+   {
+    "w": "it",
+    "ini": 15.48,
+    "fin": 15.64
+   },
+   {
+    "w": "stay",
+    "ini": 15.64,
+    "fin": 15.82
+   },
+   {
+    "w": "inside",
+    "ini": 15.82,
+    "fin": 16.18
+   },
+   {
+    "w": "you",
+    "ini": 16.18,
+    "fin": 16.4
+   },
+   {
+    "w": "for",
+    "ini": 16.4,
+    "fin": 16.56
+   },
+   {
+    "w": "seven",
+    "ini": 16.56,
+    "fin": 16.84
+   },
+   {
+    "w": "years?",
+    "ini": 16.84,
+    "fin": 17.16
+   },
+   {
+    "w": "Nope.",
+    "ini": 17.8,
+    "fin": 17.94
+   }
+  ]
+ },
+ {
+  "texto": "Your stomach squeezes, and shoves it out with everything else.",
+  "ini": 18.27,
+  "fin": 21.543,
+  "palabras": [
+   {
+    "w": "Your",
+    "ini": 18.24,
+    "fin": 18.38
+   },
+   {
+    "w": "stomach",
+    "ini": 18.38,
+    "fin": 18.7
+   },
+   {
+    "w": "squeezes,",
+    "ini": 18.7,
+    "fin": 19.32
+   },
+   {
+    "w": "and",
+    "ini": 19.32,
+    "fin": 19.8
+   },
+   {
+    "w": "shoves",
+    "ini": 19.8,
+    "fin": 20.06
+   },
+   {
+    "w": "it",
+    "ini": 20.06,
+    "fin": 20.2
+   },
+   {
+    "w": "out",
+    "ini": 20.2,
+    "fin": 20.38
+   },
+   {
+    "w": "with",
+    "ini": 20.38,
+    "fin": 20.56
+   },
+   {
+    "w": "everything",
+    "ini": 20.56,
+    "fin": 21.0
+   },
+   {
+    "w": "else.",
+    "ini": 21.0,
+    "fin": 21.4
+   }
+  ]
+ },
+ {
+  "texto": "It rides through your intestines, and a day or two later, splash.",
+  "ini": 21.673,
+  "fin": 25.261,
+  "palabras": [
+   {
+    "w": "It",
+    "ini": 21.66,
+    "fin": 21.78
+   },
+   {
+    "w": "rides",
+    "ini": 21.78,
+    "fin": 22.12
+   },
+   {
+    "w": "through",
+    "ini": 22.12,
+    "fin": 22.44
+   },
+   {
+    "w": "your",
+    "ini": 22.44,
+    "fin": 22.62
+   },
+   {
+    "w": "intestines,",
+    "ini": 22.62,
+    "fin": 23.26
+   },
+   {
+    "w": "and",
+    "ini": 23.26,
+    "fin": 23.7
+   },
+   {
+    "w": "a",
+    "ini": 23.7,
+    "fin": 23.82
+   },
+   {
+    "w": "day",
+    "ini": 23.82,
+    "fin": 23.96
+   },
+   {
+    "w": "or",
+    "ini": 23.96,
+    "fin": 24.06
+   },
+   {
+    "w": "two",
+    "ini": 24.06,
+    "fin": 24.3
+   },
+   {
+    "w": "later,",
+    "ini": 24.3,
+    "fin": 24.6
+   },
+   {
+    "w": "splash.",
+    "ini": 24.6,
+    "fin": 24.98
+   }
+  ]
+ },
+ {
+  "texto": "But there is one way to get it stuck.",
+  "ini": 25.391,
+  "fin": 27.153,
+  "palabras": [
+   {
+    "w": "But",
+    "ini": 25.4,
+    "fin": 25.5
+   },
+   {
+    "w": "there",
+    "ini": 25.5,
+    "fin": 25.66
+   },
+   {
+    "w": "is",
+    "ini": 25.66,
+    "fin": 25.78
+   },
+   {
+    "w": "one",
+    "ini": 25.78,
+    "fin": 26.08
+   },
+   {
+    "w": "way",
+    "ini": 26.08,
+    "fin": 26.3
+   },
+   {
+    "w": "to",
+    "ini": 26.3,
+    "fin": 26.46
+   },
+   {
+    "w": "get",
+    "ini": 26.46,
+    "fin": 26.58
+   },
+   {
+    "w": "it",
+    "ini": 26.58,
+    "fin": 26.72
+   },
+   {
+    "w": "stuck.",
+    "ini": 26.72,
+    "fin": 27.04
+   }
+  ]
+ },
+ {
+  "texto": "Doctors once met a four year old who swallowed five to seven pieces every day.",
+  "ini": 27.283,
+  "fin": 32.11,
+  "palabras": [
+   {
+    "w": "Doctors",
+    "ini": 27.64,
+    "fin": 27.64
+   },
+   {
+    "w": "once",
+    "ini": 27.64,
+    "fin": 27.9
+   },
+   {
+    "w": "met",
+    "ini": 27.9,
+    "fin": 28.14
+   },
+   {
+    "w": "a",
+    "ini": 28.14,
+    "fin": 28.3
+   },
+   {
+    "w": "four",
+    "ini": 28.3,
+    "fin": 28.58
+   },
+   {
+    "w": "year",
+    "ini": 28.58,
+    "fin": 28.78
+   },
+   {
+    "w": "old",
+    "ini": 28.78,
+    "fin": 29.12
+   },
+   {
+    "w": "who",
+    "ini": 29.12,
+    "fin": 29.5
+   },
+   {
+    "w": "swallowed",
+    "ini": 29.5,
+    "fin": 29.94
+   },
+   {
+    "w": "five",
+    "ini": 29.94,
+    "fin": 30.36
+   },
+   {
+    "w": "to",
+    "ini": 30.36,
+    "fin": 30.58
+   },
+   {
+    "w": "seven",
+    "ini": 30.58,
+    "fin": 30.9
+   },
+   {
+    "w": "pieces",
+    "ini": 30.9,
+    "fin": 31.32
+   },
+   {
+    "w": "every",
+    "ini": 31.32,
+    "fin": 31.72
+   },
+   {
+    "w": "day.",
+    "ini": 31.72,
+    "fin": 32.04
+   }
+  ]
+ },
+ {
+  "texto": "He was constipated for two years.",
+  "ini": 32.24,
+  "fin": 34.097,
+  "palabras": [
+   {
+    "w": "He",
+    "ini": 32.26,
+    "fin": 32.32
+   },
+   {
+    "w": "was",
+    "ini": 32.32,
+    "fin": 32.44
+   },
+   {
+    "w": "constipated",
+    "ini": 32.44,
+    "fin": 33.14
+   },
+   {
+    "w": "for",
+    "ini": 33.14,
+    "fin": 33.38
+   },
+   {
+    "w": "two",
+    "ini": 33.38,
+    "fin": 33.6
+   },
+   {
+    "w": "years.",
+    "ini": 33.6,
+    "fin": 33.96
+   }
+  ]
+ },
+ {
+  "texto": "All that gum had glued together into one big plug, and doctors had to take it out by hand.",
+  "ini": 34.227,
+  "fin": 39.761,
+  "palabras": [
+   {
+    "w": "All",
+    "ini": 34.26,
+    "fin": 34.4
+   },
+   {
+    "w": "that",
+    "ini": 34.4,
+    "fin": 34.64
+   },
+   {
+    "w": "gum",
+    "ini": 34.64,
+    "fin": 34.94
+   },
+   {
+    "w": "had",
+    "ini": 34.94,
+    "fin": 35.16
+   },
+   {
+    "w": "glued",
+    "ini": 35.16,
+    "fin": 35.52
+   },
+   {
+    "w": "together",
+    "ini": 35.52,
+    "fin": 35.9
+   },
+   {
+    "w": "into",
+    "ini": 35.9,
+    "fin": 36.18
+   },
+   {
+    "w": "one",
+    "ini": 36.18,
+    "fin": 36.46
+   },
+   {
+    "w": "big",
+    "ini": 36.46,
+    "fin": 36.7
+   },
+   {
+    "w": "plug,",
+    "ini": 36.7,
+    "fin": 37.1
+   },
+   {
+    "w": "and",
+    "ini": 37.52,
+    "fin": 37.7
+   },
+   {
+    "w": "doctors",
+    "ini": 37.7,
+    "fin": 38.12
+   },
+   {
+    "w": "had",
+    "ini": 38.12,
+    "fin": 38.42
+   },
+   {
+    "w": "to",
+    "ini": 38.42,
+    "fin": 38.56
+   },
+   {
+    "w": "take",
+    "ini": 38.56,
+    "fin": 38.74
+   },
+   {
+    "w": "it",
+    "ini": 38.74,
+    "fin": 38.86
+   },
+   {
+    "w": "out",
+    "ini": 38.86,
+    "fin": 39.02
+   },
+   {
+    "w": "by",
+    "ini": 39.02,
+    "fin": 39.26
+   },
+   {
+    "w": "hand.",
+    "ini": 39.26,
+    "fin": 39.62
+   }
+  ]
+ },
+ {
+  "texto": "So one piece is no big deal. Just don't start a collection.",
+  "ini": 39.891,
+  "fin": 43.293,
+  "palabras": [
+   {
+    "w": "So",
+    "ini": 39.96,
+    "fin": 40.04
+   },
+   {
+    "w": "one",
+    "ini": 40.04,
+    "fin": 40.28
+   },
+   {
+    "w": "piece",
+    "ini": 40.28,
+    "fin": 40.52
+   },
+   {
+    "w": "is",
+    "ini": 40.52,
+    "fin": 40.74
+   },
+   {
+    "w": "no",
+    "ini": 40.74,
+    "fin": 40.94
+   },
+   {
+    "w": "big",
+    "ini": 40.94,
+    "fin": 41.18
+   },
+   {
+    "w": "deal.",
+    "ini": 41.18,
+    "fin": 41.56
+   },
+   {
+    "w": "Just",
+    "ini": 41.98,
+    "fin": 42.12
+   },
+   {
+    "w": "don't",
+    "ini": 42.12,
+    "fin": 42.4
+   },
+   {
+    "w": "start",
+    "ini": 42.4,
+    "fin": 42.64
+   },
+   {
+    "w": "a",
+    "ini": 42.64,
+    "fin": 42.78
+   },
+   {
+    "w": "collection.",
+    "ini": 42.78,
+    "fin": 43.1
+   }
+  ]
+ }
+]

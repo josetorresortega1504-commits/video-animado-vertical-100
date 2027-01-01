@@ -17,7 +17,5 @@
 ## Cómo hacer otro
     python3 datos-en/voz.py datos-en/NN-tema CARPETA_MODELOS   # guion.txt → voz.wav + tiempos.json
     node datos-en/render.mjs datos-en/NN-tema --fotos 1,5,10    # fotos de prueba
-    node datos-en/render.mjs datos-en/NN-tema                   # vídeo mudo (1 min aprox.) + sonidos.json
-    python3 scripts/mezcla.py datos-en/NN-tema                  # voz + efectos + música a −14 LUFS
-    ffmpeg -i video/mudo.mp4 -i sonido/mezcla.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k FINAL.mp4
-Python: kokoro-onnx, soundfile, faster-whisper, numpy. El dibujo está en `toon.js` (herramientas) y `NN-tema/escena.js`.
+    bash datos-en/hacer.sh datos-en/NN-tema nombre              # vídeo final con sonido (1 min aprox.)
+Python: kokoro-onnx, soundfile, faster-whisper, numpy. El dibujo está en `toon.js` (herramientas), `personaje.js` (personaje, radiografía y fondos; se cambia piel, ropa y pelo) y `NN-tema/escena.js`.
