@@ -1,0 +1,440 @@
+[
+ {
+  "quien": "narrador",
+  "ini": 0.0,
+  "fin": 3.389,
+  "texto": "You're driving through Leonida, and you hear somebody screaming."
+ },
+ {
+  "quien": "narrador",
+  "ini": 3.639,
+  "fin": 6.398,
+  "texto": "Most players just keep driving. Big mistake."
+ },
+ {
+  "quien": "narrador",
+  "ini": 6.648,
+  "fin": 10.923,
+  "texto": "GTA 6 is full of random encounters, and they don't show up on your map."
+ },
+ {
+  "quien": "narrador",
+  "ini": 11.173,
+  "fin": 15.744,
+  "texto": "No icon. No phone call. You have to hear them, or see them."
+ },
+ {
+  "quien": "narrador",
+  "ini": 15.994,
+  "fin": 20.05,
+  "texto": "Here are ten of the weirdest ones, and the smartest thing to do in each one."
+ },
+ {
+  "quien": "narrador",
+  "ini": 20.3,
+  "fin": 21.096,
+  "texto": "Let's go!"
+ },
+ {
+  "quien": "narrador",
+  "ini": 21.346,
+  "fin": 23.501,
+  "texto": "Number one: the hungry alligator."
+ },
+ {
+  "quien": "narrador",
+  "ini": 23.751,
+  "fin": 27.747,
+  "texto": "This is Jumbo. He just walked into a convenience store in Port Gellhorn."
+ },
+ {
+  "quien": "narrador",
+  "ini": 27.997,
+  "fin": 31.082,
+  "texto": "Everybody panics, and your first idea is probably to shoot."
+ },
+ {
+  "quien": "narrador",
+  "ini": 31.332,
+  "fin": 34.286,
+  "texto": "Don't! Grab a hot dog from the counter, and feed him."
+ },
+ {
+  "quien": "narrador",
+  "ini": 34.536,
+  "fin": 37.296,
+  "texto": "He takes his snack and leaves, like a good customer."
+ },
+ {
+  "quien": "narrador",
+  "ini": 37.546,
+  "fin": 40.451,
+  "texto": "And you get a boost to your Focus. For a hot dog!"
+ },
+ {
+  "quien": "narrador",
+  "ini": 40.701,
+  "fin": 43.016,
+  "texto": "Number two: the polar bear protest."
+ },
+ {
+  "quien": "narrador",
+  "ini": 43.266,
+  "fin": 46.039,
+  "texto": "Yes, a polar bear. In Florida weather."
+ },
+ {
+  "quien": "narrador",
+  "ini": 46.289,
+  "fin": 51.216,
+  "texto": "He's locked inside an animal transport truck, and a group of protesters wants to set him free."
+ },
+ {
+  "quien": "narrador",
+  "ini": 51.466,
+  "fin": 54.83,
+  "texto": "You can help them open the door. But think about it for a second."
+ },
+ {
+  "quien": "narrador",
+  "ini": 55.08,
+  "fin": 58.146,
+  "texto": "It's a polar bear. The protesters are the closest snack."
+ },
+ {
+  "quien": "narrador",
+  "ini": 58.396,
+  "fin": 61.351,
+  "texto": "It goes exactly as badly as you imagine."
+ },
+ {
+  "quien": "narrador",
+  "ini": 61.601,
+  "fin": 64.149,
+  "texto": "Number three: the world's worst costume."
+ },
+ {
+  "quien": "narrador",
+  "ini": 64.399,
+  "fin": 66.859,
+  "texto": "You hear a gunshot, and then a man yelling."
+ },
+ {
+  "quien": "narrador",
+  "ini": 67.109,
+  "fin": 70.924,
+  "texto": "It's a hunter... dressed as a deer. And his own friend just shot him."
+ },
+ {
+  "quien": "narrador",
+  "ini": 71.174,
+  "fin": 73.953,
+  "texto": "Drive them both to the hospital, and don't take the scenic route."
+ },
+ {
+  "quien": "narrador",
+  "ini": 74.203,
+  "fin": 77.818,
+  "texto": "If he makes it there alive, he gives you his hunting rifle."
+ },
+ {
+  "quien": "narrador",
+  "ini": 78.068,
+  "fin": 80.094,
+  "texto": "He clearly doesn't want it anymore."
+ },
+ {
+  "quien": "narrador",
+  "ini": 80.344,
+  "fin": 81.803,
+  "texto": "Number four: Gene."
+ },
+ {
+  "quien": "narrador",
+  "ini": 82.053,
+  "fin": 85.459,
+  "texto": "Gene is standing in Ocean Beach, at night, with no clothes on."
+ },
+ {
+  "quien": "narrador",
+  "ini": 85.709,
+  "fin": 88.197,
+  "texto": "He says he was robbed, and he needs a ride home."
+ },
+ {
+  "quien": "narrador",
+  "ini": 88.447,
+  "fin": 91.329,
+  "texto": "So you drive him, while an angry car chases you."
+ },
+ {
+  "quien": "narrador",
+  "ini": 91.579,
+  "fin": 94.332,
+  "texto": "Then you meet his wife, and she wants to know what happened."
+ },
+ {
+  "quien": "narrador",
+  "ini": 94.582,
+  "fin": 96.459,
+  "texto": "Tell her the truth, and you get nothing."
+ },
+ {
+  "quien": "narrador",
+  "ini": 96.709,
+  "fin": 99.22,
+  "texto": "Cover for Gene, and he gives you a luxury watch."
+ },
+ {
+  "quien": "narrador",
+  "ini": 99.47,
+  "fin": 101.455,
+  "texto": "Number five: the burned man."
+ },
+ {
+  "quien": "narrador",
+  "ini": 101.705,
+  "fin": 105.431,
+  "texto": "A delivery truck crashes into a car, and the car catches fire."
+ },
+ {
+  "quien": "narrador",
+  "ini": 105.681,
+  "fin": 108.231,
+  "texto": "You pull the driver out. You're a hero!"
+ },
+ {
+  "quien": "narrador",
+  "ini": 108.481,
+  "fin": 110.966,
+  "texto": "And then... he walks back into the fire."
+ },
+ {
+  "quien": "narrador",
+  "ini": 111.216,
+  "fin": 113.904,
+  "texto": "Why? Because worse burns mean a bigger lawsuit."
+ },
+ {
+  "quien": "narrador",
+  "ini": 114.154,
+  "fin": 117.591,
+  "texto": "He offers you money to be his witness. But don't leave yet."
+ },
+ {
+  "quien": "narrador",
+  "ini": 117.841,
+  "fin": 120.771,
+  "texto": "Wait, and you'll hear him on the phone, admitting everything."
+ },
+ {
+  "quien": "narrador",
+  "ini": 121.021,
+  "fin": 125.525,
+  "texto": "Now you can blackmail him. Players say it pays over eighteen thousand dollars."
+ },
+ {
+  "quien": "narrador",
+  "ini": 125.775,
+  "fin": 127.767,
+  "texto": "Number six: the fox on the run."
+ },
+ {
+  "quien": "narrador",
+  "ini": 128.017,
+  "fin": 132.577,
+  "texto": "In this game, the state of Leonida made furry costumes illegal. Seriously."
+ },
+ {
+  "quien": "narrador",
+  "ini": 132.827,
+  "fin": 137.855,
+  "texto": "So one night, in Vice City, you find a man dressed as an orange fox, surrounded by police."
+ },
+ {
+  "quien": "narrador",
+  "ini": 138.105,
+  "fin": 142.505,
+  "texto": "Help him escape, and he lets you choose: a pile of cash, or a custom furry gun."
+ },
+ {
+  "quien": "narrador",
+  "ini": 142.755,
+  "fin": 145.143,
+  "texto": "Take the gun. You can find cash anywhere."
+ },
+ {
+  "quien": "narrador",
+  "ini": 145.393,
+  "fin": 147.494,
+  "texto": "Number seven: the hiker and the bear."
+ },
+ {
+  "quien": "narrador",
+  "ini": 147.744,
+  "fin": 151.833,
+  "texto": "Up around Mount Kalaga, a tourist is face to face with a black bear."
+ },
+ {
+  "quien": "narrador",
+  "ini": 152.083,
+  "fin": 155.097,
+  "texto": "He asks you what to do, and you get to choose."
+ },
+ {
+  "quien": "narrador",
+  "ini": 155.347,
+  "fin": 157.457,
+  "texto": "Play dead? Or scare it away?"
+ },
+ {
+  "quien": "narrador",
+  "ini": 157.707,
+  "fin": 160.569,
+  "texto": "If you say play dead, he won't be playing for long."
+ },
+ {
+  "quien": "narrador",
+  "ini": 160.819,
+  "fin": 164.214,
+  "texto": "Tell him to scare it. He screams like a maniac, and the bear runs off."
+ },
+ {
+  "quien": "narrador",
+  "ini": 164.464,
+  "fin": 169.409,
+  "texto": "And that's close to real advice. Experts say you should never play dead with a black bear."
+ },
+ {
+  "quien": "narrador",
+  "ini": 169.659,
+  "fin": 171.875,
+  "texto": "Number eight: the worst boat trip ever."
+ },
+ {
+  "quien": "narrador",
+  "ini": 172.125,
+  "fin": 175.09,
+  "texto": "Out near the Keys, a smuggler's boat is on fire."
+ },
+ {
+  "quien": "narrador",
+  "ini": 175.34,
+  "fin": 179.244,
+  "texto": "Then it explodes. And then, a shark shows up for the driver."
+ },
+ {
+  "quien": "narrador",
+  "ini": 179.494,
+  "fin": 182.352,
+  "texto": "His packages are still floating there, and you can sell them."
+ },
+ {
+  "quien": "narrador",
+  "ini": 182.602,
+  "fin": 186.085,
+  "texto": "Just don't park too close, because your boat can catch fire too."
+ },
+ {
+  "quien": "narrador",
+  "ini": 186.335,
+  "fin": 188.517,
+  "texto": "And remember, the shark is still hungry."
+ },
+ {
+  "quien": "narrador",
+  "ini": 188.767,
+  "fin": 190.806,
+  "texto": "Number nine: the falling plane."
+ },
+ {
+  "quien": "narrador",
+  "ini": 191.056,
+  "fin": 193.306,
+  "texto": "You hear an engine die, right above your head."
+ },
+ {
+  "quien": "narrador",
+  "ini": 193.556,
+  "fin": 196.927,
+  "texto": "A small plane drops into the swamp, and smoke rises over the trees."
+ },
+ {
+  "quien": "narrador",
+  "ini": 197.177,
+  "fin": 200.524,
+  "texto": "It was full of illegal cargo. Grab what you can, and be quick."
+ },
+ {
+  "quien": "narrador",
+  "ini": 200.774,
+  "fin": 204.535,
+  "texto": "Because about a minute later, its owners come to pick it up. And they're armed."
+ },
+ {
+  "quien": "narrador",
+  "ini": 204.785,
+  "fin": 206.741,
+  "texto": "And number ten: the swamp witch."
+ },
+ {
+  "quien": "narrador",
+  "ini": 206.991,
+  "fin": 210.185,
+  "texto": "At night, on Longneck Trail, you may hear somebody howling."
+ },
+ {
+  "quien": "narrador",
+  "ini": 210.435,
+  "fin": 212.628,
+  "texto": "Stop the car, and walk to the water."
+ },
+ {
+  "quien": "narrador",
+  "ini": 212.878,
+  "fin": 215.51,
+  "texto": "There's a woman in the swamp... licking toads."
+ },
+ {
+  "quien": "narrador",
+  "ini": 215.76,
+  "fin": 218.363,
+  "texto": "You can offer her a ride to town. She'll say no."
+ },
+ {
+  "quien": "narrador",
+  "ini": 218.613,
+  "fin": 223.457,
+  "texto": "But if you come back a few days later, she's still there. And she offers you a drink."
+ },
+ {
+  "quien": "narrador",
+  "ini": 223.707,
+  "fin": 227.066,
+  "texto": "There's no prize. No mission. Just a really good story."
+ },
+ {
+  "quien": "narrador",
+  "ini": 227.316,
+  "fin": 229.045,
+  "texto": "And that's why you should stop the car."
+ },
+ {
+  "quien": "narrador",
+  "ini": 229.295,
+  "fin": 233.289,
+  "texto": "Some of these may only happen once, so save your game before you choose."
+ },
+ {
+  "quien": "narrador",
+  "ini": 233.539,
+  "fin": 236.228,
+  "texto": "Which one have you found? And which one did we miss?"
+ },
+ {
+  "quien": "narrador",
+  "ini": 236.478,
+  "fin": 240.099,
+  "texto": "Tell me in the comments, and follow Fact Nook for more fun facts."
+ }
+]
