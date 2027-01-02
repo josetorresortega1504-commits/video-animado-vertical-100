@@ -1,5 +1,6 @@
 // Short del 2-ene-2027. Uso: node shorts-fn/escenas-2027-01-02.mjs
 // Ilustraciones verticales propias en <carpeta>/img (Z-Image-Turbo en local).
+// Ojo: no usar ids b0, b1, b2 (son las bocas de la mascota en motor.mjs).
 import { short, svg, Y, N, R, G, GR } from "./motor.mjs";
 const reloj = svg(190, 190, `<circle cx="95" cy="95" r="82" fill="#fff" stroke="${N}" stroke-width="12"/><path d="M95 95V38M95 95V52" stroke="${N}" stroke-width="13" stroke-linecap="round"/><circle cx="95" cy="95" r="10" fill="${R}"/>`);
 const cora = (w) => svg(w, w * .9, `<path transform="scale(${w / 200})" d="M100 168C20 110 14 62 40 36c22-20 48-10 60 14 12-24 38-34 60-14 26 26 20 74-60 132z" fill="${R}" stroke="${N}" stroke-width="12" stroke-linejoin="round"/>`);
@@ -25,12 +26,12 @@ const T = {
     a.tarjeta(S(5) + .1, S(6), `<div class="t1" style="font-size:190px;color:${R}">WELCOME</div><div class="t1 am" style="font-size:190px">TO HELL</div>`, { clase: "", top: 280, efecto: "pop", sonido: null });
     const no = P(6, "red");
     a.plano(I(1), S(6), S(7), [.5, .5, 1.05], [.5, .4, 1.4]);
-    a.tarjeta(S(6) + .2, S(7), barra("b1", "THE DEVIL") + `<div class="g" id="nd" style="margin-top:22px">NO DAMAGE!</div>`, { efecto: "arriba", sonido: "golpe-suave" }); a.sale("#nd", no + .35, "golpe");
+    a.tarjeta(S(6) + .2, S(7), barra("vida1", "THE DEVIL") + `<div class="g" id="nd" style="margin-top:22px">NO DAMAGE!</div>`, { efecto: "arriba", sonido: "golpe-suave" }); a.sale("#nd", no + .35, "golpe");
     const sh = P(7, "shoot");
     a.plano(I(4), S(7), sh - .1, [.5, .7, 1.4], [.5, .65, 1.15]);
     a.plano(I(5), sh - .1, S(8), [.5, .45, 1.1], [.5, .45, 1.45]); a.destello(sh, "#fca5a5"); a.temblor(sh, 16, 26);
-    a.tarjeta(S(7) + .05, S(8), barra("b2", "THE DEVIL") + `<div class="g" id="sn" style="margin-top:22px;color:${Y}">SHOOT NOW!</div>`, { efecto: "pop", sonido: "pop" });
-    a.tl(`tl.to("#b2",{backgroundColor:"${R}",duration:.12},${(sh - .25).toFixed(3)});`); a.tl(`tl.to("#b2",{scaleX:.08,duration:.7,ease:"power2.in"},${sh.toFixed(3)});`); a.sale("#sn", sh - .2, "golpe");
+    a.tarjeta(S(7) + .05, S(8), barra("vida2", "THE DEVIL") + `<div class="g" id="sn" style="margin-top:22px;color:${Y}">SHOOT NOW!</div>`, { efecto: "pop", sonido: "pop" });
+    a.tl(`tl.to("#vida2",{backgroundColor:"${R}",duration:.12},${(sh - .25).toFixed(3)});`); a.tl(`tl.to("#vida2",{scaleX:.08,duration:.7,ease:"power2.in"},${sh.toFixed(3)});`); a.sale("#sn", sh - .2, "golpe");
     a.plano(I(6), S(8), S(9), [.5, .5, 1.3], [.5, .5, 1.05]);
     a.tarjeta(P(8, "maximum") - .2, S(9), `<div class="fila">${cora(190)}<div><div class="g" style="color:${G}">MAX HEALTH +</div><div class="m" id="fv">FOREVER</div></div></div>`, { efecto: "lado", sonido: "notificacion" }); a.sale("#fv", P(8, "forever"));
     a.plano(I(6), S(9), S(10), [.5, .6, 1.15], [.5, .62, 1.9]);
