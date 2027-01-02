@@ -23,7 +23,7 @@ Some encounters may only happen once, so save your game before you choose. Rewar
 
 Which one have you found? Tell me in the comments!
 
-Fan-made video with original illustrations. Not affiliated with Rockstar Games.
+Original illustrations made with AI, not in-game footage. Fan-made channel, not affiliated with Rockstar Games.
 
 #gta6 #gta6secrets #gta6tips #gaming
 ```
